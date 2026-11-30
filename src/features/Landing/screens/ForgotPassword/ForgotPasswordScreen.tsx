@@ -12,6 +12,7 @@ import { ScrollView, View } from 'react-native';
 import { Controller } from 'react-hook-form';
 import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { useForgotPassword } from './useForgotPassword';
+import { useTranslation } from 'react-i18next';
 
 export function ForgotPasswordScreen() {
   const {
@@ -21,6 +22,7 @@ export function ForgotPasswordScreen() {
     isPending,
     submitRequestChangePassword,
   } = useForgotPassword();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -35,19 +37,19 @@ export function ForgotPasswordScreen() {
       />
       <View className="mt-4 items-center mb-4">
         <AppText variant="4xl" className="text-center text-text">
-          Forgot your
+          {t('app.locale.screen.forgotPassword.forgotYour')}
           <AppText variant="4xl" className="text-primary">
             {' '}
-            password?
+            {t('app.locale.screen.forgotPassword.password')}
           </AppText>
         </AppText>
 
         <AppText variant="sm" className="mt-2 text-center text-text-secondary">
-          No worries! Enter your email address
+          {t('app.locale.screen.forgotPassword.noWorries')}
         </AppText>
 
         <AppText variant="sm" className="text-center text-text-secondary">
-          and we'll send you a verification code.
+          {t('app.locale.screen.forgotPassword.sendYouAVerificationCode')}
         </AppText>
       </View>
       <View className="flex-1 px-4">
@@ -58,11 +60,13 @@ export function ForgotPasswordScreen() {
             render={({ field: { value, onBlur, onChange } }) => (
               <View className="mt-4">
                 <AppText variant="sm" className="mb-3 text-text">
-                  Email address
+                  {t('app.locale.common.emailAddress')}
                 </AppText>
 
                 <AppInput
-                  placeholder="Enter your email address"
+                  placeholder={t(
+                    'app.locale.screen.forgotPassword.enterYourEmailAddress',
+                  )}
                   keyboardType="email-address"
                   autoCapitalize="none"
                   autoCorrect={false}
@@ -82,14 +86,14 @@ export function ForgotPasswordScreen() {
           <View className="mt-3 flex-row justify-center items-start px-2">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="text-center pl-2 text-text-muted ">
-              We'll send a 4-digit verification code to this email address.
+              {t('app.locale.screen.forgotPassword.nDigitVerificationCode')}
             </AppText>
           </View>
         </ScrollView>
         <View className=" bg-background pt-2">
           <View className="mt-2 items-center justify-center">
             <AppButton
-              title="Send OTP"
+              title={t('app.locale.common.sendOtp')}
               size="lg"
               fullWidth
               rightIcon={ArrowRight}
@@ -100,14 +104,14 @@ export function ForgotPasswordScreen() {
           <View className="mt-2 flex-row justify-center items-center">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="px-1 text-center text-text-muted ">
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>
       </View>
       <AppLoadingModal
         visible={isPending}
-        message="Please wait sending otp to your email ..."
+        message={t('app.locale.screen.forgotPassword.sendingOtpToYourEmail')}
       />
     </AppScreen>
   );

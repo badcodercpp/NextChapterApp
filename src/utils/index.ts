@@ -12,3 +12,4 @@ export * from './userUpdatedFieldIcon';
 export * from './achievementTypeIcon';
 export * from './conversation';
 export * from './apiErrorMessage';
+export * from './locale';

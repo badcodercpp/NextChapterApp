@@ -14,9 +14,11 @@ import { Image, ScrollView, View } from 'react-native';
 import { FEATURES } from '../../constants';
 import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { useMeetYourAI } from './useMeetYourAI';
+import { useTranslation } from 'react-i18next';
 
 export function MeetYourAIScreen() {
   const { submitMeetYourAI } = useMeetYourAI();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -32,10 +34,10 @@ export function MeetYourAIScreen() {
       <View className="flex-1 px-4">
         <View className="mb-4 items-center">
           <AppText variant="4xl" className="text-center font-bold text-text">
-            Your Personal
+            {t('app.locale.screen.meetYourAIScreen.yourPersonal')}
             <AppText variant="4xl" className="font-bold text-primary">
               {' '}
-              AI Companion
+              {t('app.locale.screen.meetYourAIScreen.aICompanion')}
             </AppText>
           </AppText>
 
@@ -43,7 +45,7 @@ export function MeetYourAIScreen() {
             variant="md"
             className="mt-2 text-center text-text-secondary"
           >
-            A supportive, understanding partner for your wellness journey 💜
+            {t('app.locale.screen.meetYourAIScreen.understandingPartner')}
           </AppText>
         </View>
 
@@ -94,10 +96,10 @@ export function MeetYourAIScreen() {
               <View className="flex-1 flex-row">
                 <View className="flex-2">
                   <AppText variant="md" className="text-text">
-                    You don't have to go through this alone. I'm with you.
+                    {t('app.locale.screen.meetYourAIScreen.goThroughThisAlone')}
                   </AppText>
                   <AppText variant="sm" className="mt-1 text-primary">
-                    Let's take this one step at a time.
+                    {t('app.locale.screen.meetYourAIScreen.oneStepAtATime')}
                   </AppText>
                 </View>
 
@@ -115,7 +117,7 @@ export function MeetYourAIScreen() {
 
         <View className=" bg-background pt-4">
           <AppButton
-            title="Continue"
+            title={t('app.locale.common.continue')}
             size="lg"
             fullWidth
             onPress={submitMeetYourAI}
@@ -125,7 +127,7 @@ export function MeetYourAIScreen() {
           <View className="mt-2 flex-row justify-center items-center">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="px-1 text-center text-text-muted ">
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

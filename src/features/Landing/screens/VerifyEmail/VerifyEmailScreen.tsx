@@ -18,6 +18,7 @@ import { useRef, useState } from 'react';
 
 import { Controller } from 'react-hook-form';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 import { useVerifyEmail } from './useVerifyEmail';
 
 const KEYPAD = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'delete'];
@@ -34,6 +35,7 @@ export function VerifyEmailScreen() {
   } = useVerifyEmail();
   const inputRefs = useRef<Array<TextInput | null>>([]);
   const [activeIndex, setActiveIndex] = useState(0);
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -61,10 +63,11 @@ export function VerifyEmailScreen() {
             variant="4xl"
             className="mt-6 text-center font-bold text-text-v2"
           >
-            Enter OTP
+            {t('app.locale.screen.verifyEmailScreen.enterOtp')}
           </AppText>
           <AppText variant="sm" className="mt-3 text-center text-text-muted-v2">
-            We sent a {otp.length}-digit code to your email address
+            {t('app.locale.screen.verifyEmailScreen.weSent')} {otp.length}{' '}
+            {t('app.locale.screen.verifyEmailScreen.nDigitCode')}
           </AppText>
           <View className="mt-4 max-w-full flex-row items-center rounded-full border border-primary-v2 bg-surface-v2 px-3">
             <AppIcon icon={Mail} size={16} className="text-link-v2" />
@@ -84,7 +87,7 @@ export function VerifyEmailScreen() {
                 variant="sm"
                 className="font-semibold text-text-muted-v2"
               >
-                Change
+                {t('app.locale.screen.verifyEmailScreen.changeEmail')}
               </AppText>
             </AppPressable>
           </View>
@@ -210,20 +213,19 @@ export function VerifyEmailScreen() {
                     variant="lg"
                     className="ml-3 font-semibold text-on-primary-v2"
                   >
-                    Verify OTP
+                    {t('app.locale.screen.verifyEmailScreen.verifyOtp')}
                   </AppText>
                 </AppPressable>
                 <AppText
                   variant="xs"
                   className="mt-4 text-center text-text-muted-v2"
                 >
-                  Didn't receive the code? Check your spam folder or resend the
-                  code.
+                  {t('app.locale.screen.verifyEmailScreen.didntReceiveTheCode')}
                 </AppText>
                 <View className="my-5 flex-row items-center">
                   <View className="h-px flex-1 bg-border-v2" />
                   <AppText variant="xs" className="mx-3 text-text-muted-v2">
-                    Or enter manually
+                    {t('app.locale.screen.verifyEmailScreen.orEnterManually')}
                   </AppText>
                   <View className="h-px flex-1 bg-border-v2" />
                 </View>
@@ -274,7 +276,9 @@ export function VerifyEmailScreen() {
       </View>
       <AppLoadingModal
         visible={isPending}
-        message="Please wait verifying your email ..."
+        message={t(
+          'app.locale.screen.verifyEmailScreen.waitVerifyingYourEmail',
+        )}
       />
     </AppScreen>
   );

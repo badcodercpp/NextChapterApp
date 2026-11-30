@@ -12,10 +12,12 @@ import { Controller } from 'react-hook-form';
 import { REASONS } from '../../constants';
 import { View } from 'react-native';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 import { useWhatBringsYouHere } from './useWhatBringsYouHere';
 
 export function WhatBringsYouHereScreen() {
   const { control, submitWhatBringsYouHere } = useWhatBringsYouHere();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -38,13 +40,15 @@ export function WhatBringsYouHereScreen() {
             variant="3xl"
             className="mt-5 text-center font-bold text-text-v2"
           >
-            What brings you here?
+            {t('app.locale.screen.whatBringsYouHereScreen.whatBringsYouHere')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-3 text-center leading-body text-text-muted-v2"
           >
-            Everyone's journey is different. Let's personalize yours.
+            {t(
+              'app.locale.screen.whatBringsYouHereScreen.everyonesJourneyIsDifferent',
+            )}
           </AppText>
         </View>
 
@@ -141,7 +145,7 @@ export function WhatBringsYouHereScreen() {
             onPress={submitWhatBringsYouHere}
           >
             <AppText variant="lg" className="font-semibold text-on-primary-v2">
-              Continue
+              {t('app.locale.common.continue')}
             </AppText>
             <View className="ml-3">
               <AppIcon
@@ -157,7 +161,7 @@ export function WhatBringsYouHereScreen() {
               variant="xs"
               className="ml-2 text-center text-text-muted-v2"
             >
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

@@ -17,11 +17,14 @@ import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTop
 import { cn } from '@/utils';
 import { useHowAreYouFeeling } from './useHowAreYouFeeling';
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 export function HowAreYouFeelingScreen() {
   const [cardHeight, setCardHeight] = useState(0);
 
   const { control, submitHowAreYouFeeling } = useHowAreYouFeeling();
+
+  const { t } = useTranslation();
 
   const handleLayout = (e: LayoutChangeEvent) => {
     const { height } = e.nativeEvent.layout;
@@ -42,20 +45,20 @@ export function HowAreYouFeelingScreen() {
       <View className="flex-1 px-4">
         <View className="mb-4 items-center">
           <AppText variant="4xl" className="text-center font-bold text-text">
-            How are you
+            {t('app.locale.screen.howAreYouFeelingScreen.howAreYou')}
             <AppText variant="4xl" className="font-bold text-primary">
               {' '}
-              feeling
+              {t('app.locale.screen.howAreYouFeelingScreen.feeling')}
             </AppText>
           </AppText>
           <AppText variant="4xl" className="text-center font-bold text-text">
-            today?
+            {t('app.locale.screen.howAreYouFeelingScreen.today')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-2 text-center text-text-secondary"
           >
-            Your feelings matter. Select all that apply.
+            {t('app.locale.screen.howAreYouFeelingScreen.yourFeelingsMatter')}
           </AppText>
         </View>
 
@@ -143,7 +146,7 @@ export function HowAreYouFeelingScreen() {
 
         <View className=" bg-background pt-4">
           <AppButton
-            title="Continue"
+            title={t('app.locale.common.continue')}
             size="lg"
             fullWidth
             onPress={submitHowAreYouFeeling}
@@ -153,7 +156,7 @@ export function HowAreYouFeelingScreen() {
           <View className="mt-2 flex-row justify-center items-center">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="px-1 text-center text-text-muted ">
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

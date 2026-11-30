@@ -147,6 +147,109 @@ export const hiLanguage = {
   'app.locale.common.fullName': 'Full Name',
   'app.locale.common.emailAddress': 'Email Address',
   'app.locale.common.tipsForAStrongPassword': 'Tips for a strong password',
+  'app.locale.common.sendOtp': 'Send OTP',
+
+  // password rules
+  'app.locale.passwordrules.minLength': 'At least 8 characters long',
+  'app.locale.passwordrules.uppercase': 'Include uppercase letter',
+  'app.locale.passwordrules.lowercase': 'Include lowercase letter',
+  'app.locale.passwordrules.number': 'Include at least one number',
+  'app.locale.passwordrules.special': 'Include at least one special char',
+
+  // password tips
+  'app.locale.passwordtips.mixOfLetters':
+    'Use a mix of letters, numbers & symbols',
+  'app.locale.passwordtips.avoidUsingPersonalInfo':
+    'Avoid using personal info like your name or birthday',
+  'app.locale.passwordtips.dontReusePasswords':
+    "Don't reuse passwords from other accounts",
+
+  // feeling strings
+  'app.locale.feelings.heartbroken.title': 'Heartbroken',
+  'app.locale.feelings.heartbroken.desc': 'Overwhelmed with sadness',
+  'app.locale.feelings.sad.title': 'Sad',
+  'app.locale.feelings.sad.desc': 'Feeling down and low',
+  'app.locale.feelings.angry.title': 'Angry',
+  'app.locale.feelings.angry.desc': 'Frustrated or irritated',
+  'app.locale.feelings.anxious.title': 'Anxious',
+  'app.locale.feelings.anxious.desc': 'Worried and overthinking',
+  'app.locale.feelings.lonely.title': 'Lonely',
+  'app.locale.feelings.lonely.desc': 'Feeling alone and empty',
+  'app.locale.feelings.numb.title': 'Numb',
+  'app.locale.feelings.numb.desc': 'Feeling empty or nothing',
+  'app.locale.feelings.hopeful.title': 'Hopeful',
+  'app.locale.feelings.hopeful.desc': 'Positive about the future',
+  'app.locale.feelings.grateful.title': 'Grateful',
+  'app.locale.feelings.grateful.desc': 'Thankful and appreciative',
+  'app.locale.feelings.confident.title': 'Confident',
+  'app.locale.feelings.confident.desc': 'Feeling strong and ready',
+
+  // recovery program strings
+  'app.locale.recoveryprogram.breakup.title': 'Going through a breakup',
+  'app.locale.recoveryprogram.breakup.desc':
+    'Heal from heartbreak and move forward.',
+  'app.locale.recoveryprogram.divorce.title': 'Divorce / Separation',
+  'app.locale.recoveryprogram.divorce.desc':
+    'Find peace after a relationship ends.',
+  'app.locale.recoveryprogram.grief.title': 'Grief & Loss',
+  'app.locale.recoveryprogram.grief.desc': 'Navigate loss with gentle support.',
+  'app.locale.recoveryprogram.lonely.title': 'Feeling Lonely',
+  'app.locale.recoveryprogram.lonely.desc':
+    'Reconnect with yourself and others.',
+  'app.locale.recoveryprogram.burnout.title': 'Burnout',
+  'app.locale.recoveryprogram.burnout.desc':
+    'Recharge mentally and emotionally.',
+  'app.locale.recoveryprogram.growth.title': 'Personal Growth',
+  'app.locale.recoveryprogram.growth.desc':
+    'Become the best version of yourself.',
+
+  // recovery reason timeline
+  'app.locale.recoveryreasontimeline.today.title': 'Today',
+  'app.locale.recoveryreasontimeline.today.desc': 'It just happened',
+  'app.locale.recoveryreasontimeline.week.title': 'This week',
+  'app.locale.recoveryreasontimeline.week.desc': 'Within the last 7 days',
+  'app.locale.recoveryreasontimeline.month.title': 'This month',
+  'app.locale.recoveryreasontimeline.month.desc': 'Within the last 30 days',
+  'app.locale.recoveryreasontimeline.months.title': 'A few months',
+  'app.locale.recoveryreasontimeline.months.desc': '2 to 6 months ago',
+  'app.locale.recoveryreasontimeline.year.title': 'Over a year',
+  'app.locale.recoveryreasontimeline.year.desc': 'More than 12 months ago',
+
+  // recovery reason end goal
+  'app.locale.recoveryreasonendgoal.overthinking.title': 'Stop overthinking',
+  'app.locale.recoveryreasonendgoal.overthinking.desc':
+    'Calm my mind and find peace',
+  'app.locale.recoveryreasonendgoal.sleep.title': 'Sleep better',
+  'app.locale.recoveryreasonendgoal.sleep.desc':
+    'Rest deeply and wake up refreshed',
+  'app.locale.recoveryreasonendgoal.profile.title':
+    'Stop checking their profile',
+  'app.locale.recoveryreasonendgoal.profile.desc':
+    'Break the habit and move on',
+  'app.locale.recoveryreasonendgoal.confidence.title': 'Build confidence',
+  'app.locale.recoveryreasonendgoal.confidence.desc': 'Believe in myself again',
+  'app.locale.recoveryreasonendgoal.heal.title': 'Heal emotionally',
+  'app.locale.recoveryreasonendgoal.heal.desc':
+    'Process my emotions and let go',
+  'app.locale.recoveryreasonendgoal.moveon.title': 'Move on',
+  'app.locale.recoveryreasonendgoal.moveon.desc':
+    'Let go of the past and look ahead',
+  'app.locale.recoveryreasonendgoal.motivation.title': 'Daily motivation',
+  'app.locale.recoveryreasonendgoal.motivation.desc':
+    'Stay inspired and keep going',
+
+  // app ai feature
+  'app.locale.appaifeature.judgement.title': 'No judgement',
+  'app.locale.appaifeature.judgement.desc': 'You can be 100% real with me.',
+  'app.locale.appaifeature.always.title': 'Always here',
+  'app.locale.appaifeature.always.desc':
+    "Whenever you need to talk,\nI'm here for you.",
+  'app.locale.appaifeature.personalized.title': 'Personalized for you',
+  'app.locale.appaifeature.personalized.desc':
+    'I learn and grow with you to\ngive better support.',
+  'app.locale.appaifeature.privacy.title': 'Your privacy matters',
+  'app.locale.appaifeature.privacy.desc':
+    'Everything you share stays\nprivate and secure.',
 
   // Landing screen
 
@@ -200,6 +303,110 @@ export const hiLanguage = {
     'Re-enter new password',
   'app.locale.screen.createPassword.pleaseWaitAttemptingToOnboardYou':
     'Please wait attempting to onboard you ...',
+
+  // Forgot Password Screen
+  'app.locale.screen.forgotPassword.forgotYour': 'Forgot your',
+  'app.locale.screen.forgotPassword.password': 'password?',
+  'app.locale.screen.forgotPassword.noWorries':
+    'No worries! Enter your email address',
+  'app.locale.screen.forgotPassword.sendYouAVerificationCode':
+    "and we'll send you a verification code.",
+  'app.locale.screen.forgotPassword.enterYourEmailAddress':
+    'Enter your email address',
+  'app.locale.screen.forgotPassword.nDigitVerificationCode':
+    "We'll send a 4-digit verification code to this email address.",
+  'app.locale.screen.forgotPassword.sendingOtpToYourEmail':
+    'Please wait sending otp to your email ...',
+
+  // How Are You Feeling Screen
+  'app.locale.screen.howAreYouFeelingScreen.howAreYou': 'How are you',
+  'app.locale.screen.howAreYouFeelingScreen.feeling': 'feeling',
+  'app.locale.screen.howAreYouFeelingScreen.today': 'today?',
+  'app.locale.screen.howAreYouFeelingScreen.yourFeelingsMatter':
+    'Your feelings matter. Select all that apply.',
+
+  // How Long Has It Been Screen
+  'app.locale.screen.howLongHasItBeenScreen.howLongHasItBeen':
+    'How long has it been?',
+  'app.locale.screen.howLongHasItBeenScreen.helpsUsSupportYou':
+    'This helps us support you better and personalize your journey.',
+
+  // Meet Your AI Screen
+  'app.locale.screen.meetYourAIScreen.yourPersonal': 'Your Personal',
+  'app.locale.screen.meetYourAIScreen.aICompanion': 'AI Companion',
+  'app.locale.screen.meetYourAIScreen.understandingPartner':
+    'A supportive, understanding partner for your wellness journey 💜',
+  'app.locale.screen.meetYourAIScreen.goThroughThisAlone':
+    "You don't have to go through this alone. I'm with you.",
+  'app.locale.screen.meetYourAIScreen.oneStepAtATime':
+    "Let's take this one step at a time.",
+
+  // Recovery Starts Today Screen
+  'app.locale.screen.recoveryStartsTodayScreen.yourRecoveryStarts':
+    'Your recovery starts',
+  'app.locale.screen.recoveryStartsTodayScreen.today': 'today',
+  'app.locale.screen.recoveryStartsTodayScreen.buildsAStrongerHappierYou':
+    'Every small step you take today builds a stronger, happier you.',
+  'app.locale.screen.recoveryStartsTodayScreen.day': 'Day',
+  'app.locale.screen.recoveryStartsTodayScreen.firstDayOfYourNewBeginning':
+    'The first day of your new beginning',
+  'app.locale.screen.recoveryStartsTodayScreen.of': 'of',
+  'app.locale.screen.recoveryStartsTodayScreen.days': 'days',
+  'app.locale.screen.recoveryStartsTodayScreen.focus': 'Focus',
+  'app.locale.screen.recoveryStartsTodayScreen.oneDayOneStep':
+    'One day, one step, one better you.',
+  'app.locale.screen.recoveryStartsTodayScreen.uRNotAlone': "You're not alone",
+  'app.locale.screen.recoveryStartsTodayScreen.weAreWithYou':
+    "We're with you, every step of the way.",
+  'app.locale.screen.recoveryStartsTodayScreen.healingIsNotARace':
+    'Healing is not a race.',
+  'app.locale.screen.recoveryStartsTodayScreen.beProudOfShowingUp':
+    'Be proud of showing up for yourself.',
+  'app.locale.screen.recoveryStartsTodayScreen.startMyJourney':
+    'Start My Journey',
+
+  // Verify Email Screen
+  'app.locale.screen.verifyEmailScreen.enterOtp': 'Enter OTP',
+  'app.locale.screen.verifyEmailScreen.weSent': 'We sent a',
+  'app.locale.screen.verifyEmailScreen.nDigitCode':
+    'digit code to your email address',
+  'app.locale.screen.verifyEmailScreen.changeEmail': 'Change',
+  'app.locale.screen.verifyEmailScreen.verifyOtp': 'Verify OTP',
+  'app.locale.screen.verifyEmailScreen.didntReceiveTheCode':
+    "Didn't receive the code? Check your spam folder or resend the code.",
+  'app.locale.screen.verifyEmailScreen.orEnterManually': 'Or enter manually',
+  'app.locale.screen.verifyEmailScreen.waitVerifyingYourEmail':
+    'Please wait verifying your email otp ...',
+
+  // Verify Identity Screen
+  'app.locale.screen.verifyIdentityScreen.verifyYour': 'Verify your',
+  'app.locale.screen.verifyIdentityScreen.identity': 'identity',
+  'app.locale.screen.verifyIdentityScreen.nDigitVerificationCode':
+    "We've sent a 4 digit verification code to",
+  'app.locale.screen.verifyIdentityScreen.codeWillExpireIn':
+    'Code will expire in',
+  'app.locale.screen.verifyIdentityScreen.nMinute': '5:00 minute',
+  'app.locale.screen.verifyIdentityScreen.didntReceiveTheCode':
+    "Didn't receive the code? Check your spam folder or resend the code.",
+  'app.locale.screen.verifyIdentityScreen.verifyOtp': 'Verify OTP',
+  'app.locale.screen.verifyIdentityScreen.rememberYourPassword':
+    'Remember your password?',
+  'app.locale.screen.verifyIdentityScreen.waitVerifyingYourEmail':
+    'Please wait verifying your email otp ...',
+
+  // What Brings You Here Screen
+  'app.locale.screen.whatBringsYouHereScreen.whatBringsYouHere':
+    'What brings you here?',
+  'app.locale.screen.whatBringsYouHereScreen.everyonesJourneyIsDifferent':
+    "Everyone's journey is different. Let's personalize yours.",
+
+  // What Would You Like Help With Screen
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.whatWouldYouLike':
+    'What would you like',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.help': 'help',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'with?',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.chooseWhatMatters':
+    'Choose what matters most to you. You can always change it later.',
 };
 
 export default hiLanguage;

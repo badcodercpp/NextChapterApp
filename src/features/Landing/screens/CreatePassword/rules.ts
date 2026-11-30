@@ -1,28 +1,30 @@
+import { getLocaleString } from '@/utils';
+
 export const PASSWORD_RULES = [
   {
     key: 'minLength',
-    label: 'At least 8 characters long',
+    label: getLocaleString('app.locale.passwordrules.minLength'),
   },
   {
     key: 'uppercase',
-    label: 'Include uppercase letter',
+    label: getLocaleString('app.locale.passwordrules.uppercase'),
   },
   {
     key: 'lowercase',
-    label: 'Include lowercase letter',
+    label: getLocaleString('app.locale.passwordrules.lowercase'),
   },
   {
     key: 'number',
-    label: 'Include at least one number',
+    label: getLocaleString('app.locale.passwordrules.number'),
   },
   {
     key: 'special',
-    label: 'Include at least one special char',
+    label: getLocaleString('app.locale.passwordrules.special'),
   },
 ] as const;
 
 export const PASSWORD_TIPS = [
-  'Use a mix of letters, numbers & symbols',
-  'Avoid using personal info like your name or birthday',
-  "Don't reuse passwords from other accounts",
+  getLocaleString('app.locale.passwordtips.mixOfLetters'),
+  getLocaleString('app.locale.passwordtips.avoidUsingPersonalInfo'),
+  getLocaleString('app.locale.passwordtips.dontReusePasswords'),
 ] as const;

@@ -13,9 +13,11 @@ import { TIMELINES } from '../../constants';
 import { View } from 'react-native';
 import { cn } from '@/utils';
 import { useHowLongHasItBeen } from './useHowLongHasItBeen';
+import { useTranslation } from 'react-i18next';
 
 export function HowLongHasItBeenScreen() {
   const { control, submitHowLongHasItBeen } = useHowLongHasItBeen();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -38,13 +40,13 @@ export function HowLongHasItBeenScreen() {
             variant="3xl"
             className="mt-5 text-center font-bold text-text-v2"
           >
-            How long has it been?
+            {t('app.locale.screen.howLongHasItBeenScreen.howLongHasItBeen')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-3 text-center leading-body text-text-muted-v2"
           >
-            This helps us support you better and personalize your journey.
+            {t('app.locale.screen.howLongHasItBeenScreen.helpsUsSupportYou')}
           </AppText>
         </View>
 
@@ -143,7 +145,7 @@ export function HowLongHasItBeenScreen() {
             onPress={submitHowLongHasItBeen}
           >
             <AppText variant="lg" className="font-semibold text-on-primary-v2">
-              Continue
+              {t('app.locale.common.continue')}
             </AppText>
             <View className="ml-3">
               <AppIcon
@@ -159,7 +161,7 @@ export function HowLongHasItBeenScreen() {
               variant="xs"
               className="ml-2 text-center text-text-muted-v2"
             >
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

@@ -12,10 +12,12 @@ import { Image, View } from 'react-native';
 import { selectApplicationConfig } from '@/state/selectors';
 import { useRecoveryStartsToday } from './useRecoveryStartsToday';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export function RecoveryStartsTodayScreen() {
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const { submitRecoveryStartsToday } = useRecoveryStartsToday();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -33,16 +35,20 @@ export function RecoveryStartsTodayScreen() {
             variant="3xl"
             className="mt-5 text-center font-bold text-text-v2"
           >
-            Your recovery starts
+            {t(
+              'app.locale.screen.recoveryStartsTodayScreen.yourRecoveryStarts',
+            )}
           </AppText>
           <AppText variant="3xl" className="text-center font-bold text-link-v2">
-            today
+            {t('app.locale.screen.recoveryStartsTodayScreen.today')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-3 text-center leading-body text-text-muted-v2"
           >
-            Every small step you take today builds a stronger, happier you.
+            {t(
+              'app.locale.screen.recoveryStartsTodayScreen.buildsAStrongerHappierYou',
+            )}
           </AppText>
         </View>
 
@@ -52,10 +58,12 @@ export function RecoveryStartsTodayScreen() {
           </View>
           <View className="mx-3 flex-1">
             <AppText variant="lg" className="font-semibold text-text-v2">
-              Day 1
+              {t('app.locale.screen.recoveryStartsTodayScreen.day')} 1
             </AppText>
             <AppText variant="sm" className="mt-1 text-text-muted-v2">
-              The first day of your new beginning
+              {t(
+                'app.locale.screen.recoveryStartsTodayScreen.firstDayOfYourNewBeginning',
+              )}
             </AppText>
           </View>
           <View className="max-w-24 items-center">
@@ -69,7 +77,9 @@ export function RecoveryStartsTodayScreen() {
                 variant="xs"
                 className="mt-2 text-center text-text-muted-v2"
               >
-                of {applicationConfig.totalProgramDays} days
+                {t('app.locale.screen.recoveryStartsTodayScreen.of')}{' '}
+                {applicationConfig.totalProgramDays}{' '}
+                {t('app.locale.screen.recoveryStartsTodayScreen.days')}
               </AppText>
             )}
           </View>
@@ -81,10 +91,10 @@ export function RecoveryStartsTodayScreen() {
               <AppIcon icon={Target} size={23} className="text-link-v2" />
             </View>
             <AppText variant="md" className="font-semibold text-text-v2">
-              Focus
+              {t('app.locale.screen.recoveryStartsTodayScreen.focus')}
             </AppText>
             <AppText variant="sm" className="mt-2 text-text-muted-v2">
-              One day, one step, one better you.
+              {t('app.locale.screen.recoveryStartsTodayScreen.oneDayOneStep')}
             </AppText>
           </View>
           <View className="flex-1 rounded-3xl border border-border-v2 bg-surface-v2 p-4">
@@ -92,10 +102,10 @@ export function RecoveryStartsTodayScreen() {
               <AppIcon icon={Heart} size={23} className="text-link-v2" />
             </View>
             <AppText variant="md" className="font-semibold text-text-v2">
-              You're not alone
+              {t('app.locale.screen.recoveryStartsTodayScreen.uRNotAlone')}
             </AppText>
             <AppText variant="sm" className="mt-2 text-text-muted-v2">
-              We're with you, every step of the way.
+              {t('app.locale.screen.recoveryStartsTodayScreen.weAreWithYou')}
             </AppText>
           </View>
         </View>
@@ -103,10 +113,14 @@ export function RecoveryStartsTodayScreen() {
         <View className="mt-4 flex-row items-center rounded-3xl border border-border-v2 bg-surface-v2 p-4">
           <View className="mr-3 flex-1">
             <AppText variant="md" className="font-semibold text-text-v2">
-              Healing is not a race.
+              {t(
+                'app.locale.screen.recoveryStartsTodayScreen.healingIsNotARace',
+              )}
             </AppText>
             <AppText variant="sm" className="mt-2 text-link-v2">
-              Be proud of showing up for yourself.
+              {t(
+                'app.locale.screen.recoveryStartsTodayScreen.beProudOfShowingUp',
+              )}
             </AppText>
           </View>
           <Image
@@ -128,7 +142,7 @@ export function RecoveryStartsTodayScreen() {
               variant="lg"
               className="shrink text-center font-semibold text-on-primary-v2"
             >
-              Start My Journey
+              {t('app.locale.screen.recoveryStartsTodayScreen.startMyJourney')}
             </AppText>
             <View className="ml-3">
               <AppIcon
@@ -144,7 +158,7 @@ export function RecoveryStartsTodayScreen() {
               variant="xs"
               className="ml-2 text-center text-text-muted-v2"
             >
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

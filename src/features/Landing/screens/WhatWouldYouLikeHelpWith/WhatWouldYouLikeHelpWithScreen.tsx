@@ -15,11 +15,13 @@ import { Controller } from 'react-hook-form';
 import { GOALS } from '../../constants';
 import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 import { useWhatWouldYouLikeHelpWith } from './useWhatWouldYouLikeHelpWith';
 
 export function WhatWouldYouLikeHelpWithScreen() {
   const { control, submitWhatWouldYouLikeHelpWith } =
     useWhatWouldYouLikeHelpWith();
+  const { t } = useTranslation();
 
   return (
     <AppScreen
@@ -35,20 +37,24 @@ export function WhatWouldYouLikeHelpWithScreen() {
       <View className="flex-1 px-4">
         <View className="mb-4 items-center">
           <AppText variant="4xl" className="text-center font-bold text-text">
-            What would you like
+            {t(
+              'app.locale.screen.whatWouldYouLikeHelpWithScreen.whatWouldYouLike',
+            )}
           </AppText>
           <AppText variant="4xl" className="text-center font-bold text-primary">
-            help
+            {t('app.locale.screen.whatWouldYouLikeHelpWithScreen.help')}
             <AppText variant="4xl" className="font-bold text-text">
               {' '}
-              with?
+              {t('app.locale.screen.whatWouldYouLikeHelpWithScreen.with')}
             </AppText>
           </AppText>
           <AppText
             variant="sm"
             className="mt-2 text-center text-text-secondary"
           >
-            Choose what matters most to you. You can always change it later.
+            {t(
+              'app.locale.screen.whatWouldYouLikeHelpWithScreen.chooseWhatMatters',
+            )}
           </AppText>
         </View>
 
@@ -132,7 +138,7 @@ export function WhatWouldYouLikeHelpWithScreen() {
 
         <View className=" bg-background pt-4">
           <AppButton
-            title="Continue"
+            title={t('app.locale.common.continue')}
             size="lg"
             fullWidth
             onPress={submitWhatWouldYouLikeHelpWith}
@@ -142,7 +148,7 @@ export function WhatWouldYouLikeHelpWithScreen() {
           <View className="mt-2 flex-row justify-center items-center">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="px-1 text-center text-text-muted ">
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

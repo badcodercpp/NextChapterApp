@@ -15,6 +15,7 @@ import { Controller } from 'react-hook-form';
 import { LandingNavigationProp } from '../../navigation/types';
 import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { cn } from '@/utils';
+import { t } from 'i18next';
 import { useNavigation } from '@react-navigation/native';
 import { useRef } from 'react';
 import { useVerifyIdentity } from './useVerifyIdentity';
@@ -40,15 +41,15 @@ export function VerifyIdentityScreen() {
       />
       <View className="mt-4 items-center mb-4">
         <AppText variant="4xl" className="text-center text-text">
-          Verify your
+          {t('app.locale.screen.verifyIdentityScreen.verifyYour')}
           <AppText variant="4xl" className="text-primary">
             {' '}
-            identity
+            {t('app.locale.screen.verifyIdentityScreen.identity')}
           </AppText>
         </AppText>
 
         <AppText variant="sm" className="mt-2 text-center text-text-secondary">
-          We've sent a 4-digit verification code to
+          {t('app.locale.screen.verifyIdentityScreen.nDigitVerificationCode')}
         </AppText>
 
         <AppText variant="sm" className="text-center text-text-secondary">
@@ -119,11 +120,11 @@ export function VerifyIdentityScreen() {
             <View className="mt-2 items-center flex-row justify-center">
               <AppIcon icon={Clock3} size={22} className="mr-2 text-primary" />
               <AppText variant="md" className="mt-3 mb-3 text-text-secondary">
-                Code will expire in
+                {t('app.locale.screen.verifyIdentityScreen.codeWillExpireIn')}
               </AppText>
               <View className="flex-row items-center ml-2">
                 <AppText variant="md" className="text-primary">
-                  5:00 minute
+                  {t('app.locale.screen.verifyIdentityScreen.nMinute')}
                 </AppText>
               </View>
             </View>
@@ -140,15 +141,14 @@ export function VerifyIdentityScreen() {
             />
 
             <AppText variant="md" className="flex-1 text-text-secondary">
-              Didn't receive the code? Check your spam folder or resend the
-              code.
+              {t('app.locale.screen.verifyIdentityScreen.didntReceiveTheCode')}
             </AppText>
           </AppCard>
         </ScrollView>
         <View className="bg-background pt-2">
           <View className="mt-2 items-center justify-center">
             <AppButton
-              title="Verify OTP"
+              title={t('app.locale.screen.verifyIdentityScreen.verifyOtp')}
               size="lg"
               fullWidth
               rightIcon={ArrowRight}
@@ -158,7 +158,7 @@ export function VerifyIdentityScreen() {
           </View>
           <View className="mt-2 flex-row items-center justify-center">
             <AppText variant="xl" className="text-text-secondary">
-              Remember your password?
+              {t('app.locale.screen.verifyIdentityScreen.rememberYourPassword')}
             </AppText>
 
             <AppPressable
@@ -171,21 +171,23 @@ export function VerifyIdentityScreen() {
                 variant="xl"
                 className="font-semibold text-primary underline"
               >
-                Log in
+                {t('app.locale.common.signIn')}
               </AppText>
             </AppPressable>
           </View>
           <View className="mt-2 flex-row justify-center items-center">
             <AppIcon icon={Lock} size={16} className="text-primary" />
             <AppText variant="sm" className="px-1 text-center text-text-muted ">
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>
       </View>
       <AppLoadingModal
         visible={isPending}
-        message="Please wait verifying your email otp ..."
+        message={t(
+          'app.locale.screen.verifyIdentityScreen.waitVerifyingYourEmail',
+        )}
       />
     </AppScreen>
   );
