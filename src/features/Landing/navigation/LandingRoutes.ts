@@ -13,4 +13,5 @@ export const LandingRoutes = {
   VerifyEmail: 'VerifyEmail',
   ForgotPassword: 'ForgotPassword',
   VerifyIdentity: 'VerifyIdentity',
+  CreateForgotPassword: 'CreateForgotPassword',
 } as const;

@@ -7,19 +7,21 @@ import {
   AppScreen,
   AppText,
 } from '@/components';
-import { View } from 'react-native';
 import { Info, Mail, User, UserPlus } from 'lucide-react-native';
 import { usePreventBackNavigation, useScreenHeader } from '@/navigation/hooks';
 
-import { Controller } from 'react-hook-form';
 import { AuthHeader } from '@/features/Landing/components/AuthHeader';
+import { Controller } from 'react-hook-form';
 import { GoogleAuthButton } from '@/features/Landing/components/GoogleAuthButton';
+import { View } from 'react-native';
 import { useCreateAccount } from './useCreateAccount';
 import useGoogleSignIn from '@/hooks/useGoogleSignIn';
+import { useTranslation } from 'react-i18next';
 
 export function CreateAccountScreen() {
   const { control, errors, submitCreateAccount, navigation, clearErrors } =
     useCreateAccount();
+  const { t } = useTranslation();
   const { doGoogleOnboard, isGoogleRegisterLoading } = useGoogleSignIn();
 
   useScreenHeader({
@@ -39,8 +41,10 @@ export function CreateAccountScreen() {
     >
       <View className="w-full max-w-md">
         <AuthHeader
-          title="Create Account"
-          subtitle="Begin your healing journey today"
+          title={t('app.locale.screen.createAccount.createAccount')}
+          subtitle={t(
+            'app.locale.screen.createAccount.beginYourHealingJourneyToday',
+          )}
         />
 
         <View className="overflow-hidden rounded-3xl border border-primary-v2/25 bg-surface-v2 p-5">
@@ -59,7 +63,7 @@ export function CreateAccountScreen() {
                 variant="sm"
                 className="text-center font-semibold text-text-muted-v2"
               >
-                Sign In
+                {t('app.locale.common.signIn')}
               </AppText>
             </AppPressable>
             <View
@@ -72,7 +76,7 @@ export function CreateAccountScreen() {
                 variant="sm"
                 className="text-center font-semibold text-on-primary-v2"
               >
-                Create Account
+                {t('app.locale.screen.createAccount.createAccount')}
               </AppText>
             </View>
           </View>
@@ -81,7 +85,7 @@ export function CreateAccountScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            Full Name
+            {t('app.locale.common.fullName')}
           </AppText>
           <Controller
             control={control}
@@ -90,7 +94,9 @@ export function CreateAccountScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="Full Name"
-                placeholder="Enter your full name"
+                placeholder={t(
+                  'app.locale.screen.createAccount.enterYourFullName',
+                )}
                 startIcon={User}
                 startIconClassName="text-text-muted-v2"
                 autoComplete="name"
@@ -112,7 +118,7 @@ export function CreateAccountScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            Email Address
+            {t('app.locale.common.emailAddress')}
           </AppText>
           <Controller
             control={control}
@@ -121,7 +127,9 @@ export function CreateAccountScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="Email Address"
-                placeholder="Enter your email address"
+                placeholder={t(
+                  'app.locale.screen.createAccount.enterYourEmailAddress',
+                )}
                 startIcon={Mail}
                 startIconClassName="text-text-muted-v2"
                 keyboardType="email-address"
@@ -143,7 +151,9 @@ export function CreateAccountScreen() {
           <View className="mb-5 mt-3 flex-row items-center">
             <AppIcon icon={Info} size={16} className="text-link-v2" />
             <AppText variant="xs" className="ml-2 flex-1 text-text-muted-v2">
-              We will send a verification code to this email.
+              {t(
+                'app.locale.screen.createAccount.weWillSendAVerificationCodeToThisEmail',
+              )}
             </AppText>
           </View>
 
@@ -159,14 +169,14 @@ export function CreateAccountScreen() {
               variant="lg"
               className="ml-3 font-semibold text-on-primary-v2"
             >
-              Continue
+              {t('app.locale.common.continue')}
             </AppText>
           </AppPressable>
 
           <View className="my-5 flex-row items-center">
             <View className="h-px flex-1 bg-border-v2" />
             <AppText variant="sm" className="mx-3 text-text-muted-v2">
-              or sign up with
+              {t('app.locale.screen.createAccount.orSignUpWith')}
             </AppText>
             <View className="h-px flex-1 bg-border-v2" />
           </View>
@@ -179,7 +189,7 @@ export function CreateAccountScreen() {
 
         <View className="mt-5 flex-row flex-wrap items-center justify-center">
           <AppText variant="sm" className="text-text-muted-v2">
-            Already have an account?
+            {t('app.locale.screen.createAccount.alreadyHaveAnAccount')}
           </AppText>
           <AppPressable
             accessibilityRole="button"
@@ -189,12 +199,12 @@ export function CreateAccountScreen() {
             onPress={() => navigation.navigate('Login')}
           >
             <AppText variant="sm" className="font-semibold text-link-v2">
-              Log in
+              {t('app.locale.common.signIn')}
             </AppText>
           </AppPressable>
         </View>
         <AppText variant="xs" className="mt-5 text-center text-text-muted-v2">
-          Your privacy is our privacy.
+          {t('app.locale.common.yourPrivacyIsOurPrivacy')}
         </AppText>
       </View>
     </AppScreen>

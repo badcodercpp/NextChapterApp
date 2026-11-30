@@ -1,17 +1,26 @@
-import { AppButton, AppIcon, AppInput, AppScreen, AppText } from '@/components';
+import {
+  AppButton,
+  AppIcon,
+  AppInput,
+  AppLoadingModal,
+  AppScreen,
+  AppText,
+} from '@/components';
 import { ArrowRight, Lock, Mail } from 'lucide-react-native';
 import { ScrollView, View } from 'react-native';
 
 import { Controller } from 'react-hook-form';
-import { LandingNavigationProp } from '../../navigation/types';
 import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { useForgotPassword } from './useForgotPassword';
-import { useNavigation } from '@react-navigation/native';
 
 export function ForgotPasswordScreen() {
-  const navigation = useNavigation<LandingNavigationProp>();
-
-  const { control, errors, clearErrors } = useForgotPassword();
+  const {
+    control,
+    errors,
+    clearErrors,
+    isPending,
+    submitRequestChangePassword,
+  } = useForgotPassword();
 
   return (
     <AppScreen
@@ -85,7 +94,7 @@ export function ForgotPasswordScreen() {
               fullWidth
               rightIcon={ArrowRight}
               className="mt-0"
-              onPress={() => navigation.navigate('VerifyIdentity')}
+              onPress={submitRequestChangePassword}
             />
           </View>
           <View className="mt-2 flex-row justify-center items-center">
@@ -96,6 +105,10 @@ export function ForgotPasswordScreen() {
           </View>
         </View>
       </View>
+      <AppLoadingModal
+        visible={isPending}
+        message="Please wait sending otp to your email ..."
+      />
     </AppScreen>
   );
 }

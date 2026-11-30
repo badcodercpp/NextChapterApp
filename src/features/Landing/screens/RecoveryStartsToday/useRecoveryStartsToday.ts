@@ -7,11 +7,14 @@ import { showToast } from '@/components';
 import { useCallback } from 'react';
 import { useDispatch } from 'react-redux';
 
-type ProfileRouteProp = RouteProp<LandingStackParamList, 'RecoveryStartsToday'>;
+type RecoveryStartsTodayProp = RouteProp<
+  LandingStackParamList,
+  'RecoveryStartsToday'
+>;
 
 export const useRecoveryStartsToday = () => {
   const dispatch = useDispatch<AppDispatch>();
-  const route = useRoute<ProfileRouteProp>();
+  const route = useRoute<RecoveryStartsTodayProp>();
   const { accessToken, refreshToken } = route.params ?? {};
 
   const submitRecoveryStartsToday = useCallback(() => {

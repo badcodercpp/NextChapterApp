@@ -1,8 +1,10 @@
 import AppLogo from '@/assets/icons/svg/app_logo.svg';
 import { AppText } from '@/components';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 export function LandingBanner() {
+  const { t } = useTranslation();
   return (
     <View className="items-center px-6 pb-12 pt-2">
       <View
@@ -22,7 +24,7 @@ export function LandingBanner() {
           variant="lg"
           className="mt-0 text-center font-semibold text-text-muted-v2"
         >
-          The journey back to you.
+          {t('app.locale.common.appTagLine')}
         </AppText>
       </View>
 
@@ -32,11 +34,11 @@ export function LandingBanner() {
           accessibilityLabel="Every ending is the beginning of your next chapter."
           className="text-center leading-title text-text-v2"
         >
-          An AI Companion
+          {t('app.locale.screen.landing.aiCompanion')}
         </AppText>
 
         <AppText variant="md" className="mt-2 text-center text-text-muted-v2">
-          Heal • Grow • Move Forward
+          {t('app.locale.screen.landing.healGrowMoveForward')}
         </AppText>
       </View>
     </View>

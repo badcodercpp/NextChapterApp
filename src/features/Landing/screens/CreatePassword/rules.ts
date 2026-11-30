@@ -20,3 +20,9 @@ export const PASSWORD_RULES = [
     label: 'Include at least one special char',
   },
 ] as const;
+
+export const PASSWORD_TIPS = [
+  'Use a mix of letters, numbers & symbols',
+  'Avoid using personal info like your name or birthday',
+  "Don't reuse passwords from other accounts",
+] as const;

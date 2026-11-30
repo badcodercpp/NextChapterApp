@@ -1,12 +1,15 @@
 import { AppIcon, AppPressable, AppText } from '@/components';
-import { View } from 'react-native';
 
 import { ArrowRightIcon } from 'lucide-react-native';
 import { LandingNavigationProp } from '../navigation/types';
+import { View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 
 export function LandingCTA() {
   const navigation = useNavigation<LandingNavigationProp>();
+  const { t } = useTranslation();
+
   return (
     <View className="mt-32 items-center px-6 pb-12">
       <AppPressable
@@ -19,7 +22,7 @@ export function LandingCTA() {
           variant="lg"
           className="shrink text-center font-bold text-on-primary-v2"
         >
-          Begin Your Journey
+          {t('app.locale.screen.landing.beginYourJourney')}
         </AppText>
         <View className="ml-3">
           <AppIcon
@@ -32,7 +35,7 @@ export function LandingCTA() {
 
       <View className="mt-5 flex-row flex-wrap items-center justify-center">
         <AppText variant="sm" className="text-text-muted-v2">
-          Already have an account?
+          {t('app.locale.screen.landing.alreadyHaveAnAccount')}
         </AppText>
 
         <AppPressable
@@ -42,7 +45,7 @@ export function LandingCTA() {
           onPress={() => navigation.navigate('Login')}
         >
           <AppText variant="sm" className="font-bold text-text-v2">
-            Log In
+            {t('app.locale.common.signIn')}
           </AppText>
         </AppPressable>
       </View>

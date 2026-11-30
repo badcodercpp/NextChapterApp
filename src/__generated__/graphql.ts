@@ -329,9 +329,18 @@ export type RegisterInput = {
   whatWouldYouLikeHelpWith?: Array<RecoveryReasonEndGoal>;
 };
 
+export type RequestForgotPasswordInput = {
+  email: string;
+};
+
 export type ResendEmailOtpInput = {
   /** Registered email address */
   email: string;
+};
+
+export type ResetForgottenPasswordInput = {
+  newPassword: string;
+  resetToken: string;
 };
 
 export type SendAiChatMessageInput = {
@@ -409,6 +418,11 @@ export type VerifyEmailOtpInput = {
   otp: string;
   platform: DevicePlatform;
   userAgent?: string | null | undefined;
+};
+
+export type VerifyForgotPasswordOtpInput = {
+  email: string;
+  otp: string;
 };
 
 export type VerifyPurchasePaymentInput = {
@@ -570,7 +584,7 @@ export type UpdateProfileMutationVariables = Exact<{
 }>;
 
 
-export type UpdateProfileMutation = { updateProfile: { updatedFields: Array<UserUpdatedField>, user: { id: string, email: string, displayName: string, gender: Gender | null, role: UserRole | null, emailVerified: boolean, isActive: boolean, avatarUrl: string | null, bio: string | null, phone: string | null, dob: string | null, locationName: string | null, locationLat: string | null, locationLong: string | null, timezone: string | null, locale: string | null, createdAt: unknown, updatedAt: unknown, whatBringsYouHere: RecoveryProgram, howLongHasItBeen: RecoveryReasonTimeline, howAreYouFeeling: Array<RecoveryReasonCurrentFeeling>, whatWouldYouLikeHelpWith: RecoveryReasonEndGoal } } };
+export type UpdateProfileMutation = { updateProfile: { updatedFields: Array<UserUpdatedField>, user: { id: string, email: string, displayName: string, gender: Gender | null, role: UserRole | null, emailVerified: boolean, isActive: boolean, avatarUrl: string | null, bio: string | null, phone: string | null, dob: string | null, locationName: string | null, locationLat: string | null, locationLong: string | null, timezone: string | null, locale: string | null, createdAt: unknown, updatedAt: unknown, whatBringsYouHere: RecoveryProgram, howLongHasItBeen: RecoveryReasonTimeline, howAreYouFeeling: Array<RecoveryReasonCurrentFeeling>, whatWouldYouLikeHelpWith: Array<RecoveryReasonEndGoal> } } };
 
 export type UpdateReflectionMutationVariables = Exact<{
   input: CreateReflectionInput;
@@ -628,6 +642,13 @@ export type RegisterMutationVariables = Exact<{
 
 export type RegisterMutation = { register: boolean };
 
+export type RequestForgotPasswordOtpMutationVariables = Exact<{
+  input: RequestForgotPasswordInput;
+}>;
+
+
+export type RequestForgotPasswordOtpMutation = { requestForgotPasswordOtp: boolean };
+
 export type ResendEmailVerificationOtpMutationVariables = Exact<{
   input: ResendEmailOtpInput;
 }>;
@@ -635,12 +656,26 @@ export type ResendEmailVerificationOtpMutationVariables = Exact<{
 
 export type ResendEmailVerificationOtpMutation = { resendEmailVerificationOtp: boolean };
 
+export type ResetForgottenPasswordMutationVariables = Exact<{
+  input: ResetForgottenPasswordInput;
+}>;
+
+
+export type ResetForgottenPasswordMutation = { resetForgottenPassword: boolean };
+
 export type VerifyEmailOtpMutationVariables = Exact<{
   input: VerifyEmailOtpInput;
 }>;
 
 
 export type VerifyEmailOtpMutation = { verifyEmailOtp: { accessToken: string, refreshToken: string } };
+
+export type VerifyForgotPasswordOtpMutationVariables = Exact<{
+  input: VerifyForgotPasswordOtpInput;
+}>;
+
+
+export type VerifyForgotPasswordOtpMutation = { verifyForgotPasswordOtp: { resetToken: string } };
 
 export type ActiveDailySessionQueryVariables = Exact<{ [key: string]: never; }>;
 
@@ -1271,9 +1306,19 @@ export const RegisterDocument = new TypedDocumentString(`
   register(input: $input)
 }
     `);
+export const RequestForgotPasswordOtpDocument = new TypedDocumentString(`
+    mutation RequestForgotPasswordOtp($input: RequestForgotPasswordInput!) {
+  requestForgotPasswordOtp(input: $input)
+}
+    `);
 export const ResendEmailVerificationOtpDocument = new TypedDocumentString(`
     mutation ResendEmailVerificationOtp($input: ResendEmailOtpInput!) {
   resendEmailVerificationOtp(input: $input)
+}
+    `);
+export const ResetForgottenPasswordDocument = new TypedDocumentString(`
+    mutation ResetForgottenPassword($input: ResetForgottenPasswordInput!) {
+  resetForgottenPassword(input: $input)
 }
     `);
 export const VerifyEmailOtpDocument = new TypedDocumentString(`
@@ -1281,6 +1326,13 @@ export const VerifyEmailOtpDocument = new TypedDocumentString(`
   verifyEmailOtp(input: $input) {
     accessToken
     refreshToken
+  }
+}
+    `);
+export const VerifyForgotPasswordOtpDocument = new TypedDocumentString(`
+    mutation VerifyForgotPasswordOtp($input: VerifyForgotPasswordOtpInput!) {
+  verifyForgotPasswordOtp(input: $input) {
+    resetToken
   }
 }
     `);
@@ -1937,11 +1989,20 @@ const injectedRtkApi = api.injectEndpoints({
     Register: build.mutation<RegisterMutation, RegisterMutationVariables>({
       query: (variables) => ({ document: RegisterDocument as unknown as string, variables })
     }),
+    RequestForgotPasswordOtp: build.mutation<RequestForgotPasswordOtpMutation, RequestForgotPasswordOtpMutationVariables>({
+      query: (variables) => ({ document: RequestForgotPasswordOtpDocument as unknown as string, variables })
+    }),
     ResendEmailVerificationOtp: build.mutation<ResendEmailVerificationOtpMutation, ResendEmailVerificationOtpMutationVariables>({
       query: (variables) => ({ document: ResendEmailVerificationOtpDocument as unknown as string, variables })
     }),
+    ResetForgottenPassword: build.mutation<ResetForgottenPasswordMutation, ResetForgottenPasswordMutationVariables>({
+      query: (variables) => ({ document: ResetForgottenPasswordDocument as unknown as string, variables })
+    }),
     VerifyEmailOtp: build.mutation<VerifyEmailOtpMutation, VerifyEmailOtpMutationVariables>({
       query: (variables) => ({ document: VerifyEmailOtpDocument as unknown as string, variables })
+    }),
+    VerifyForgotPasswordOtp: build.mutation<VerifyForgotPasswordOtpMutation, VerifyForgotPasswordOtpMutationVariables>({
+      query: (variables) => ({ document: VerifyForgotPasswordOtpDocument as unknown as string, variables })
     }),
     ActiveDailySession: build.query<ActiveDailySessionQuery, ActiveDailySessionQueryVariables | void>({
       query: (variables) => ({ document: ActiveDailySessionDocument as unknown as string, variables })
@@ -2040,5 +2101,5 @@ const injectedRtkApi = api.injectEndpoints({
 });
 
 export { injectedRtkApi as api };
-export const { useActivateUserMutation, useAdvanceJourneyDayMutation, useCompleteDailySessionMutation, useCompleteJourneyMutation, useCompleteMissionMutation, useCreateJournalEntryMutation, useCreatePurchaseMutation, useDeactivateUserMutation, useDeleteJournalEntryMutation, useFollowUpMutation, useGenerateReflectionMutation, useLogoutMutation, useLogoutAllMutation, usePauseJourneyMutation, useRefreshTokenMutation, useRequestChangePasswordOtpMutation, useResumeJourneyMutation, useSendAiChatMessageMutation, useSetDailySessionEndMoodsMutation, useSetDailySessionStartMoodsMutation, useStartDailySessionMutation, useStartJourneyMutation, useStartMissionMutation, useUpdateDailySessionStepMutation, useUpdateJournalEntryMutation, useUpdateProfileMutation, useUpdateReflectionMutation, useUploadSingleFilesMutation, useVerifyChangePasswordOtpMutation, useVerifyPurchasePaymentMutation, useGoogleLoginMutation, useGoogleRegisterMutation, useLoginMutation, useRegisterMutation, useResendEmailVerificationOtpMutation, useVerifyEmailOtpMutation, useActiveDailySessionQuery, useLazyActiveDailySessionQuery, useActiveJourneyQuery, useLazyActiveJourneyQuery, useApplicationConfigQuery, useLazyApplicationConfigQuery, useApplicationMetadataQuery, useLazyApplicationMetadataQuery, useAvailablePlansQuery, useLazyAvailablePlansQuery, useCompletedMissionHistoryQuery, useLazyCompletedMissionHistoryQuery, useCurrentSessionReflectionQuery, useLazyCurrentSessionReflectionQuery, useDailySessionHistoryByDayQuery, useLazyDailySessionHistoryByDayQuery, useGetRecoveryScoreTrendForLastNDayQuery, useLazyGetRecoveryScoreTrendForLastNDayQuery, useJournalEntryQuery, useLazyJournalEntryQuery, useLatestAiChatMessageQuery, useLazyLatestAiChatMessageQuery, useMeQuery, useLazyMeQuery, useMissionHistoryQuery, useLazyMissionHistoryQuery, useMoodThisWeekQuery, useLazyMoodThisWeekQuery, useMotivationalMessageQuery, useLazyMotivationalMessageQuery, useMyAccessQuery, useLazyMyAccessQuery, useMyAchievementsQuery, useLazyMyAchievementsQuery, useMyAiChatConversationsQuery, useLazyMyAiChatConversationsQuery, useMyJournalEntriesQuery, useLazyMyJournalEntriesQuery, useMyPurchasesQuery, useLazyMyPurchasesQuery, useMyRecoveryQuery, useLazyMyRecoveryQuery, useNextAchievementQuery, useLazyNextAchievementQuery, useRecentJournalEntriesQuery, useLazyRecentJournalEntriesQuery, useRecoveryAssessmentHistoryQuery, useLazyRecoveryAssessmentHistoryQuery, useTodayMissionQuery, useLazyTodayMissionQuery, useTodayQuestionQuery, useLazyTodayQuestionQuery, useRegisterDeviceMutation, useGetRecoveryFeelingQuery, useLazyGetRecoveryFeelingQuery, useGetRecoveryGoalQuery, useLazyGetRecoveryGoalQuery, useGetRecoveryProgramQuery, useLazyGetRecoveryProgramQuery, useGetRecoveryTimelineQuery, useLazyGetRecoveryTimelineQuery } = injectedRtkApi;
+export const { useActivateUserMutation, useAdvanceJourneyDayMutation, useCompleteDailySessionMutation, useCompleteJourneyMutation, useCompleteMissionMutation, useCreateJournalEntryMutation, useCreatePurchaseMutation, useDeactivateUserMutation, useDeleteJournalEntryMutation, useFollowUpMutation, useGenerateReflectionMutation, useLogoutMutation, useLogoutAllMutation, usePauseJourneyMutation, useRefreshTokenMutation, useRequestChangePasswordOtpMutation, useResumeJourneyMutation, useSendAiChatMessageMutation, useSetDailySessionEndMoodsMutation, useSetDailySessionStartMoodsMutation, useStartDailySessionMutation, useStartJourneyMutation, useStartMissionMutation, useUpdateDailySessionStepMutation, useUpdateJournalEntryMutation, useUpdateProfileMutation, useUpdateReflectionMutation, useUploadSingleFilesMutation, useVerifyChangePasswordOtpMutation, useVerifyPurchasePaymentMutation, useGoogleLoginMutation, useGoogleRegisterMutation, useLoginMutation, useRegisterMutation, useRequestForgotPasswordOtpMutation, useResendEmailVerificationOtpMutation, useResetForgottenPasswordMutation, useVerifyEmailOtpMutation, useVerifyForgotPasswordOtpMutation, useActiveDailySessionQuery, useLazyActiveDailySessionQuery, useActiveJourneyQuery, useLazyActiveJourneyQuery, useApplicationConfigQuery, useLazyApplicationConfigQuery, useApplicationMetadataQuery, useLazyApplicationMetadataQuery, useAvailablePlansQuery, useLazyAvailablePlansQuery, useCompletedMissionHistoryQuery, useLazyCompletedMissionHistoryQuery, useCurrentSessionReflectionQuery, useLazyCurrentSessionReflectionQuery, useDailySessionHistoryByDayQuery, useLazyDailySessionHistoryByDayQuery, useGetRecoveryScoreTrendForLastNDayQuery, useLazyGetRecoveryScoreTrendForLastNDayQuery, useJournalEntryQuery, useLazyJournalEntryQuery, useLatestAiChatMessageQuery, useLazyLatestAiChatMessageQuery, useMeQuery, useLazyMeQuery, useMissionHistoryQuery, useLazyMissionHistoryQuery, useMoodThisWeekQuery, useLazyMoodThisWeekQuery, useMotivationalMessageQuery, useLazyMotivationalMessageQuery, useMyAccessQuery, useLazyMyAccessQuery, useMyAchievementsQuery, useLazyMyAchievementsQuery, useMyAiChatConversationsQuery, useLazyMyAiChatConversationsQuery, useMyJournalEntriesQuery, useLazyMyJournalEntriesQuery, useMyPurchasesQuery, useLazyMyPurchasesQuery, useMyRecoveryQuery, useLazyMyRecoveryQuery, useNextAchievementQuery, useLazyNextAchievementQuery, useRecentJournalEntriesQuery, useLazyRecentJournalEntriesQuery, useRecoveryAssessmentHistoryQuery, useLazyRecoveryAssessmentHistoryQuery, useTodayMissionQuery, useLazyTodayMissionQuery, useTodayQuestionQuery, useLazyTodayQuestionQuery, useRegisterDeviceMutation, useGetRecoveryFeelingQuery, useLazyGetRecoveryFeelingQuery, useGetRecoveryGoalQuery, useLazyGetRecoveryGoalQuery, useGetRecoveryProgramQuery, useLazyGetRecoveryProgramQuery, useGetRecoveryTimelineQuery, useLazyGetRecoveryTimelineQuery } = injectedRtkApi;
 

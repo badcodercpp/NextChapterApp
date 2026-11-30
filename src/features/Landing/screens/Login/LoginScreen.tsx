@@ -16,6 +16,7 @@ import { GoogleAuthButton } from '@/features/Landing/components/GoogleAuthButton
 import { View } from 'react-native';
 import useGoogleSignIn from '@/hooks/useGoogleSignIn';
 import { useLogin } from './useLogin';
+import { useTranslation } from 'react-i18next';
 
 export function LoginScreen() {
   const {
@@ -28,6 +29,8 @@ export function LoginScreen() {
     clearErrors,
     isLoading,
   } = useLogin();
+
+  const { t } = useTranslation();
 
   const { doGoogleSignIn, isGoogleLoginLoading } = useGoogleSignIn();
   const isAuthenticating = isLoading || isGoogleLoginLoading;
@@ -67,7 +70,7 @@ export function LoginScreen() {
                 variant="sm"
                 className="font-semibold text-on-primary-v2"
               >
-                Sign In
+                {t('app.locale.common.signIn')}
               </AppText>
             </View>
             <AppPressable
@@ -82,7 +85,7 @@ export function LoginScreen() {
                 variant="sm"
                 className="text-center font-semibold text-text-muted-v2"
               >
-                Create Account
+                {t('app.locale.common.createAccount')}
               </AppText>
             </AppPressable>
           </View>
@@ -91,7 +94,7 @@ export function LoginScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            Email
+            {t('app.locale.common.email')}
           </AppText>
           <Controller
             control={control}
@@ -100,7 +103,7 @@ export function LoginScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="Email"
-                placeholder="Enter your email address"
+                placeholder={t('app.locale.screen.login.enterYourEmailAddress')}
                 startIcon={Mail}
                 startIconClassName="text-text-muted-v2"
                 keyboardType="email-address"
@@ -124,7 +127,7 @@ export function LoginScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            Password
+            {t('app.locale.common.password')}
           </AppText>
           <Controller
             control={control}
@@ -133,7 +136,7 @@ export function LoginScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="Password"
-                placeholder="Enter your password"
+                placeholder={t('app.locale.screen.login.enterYourPassword')}
                 startIcon={Lock}
                 startIconClassName="text-text-muted-v2"
                 secureTextEntry={!showPassword}
@@ -163,7 +166,7 @@ export function LoginScreen() {
             onPress={() => navigation.navigate('ForgotPassword')}
           >
             <AppText variant="sm" className="font-semibold text-link-v2">
-              Forgot Password?
+              {t('app.locale.common.forgotPassword')}
             </AppText>
           </AppPressable>
 
@@ -187,14 +190,16 @@ export function LoginScreen() {
               variant="lg"
               className="ml-3 font-semibold text-on-primary-v2"
             >
-              {isLoading ? 'Signing in...' : 'Sign In'}
+              {isLoading
+                ? t('app.locale.common.signingIn')
+                : t('app.locale.common.signIn')}
             </AppText>
           </AppPressable>
 
           <View className="my-5 flex-row items-center">
             <View className="h-px flex-1 bg-border-v2" />
             <AppText variant="sm" className="mx-3 text-text-muted-v2">
-              or continue with
+              {t('app.locale.screen.login.orContinueWith')}
             </AppText>
             <View className="h-px flex-1 bg-border-v2" />
           </View>
@@ -208,7 +213,7 @@ export function LoginScreen() {
 
         <View className="mt-5 flex-row flex-wrap items-center justify-center">
           <AppText variant="sm" className="text-text-muted-v2">
-            Don't have an account?
+            {t('app.locale.screen.login.dontHaveAnAccount')}
           </AppText>
           <AppPressable
             accessibilityRole="button"
@@ -218,12 +223,12 @@ export function LoginScreen() {
             onPress={() => navigation.navigate('CreateAccount')}
           >
             <AppText variant="sm" className="font-semibold text-link-v2">
-              Create one
+              {t('app.locale.screen.login.createOne')}
             </AppText>
           </AppPressable>
         </View>
         <AppText variant="xs" className="mt-5 text-center text-text-muted-v2">
-          Your privacy is our privacy.
+          {t('app.locale.common.yourPrivacyIsOurPrivacy')}
         </AppText>
       </View>
     </AppScreen>

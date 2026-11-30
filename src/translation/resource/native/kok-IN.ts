@@ -133,6 +133,72 @@ export const kokLanguage = {
   'app.locale.locked.todaysMission.title': 'Your Next Mission',
   'app.locale.locked.todaysMission.desc':
     'A new step in your healing journey is waiting. Unlock Premium to continue your daily growth.',
+
+  // common strings
+  'app.locale.common.appTagLine': 'The journey back to you.',
+  'app.locale.common.signIn': 'Sign In',
+  'app.locale.common.signingIn': 'Signing in...',
+  'app.locale.common.createAccount': 'Create Account',
+  'app.locale.common.email': 'Email',
+  'app.locale.common.password': 'Password',
+  'app.locale.common.forgotPassword': 'Forgot Password?',
+  'app.locale.common.yourPrivacyIsOurPrivacy': 'Your privacy is our privacy.',
+  'app.locale.common.fullName': 'Full Name',
+  'app.locale.common.emailAddress': 'Email Address',
+  'app.locale.common.tipsForAStrongPassword': 'Tips for a strong password',
+
+  // Landing screen
+
+  'app.locale.screen.landing.aiCompanion': 'An AI Companion',
+  'app.locale.screen.landing.healGrowMoveForward': 'Heal • Grow • Move Forward',
+  'app.locale.screen.landing.beginYourJourney': 'Begin Your Journey',
+  'app.locale.screen.landing.alreadyHaveAnAccount': 'Already have an account?',
+
+  // Login screen
+  'app.locale.screen.login.enterYourEmailAddress': 'Enter your email address',
+  'app.locale.screen.login.enterYourPassword': 'Enter your password',
+  'app.locale.screen.login.orContinueWith': 'or continue with',
+  'app.locale.screen.login.dontHaveAnAccount': "Don't have an account?",
+  'app.locale.screen.login.createOne': 'Create one',
+
+  // Create Account screen
+  'app.locale.screen.createAccount.createAccount': 'Create Account',
+  'app.locale.screen.createAccount.beginYourHealingJourneyToday':
+    'Begin your healing journey today',
+  'app.locale.screen.createAccount.enterYourFullName': 'Enter your full name',
+  'app.locale.screen.createAccount.enterYourEmailAddress':
+    'Enter your email address',
+  'app.locale.screen.createAccount.weWillSendAVerificationCodeToThisEmail':
+    'We will send a verification code to this email.',
+  'app.locale.screen.createAccount.orSignUpWith': 'or sign up with',
+  'app.locale.screen.createAccount.alreadyHaveAnAccount':
+    'Already have an account?',
+
+  // Create Forgot Password screen
+  'app.locale.screen.createForgotPassword.setPassword': 'Set Password',
+  'app.locale.screen.createForgotPassword.createAStrongNewPasswordForYourAccount':
+    'Create a strong new password for your account',
+  'app.locale.screen.createForgotPassword.newPassword': 'New Password',
+  'app.locale.screen.createForgotPassword.enterNewPassword':
+    'Enter new password',
+  'app.locale.screen.createForgotPassword.confirmNewPassword':
+    'Confirm New Password',
+  'app.locale.screen.createForgotPassword.reEnterNewPassword':
+    'Re-enter new password',
+  'app.locale.screen.createForgotPassword.pleaseWaitChangingYourPassword':
+    'Please wait changing your password ...',
+
+  // Create Password screen
+  'app.locale.screen.createPassword.setPassword': 'Set Password',
+  'app.locale.screen.createPassword.createAStrongNewPasswordForYourAccount':
+    'Create a strong new password for your account',
+  'app.locale.screen.createPassword.newPassword': 'New Password',
+  'app.locale.screen.createPassword.enterNewPassword': 'Enter new password',
+  'app.locale.screen.createPassword.confirmNewPassword': 'Confirm New Password',
+  'app.locale.screen.createPassword.reEnterNewPassword':
+    'Re-enter new password',
+  'app.locale.screen.createPassword.pleaseWaitAttemptingToOnboardYou':
+    'Please wait attempting to onboard you ...',
 };
 
 export default kokLanguage;

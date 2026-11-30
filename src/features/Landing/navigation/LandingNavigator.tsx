@@ -15,6 +15,7 @@ import {
   WhatWouldYouLikeHelpWithScreen,
 } from '../screens';
 
+import { CreateForgotPasswordScreen } from '@/features/Landing/screens/CreateForgotPassword';
 import { LandingRoutes } from './LandingRoutes';
 import { LandingStackParamList } from './LandingStackParamList';
 import { NavigatorAppHeader } from '@/components/foundation/AppHeader';
@@ -138,6 +139,14 @@ export function LandingNavigator() {
         component={VerifyIdentityScreen}
         options={{
           title: 'Verify identity',
+        }}
+      />
+
+      <Stack.Screen
+        name={LandingRoutes.CreateForgotPassword}
+        component={CreateForgotPasswordScreen}
+        options={{
+          title: 'Create password',
         }}
       />
     </Stack.Navigator>

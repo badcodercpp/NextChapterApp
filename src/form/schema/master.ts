@@ -2,6 +2,7 @@ import * as z from 'zod';
 
 import { aiChatSchema } from '@/form/schema/aiChat';
 import { createAccountSchema } from '@/form/schema/createAccount';
+import { createForgotPasswordSchema } from '@/form/schema/createForgotPassword';
 import { createOrUpdateJournalSchema } from '@/form/schema/createOrUpdateJournal';
 import { createPasswordSchema } from '@/form/schema/createPassword';
 import { forgotPasswordSchema } from '@/form/schema/forgotPassword';
@@ -25,6 +26,7 @@ export const masterSchema = z.object({
   whatWouldYouLikeHelpWith: whatWouldYouLikeHelpWithSchema,
   createAccount: createAccountSchema,
   createPassword: createPasswordSchema,
+  createForgotPassword: createForgotPasswordSchema,
   verifyEmail: verifyEmailSchema,
   forgotPassword: forgotPasswordSchema,
   verifyIdentity: verifyIdentitySchema,

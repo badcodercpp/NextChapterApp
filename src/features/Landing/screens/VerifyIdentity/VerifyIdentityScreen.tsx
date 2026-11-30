@@ -2,6 +2,7 @@ import {
   AppButton,
   AppCard,
   AppIcon,
+  AppLoadingModal,
   AppOtpTimer,
   AppPressable,
   AppScreen,
@@ -21,7 +22,8 @@ import { useVerifyIdentity } from './useVerifyIdentity';
 export function VerifyIdentityScreen() {
   const navigation = useNavigation<LandingNavigationProp>();
 
-  const { control, otp, maskedEmail } = useVerifyIdentity();
+  const { control, otp, maskedEmail, isPending, submitRequestChangePassword } =
+    useVerifyIdentity();
 
   const inputRefs = useRef<Array<TextInput | null>>([]);
 
@@ -121,7 +123,7 @@ export function VerifyIdentityScreen() {
               </AppText>
               <View className="flex-row items-center ml-2">
                 <AppText variant="md" className="text-primary">
-                  10:00
+                  5:00 minute
                 </AppText>
               </View>
             </View>
@@ -151,7 +153,7 @@ export function VerifyIdentityScreen() {
               fullWidth
               rightIcon={ArrowRight}
               className="mt-0"
-              onPress={() => navigation.navigate('Login')}
+              onPress={submitRequestChangePassword}
             />
           </View>
           <View className="mt-2 flex-row items-center justify-center">
@@ -181,6 +183,10 @@ export function VerifyIdentityScreen() {
           </View>
         </View>
       </View>
+      <AppLoadingModal
+        visible={isPending}
+        message="Please wait verifying your email otp ..."
+      />
     </AppScreen>
   );
 }

@@ -18,17 +18,12 @@ import {
   X,
 } from 'lucide-react-native';
 import { Controller, useWatch } from 'react-hook-form';
+import { PASSWORD_RULES, PASSWORD_TIPS } from './rules';
 
-import { PASSWORD_RULES } from './rules';
 import { View } from 'react-native';
 import { cn } from '@/utils';
 import { useCreatePassword } from './useCreatePassword';
-
-const PASSWORD_TIPS = [
-  'Use a mix of letters, numbers & symbols',
-  'Avoid using personal info like your name or birthday',
-  "Don't reuse passwords from other accounts",
-];
+import { useTranslation } from 'react-i18next';
 
 export function CreatePasswordScreen() {
   const {
@@ -43,6 +38,8 @@ export function CreatePasswordScreen() {
     clearErrors,
     isPending,
   } = useCreatePassword();
+
+  const { t } = useTranslation();
 
   const email = useWatch({ control, name: 'createAccount.email' });
   const atIndex = email?.lastIndexOf('@') ?? -1;
@@ -72,10 +69,12 @@ export function CreatePasswordScreen() {
             variant="4xl"
             className="mt-6 text-center font-bold text-text-v2"
           >
-            Set Password
+            {t('app.locale.screen.createPassword.setPassword')}
           </AppText>
           <AppText variant="md" className="mt-3 text-center text-text-muted-v2">
-            Create a strong new password for your account
+            {t(
+              'app.locale.screen.createPassword.createAStrongNewPasswordForYourAccount',
+            )}
           </AppText>
           {maskedEmail && (
             <View className="mt-4 flex-row items-center rounded-full border border-primary-v2 bg-surface-v2 px-4 py-2">
@@ -95,7 +94,7 @@ export function CreatePasswordScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            New Password
+            {t('app.locale.screen.createPassword.newPassword')}
           </AppText>
           <Controller
             control={control}
@@ -104,7 +103,9 @@ export function CreatePasswordScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="New Password"
-                placeholder="Enter new password"
+                placeholder={t(
+                  'app.locale.screen.createPassword.enterNewPassword',
+                )}
                 startIcon={Lock}
                 startIconClassName="text-text-muted-v2"
                 secureTextEntry={!showPassword}
@@ -195,7 +196,7 @@ export function CreatePasswordScreen() {
             variant="sm"
             className="mb-2 font-semibold text-text-muted-v2"
           >
-            Confirm New Password
+            {t('app.locale.screen.createPassword.confirmNewPassword')}
           </AppText>
           <Controller
             control={control}
@@ -204,7 +205,9 @@ export function CreatePasswordScreen() {
               <AppInput
                 variant="v2"
                 accessibilityLabel="Confirm New Password"
-                placeholder="Re-enter new password"
+                placeholder={t(
+                  'app.locale.screen.createPassword.reEnterNewPassword',
+                )}
                 startIcon={Lock}
                 startIconClassName="text-text-muted-v2"
                 secureTextEntry={!showConfirmPassword}
@@ -243,7 +246,7 @@ export function CreatePasswordScreen() {
               variant="lg"
               className="ml-3 font-semibold text-on-primary-v2"
             >
-              Continue
+              {t('app.locale.common.continue')}
             </AppText>
           </AppPressable>
         </View>
@@ -255,7 +258,7 @@ export function CreatePasswordScreen() {
               variant="sm"
               className="ml-2 flex-1 font-semibold text-info"
             >
-              Tips for a strong password
+              {t('app.locale.common.tipsForAStrongPassword')}
             </AppText>
           </View>
           {PASSWORD_TIPS.map(tip => (
@@ -268,12 +271,14 @@ export function CreatePasswordScreen() {
           ))}
         </View>
         <AppText variant="xs" className="mt-5 text-center text-text-muted-v2">
-          Your privacy is our privacy.
+          {t('app.locale.common.yourPrivacyIsOurPrivacy')}
         </AppText>
       </View>
       <AppLoadingModal
         visible={isPending}
-        message="Please wait attempting to onboard you ..."
+        message={t(
+          'app.locale.screen.createPassword.pleaseWaitAttemptingToOnboardYou',
+        )}
       />
     </AppScreen>
   );
