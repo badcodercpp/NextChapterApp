@@ -1,21 +1,22 @@
-import { DrawerContentComponentProps } from '@react-navigation/drawer';
+import { StyleSheet, View } from 'react-native';
 
+import { AppConfirmModal } from '@/components';
 import { DrawerActions } from '@react-navigation/native';
+import { DrawerContentComponentProps } from '@react-navigation/drawer';
 import { DrawerFooter } from './DrawerFooter';
-import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
 import { DrawerHeader } from './DrawerHeader';
 import { DrawerItem } from './DrawerItem';
 import { DrawerPremiumCard } from './DrawerPremiumCard';
+import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
 import { DrawerStats } from './DrawerStats';
+import LinearGradient from 'react-native-linear-gradient';
 import React from 'react';
 import { SETTINGS_MENU } from './constants';
-import LinearGradient from 'react-native-linear-gradient';
-import { StyleSheet, View } from 'react-native';
-import { AppConfirmModal } from '@/components';
-import { useOptimisticLogout } from '@/features/Profile/hooks/useOptimisticLogout';
+import { rateKhudSe } from '@/services/review/app-review.service';
 import { styles } from './styles';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useCSSVariable } from 'uniwind';
+import { useOptimisticLogout } from '@/features/Profile/hooks/useOptimisticLogout';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 export function CustomDrawerComponent({
   navigation,
@@ -70,7 +71,13 @@ export function CustomDrawerComponent({
               key={item.id}
               item={item}
               focused={currentRoute === item.route}
-              onPress={() => navigate(item.route)}
+              onPress={() => {
+                if (item.route === DrawerRoutes.ReferToFriend) {
+                  rateKhudSe();
+                  return;
+                }
+                navigate(item.route);
+              }}
             />
           ))}
         </View>

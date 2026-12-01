@@ -6,15 +6,21 @@
 
 export const taLanguage = {
   // Common
-  'app.locale.common.next': 'அடுத்து',
-  'app.locale.common.cancel': 'ரத்து செய்',
-  'app.locale.common.continue': 'தொடரவும்',
-  'app.locale.common.back': 'பின்செல்',
-  'app.locale.common.done': 'முடிந்தது',
-  'app.locale.common.save': 'சேமி',
-  'app.locale.common.close': 'மூடு',
-  'app.locale.common.retry': 'மீண்டும் முயற்சி செய்',
-  'app.locale.common.completed': 'முடிந்தது',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'தொடர்பு கொள்ளாத சவால்',

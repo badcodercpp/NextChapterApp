@@ -6,15 +6,21 @@
 
 export const teLanguage = {
   // Common
-  'app.locale.common.next': 'తదుపరి',
-  'app.locale.common.cancel': 'రద్దు చేయండి',
-  'app.locale.common.continue': 'కొనసాగించండి',
-  'app.locale.common.back': 'వెనక్కి',
-  'app.locale.common.done': 'పూర్తయింది',
-  'app.locale.common.save': 'సేవ్ చేయండి',
-  'app.locale.common.close': 'మూసివేయండి',
-  'app.locale.common.retry': 'మళ్లీ ప్రయత్నించండి',
-  'app.locale.common.completed': 'పూర్తయింది',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'సంప్రదించకుండా ఉండే సవాలు',

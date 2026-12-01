@@ -1,0 +1,10 @@
+query MyReferral {
+  myReferral {
+    code
+    inviteLink
+    rewardDays
+    total
+    rewarded
+    pending
+  }
+}

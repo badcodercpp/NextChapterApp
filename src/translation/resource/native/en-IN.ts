@@ -19,7 +19,7 @@ export const enLanguage = {
   'app.locale.premium.plan': 'Premium',
   'app.locale.premium.freePlan': 'Free Plan',
   'app.locale.premium.go': 'Go Premium',
-  'app.locale.premium.upgrade': 'Upgrade Premium',
+  'app.locale.premium.upgrade': 'Premium User',
   'app.locale.common.completed': 'Completed',
 
   // common mission

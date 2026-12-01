@@ -1,0 +1,10 @@
+query MyReferrals {
+  myReferrals {
+    id
+    referredUserId
+    status
+    rewardDays
+    createdAt
+    rewardedAt
+  }
+}

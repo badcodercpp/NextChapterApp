@@ -6,15 +6,21 @@
 
 export const mrLanguage = {
   // Common
-  'app.locale.common.next': 'पुढे',
-  'app.locale.common.cancel': 'रद्द करा',
-  'app.locale.common.continue': 'पुढे सुरू ठेवा',
-  'app.locale.common.back': 'मागे',
-  'app.locale.common.done': 'पूर्ण',
-  'app.locale.common.save': 'जतन करा',
-  'app.locale.common.close': 'बंद करा',
-  'app.locale.common.retry': 'पुन्हा प्रयत्न करा',
-  'app.locale.common.completed': 'पूर्ण झाले',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'संपर्क न करण्याचे आव्हान',

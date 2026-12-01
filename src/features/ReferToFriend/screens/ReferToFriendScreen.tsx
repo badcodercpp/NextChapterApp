@@ -1,6 +1,7 @@
 import {
   AppButton,
   AppIcon,
+  AppLoadingModal,
   AppPatternArtwork,
   AppPressable,
   AppScreen,
@@ -18,21 +19,10 @@ import {
   UserPlus,
   Users,
 } from 'lucide-react-native';
-import {
-  DISCOUNT_PERCENT,
-  REFERRAL_BASE_URL,
-  buildReferralCode,
-  shareText,
-} from '../referral';
 import { StyleSheet, View } from 'react-native';
 
 import LinearGradient from 'react-native-linear-gradient';
-import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import type { ReferToFriendStackParamList } from '../navigation/types';
-import { selectMe } from '@/state/selectors';
-import { useCSSVariable } from 'uniwind';
-import { useNavigation } from '@react-navigation/native';
-import { useSelector } from 'react-redux';
+import { useReferToFriend } from '../hooks/useReferToFriend';
 
 const STEPS = [
   {
@@ -55,13 +45,19 @@ const STEPS = [
   },
 ];
 
-function CopyButton({ label, message }: { label: string; message: string }) {
+function CopyButton({
+  label,
+  handleShare,
+}: {
+  label: string;
+  handleShare: () => void;
+}) {
   return (
     <AppPressable
       accessibilityRole="button"
       accessibilityLabel={label}
       className="h-10 w-10 items-center justify-center rounded-xl bg-primary-v2/30"
-      onPress={() => shareText(message)}
+      onPress={handleShare}
     >
       <AppIcon icon={Copy} size={18} className="text-text-v2" />
     </AppPressable>
@@ -80,22 +76,15 @@ const styles = StyleSheet.create({
 });
 
 export function ReferToFriendScreen() {
-  const navigation =
-    useNavigation<NativeStackNavigationProp<ReferToFriendStackParamList>>();
-  const { data: me } = useSelector(selectMe);
-  const referralCode = buildReferralCode(me?.displayName);
-  const primary = useCSSVariable('--color-primary-v2');
-  const secondary = useCSSVariable('--color-secondary');
-  const heroColors = [
-    typeof primary === 'string' ? primary : '#7c3aed',
-    typeof secondary === 'string' ? secondary : '#5b21b6',
-  ];
-  const referralLink = `${REFERRAL_BASE_URL}/${referralCode}`;
-
-  const handleInvite = () =>
-    shareText(
-      `Join me on KhudSe and let's support each other's wellness journey. Use my code ${referralCode} for ${DISCOUNT_PERCENT}% off: ${referralLink}`,
-    );
+  const {
+    isPending,
+    navigation,
+    heroColors,
+    handleInvite,
+    referralLink,
+    referralCode,
+    copyToClipboard,
+  } = useReferToFriend();
 
   return (
     <AppScreen
@@ -184,7 +173,10 @@ export function ReferToFriendScreen() {
           >
             {referralLink}
           </AppText>
-          <CopyButton label="Share referral link" message={referralLink} />
+          <CopyButton
+            label="Share referral link"
+            handleShare={() => copyToClipboard(referralLink)}
+          />
         </View>
 
         <View className="my-4 flex-row items-center">
@@ -205,7 +197,10 @@ export function ReferToFriendScreen() {
               {referralCode}
             </AppText>
           </View>
-          <CopyButton label="Share referral code" message={referralCode} />
+          <CopyButton
+            label="Share referral code"
+            handleShare={() => copyToClipboard(referralCode)}
+          />
         </View>
       </View>
 
@@ -244,6 +239,10 @@ export function ReferToFriendScreen() {
         </View>
         <AppIcon icon={ChevronRight} size={22} className="text-text-muted-v2" />
       </AppPressable>
+      <AppLoadingModal
+        visible={isPending}
+        message={'Please wait loading your referral code'}
+      />
     </AppScreen>
   );
 }

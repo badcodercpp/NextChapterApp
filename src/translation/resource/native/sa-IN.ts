@@ -6,15 +6,21 @@
 
 export const saLanguage = {
   // Common
-  'app.locale.common.next': 'अग्रे',
-  'app.locale.common.cancel': 'निरस्तं कुरुत',
-  'app.locale.common.continue': 'अनुवर्तयत',
-  'app.locale.common.back': 'पश्चात्',
-  'app.locale.common.done': 'सम्पन्नम्',
-  'app.locale.common.save': 'सञ्चयत',
-  'app.locale.common.close': 'पिधत्त',
-  'app.locale.common.retry': 'पुनः प्रयतताम्',
-  'app.locale.common.completed': 'सम्पन्नम्',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'सम्पर्कवर्जनस्य आव्हानम्',

@@ -6,15 +6,21 @@
 
 export const asLanguage = {
   // Common
-  'app.locale.common.next': 'পৰৱৰ্তী',
-  'app.locale.common.cancel': 'বাতিল কৰক',
-  'app.locale.common.continue': 'আগবাঢ়ক',
-  'app.locale.common.back': 'উভতি যাওক',
-  'app.locale.common.done': 'সম্পূৰ্ণ',
-  'app.locale.common.save': 'সংৰক্ষণ কৰক',
-  'app.locale.common.close': 'বন্ধ কৰক',
-  'app.locale.common.retry': 'পুনৰ চেষ্টা কৰক',
-  'app.locale.common.completed': 'সম্পূৰ্ণ হৈছে',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'যোগাযোগ নকৰাৰ প্ৰত্যাহ্বান',

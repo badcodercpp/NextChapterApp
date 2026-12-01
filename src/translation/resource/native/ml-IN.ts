@@ -6,15 +6,21 @@
 
 export const mlLanguage = {
   // Common
-  'app.locale.common.next': 'അടുത്തത്',
-  'app.locale.common.cancel': 'റദ്ദാക്കുക',
-  'app.locale.common.continue': 'തുടരുക',
-  'app.locale.common.back': 'തിരികെ',
-  'app.locale.common.done': 'പൂർത്തിയായി',
-  'app.locale.common.save': 'സംരക്ഷിക്കുക',
-  'app.locale.common.close': 'അടയ്ക്കുക',
-  'app.locale.common.retry': 'വീണ്ടും ശ്രമിക്കുക',
-  'app.locale.common.completed': 'പൂർത്തിയായി',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title':

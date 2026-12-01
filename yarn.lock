@@ -2292,6 +2292,11 @@
   dependencies:
     idb "8.0.3"
 
+"@react-native-clipboard/clipboard@^1.17.2":
+  version "1.17.2"
+  resolved "https://registry.yarnpkg.com/@react-native-clipboard/clipboard/-/clipboard-1.17.2.tgz#e21f0026d3c2aefa846b599f918d2eb3f116a379"
+  integrity sha512-QiV/YmV/6rY7g4P9iBVn6Pk8FPmxN69JeEevmoeci/QPEak33GxyfstuUCjxrL1D7Wm83emLfzXIoEuII+9AHg==
+
 "@react-native-community/cli-clean@20.1.0":
   version "20.1.0"
   resolved "https://registry.yarnpkg.com/@react-native-community/cli-clean/-/cli-clean-20.1.0.tgz#c60a8f909c4269cabb785b47e43af4f8cd3fef3b"
@@ -8095,6 +8100,11 @@ react-native-image-crop-picker@^0.52.0:
   version "0.52.0"
   resolved "https://registry.yarnpkg.com/react-native-image-crop-picker/-/react-native-image-crop-picker-0.52.0.tgz#b533a6fdeed768a18535d4b04d45ab88a23ff027"
   integrity sha512-yflrkVzqEiza+6kXv1bGpNb9OOXc+NtBLEpOhhQ4vdXXaomH1JySFZjQ3zmFfuJ1B4wDVdgosZlXKu/ui7w7Ew==
+
+react-native-in-app-review@^4.4.2:
+  version "4.4.2"
+  resolved "https://registry.yarnpkg.com/react-native-in-app-review/-/react-native-in-app-review-4.4.2.tgz#eaa908cdc7adee26158903a0e6f22ca6af415f7b"
+  integrity sha512-iUoZnP4cgpbiNMLpqPgK40AcT7xluJhlwEPKFEfcCZsWT4MzGygS8p1dxf6e1NH/LUgUEtjsZQ8ka/SbF1pE8Q==
 
 react-native-iphone-x-helper@^1.0.3:
   version "1.3.1"

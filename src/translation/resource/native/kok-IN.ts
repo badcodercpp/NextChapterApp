@@ -6,15 +6,21 @@
 
 export const kokLanguage = {
   // Common
-  'app.locale.common.next': 'फुडें',
-  'app.locale.common.cancel': 'रद्द करात',
-  'app.locale.common.continue': 'फुडें चालू दवरात',
-  'app.locale.common.back': 'फाटीं',
-  'app.locale.common.done': 'जालें',
-  'app.locale.common.save': 'जतन करात',
-  'app.locale.common.close': 'बंद करात',
-  'app.locale.common.retry': 'परत येत्न करात',
-  'app.locale.common.completed': 'पुराय जालें',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'संपर्क न दवरपाचें आव्हान',

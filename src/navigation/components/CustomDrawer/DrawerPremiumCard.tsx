@@ -13,6 +13,7 @@ interface Props {
 
 export function DrawerPremiumCard({ onPress }: Props) {
   const isPremium = useSelector(selectIsPremiumUser);
+  console.log('isPremium', isPremium);
   const { t } = useTranslation();
   const label = t(
     isPremium ? 'app.locale.premium.upgrade' : 'app.locale.premium.go',

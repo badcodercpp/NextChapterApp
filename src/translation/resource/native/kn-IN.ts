@@ -6,15 +6,21 @@
 
 export const knLanguage = {
   // Common
-  'app.locale.common.next': 'ಮುಂದೆ',
-  'app.locale.common.cancel': 'ರದ್ದುಮಾಡಿ',
-  'app.locale.common.continue': 'ಮುಂದುವರಿಸಿ',
-  'app.locale.common.back': 'ಹಿಂದೆ',
-  'app.locale.common.done': 'ಮುಗಿದಿದೆ',
-  'app.locale.common.save': 'ಉಳಿಸಿ',
-  'app.locale.common.close': 'ಮುಚ್ಚಿ',
-  'app.locale.common.retry': 'ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
-  'app.locale.common.completed': 'ಪೂರ್ಣಗೊಂಡಿದೆ',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'ಸಂಪರ್ಕಿಸದಿರುವ ಸವಾಲು',

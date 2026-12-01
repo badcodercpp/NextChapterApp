@@ -6,15 +6,21 @@
 
 export const bnLanguage = {
   // Common
-  'app.locale.common.next': 'পরবর্তী',
-  'app.locale.common.cancel': 'বাতিল',
-  'app.locale.common.continue': 'চালিয়ে যান',
-  'app.locale.common.back': 'পিছনে',
-  'app.locale.common.done': 'সম্পন্ন',
-  'app.locale.common.save': 'সংরক্ষণ করুন',
-  'app.locale.common.close': 'বন্ধ করুন',
-  'app.locale.common.retry': 'আবার চেষ্টা করুন',
-  'app.locale.common.completed': 'সম্পন্ন হয়েছে',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'যোগাযোগ না করার চ্যালেঞ্জ',

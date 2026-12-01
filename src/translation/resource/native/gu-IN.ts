@@ -6,15 +6,21 @@
 
 export const guLanguage = {
   // Common
-  'app.locale.common.next': 'આગળ',
-  'app.locale.common.cancel': 'રદ કરો',
-  'app.locale.common.continue': 'ચાલુ રાખો',
-  'app.locale.common.back': 'પાછા જાઓ',
-  'app.locale.common.done': 'પૂર્ણ',
-  'app.locale.common.save': 'સાચવો',
-  'app.locale.common.close': 'બંધ કરો',
-  'app.locale.common.retry': 'ફરી પ્રયાસ કરો',
-  'app.locale.common.completed': 'પૂર્ણ થયું',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'સંપર્ક ન કરવાનો પડકાર',

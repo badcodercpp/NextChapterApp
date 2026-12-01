@@ -6,15 +6,21 @@
 
 export const hiLanguage = {
   // Common
-  'app.locale.common.next': 'अगला',
-  'app.locale.common.cancel': 'रद्द करें',
-  'app.locale.common.continue': 'जारी रखें',
-  'app.locale.common.back': 'वापस',
-  'app.locale.common.done': 'पूर्ण',
-  'app.locale.common.save': 'सहेजें',
-  'app.locale.common.close': 'बंद करें',
-  'app.locale.common.retry': 'पुनः प्रयास करें',
-  'app.locale.common.completed': 'पूरा हुआ',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'संपर्क न करने की चुनौती',

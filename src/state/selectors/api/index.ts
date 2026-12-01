@@ -18,3 +18,4 @@ export * from './myAchievements';
 export * from './currentSessionReflection';
 export * from './availablePlans';
 export * from './myAccess';
+export * from './myReferral';

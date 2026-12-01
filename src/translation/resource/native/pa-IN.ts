@@ -6,15 +6,21 @@
 
 export const paLanguage = {
   // Common
-  'app.locale.common.next': 'ਅੱਗੇ',
-  'app.locale.common.cancel': 'ਰੱਦ ਕਰੋ',
-  'app.locale.common.continue': 'ਜਾਰੀ ਰੱਖੋ',
-  'app.locale.common.back': 'ਪਿੱਛੇ',
-  'app.locale.common.done': 'ਪੂਰਾ ਹੋਇਆ',
-  'app.locale.common.save': 'ਸੇਵ ਕਰੋ',
-  'app.locale.common.close': 'ਬੰਦ ਕਰੋ',
-  'app.locale.common.retry': 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
-  'app.locale.common.completed': 'ਪੂਰਾ ਹੋਇਆ',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'ਸੰਪਰਕ ਨਾ ਕਰਨ ਦੀ ਚੁਣੌਤੀ',

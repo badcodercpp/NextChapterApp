@@ -6,15 +6,21 @@
 
 export const orLanguage = {
   // Common
-  'app.locale.common.next': 'ପରବର୍ତ୍ତୀ',
-  'app.locale.common.cancel': 'ବାତିଲ କରନ୍ତୁ',
-  'app.locale.common.continue': 'ଜାରି ରଖନ୍ତୁ',
-  'app.locale.common.back': 'ପଛକୁ',
-  'app.locale.common.done': 'ସମାପ୍ତ',
-  'app.locale.common.save': 'ସଂରକ୍ଷଣ କରନ୍ତୁ',
-  'app.locale.common.close': 'ବନ୍ଦ କରନ୍ତୁ',
-  'app.locale.common.retry': 'ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ',
-  'app.locale.common.completed': 'ସମାପ୍ତ ହୋଇଛି',
+  'app.locale.common.next': 'Next',
+  'app.locale.common.cancel': 'Cancel',
+  'app.locale.common.continue': 'Continue',
+  'app.locale.common.back': 'Back',
+  'app.locale.common.done': 'Done',
+  'app.locale.common.save': 'Save',
+  'app.locale.common.close': 'Close',
+  'app.locale.common.retry': 'Retry',
+  'app.locale.premium.unlockCard': 'Upgrade to Premium',
+  'app.locale.premium.badge': 'Premium member',
+  'app.locale.premium.plan': 'Premium',
+  'app.locale.premium.freePlan': 'Free Plan',
+  'app.locale.premium.go': 'Go Premium',
+  'app.locale.premium.upgrade': 'Premium User',
+  'app.locale.common.completed': 'Completed',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'ସମ୍ପର୍କ ନକରିବା ଚ୍ୟାଲେଞ୍ଜ',
