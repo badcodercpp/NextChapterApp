@@ -206,7 +206,7 @@ export function AppAvatar({
           resizeMode="cover"
         />
       ) : (
-        <AppText variant="md" color="text">
+        <AppText variant="md" className="text-on-primary-v2">
           {initials}
         </AppText>
       )}

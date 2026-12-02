@@ -3,7 +3,7 @@ import {
   ChatComposer,
   QuickReplies,
 } from '@/features/AIChat/components';
-import { AppAuthenticatedLayout, AppContentLoader } from '@/components';
+import { AppAuthenticatedLayout, AppLoadingModal } from '@/components';
 
 import React from 'react';
 import { View } from 'react-native';
@@ -23,8 +23,6 @@ export function AIChatScreen() {
           <AIChatComponent />
         </View>
 
-        {isBootstrapPending && <AppContentLoader />}
-
         <View className="mt-2">
           <QuickReplies
             onSend={sendAiChatMessage}
@@ -38,6 +36,10 @@ export function AIChatScreen() {
           />
         </View>
       </View>
+      <AppLoadingModal
+        visible={isBootstrapPending}
+        message="Please wait while ai reply your message ..."
+      />
     </AppAuthenticatedLayout>
   );
 }

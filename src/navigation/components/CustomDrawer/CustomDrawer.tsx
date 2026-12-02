@@ -72,7 +72,7 @@ export function CustomDrawerComponent({
               item={item}
               focused={currentRoute === item.route}
               onPress={() => {
-                if (item.route === DrawerRoutes.ReferToFriend) {
+                if (item.route === DrawerRoutes.RateUs) {
                   rateKhudSe();
                   return;
                 }

@@ -1,4 +1,4 @@
-import { NavigatorAppHeader } from '@/components';
+import { NavigatorAppDrawerScreenHeader } from '@/components';
 import { SettingsRoutes } from './SettingsRoutes';
 import { SettingsScreen } from '../screens';
 import { SettingsStackParamList } from './SettingsStackParamList';
@@ -12,7 +12,7 @@ export function SettingsNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: NavigatorAppDrawerScreenHeader,
           title: 'Settings',
         }}
         name={SettingsRoutes.SettingsScreen}

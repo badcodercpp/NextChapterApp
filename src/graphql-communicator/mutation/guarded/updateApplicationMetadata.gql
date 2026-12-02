@@ -1,0 +1,9 @@
+mutation UpdateApplicationMetadata($input: UpdateApplicationMetadataInput!) {
+  updateApplicationMetadata(input: $input) {
+    id
+    theme
+    language
+    createdAt
+    updatedAt
+  }
+}

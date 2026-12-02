@@ -21,6 +21,7 @@ export const mrLanguage = {
   'app.locale.premium.go': 'Go Premium',
   'app.locale.premium.upgrade': 'Premium User',
   'app.locale.common.completed': 'Completed',
+  'app.locale.common.started': 'Started',
 
   // common mission
   'app.locale.common.mission.noContact.title': 'संपर्क न करण्याचे आव्हान',

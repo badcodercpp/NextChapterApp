@@ -1,9 +1,4 @@
-import {
-  AppContentSingleLineLoader,
-  AppIcon,
-  AppPressable,
-  AppText,
-} from '@/components';
+import { AppIcon, AppPressable, AppText } from '@/components';
 import { Headphones, Heart, Sparkles, Sprout } from 'lucide-react-native';
 import { ScrollView, View } from 'react-native';
 
@@ -59,7 +54,7 @@ export function QuickReplies({
         QUICK REPLIES
       </AppText>
       {loading ? (
-        <AppContentSingleLineLoader />
+        <></>
       ) : (
         <View className="flex-row  gap-2">
           <ScrollView horizontal>

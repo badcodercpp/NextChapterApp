@@ -53,12 +53,8 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
       return;
     }
 
-    requestAnimationFrame(() => {
-      flatListRef.current?.scrollToEnd({
-        animated: true,
-      });
-    });
-  }, [messageHistory.length]);
+    scrollToBottom();
+  }, [messageHistory.length, scrollToBottom]);
 
   return (
     <View className="flex-1">
@@ -103,7 +99,7 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
               )}
             </View>
           }
-          onContentSizeChange={scrollToBottom}
+          // onContentSizeChange={scrollToBottom}
           //   onLayout={scrollToBottom}
         />
       )}

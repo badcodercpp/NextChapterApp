@@ -13,3 +13,4 @@ export * from './achievementTypeIcon';
 export * from './conversation';
 export * from './apiErrorMessage';
 export * from './locale';
+export * from './applicationMetadata';

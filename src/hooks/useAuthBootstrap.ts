@@ -5,6 +5,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import {
   useLazyActiveJourneyQuery,
   useLazyApplicationConfigQuery,
+  useLazyApplicationMetadataQuery,
   useLazyMeQuery,
   useLazyMotivationalMessageQuery,
   useLazyMyAccessQuery,
@@ -28,6 +29,8 @@ export const useAuthBootstrap = () => {
   const [triggerActiveJourneyQuery] = useLazyActiveJourneyQuery();
   const [triggerMotivationalMessageQuery] = useLazyMotivationalMessageQuery();
   const [triggerApplicationConfigQuery] = useLazyApplicationConfigQuery();
+  const [triggerLazyApplicationMetadataQuery] =
+    useLazyApplicationMetadataQuery();
   const [triggerLazyMyAccessQuery] = useLazyMyAccessQuery();
 
   const [refreshTokenMutation] = useRefreshTokenMutation();
@@ -116,10 +119,12 @@ export const useAuthBootstrap = () => {
 
     // Not required for Home to become usable
     // Let it load in the background.
-    triggerMotivationalMessageQuery();
+    triggerLazyApplicationMetadataQuery().unwrap();
+    triggerMotivationalMessageQuery().unwrap();
   }, [
     bootstrapAuth,
     triggerApplicationConfigQuery,
+    triggerLazyApplicationMetadataQuery,
     triggerMeQuery,
     triggerActiveJourneyQuery,
     triggerLazyMyAccessQuery,
