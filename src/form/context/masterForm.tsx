@@ -1,4 +1,10 @@
-import { FormProvider, useForm } from 'react-hook-form';
+import {
+  DefaultValues,
+  FormProvider,
+  UseFormReset,
+  useForm,
+} from 'react-hook-form';
+import React, { useCallback } from 'react';
 import {
   RecoveryProgram,
   RecoveryReasonCurrentFeeling,
@@ -7,9 +13,49 @@ import {
 } from '@/__generated__/graphql';
 
 import { MasterFormData } from '@/form/types';
-import React from 'react';
 import { masterSchema } from '@/form/schema';
 import { zodResolver } from '@hookform/resolvers/zod';
+
+const DEFAULT_VALUES: DefaultValues<MasterFormData> = {
+  whatBringsYouHere: RecoveryProgram.Breakup,
+  howLongHasItBeen: RecoveryReasonTimeline.Today,
+  howAreYouFeeling: [
+    RecoveryReasonCurrentFeeling.Heartbroken,
+    RecoveryReasonCurrentFeeling.Lonely,
+    RecoveryReasonCurrentFeeling.Numb,
+  ],
+  whatWouldYouLikeHelpWith: [
+    RecoveryReasonEndGoal.Overthinking,
+    RecoveryReasonEndGoal.Sleep,
+    RecoveryReasonEndGoal.Heal,
+  ],
+  verifyEmail: {
+    otp: ['', '', '', ''],
+  },
+  verifyIdentity: {
+    otp: ['', '', '', ''],
+  },
+  aiChat: {
+    message: '',
+  },
+  createOrUpdateJournal: {
+    title: '',
+    content: '',
+  },
+  todaysQuestionAnswer: {
+    answer: '',
+  },
+  todaysQuestionFollowup: {
+    answer: '',
+  },
+  sessionReflection: {
+    realization: '',
+    feeling: '',
+    need: '',
+    action: '',
+    userMessage: '',
+  },
+};
 
 // Entire app Form
 export function MasterFormProvider({
@@ -20,47 +66,26 @@ export function MasterFormProvider({
   const methods = useForm<MasterFormData>({
     resolver: zodResolver(masterSchema),
     mode: 'onTouched',
-    defaultValues: {
-      whatBringsYouHere: RecoveryProgram.Breakup,
-      howLongHasItBeen: RecoveryReasonTimeline.Today,
-      howAreYouFeeling: [
-        RecoveryReasonCurrentFeeling.Heartbroken,
-        RecoveryReasonCurrentFeeling.Lonely,
-        RecoveryReasonCurrentFeeling.Numb,
-      ],
-      whatWouldYouLikeHelpWith: [
-        RecoveryReasonEndGoal.Overthinking,
-        RecoveryReasonEndGoal.Sleep,
-        RecoveryReasonEndGoal.Heal,
-      ],
-      verifyEmail: {
-        otp: ['', '', '', ''],
-      },
-      verifyIdentity: {
-        otp: ['', '', '', ''],
-      },
-      aiChat: {
-        message: '',
-      },
-      createOrUpdateJournal: {
-        title: '',
-        content: '',
-      },
-      todaysQuestionAnswer: {
-        answer: '',
-      },
-      todaysQuestionFollowup: {
-        answer: '',
-      },
-      sessionReflection: {
-        realization: '',
-        feeling: '',
-        need: '',
-        action: '',
-        userMessage: '',
-      },
-    },
+    defaultValues: DEFAULT_VALUES,
   });
+  const { reset: resetForm } = methods;
 
-  return <FormProvider {...methods}>{children}</FormProvider>;
+  // Screens reset only their own section. Merge that over the defaults so
+  // every other section keeps a value instead of becoming undefined.
+  const reset = useCallback<UseFormReset<MasterFormData>>(
+    (values, keepStateOptions) =>
+      resetForm(
+        values && typeof values !== 'function'
+          ? { ...DEFAULT_VALUES, ...values }
+          : values,
+        keepStateOptions,
+      ),
+    [resetForm],
+  );
+
+  return (
+    <FormProvider {...methods} reset={reset}>
+      {children}
+    </FormProvider>
+  );
 }

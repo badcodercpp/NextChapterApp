@@ -8,13 +8,13 @@ interface ChatDateDividerProps {
 export function ChatDateDivider({ label = 'Chats' }: ChatDateDividerProps) {
   return (
     <View className="my-4 flex-row items-center">
-      <View className="h-px flex-1 bg-border-v2" />
+      <View className="h-px flex-1 bg-border" />
 
-      <AppText variant="xs" className="mx-4 font-medium text-text-muted-v2">
+      <AppText variant="xs" className="mx-4 font-medium text-text-secondary">
         {label}
       </AppText>
 
-      <View className="h-px flex-1 bg-border-v2" />
+      <View className="h-px flex-1 bg-border" />
     </View>
   );
 }

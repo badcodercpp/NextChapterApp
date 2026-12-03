@@ -288,7 +288,7 @@ export const taLanguage = {
     'Already have an account?',
 
   // Create Forgot Password screen
-  'app.locale.screen.createForgotPassword.setPassword': 'Set Password',
+  'app.locale.screen.createForgotPassword.setPassword': 'Set New Password',
   'app.locale.screen.createForgotPassword.createAStrongNewPasswordForYourAccount':
     'Create a strong new password for your account',
   'app.locale.screen.createForgotPassword.newPassword': 'New Password',

@@ -12,7 +12,6 @@ import { ArrowRight, Heart, Lock } from 'lucide-react-native';
 import { Image, ScrollView, View } from 'react-native';
 
 import { FEATURES } from '../../constants';
-import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { useMeetYourAI } from './useMeetYourAI';
 import { useTranslation } from 'react-i18next';
 
@@ -28,11 +27,14 @@ export function MeetYourAIScreen() {
       contentClassName="flex-1 bg-background"
       safeArea={false}
     >
-      <LayoutTopImageComponent
-        source={require('@/assets/images/landing-background.png')}
-      />
       <View className="flex-1 px-4">
-        <View className="mb-4 items-center">
+        <View className="mb-4 mt-4 items-center">
+          <Image
+            source={require('@/assets/images/logo.png')}
+            resizeMode="contain"
+            className="mb-4 h-24 w-24 rounded-3xl"
+            accessibilityLabel="KhudSe logo"
+          />
           <AppText variant="4xl" className="text-center font-bold text-text">
             {t('app.locale.screen.meetYourAIScreen.yourPersonal')}
             <AppText variant="4xl" className="font-bold text-primary">
@@ -53,7 +55,7 @@ export function MeetYourAIScreen() {
           {FEATURES.map((feature, index) => (
             <AppCard
               key={feature.id}
-              className="mb-3 flex-row items-center overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-3"
+              className="mb-3 flex-row items-center overflow-hidden rounded-2xl border border-border bg-surface p-3"
             >
               <AppPatternArtwork
                 variant={
@@ -65,7 +67,7 @@ export function MeetYourAIScreen() {
                 iconClassName="right-0 -bottom-4"
                 className="w-1/3 opacity-60"
               />
-              <View className="h-12 w-12 items-center justify-center rounded-xl bg-white/10">
+              <View className="h-12 w-12 items-center justify-center rounded-xl bg-primary/10">
                 <AppIcon
                   icon={feature.icon}
                   size={24}

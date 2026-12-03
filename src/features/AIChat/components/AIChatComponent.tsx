@@ -84,13 +84,13 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
                   className="mb-4 flex-row items-center"
                 >
                   <CoachAvatar />
-                  <View className="flex-row items-center gap-2 rounded-3xl border border-border-v2 bg-input-v2 px-4 py-3">
-                    <View className="h-2 w-2 rounded-full bg-primary-v2" />
-                    <View className="h-2 w-2 rounded-full bg-primary-v2/60" />
-                    <View className="h-2 w-2 rounded-full bg-primary-v2/30" />
+                  <View className="flex-row items-center gap-2 rounded-3xl border border-border bg-surface px-4 py-3">
+                    <View className="h-2 w-2 rounded-full bg-primary" />
+                    <View className="h-2 w-2 rounded-full bg-primary/60" />
+                    <View className="h-2 w-2 rounded-full bg-primary/30" />
                     <AppText
                       variant="xs"
-                      className="ml-1 shrink text-text-muted-v2"
+                      className="ml-1 shrink text-text-secondary"
                     >
                       Coach is typing...
                     </AppText>

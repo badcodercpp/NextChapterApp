@@ -9,11 +9,10 @@ import {
   AppText,
 } from '@/components';
 import { ArrowRight, Check, Lock } from 'lucide-react-native';
-import { LayoutChangeEvent, ScrollView, View } from 'react-native';
+import { Image, LayoutChangeEvent, ScrollView, View } from 'react-native';
 
 import { Controller } from 'react-hook-form';
 import { FEELINGS } from '../../constants';
-import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { cn } from '@/utils';
 import { useHowAreYouFeeling } from './useHowAreYouFeeling';
 import { useState } from 'react';
@@ -39,11 +38,14 @@ export function HowAreYouFeelingScreen() {
       contentClassName="flex-1 bg-background"
       safeArea={false}
     >
-      <LayoutTopImageComponent
-        source={require('@/assets/images/landing-background.png')}
-      />
       <View className="flex-1 px-4">
-        <View className="mb-4 items-center">
+        <View className="mb-4 mt-4 items-center">
+          <Image
+            source={require('@/assets/images/logo.png')}
+            resizeMode="contain"
+            className="mb-4 h-24 w-24 rounded-3xl"
+            accessibilityLabel="KhudSe logo"
+          />
           <AppText variant="4xl" className="text-center font-bold text-text">
             {t('app.locale.screen.howAreYouFeelingScreen.howAreYou')}
             <AppText variant="4xl" className="font-bold text-primary">
@@ -77,7 +79,9 @@ export function HowAreYouFeelingScreen() {
                         key={item.id}
                         className="mb-3 w-[48.5%]"
                         onPress={() =>
-                          onChange(Array.from(new Set([...value, item.id])))
+                          onChange(
+                            Array.from(new Set([...(value ?? []), item.id])),
+                          )
                         }
                       >
                         <AppCard
@@ -85,7 +89,7 @@ export function HowAreYouFeelingScreen() {
                             'overflow-hidden rounded-2xl border p-3',
                             selected
                               ? 'border-primary bg-primary/25'
-                              : 'border-white/10 bg-white/5',
+                              : 'border-border bg-surface',
                           )}
                           onLayout={handleLayout}
                           style={
@@ -112,12 +116,12 @@ export function HowAreYouFeelingScreen() {
                               <AppIcon
                                 icon={Check}
                                 size={14}
-                                className="text-white"
+                                className="text-on-primary-v2"
                               />
                             )}
                           </View>
 
-                          <View className="h-11 w-11 items-center justify-center rounded-xl bg-white/10">
+                          <View className="h-11 w-11 items-center justify-center rounded-xl bg-primary/10">
                             <AppText className="text-2xl leading-h2">
                               {item.emoji}
                             </AppText>

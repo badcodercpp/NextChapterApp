@@ -48,11 +48,11 @@ export function ChatComposer({
           accessibilityState={{ disabled: isDisabled, expanded: emojiVisible }}
           disabled={isDisabled}
           onPress={() => setEmojiVisible(true)}
-          className={`mb-1 h-11 w-11 items-center justify-center rounded-full bg-primary-v2 ${
+          className={`mb-1 h-11 w-11 items-center justify-center rounded-full border border-border bg-surface ${
             isDisabled ? 'opacity-50' : ''
           }`}
         >
-          <AppIcon icon={Plus} size={24} className="text-on-primary-v2" />
+          <AppIcon icon={Plus} size={24} className="text-primary" />
         </AppPressable>
         <View className="flex-1">
           <Controller
@@ -60,7 +60,6 @@ export function ChatComposer({
             name="aiChat.message"
             render={({ field: { onChange, onBlur, value } }) => (
               <AppInput
-                variant="v2"
                 accessibilityLabel="Message your AI coach"
                 placeholder="Type your message..."
                 autoCapitalize="sentences"
@@ -72,7 +71,7 @@ export function ChatComposer({
                 onFocus={() => clearErrors('aiChat.message')}
                 disabled={isDisabled}
                 containerClassName="rounded-3xl"
-                inputClassName="max-h-28 min-h-12 py-3 text-[15px] leading-6"
+                inputClassName="max-h-28 min-h-12 py-3 text-[15px] leading-6 text-text"
               />
             )}
           />
@@ -85,7 +84,7 @@ export function ChatComposer({
           onPress={() => {
             if (canSend) onSend?.({ message: messageText });
           }}
-          className={`mb-1 h-11 w-11 items-center justify-center rounded-full bg-primary-v2 ${
+          className={`mb-1 h-11 w-11 items-center justify-center rounded-full bg-primary ${
             canSend ? '' : 'opacity-40'
           }`}
         >
@@ -93,13 +92,12 @@ export function ChatComposer({
         </AppPressable>
       </View>
       <View className="mt-3 flex-row items-center justify-center gap-2">
-        <AppIcon icon={Lock} size={12} className="text-text-muted-v2" />
-        <AppText variant="xs" className="shrink text-center text-text-muted-v2">
+        <AppIcon icon={Lock} size={12} className="text-text-muted" />
+        <AppText variant="xs" className="shrink text-center text-text-muted">
           Your conversations are private & secure
         </AppText>
       </View>
       <AppEmojiPicker
-        variant="v2"
         visible={emojiVisible}
         onClose={() => setEmojiVisible(false)}
         onEmojiSelect={emoji => {

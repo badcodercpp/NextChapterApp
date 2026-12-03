@@ -16,11 +16,11 @@ export function DrawerItem({ item, focused, onPress }: DrawerItemProps) {
       accessibilityLabel={item.title}
       className={
         focused
-          ? 'mx-4 mb-1 flex-row items-center rounded-2xl border border-primary bg-primary/40 p-2'
-          : 'mx-4 mb-1 flex-row items-center rounded-2xl border border-primary/25 bg-primary/10 p-2'
+          ? 'mx-4 mb-1 flex-row items-center rounded-2xl border border-primary bg-primary/25 p-2'
+          : 'mx-4 mb-1 flex-row items-center rounded-2xl border border-border bg-surface p-2'
       }
     >
-      <View className="h-10 w-10 items-center justify-center rounded-xl bg-primary/20">
+      <View className="h-10 w-10 items-center justify-center rounded-xl bg-primary/15">
         <AppIcon icon={Icon} size={22} className="text-text" />
       </View>
 

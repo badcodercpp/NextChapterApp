@@ -30,10 +30,10 @@ export function CustomDrawerComponent({
     typeof primary === 'string' && /^#[0-9a-f]{6}$/i.test(primary)
       ? primary
       : '#7c3aed';
-  // Tint the themed background with the theme's primary color (8-digit hex alpha).
+  // A faint primary glow at the top of the themed background (8-digit hex alpha).
   const gradientColors = [
-    `${primaryHex}59`,
-    `${primaryHex}1f`,
+    `${primaryHex}26`,
+    `${primaryHex}0d`,
     `${primaryHex}00`,
   ];
 
@@ -91,8 +91,8 @@ export function CustomDrawerComponent({
 
       <AppConfirmModal
         visible={confirmLogout}
-        title="Please select Signout option"
-        message="You can sign out from the current device or all devices. Please select an option to proceed."
+        title="Please select Log Out option"
+        message="You can log out from the current device or all devices. Please select an option to proceed."
         confirmText="Current Device"
         cancelText="All Devices"
         onCancel={logoutAllDevices}

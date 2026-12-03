@@ -132,7 +132,8 @@ test('preserves the personalized greeting and configured introduction', () => {
   const output = JSON.stringify(screen.toJSON());
   expect(output).toContain('Ajay');
   expect(output).toContain('Your configured coach introduction.');
-  expect(output).toContain('bg-surface-v2');
+  expect(output).toContain('bg-surface');
+  expect(output).not.toContain('bg-surface-v2');
   expect(output).toContain('text-on-primary-v2');
 });
 
@@ -153,10 +154,12 @@ test.each([AiChatRole.User, AiChatRole.Assistant])(
     expect(output).toContain('A real conversation message');
     expect(output).toContain('2 minutes ago');
     expect(output).toContain(
-      role === AiChatRole.User ? 'text-on-primary-v2' : 'text-text-v2',
+      role === AiChatRole.User ? 'text-on-primary-v2' : 'leading-6 text-text"',
     );
     expect(output).toContain(
-      role === AiChatRole.User ? 'bg-primary-v2' : 'bg-input-v2',
+      role === AiChatRole.User
+        ? 'rounded-br-lg bg-primary'
+        : 'border-border bg-surface',
     );
     expect(output).not.toContain('CheckCheck');
   },
@@ -180,7 +183,7 @@ test('keeps sending disabled for empty/short messages and preserves send payload
   expect(screen.root.findByType(TextInput).props.placeholder).toBe(
     'Type your message...',
   );
-  expect(screen.root.findByType(TextInput).props.variant).toBe('v2');
+  expect(screen.root.findByType(TextInput).props.variant).toBeUndefined();
 });
 
 test.each([{ disabled: true }, { isBootstrapPending: true }])(
@@ -223,16 +226,15 @@ test('opens the themed picker and appends emojis without replacing existing text
   render(<ChatComposer />);
   act(() => form.setValue('aiChat.message', 'Hello'));
   press('Add emoji');
-  const picker = screen.root.findByProps({ visible: true, variant: 'v2' });
+  const picker = screen.root.findByProps({ visible: true });
+  expect(picker.props.variant).toBeUndefined();
   act(() => {
     picker.props.onEmojiSelect('🌱');
     picker.props.onEmojiSelect('💙');
   });
   expect(form.getValues('aiChat.message')).toBe('Hello 🌱 💙');
   act(() => picker.props.onClose());
-  expect(
-    screen.root.findByProps({ visible: false, variant: 'v2' }),
-  ).toBeDefined();
+  expect(screen.root.findByProps({ visible: false })).toBeDefined();
 });
 
 test('default quick replies retain their send actions', () => {

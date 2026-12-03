@@ -9,11 +9,10 @@ import {
   AppText,
 } from '@/components';
 import { ArrowRight, Clock3, Lock, ShieldCheck } from 'lucide-react-native';
-import { ScrollView, TextInput, View } from 'react-native';
+import { Image, ScrollView, TextInput, View } from 'react-native';
 
 import { Controller } from 'react-hook-form';
 import { LandingNavigationProp } from '../../navigation/types';
-import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { cn } from '@/utils';
 import { t } from 'i18next';
 import { useNavigation } from '@react-navigation/native';
@@ -36,10 +35,13 @@ export function VerifyIdentityScreen() {
       contentClassName="flex-1 bg-background"
       safeArea={false}
     >
-      <LayoutTopImageComponent
-        source={require('@/assets/images/landing-background.png')}
-      />
       <View className="mt-4 items-center mb-4">
+        <Image
+          source={require('@/assets/images/logo.png')}
+          resizeMode="contain"
+          className="mb-4 h-24 w-24 rounded-3xl"
+          accessibilityLabel="KhudSe logo"
+        />
         <AppText variant="4xl" className="text-center text-text">
           {t('app.locale.screen.verifyIdentityScreen.verifyYour')}
           <AppText variant="4xl" className="text-primary">
@@ -71,7 +73,7 @@ export function VerifyIdentityScreen() {
                       key={index}
                       className={cn(
                         'h-16 w-16 items-center justify-center rounded-2xl border bg-surface',
-                        digit ? 'border-primary' : 'border-border',
+                        digit ? 'border-primary' : 'border-primary/50',
                       )}
                     >
                       <TextInput

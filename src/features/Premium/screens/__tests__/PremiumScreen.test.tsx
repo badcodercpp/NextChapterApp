@@ -1,6 +1,7 @@
 import React from 'react';
 import { act, create } from 'react-test-renderer';
 import { AppPatternArtwork, AppText } from '@/components';
+import { PremiumPlansSkeleton } from '@/features/Premium/components/PremiumPlansSkeleton';
 import { PremiumScreen } from '../PremiumScreen';
 
 const mockHandlePurchase = jest.fn();
@@ -31,6 +32,7 @@ let mockAccess: { level: string; premiumPlanId: string | null } | null = {
 };
 let mockIsFetching = false;
 let mockIsError = false;
+let mockIsPending = false;
 const mockRefetch = jest.fn(() => ({ unwrap: () => Promise.resolve() }));
 
 jest.mock('react-native', () => ({
@@ -88,9 +90,12 @@ jest.mock('@/features/Premium/constants/plans', () => ({
 jest.mock('react-native-linear-gradient', () => 'LinearGradient');
 jest.mock('@/utils', () => ({ cn: (...values: string[]) => values.join(' ') }));
 jest.mock('uniwind', () => ({ useCSSVariable: () => '#7c3aed' }));
+jest.mock('@/features/Premium/components/PremiumPlansSkeleton', () => ({
+  PremiumPlansSkeleton: 'PremiumPlansSkeleton',
+}));
 jest.mock('@/features/Premium/hooks/usePlan', () => ({
   usePlan: () => ({
-    isPending: false,
+    isPending: mockIsPending,
     handlePurchase: mockHandlePurchase,
     availablePlans: mockAvailablePlans,
   }),
@@ -101,6 +106,7 @@ beforeEach(() => {
   mockAccess = { level: 'FREE_TRIAL', premiumPlanId: null };
   mockIsFetching = false;
   mockIsError = false;
+  mockIsPending = false;
   mockHandlePurchase.mockClear();
   mockRefetch.mockClear();
 });
@@ -306,5 +312,38 @@ test('disables purchase if no plans are available', () => {
   expect(button.props.disabled).toBe(true);
   act(() => button.props.onPress());
   expect(mockHandlePurchase).not.toHaveBeenCalled();
+  act(() => screen!.unmount());
+});
+
+test('shows only plan skeletons until plans and access have both loaded', () => {
+  let screen: ReturnType<typeof create>;
+  act(() => {
+    screen = create(<PremiumScreen />);
+  });
+  const skeletons = () => screen!.root.findAllByType(PremiumPlansSkeleton);
+  const radios = () => screen!.root.findAllByProps({ testID: 'plan-radio' });
+  const button = () =>
+    screen!.root.findByProps({ accessibilityLabel: 'Upgrade to Premium' });
+
+  for (const load of [
+    () => (mockIsPending = true),
+    () => (mockIsFetching = true),
+    () => (mockAccess = null),
+  ]) {
+    load();
+    act(() => screen!.update(<PremiumScreen />));
+    expect(skeletons()).toHaveLength(1);
+    expect(radios()).toHaveLength(0);
+    expect(button().props.disabled).toBe(true);
+    expect(JSON.stringify(screen!.toJSON())).not.toContain('current plan');
+
+    mockIsPending = false;
+    mockIsFetching = false;
+    mockAccess = { level: 'FREE_TRIAL', premiumPlanId: null };
+    act(() => screen!.update(<PremiumScreen />));
+    expect(skeletons()).toHaveLength(0);
+    expect(radios()).toHaveLength(mockPlans.length);
+    expect(button().props.disabled).toBe(false);
+  }
   act(() => screen!.unmount());
 });

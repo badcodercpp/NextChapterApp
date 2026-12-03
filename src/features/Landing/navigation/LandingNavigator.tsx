@@ -146,7 +146,7 @@ export function LandingNavigator() {
         name={LandingRoutes.CreateForgotPassword}
         component={CreateForgotPasswordScreen}
         options={{
-          title: 'Create password',
+          title: 'Create New Password',
         }}
       />
     </Stack.Navigator>

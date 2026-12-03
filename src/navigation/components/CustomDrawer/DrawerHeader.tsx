@@ -1,4 +1,4 @@
-import { Crown, Moon, Sun } from 'lucide-react-native';
+import { Crown, Moon, Sprout, Sun } from 'lucide-react-native';
 import { getGreetingKey, toHttpsURL } from '@/utils';
 import { selectMe, selectMyAccess } from '@/state/selectors';
 
@@ -19,6 +19,7 @@ export function DrawerHeader() {
 
   const hour = new Date().getHours();
   const isNight = hour >= 19 || hour < 5;
+  const isPremium = access?.level === AccessLevel.Premium;
 
   return (
     <View className="items-center pb-3 pt-2">
@@ -37,9 +38,13 @@ export function DrawerHeader() {
 
       {access && (
         <View className="mt-3 mb-1 flex-row items-center rounded-full border border-primary/50 bg-primary/15 px-3 py-1">
-          <AppIcon icon={Crown} size={14} className="text-primary" />
+          <AppIcon
+            icon={isPremium ? Crown : Sprout}
+            size={14}
+            className="text-primary"
+          />
           <AppText variant="xs" className="ml-1.5 font-semibold text-text">
-            {access.level === AccessLevel.Premium
+            {isPremium
               ? access.premiumPlanName || t('app.locale.premium.plan')
               : t('app.locale.premium.freePlan')}
           </AppText>

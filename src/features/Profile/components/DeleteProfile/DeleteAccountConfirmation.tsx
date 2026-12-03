@@ -1,14 +1,12 @@
 import { AlertTriangle, X } from 'lucide-react-native';
-import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
+import { AppCard, AppIcon, AppText } from '@/components';
 import { Image, View } from 'react-native';
 
 interface DeleteAccountConfirmationProps {
   name: string;
   email: string;
-  memberSince: string;
+  memberSince?: string;
   avatarUri?: string;
-
-  onDelete?: () => void;
 }
 
 export function DeleteAccountConfirmation({
@@ -16,7 +14,6 @@ export function DeleteAccountConfirmation({
   email,
   memberSince,
   avatarUri,
-  onDelete,
 }: DeleteAccountConfirmationProps) {
   return (
     <View className="flex-1 bg-background-v2 px-0">
@@ -97,21 +94,27 @@ export function DeleteAccountConfirmation({
             </AppText>
 
             <AppText
-              variant="md"
+              variant="sm"
               className="mt-1 text-text-muted-v2"
               numberOfLines={1}
             >
-              {email} · Member since {memberSince}
+              {email}
             </AppText>
+
+            {memberSince && (
+              <AppText variant="xs" className="mt-0.5 text-text-muted-v2">
+                Member since {memberSince}
+              </AppText>
+            )}
           </View>
 
-          {/* Delete */}
-          <AppPressable
-            onPress={onDelete}
+          {/* Marks the account as the one being removed; not a control. */}
+          <View
+            accessible={false}
             className="
               ml-4
-              h-12
-              w-12
+              h-10
+              w-10
               items-center
               justify-center
               rounded-full
@@ -119,16 +122,14 @@ export function DeleteAccountConfirmation({
               border-red-400/40
               bg-red-400/[0.05]
             "
-            accessibilityRole="button"
-            accessibilityLabel="Delete account"
           >
             <AppIcon
               icon={X}
-              size={25}
+              size={20}
               className="text-red-400"
               strokeWidth={2.8}
             />
-          </AppPressable>
+          </View>
         </View>
       </AppCard>
     </View>

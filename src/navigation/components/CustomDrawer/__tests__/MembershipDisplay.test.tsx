@@ -12,6 +12,8 @@ jest.mock('lucide-react-native', () => ({
   Crown: 'Crown',
   Moon: 'Moon',
   Pencil: 'Pencil',
+  Sparkles: 'Sparkles',
+  Sprout: 'Sprout',
   Sun: 'Sun',
 }));
 jest.mock('react-native-svg', () => ({
@@ -81,6 +83,8 @@ test('shows the purchased plan and premium badges in drawer and profile', () => 
   mockAccess = { level: 'PREMIUM', premiumPlanName: '90 Day Recovery' };
   const screen = renderMembership();
   expect(JSON.stringify(screen.toJSON())).toContain('90 Day Recovery');
+  expect(JSON.stringify(screen.toJSON())).toContain('"icon":"Crown"');
+  expect(JSON.stringify(screen.toJSON())).not.toContain('"icon":"Sprout"');
   expect(
     screen.root.findAllByProps({ accessibilityLabel: 'Premium member' }),
   ).toHaveLength(2);
@@ -92,6 +96,8 @@ test('does not show premium badges for free or expired access', () => {
     mockAccess = { level, premiumPlanName: 'Old plan' };
     const screen = renderMembership();
     expect(JSON.stringify(screen.toJSON())).toContain('Free Plan');
+    expect(JSON.stringify(screen.toJSON())).toContain('"icon":"Sprout"');
+    expect(JSON.stringify(screen.toJSON())).not.toContain('"icon":"Crown"');
     expect(JSON.stringify(screen.toJSON())).not.toContain('Old plan');
     expect(
       screen.root.findAllByProps({ accessibilityLabel: 'Premium member' }),
@@ -145,6 +151,8 @@ test('updates the premium action label without changing its navigation', () => {
     accessibilityLabel: 'Go Premium',
   });
   expect(JSON.stringify(screen!.toJSON())).toContain('Go Premium');
+  expect(JSON.stringify(screen!.toJSON())).toContain('"icon":"Sparkles"');
+  expect(JSON.stringify(screen!.toJSON())).not.toContain('"icon":"Crown"');
   act(() => freeButton.props.onPress());
 
   mockAccess = { level: 'PREMIUM' };
@@ -153,6 +161,8 @@ test('updates the premium action label without changing its navigation', () => {
     accessibilityLabel: 'Upgrade Premium',
   });
   expect(JSON.stringify(screen!.toJSON())).toContain('Upgrade Premium');
+  expect(JSON.stringify(screen!.toJSON())).toContain('"icon":"Crown"');
+  expect(JSON.stringify(screen!.toJSON())).not.toContain('"icon":"Sparkles"');
   act(() => premiumButton.props.onPress());
   expect(onPress).toHaveBeenCalledTimes(2);
   act(() => screen!.unmount());

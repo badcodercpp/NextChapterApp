@@ -7,10 +7,9 @@ import {
   AppText,
 } from '@/components';
 import { ArrowRight, Lock, Mail } from 'lucide-react-native';
-import { ScrollView, View } from 'react-native';
+import { Image, ScrollView, View } from 'react-native';
 
 import { Controller } from 'react-hook-form';
-import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { useForgotPassword } from './useForgotPassword';
 import { useTranslation } from 'react-i18next';
 
@@ -32,10 +31,13 @@ export function ForgotPasswordScreen() {
       contentClassName="flex-1 bg-background"
       safeArea={false}
     >
-      <LayoutTopImageComponent
-        source={require('@/assets/images/landing-background.png')}
-      />
       <View className="mt-4 items-center mb-4">
+        <Image
+          source={require('@/assets/images/logo.png')}
+          resizeMode="contain"
+          className="mb-4 h-24 w-24 rounded-3xl"
+          accessibilityLabel="KhudSe logo"
+        />
         <AppText variant="4xl" className="text-center text-text">
           {t('app.locale.screen.forgotPassword.forgotYour')}
           <AppText variant="4xl" className="text-primary">

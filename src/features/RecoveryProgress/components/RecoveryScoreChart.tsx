@@ -240,33 +240,33 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
             onPress={() => setShowCustomPicker(false)}
           />
 
-          <View className="w-full max-w-[380px] rounded-[28px] bg-[#1E3355] p-6">
+          <View className="w-full max-w-[380px] rounded-[28px] border border-primary-v2/40 bg-background-v2 p-6">
             {/* Modal Header */}
             <View className="flex-row items-center justify-between">
-              <AppText variant="xl" className="font-semibold text-white">
+              <AppText variant="xl" className="font-semibold text-text-v2">
                 Custom Range
               </AppText>
 
               <Pressable
                 onPress={() => setShowCustomPicker(false)}
-                className="h-9 w-9 items-center justify-center rounded-full bg-white/5"
+                className="h-9 w-9 items-center justify-center rounded-full bg-primary-v2/15"
               >
-                <X size={18} color="#94A3B8" />
+                <AppIcon icon={X} size={18} className="text-link-v2" />
               </Pressable>
             </View>
 
-            <AppText variant="sm" className="mt-2 text-slate-400">
+            <AppText variant="sm" className="mt-2 text-text-muted-v2">
               Enter the date range you want to view.
             </AppText>
 
             {/* Start Date */}
             <View className="mt-6">
-              <AppText variant="sm" className="mb-2 font-medium text-white">
+              <AppText variant="sm" className="mb-2 font-medium text-text-v2">
                 Start Date
               </AppText>
 
-              <AppPressable className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4">
-                <AppText variant="md" className="text-slate-300">
+              <AppPressable className="rounded-2xl border border-border-v2 bg-input-v2 px-4 py-4">
+                <AppText variant="md" className="text-text-muted-v2">
                   {customStartInput || 'DD/MM/YYYY'}
                 </AppText>
               </AppPressable>
@@ -274,12 +274,12 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
 
             {/* End Date */}
             <View className="mt-4">
-              <AppText variant="sm" className="mb-2 font-medium text-white">
+              <AppText variant="sm" className="mb-2 font-medium text-text-v2">
                 End Date
               </AppText>
 
-              <AppPressable className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4">
-                <AppText variant="md" className="text-slate-300">
+              <AppPressable className="rounded-2xl border border-border-v2 bg-input-v2 px-4 py-4">
+                <AppText variant="md" className="text-text-muted-v2">
                   {customEndInput || 'DD/MM/YYYY'}
                 </AppText>
               </AppPressable>
@@ -290,7 +290,10 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
               onPress={handleApplyCustomRange}
               className="mt-6 items-center justify-center rounded-2xl bg-primary px-4 py-4"
             >
-              <AppText variant="md" className="font-semibold text-white">
+              <AppText
+                variant="md"
+                className="font-semibold text-on-primary-v2"
+              >
                 Apply Range
               </AppText>
             </AppPressable>

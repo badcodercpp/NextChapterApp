@@ -54,13 +54,15 @@ export function DeletionSummaryCard({
   return (
     <AppCard className="overflow-hidden rounded-[24px] border border-red-400/25 bg-red-500/[0.04] p-0">
       {/* Header */}
-      <View className="py-4 flex-row items-center border-b border-red-400/20 px-7">
-        <AppIcon
-          icon={Trash2}
-          size={23}
-          className="mr-4 text-red-400"
-          strokeWidth={2.5}
-        />
+      <View className="flex-row items-center border-b border-red-400/20 px-4 py-4">
+        <View className="mr-4 w-6 items-center">
+          <AppIcon
+            icon={Trash2}
+            size={20}
+            className="text-red-400"
+            strokeWidth={2.5}
+          />
+        </View>
 
         <AppText
           variant="sm"
@@ -71,7 +73,7 @@ export function DeletionSummaryCard({
       </View>
 
       {/* Items */}
-      <View className="px-4 py-1">
+      <View className="px-4 pb-1 pt-4">
         {items.map(item => (
           <View
             key={item.id}

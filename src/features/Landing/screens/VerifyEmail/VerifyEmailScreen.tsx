@@ -42,18 +42,18 @@ export function VerifyEmailScreen() {
       scroll
       safeArea={false}
       safeTop={false}
-      className="bg-background-v2"
-      contentClassName="grow items-center bg-background-v2 px-5 pb-8 pt-2"
+      className="bg-background"
+      contentClassName="grow items-center bg-background px-5 pb-8 pt-2"
     >
       <View className="w-full max-w-md">
         <View className="items-center pb-6 pt-6">
-          <View className="h-20 w-20 items-center justify-center rounded-3xl bg-primary-v2">
+          <View className="h-20 w-20 items-center justify-center rounded-3xl bg-primary">
             <AppIcon
               icon={Smartphone}
               size={34}
               className="text-on-primary-v2"
             />
-            <View className="absolute -right-1 -top-1 h-6 w-6 items-center justify-center rounded-full border-2 border-background-v2 bg-success">
+            <View className="absolute -right-1 -top-1 h-6 w-6 items-center justify-center rounded-full border-2 border-background bg-success">
               <AppText variant="xs" className="font-bold text-white">
                 {otp.length}
               </AppText>
@@ -61,19 +61,22 @@ export function VerifyEmailScreen() {
           </View>
           <AppText
             variant="4xl"
-            className="mt-6 text-center font-bold text-text-v2"
+            className="mt-6 text-center font-bold text-text"
           >
             {t('app.locale.screen.verifyEmailScreen.enterOtp')}
           </AppText>
-          <AppText variant="sm" className="mt-3 text-center text-text-muted-v2">
+          <AppText
+            variant="sm"
+            className="mt-3 text-center text-text-secondary"
+          >
             {t('app.locale.screen.verifyEmailScreen.weSent')} {otp.length}{' '}
             {t('app.locale.screen.verifyEmailScreen.nDigitCode')}
           </AppText>
-          <View className="mt-4 max-w-full flex-row items-center rounded-full border border-primary-v2 bg-surface-v2 px-3">
-            <AppIcon icon={Mail} size={16} className="text-link-v2" />
+          <View className="mt-4 max-w-full flex-row items-center rounded-full border border-primary bg-surface px-3">
+            <AppIcon icon={Mail} size={16} className="text-primary" />
             <AppText
               variant="sm"
-              className="ml-2 shrink font-semibold text-link-v2"
+              className="ml-2 shrink font-semibold text-text"
             >
               {maskedEmail}
             </AppText>
@@ -85,7 +88,7 @@ export function VerifyEmailScreen() {
             >
               <AppText
                 variant="sm"
-                className="font-semibold text-text-muted-v2"
+                className="font-semibold text-text-secondary"
               >
                 {t('app.locale.screen.verifyEmailScreen.changeEmail')}
               </AppText>
@@ -141,9 +144,9 @@ export function VerifyEmailScreen() {
                     <View
                       key={index}
                       className={cn(
-                        'h-16 max-w-16 flex-1 items-center justify-center rounded-2xl border bg-input-v2',
-                        digit ? 'border-primary-v2' : 'border-border-v2',
-                        index === activeIndex && 'border-2 border-primary-v2',
+                        'h-16 max-w-16 flex-1 items-center justify-center rounded-2xl border bg-surface',
+                        digit ? 'border-primary' : 'border-primary/50',
+                        index === activeIndex && 'border-2 border-primary',
                         error && 'border-error',
                       )}
                     >
@@ -159,8 +162,8 @@ export function VerifyEmailScreen() {
                         textContentType="oneTimeCode"
                         maxLength={value.length}
                         selection={{ start: 0, end: digit.length }}
-                        selectionColorClassName="accent-link-v2"
-                        className="h-full w-full text-center text-2xl text-text-v2"
+                        selectionColorClassName="accent-primary"
+                        className="h-full w-full text-center text-2xl text-text"
                         onFocus={() => setActiveIndex(index)}
                         onBlur={onBlur}
                         onChangeText={text => enterDigits(text, index)}
@@ -189,19 +192,19 @@ export function VerifyEmailScreen() {
                     <AppIcon
                       icon={Clock3}
                       size={18}
-                      className="text-text-muted-v2"
+                      className="text-text-secondary"
                     />
                   </View>
                   <AppOtpTimer
                     minute={2}
                     second={0}
-                    textClassName="font-semibold text-link-v2"
+                    textClassName="font-semibold text-primary"
                   />
                 </View>
                 <AppPressable
                   accessibilityRole="button"
                   accessibilityLabel="Verify OTP"
-                  className="min-h-14 flex-row items-center justify-center rounded-2xl bg-primary-v2 px-4 py-4"
+                  className="min-h-14 flex-row items-center justify-center rounded-2xl bg-primary px-4 py-4"
                   onPress={submitVerifyEmail}
                 >
                   <AppIcon
@@ -218,16 +221,16 @@ export function VerifyEmailScreen() {
                 </AppPressable>
                 <AppText
                   variant="xs"
-                  className="mt-4 text-center text-text-muted-v2"
+                  className="mt-4 text-center text-text-secondary"
                 >
                   {t('app.locale.screen.verifyEmailScreen.didntReceiveTheCode')}
                 </AppText>
                 <View className="my-5 flex-row items-center">
-                  <View className="h-px flex-1 bg-border-v2" />
-                  <AppText variant="xs" className="mx-3 text-text-muted-v2">
+                  <View className="h-px flex-1 bg-border" />
+                  <AppText variant="xs" className="mx-3 text-text-secondary">
                     {t('app.locale.screen.verifyEmailScreen.orEnterManually')}
                   </AppText>
-                  <View className="h-px flex-1 bg-border-v2" />
+                  <View className="h-px flex-1 bg-border" />
                 </View>
 
                 <View className="flex-row flex-wrap justify-between gap-y-3">
@@ -240,8 +243,8 @@ export function VerifyEmailScreen() {
                           key === 'delete' ? 'Delete digit' : `Enter ${key}`
                         }
                         className={cn(
-                          'h-14 w-[31%] items-center justify-center rounded-2xl border border-border-v2 bg-surface-v2',
-                          key === 'delete' && 'border-primary-v2',
+                          'h-14 w-[31%] items-center justify-center rounded-2xl border border-border bg-surface',
+                          key === 'delete' && 'border-primary',
                         )}
                         onPress={() =>
                           key === 'delete'
@@ -253,12 +256,12 @@ export function VerifyEmailScreen() {
                           <AppIcon
                             icon={Delete}
                             size={22}
-                            className="text-link-v2"
+                            className="text-primary"
                           />
                         ) : (
                           <AppText
                             variant="xl"
-                            className="font-semibold text-text-v2"
+                            className="font-semibold text-text"
                           >
                             {key}
                           </AppText>
