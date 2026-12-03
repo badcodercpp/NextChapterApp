@@ -5,17 +5,21 @@ import {
   AppIcon,
   AppText,
 } from '@/components';
-
 import { ArrowRight, BadgeCheck, Heart, Sparkles } from 'lucide-react-native';
+
+import { HomeRoutes } from '@/features/home/navigation/HomeRoutes';
 import React from 'react';
 import { SessionProgress } from '../components';
+import { TabRoutes } from '@/navigation/Tab/TabRoutes';
 import { View } from 'react-native';
 import { useTabNavigation } from '@/navigation/Tab/hooks/useTabNavigation';
-import { TabRoutes } from '@/navigation/Tab/TabRoutes';
-import { HomeRoutes } from '@/features/home/navigation/HomeRoutes';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionCompleteStepScreen() {
   const navigation = useTabNavigation();
+
+  const { t } = useTranslation();
+
   return (
     <AppAuthenticatedLayout noBottomPadding>
       <View className="mt-5">
@@ -38,20 +42,19 @@ export function DailySessionCompleteStepScreen() {
             variant="xs"
             className="mt-4 text-center font-semibold uppercase tracking-widest text-link-v2"
           >
-            Daily session complete
+            {t('app.locale.screen.misc.dailySessionComplete')}
           </AppText>
           <AppText
             variant="xl"
             className="mt-3 max-w-[280px] text-center font-bold leading-8 text-text-v2"
           >
-            You showed up for yourself today.
+            {t('app.locale.screen.misc.youShowedUpForYourselfToday')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-3 max-w-[290px] text-center leading-6 text-text-muted-v2"
           >
-            Take a moment to recognize the care and effort you put into your
-            healing.
+            {t('app.locale.screen.misc.recognizeTheCareAndEffort')}
           </AppText>
         </AppCard>
       </View>
@@ -71,14 +74,13 @@ export function DailySessionCompleteStepScreen() {
             </View>
             <View className="ml-3 flex-1 border-l border-primary-v2/30 pl-3">
               <AppText variant="md" className="font-semibold text-link-v2">
-                A moment worth noticing
+                {t('app.locale.screen.misc.aMomentWorthNoticing')}
               </AppText>
               <AppText
                 variant="sm"
                 className="mt-1 leading-5 text-text-muted-v2"
               >
-                You made space to reflect, explore what matters, and take one
-                thoughtful step forward.
+                {t('app.locale.screen.misc.youMadeSpaceToReflect')}
               </AppText>
             </View>
           </View>
@@ -98,8 +100,7 @@ export function DailySessionCompleteStepScreen() {
               variant="sm"
               className="ml-3 flex-1 border-l border-primary-v2/30 pl-3 leading-5 text-text-v2"
             >
-              Progress is not always visible, but every small step still
-              matters.
+              {t('app.locale.screen.misc.progressIsNotAlwaysVisible')}
             </AppText>
           </View>
         </AppCard>

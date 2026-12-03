@@ -1,8 +1,10 @@
 import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
 import { Bot, Sparkles } from 'lucide-react-native';
-import { View } from 'react-native';
 import { selectApplicationConfig, selectMe } from '@/state/selectors';
+
+import { View } from 'react-native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface AICoachCardProps {
   name?: string;
@@ -14,7 +16,7 @@ interface AICoachCardProps {
 
 export function AICoachCard({
   name,
-  description = "I'm your AI coach. You can talk to me about anything you're feeling. I'm here to listen, support, and guide you forward.",
+  description,
   onPress,
   isOnline = true,
   responseTime = '< 5s',
@@ -22,6 +24,11 @@ export function AICoachCard({
   const { data: me } = useSelector(selectMe);
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const displayName = name ?? me?.displayName;
+
+  const { t } = useTranslation();
+
+  const descriptionLabel =
+    description || t('app.locale.screen.misc.asCoachMessage');
 
   const card = (
     <AppCard
@@ -33,12 +40,13 @@ export function AICoachCard({
           <AppIcon icon={Sparkles} size={21} className="text-on-primary-v2" />
         </View>
         <AppText variant="xl" className="flex-1 font-semibold text-text">
-          Hi{displayName ? ` ${displayName}` : ''} 👋
+          {t('app.locale.screen.misc.hi')}
+          {displayName ? ` ${displayName}` : ''} 👋
         </AppText>
       </View>
       <View className="mt-3 flex-row items-center gap-3">
         <AppText variant="md" className="flex-1 leading-6 text-text-secondary">
-          {applicationConfig?.aiCoachMessage ?? description}
+          {applicationConfig?.aiCoachMessage ?? descriptionLabel}
         </AppText>
         <View
           accessible={false}
@@ -58,12 +66,12 @@ export function AICoachCard({
           <View className="flex-row items-center gap-2 rounded-full border border-success-v2/30 bg-success-v2/10 px-3 py-1.5">
             <View className="h-1.5 w-1.5 rounded-full bg-success-v2" />
             <AppText variant="xs" className="font-semibold text-success-v2">
-              Online
+              {t('app.locale.screen.misc.online')}
             </AppText>
           </View>
         )}
         <AppText variant="xs" className="text-text-secondary">
-          Avg response {responseTime}
+          {t('app.locale.screen.misc.avgResponse')} {responseTime}
         </AppText>
       </View>
     </AppCard>

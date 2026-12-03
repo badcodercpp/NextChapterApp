@@ -19,8 +19,8 @@ export const useDeleteJournalBootstrap = () => {
       try {
         setDeletingJournal(true);
         await triggerDeleteJournalEntryMutation({ id }).unwrap();
-        triggerRecentJournalEntriesQuery();
-        triggerLazyMyJournalEntriesQuery();
+        triggerRecentJournalEntriesQuery().unwrap();
+        triggerLazyMyJournalEntriesQuery().unwrap();
       } catch (error) {
         console.log(error);
       } finally {

@@ -2,6 +2,7 @@ import { AppCard, AppIcon, AppText } from '@/components';
 
 import { Heart } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface HealingMessageCardProps {
   message?: string;
@@ -9,9 +10,15 @@ interface HealingMessageCardProps {
 }
 
 export function HealingMessageCard({
-  message = 'Every question is a step toward healing.',
-  subtitle = "You're doing great, Aarav.",
+  message,
+  subtitle,
 }: HealingMessageCardProps) {
+  const { t } = useTranslation();
+
+  const messageLabel =
+    message || t('app.locale.screen.misc.everyQuestionIsAStepTowardHealing');
+  const subtitleLabel = subtitle || t('app.locale.screen.misc.youreDoingGreat');
+
   return (
     <AppCard className="overflow-hidden rounded-[22px] border border-primary-v2/30 bg-background-v2 p-4">
       <View
@@ -28,11 +35,11 @@ export function HealingMessageCard({
             variant="md"
             className="font-semibold leading-5 text-text-v2"
           >
-            {message}
+            {messageLabel}
           </AppText>
 
           <AppText variant="xs" className="mt-1 text-text-muted-v2">
-            {subtitle}
+            {subtitleLabel}
           </AppText>
         </View>
       </View>

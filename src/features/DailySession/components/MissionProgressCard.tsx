@@ -4,6 +4,7 @@ import { ChartNoAxesColumnIncreasing, ChevronRight } from 'lucide-react-native';
 import React from 'react';
 import { View } from 'react-native';
 import { useMissionMetadata } from '@/features/CommonFeature/hooks/useMissionMetadata';
+import { useTranslation } from 'react-i18next';
 
 interface MissionProgressCardProps {
   onWhyPress?: () => void;
@@ -11,6 +12,8 @@ interface MissionProgressCardProps {
 
 export function MissionProgressCard({ onWhyPress }: MissionProgressCardProps) {
   const { isMissionStarted, getMissionProgress } = useMissionMetadata();
+
+  const { t } = useTranslation();
 
   const { progress, started, completed, total } = getMissionProgress();
 
@@ -35,15 +38,15 @@ export function MissionProgressCard({ onWhyPress }: MissionProgressCardProps) {
               className="mr-2 text-link-v2"
             />
             <AppText variant="md" className="font-bold text-link-v2">
-              Your Progress
+              {t('app.locale.screen.misc.yourProgress')}
             </AppText>
           </AppPressable>
           <AppText variant="lg" className="mt-2 font-bold text-text-v2">
-            {started} / {total} Started
+            {started} / {total} {t('app.locale.screen.misc.started')}
           </AppText>
           {isMissionStarted && (
             <AppText variant="lg" className="mt-2 font-bold text-text-v2">
-              {completed} / {total} Completed
+              {completed} / {total} {t('app.locale.screen.misc.completed')}
             </AppText>
           )}
         </View>
@@ -53,7 +56,7 @@ export function MissionProgressCard({ onWhyPress }: MissionProgressCardProps) {
             className="flex-row items-center rounded-full border border-primary-v2/50 bg-primary-v2/10 px-3 py-2"
           >
             <AppText variant="sm" className="font-semibold text-link-v2">
-              Why mission?
+              {t('app.locale.screen.misc.whyMission')}
             </AppText>
 
             <AppIcon

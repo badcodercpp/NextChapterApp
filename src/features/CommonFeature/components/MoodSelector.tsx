@@ -6,6 +6,7 @@ import { MoodSelectorProps } from '../types/moods';
 import { RecoveryReasonCurrentFeeling } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { defaultMoodSelectorOptions } from '../constants/moods';
+import { useTranslation } from 'react-i18next';
 
 export function MoodSelector({
   title = 'Your overall Mood',
@@ -24,6 +25,12 @@ export function MoodSelector({
   const [localValue, setLocalValue] =
     useState<Array<RecoveryReasonCurrentFeeling | undefined>>(value);
   const [expanded, setExpanded] = useState(false);
+
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.yourOverallMood');
+  const subtitleLabel =
+    subtitle || t('app.locale.screen.misc.howAreYouFeeling');
 
   const visibleOptions = expanded ? options : options.slice(0, collapsedCount);
 
@@ -97,7 +104,7 @@ export function MoodSelector({
               : 'ml-2 text-primary'
           }
         >
-          {title}
+          {titleLabel}
         </AppText>
 
         {isDirty && (
@@ -119,7 +126,7 @@ export function MoodSelector({
           isJournal ? 'mt-3 font-semibold text-text-v2' : 'mt-2 text-text'
         }
       >
-        {subtitle}
+        {subtitleLabel}
       </AppText>
       {description && (
         <AppText variant="sm" className="mt-2 text-text-muted-v2">
@@ -220,7 +227,9 @@ export function MoodSelector({
           }
         >
           <AppText variant="sm" className="font-medium text-primary">
-            {expanded ? 'Show less' : 'Show more'}
+            {expanded
+              ? t('app.locale.screen.misc.showLess')
+              : t('app.locale.screen.misc.showMore')}
           </AppText>
 
           {expanded ? (

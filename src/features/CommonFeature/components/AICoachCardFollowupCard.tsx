@@ -9,6 +9,7 @@ import {
 import { Bot } from 'lucide-react-native';
 import { View } from 'react-native';
 import { formatDistanceToNowStrict } from 'date-fns';
+import { useTranslation } from 'react-i18next';
 
 interface AICoachQuestion {
   id: string;
@@ -32,6 +33,7 @@ export function AICoachCardFollowupCard({
   createdAt,
   themed = false,
 }: AICoachCardFollowupCardProps) {
+  const { t } = useTranslation();
   const dateAgo = new Date(createdAt);
   const timeAgo = formatDistanceToNowStrict(dateAgo, {
     addSuffix: true,
@@ -87,7 +89,7 @@ export function AICoachCardFollowupCard({
               variant="xl"
               className={themed ? 'text-link-v2' : 'text-primary'}
             >
-              Insight -{' '}
+              {t('app.locale.screen.misc.insight')} -{' '}
             </AppText>
             <AppExpandableText
               text={messageInsight}
@@ -116,7 +118,7 @@ export function AICoachCardFollowupCard({
               variant="xl"
               className={themed ? 'text-link-v2' : 'text-primary'}
             >
-              Reflection -{' '}
+              {t('app.locale.screen.misc.reflection')} -{' '}
             </AppText>
             <AppExpandableText
               text={messageReflection}
@@ -144,7 +146,7 @@ export function AICoachCardFollowupCard({
           variant="xl"
           className={themed ? 'mt-4 text-link-v2' : 'mt-4 text-primary'}
         >
-          Can you tell me more ...
+          {t('app.locale.screen.misc.canYouTellMeMore')}
         </AppText>
 
         {/* Questions */}

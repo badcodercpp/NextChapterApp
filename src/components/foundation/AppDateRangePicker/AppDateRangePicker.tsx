@@ -6,6 +6,7 @@ import { AppPressable } from '@/components/foundation/AppPressable';
 import { AppText } from '@/components/foundation/AppText';
 import { MarkedDates } from 'react-native-calendars/src/types';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 const getDateValue = (date: string) => {
   return new Date(`${date}T00:00:00`).getTime();
@@ -20,6 +21,8 @@ export function AppDateRangePicker({
 }: AppDateRangePickerProps) {
   const [startDate, setStartDate] = useState(initialStartDate);
   const [endDate, setEndDate] = useState(initialEndDate);
+
+  const { t } = useTranslation();
 
   const markedDates = useMemo<MarkedDates>(() => {
     if (!startDate) {
@@ -106,18 +109,22 @@ export function AppDateRangePicker({
       <View className="flex-row items-center justify-between px-4 py-4">
         <View>
           <AppText variant="xs" className="mb-1 font-medium text-gray-500">
-            {endDate ? 'Selected range' : 'Select end date'}
+            {endDate
+              ? t('app.locale.screen.misc.selectDateRange')
+              : t('app.locale.screen.misc.selectEndDate')}
           </AppText>
 
           <AppText className="font-semibold text-gray-900">
-            {startDate ?? 'Select start date'}
+            {startDate ?? t('app.locale.screen.misc.SelectStartDate')}
             {endDate ? `  →  ${endDate}` : ''}
           </AppText>
         </View>
 
         {(startDate || endDate) && (
           <AppPressable onPress={clear}>
-            <AppText className="font-medium text-link-v2">Clear</AppText>
+            <AppText className="font-medium text-link-v2">
+              {t('app.locale.screen.misc.clear')}
+            </AppText>
           </AppPressable>
         )}
       </View>

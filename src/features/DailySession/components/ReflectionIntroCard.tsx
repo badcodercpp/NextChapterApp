@@ -1,8 +1,9 @@
 import { AppCard, AppIcon, AppText } from '@/components';
+import { Sprout, UserRound } from 'lucide-react-native';
 
 import React from 'react';
-import { Sprout, UserRound } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface ReflectionIntroCardProps {
   title?: string;
@@ -11,10 +12,19 @@ interface ReflectionIntroCardProps {
 }
 
 export function ReflectionIntroCard({
-  title = 'Time to Reflect',
-  heading = "Let's pause and reflect on today's session.",
-  description = 'Your reflections help you understand yourself better and track your growth.',
+  title,
+  heading,
+  description,
 }: ReflectionIntroCardProps) {
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.timeToReflect');
+  const headingLabel =
+    heading || t('app.locale.screen.misc.reflectOnTodaysSession');
+  const descriptionLabel =
+    description ||
+    t('app.locale.screen.misc.reflectionsHelpYouUnderstandYourself');
+
   return (
     <AppCard className="overflow-hidden rounded-[28px] border border-primary-v2/50 bg-background-v2 p-5">
       <View
@@ -34,13 +44,13 @@ export function ReflectionIntroCard({
           variant="lg"
           className="ml-3 flex-1 border-l border-primary-v2/40 pl-3 font-semibold text-link-v2"
         >
-          {title}
+          {titleLabel}
         </AppText>
       </View>
 
       <View className="mt-4">
         <AppText variant="xl" className="font-bold leading-7 text-text-v2">
-          {heading}
+          {headingLabel}
         </AppText>
 
         <View className="mt-3 flex-row items-center">
@@ -48,7 +58,7 @@ export function ReflectionIntroCard({
             variant="sm"
             className="flex-1 pr-3 leading-5 text-text-muted-v2"
           >
-            {description}
+            {descriptionLabel}
           </AppText>
           <AppIcon icon={Sprout} size={64} className="text-link-v2" />
         </View>

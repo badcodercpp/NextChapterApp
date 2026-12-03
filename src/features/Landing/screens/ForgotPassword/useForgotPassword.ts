@@ -43,7 +43,7 @@ export const useForgotPassword = () => {
         input: {
           email,
         },
-      });
+      }).unwrap();
       setIsPending(false);
 
       navigation.replace('VerifyIdentity');

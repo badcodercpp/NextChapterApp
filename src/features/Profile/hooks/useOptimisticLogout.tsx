@@ -40,7 +40,7 @@ export const useOptimisticLogout = () => {
       addOptimisticLogoutCurrentDevice(true);
 
       try {
-        triggerLogoutMutation();
+        triggerLogoutMutation().unwrap();
         dispatch(resetAuthTokens());
         dispatch(resetAuthStatus());
         await purgeAllStateCache();
@@ -55,7 +55,7 @@ export const useOptimisticLogout = () => {
       addOptimisticLogoutAllDevices(true);
 
       try {
-        triggerLogoutAllMutation();
+        triggerLogoutAllMutation().unwrap();
         dispatch(resetAuthTokens());
         dispatch(resetAuthStatus());
         await purgeAllStateCache();

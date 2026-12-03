@@ -9,6 +9,7 @@ import { SendAiChatMessageInput } from '@/__generated__/graphql';
 import { formatDistanceToNowStrict } from 'date-fns';
 import { selectMyAiChatConversations } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface AIChatComponentProps {
   isBootstrapPending?: boolean;
@@ -21,6 +22,8 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
   const { data: myAiChatConversations, loading } = useSelector(
     selectMyAiChatConversations,
   );
+
+  const { t } = useTranslation();
 
   const messageHistory = useMemo(() => {
     const allMessage = myAiChatConversations?.[0]?.messages ?? [];
@@ -92,7 +95,7 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
                       variant="xs"
                       className="ml-1 shrink text-text-secondary"
                     >
-                      Coach is typing...
+                      {t('app.locale.screen.misc.coachIsTyping')}
                     </AppText>
                   </View>
                 </View>

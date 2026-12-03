@@ -4,8 +4,8 @@ import React from 'react';
 
 export function AboutScreen() {
   return (
-    <AppScreen scroll horizontalPadding="md">
-      <AppText variant="titleLargeBold">AboutScreen</AppText>
+    <AppScreen scroll>
+      <AppText variant="md">AboutScreen</AppText>
     </AppScreen>
   );
 }

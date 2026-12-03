@@ -46,7 +46,7 @@ export const useOptimisticLanguage = () => {
                 newLanguage
               ] as ApplicationLanguage,
             },
-          });
+          }).unwrap();
         } catch (error) {
           console.log('error', error);
           showToast('Language update failed', 'error');

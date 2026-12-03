@@ -6,6 +6,7 @@ import {
 
 import { View } from 'react-native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface TodaySessionOverviewCardProps {
   title?: string;
@@ -13,11 +14,18 @@ interface TodaySessionOverviewCardProps {
 }
 
 export function TodaySessionOverviewCard({
-  title = "Let's take a step toward feeling better.",
-  description = 'Answer a few mindful questions, reflect and grow.',
+  title,
+  description,
 }: TodaySessionOverviewCardProps) {
   const { data: activeJourney } = useSelector(selectActiveJourney);
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
+
+  const { t } = useTranslation();
+
+  const titleLabel =
+    title || t('app.locale.screen.misc.stepTowardFeelingBetter');
+  const descriptionLabel =
+    description || t('app.locale.screen.misc.answerAFewMindfulQuestions');
 
   return (
     <AppCard
@@ -26,16 +34,16 @@ export function TodaySessionOverviewCard({
     >
       <View className="relative">
         <AppText variant="sm" className="font-semibold text-primary">
-          Day {activeJourney?.currentDay ?? 1} of{' '}
-          {applicationConfig?.totalProgramDays}
+          {t('app.locale.screen.misc.day')} {activeJourney?.currentDay ?? 1}{' '}
+          {t('app.locale.screen.misc.of')} {applicationConfig?.totalProgramDays}
         </AppText>
 
         <AppText variant="xl" className="mt-1 font-semibold text-text">
-          {title}
+          {titleLabel}
         </AppText>
 
         <AppText variant="md" className="mt-2 text-text">
-          {description}
+          {descriptionLabel}
         </AppText>
       </View>
     </AppCard>

@@ -19,6 +19,7 @@ import { MasterFormData } from '@/form/types';
 import { ReflectionData } from '@/features/DailySession/types/types';
 import { View } from 'react-native';
 import { useDailySessionReflectionMetadata } from '@/features/DailySession/hooks/useDailySessionReflectionMetadata';
+import { useTranslation } from 'react-i18next';
 
 interface ReflectionPromptsProps {
   reflection?: ReflectionData;
@@ -39,6 +40,8 @@ export function ReflectionPrompts({
   );
 
   const [draftValue, setDraftValue] = useState('');
+
+  const { t } = useTranslation();
 
   const prompts = getReflectionPrompts();
 
@@ -88,7 +91,7 @@ export function ReflectionPrompts({
           <AppIcon icon={ClipboardList} size={26} className="text-link-v2" />
 
           <AppText variant="lg" className="ml-3 font-semibold text-link-v2">
-            Today's Reflection
+            {t('app.locale.screen.misc.todaysReflection')}
           </AppText>
         </View>
 
@@ -160,12 +163,12 @@ export function ReflectionPrompts({
                         <View className="flex-row items-start justify-between">
                           <View className="flex-1 pr-4">
                             <AppText variant="sm" className="text-link-v2">
-                              Your reflection
+                              {t('app.locale.screen.misc.yourReflection')}
                             </AppText>
 
                             <AppText variant="md" className="mt-2 text-text-v2">
                               {getValues(`sessionReflection.${prompt.key}`) ||
-                                'No reflection yet.'}
+                                t('app.locale.screen.misc.noReflectionYet')}
                             </AppText>
                           </View>
 
@@ -184,7 +187,7 @@ export function ReflectionPrompts({
                     ) : (
                       <View>
                         <AppText variant="sm" className="mb-3 text-link-v2">
-                          Your reflection
+                          {t('app.locale.screen.misc.yourReflection')}
                         </AppText>
                         <Controller
                           control={control}
@@ -224,7 +227,7 @@ export function ReflectionPrompts({
                             className="mr-3 rounded-full border border-primary-v2/30 px-5 py-2.5"
                           >
                             <AppText variant="sm" className="text-text-v2">
-                              Cancel
+                              {t('app.locale.screen.misc.cancel')}
                             </AppText>
                           </AppPressable>
 
@@ -239,7 +242,7 @@ export function ReflectionPrompts({
                             />
 
                             <AppText variant="sm" className="ml-1 text-white">
-                              Save
+                              {t('app.locale.screen.misc.save')}
                             </AppText>
                           </AppPressable>
                         </View>

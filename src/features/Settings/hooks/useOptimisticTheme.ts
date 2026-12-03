@@ -37,7 +37,7 @@ export const useOptimisticTheme = () => {
             input: {
               theme: getThemeMetadata(newTheme),
             },
-          });
+          }).unwrap();
         } catch (error) {
           console.log('error', error);
           showToast('Theme update failed', 'error');

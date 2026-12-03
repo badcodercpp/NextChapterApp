@@ -107,7 +107,7 @@ export const useCreateForgotPassword = () => {
           resetToken,
           newPassword: password,
         },
-      });
+      }).unwrap();
       setIsPending(false);
       navigation.navigate('Login');
     } catch (error) {

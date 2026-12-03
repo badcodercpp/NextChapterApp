@@ -8,17 +8,20 @@ import {
 
 import { ReactNode } from 'react';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface SessionOverviewCardProps {}
 
 export function SessionOverviewCard({}: SessionOverviewCardProps) {
+  const { t } = useTranslation();
+
   return (
     <AppCard
       decorated
       className="overflow-hidden rounded-[22px] border border-border bg-card p-6"
     >
       <AppText variant="xl" className="text-primary">
-        What to expect in this session
+        {t('app.locale.screen.misc.whatToExpectInThisSession')}
       </AppText>
 
       <View className="relative mt-4">
@@ -35,8 +38,8 @@ export function SessionOverviewCard({}: SessionOverviewCardProps) {
               />
             }
             iconClassName="border-primary bg-card"
-            title="Answer"
-            description="Thoughtful questions"
+            title={t('app.locale.screen.misc.answer')}
+            description={t('app.locale.screen.misc.thoughtfulQuestions')}
           />
 
           <SessionStep
@@ -44,15 +47,15 @@ export function SessionOverviewCard({}: SessionOverviewCardProps) {
               <AppIcon icon={CheckSquare} size={20} className="text-primary" />
             }
             iconClassName="border-primary bg-card"
-            title="Mission"
-            description="Take action with a small step"
+            title={t('app.locale.screen.misc.mission')}
+            description={t('app.locale.screen.misc.takeActionWithASmallStep')}
           />
 
           <SessionStep
             icon={<AppIcon icon={Heart} size={20} className="text-primary" />}
             iconClassName="border-primary bg-card"
-            title="Reflect"
-            description="Go deeper with follow-ups"
+            title={t('app.locale.screen.misc.reflect')}
+            description={t('app.locale.screen.misc.goDeeperWithFollowUps')}
           />
 
           <SessionStep
@@ -60,8 +63,8 @@ export function SessionOverviewCard({}: SessionOverviewCardProps) {
               <AppIcon icon={TrendingUp} size={20} className="text-primary" />
             }
             iconClassName="border-primary bg-card"
-            title="Progress"
-            description="See how you're growing"
+            title={t('app.locale.screen.misc.progress')}
+            description={t('app.locale.screen.misc.seeHowYoureGrowing')}
           />
         </View>
       </View>

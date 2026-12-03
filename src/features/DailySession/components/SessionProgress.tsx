@@ -2,6 +2,7 @@ import { AppIcon, AppText } from '@/components';
 
 import { Check } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 export type SessionProgressStep =
   | 'QUESTION'
@@ -14,30 +15,32 @@ interface SessionProgressProps {
   currentStep: SessionProgressStep;
 }
 
-const steps = [
-  {
-    key: 'QUESTION',
-    label: 'Question',
-  },
-  {
-    key: 'FOLLOW_UPS',
-    label: 'Follow-ups',
-  },
-  {
-    key: 'MISSION',
-    label: 'Mission',
-  },
-  {
-    key: 'REFLECTION',
-    label: 'Reflect',
-  },
-  {
-    key: 'COMPLETED',
-    label: 'Complete',
-  },
-] as const;
-
 export function SessionProgress({ currentStep }: SessionProgressProps) {
+  const { t } = useTranslation();
+
+  const steps = [
+    {
+      key: 'QUESTION',
+      label: t('app.locale.screen.misc.questionLabel'),
+    },
+    {
+      key: 'FOLLOW_UPS',
+      label: t('app.locale.screen.misc.followUpsLabel'),
+    },
+    {
+      key: 'MISSION',
+      label: t('app.locale.screen.misc.missionLabel'),
+    },
+    {
+      key: 'REFLECTION',
+      label: t('app.locale.screen.misc.reflectLabel'),
+    },
+    {
+      key: 'COMPLETED',
+      label: t('app.locale.screen.misc.completeLabel'),
+    },
+  ] as const;
+
   const currentIndex = steps.findIndex(step => step.key === currentStep);
 
   return (

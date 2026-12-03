@@ -2,10 +2,13 @@ import { AppCard, AppIcon, AppText } from '@/components';
 
 import { Heart } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface SessionReminderCardProps {}
 
 export function SessionReminderCard({}: SessionReminderCardProps) {
+  const { t } = useTranslation();
+
   return (
     <AppCard
       decorated
@@ -20,11 +23,11 @@ export function SessionReminderCard({}: SessionReminderCardProps) {
         {/* Content */}
         <View className="ml-5 flex-1">
           <AppText variant="lg" className="text-text">
-            Remember
+            {t('app.locale.screen.misc.rememberLabel')}
           </AppText>
 
           <AppText variant="sm" className="mt-1 text-text-muted">
-            There are no right or wrong answers, Be honest with yourself.
+            {t('app.locale.screen.misc.noRightOrWrongAnswers')}
           </AppText>
         </View>
       </View>

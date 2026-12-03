@@ -16,8 +16,8 @@ export const useAIChatBootstrap = () => {
     if (!isFocused) {
       return;
     }
-    triggerLatestAiChatMessageQuery();
-    triggerMyAiChatConversationsQuery();
+    triggerLatestAiChatMessageQuery().unwrap();
+    triggerMyAiChatConversationsQuery().unwrap();
   }, [
     triggerMyAiChatConversationsQuery,
     triggerLatestAiChatMessageQuery,

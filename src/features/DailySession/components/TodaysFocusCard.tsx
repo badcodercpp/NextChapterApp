@@ -6,6 +6,7 @@ import { ConversationRole } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { selectTodayQuestion } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface TodaysFocusCardProps {
   title?: string;
@@ -17,13 +18,21 @@ interface TodaysFocusCardProps {
 }
 
 export function TodaysFocusCard({
-  duration = '10-15 min',
-  questionCount = '4-5',
-  purpose = 'Reflection',
-  outcome = 'Clarity',
+  duration,
+  questionCount,
+  purpose,
+  outcome,
   onWhyPress,
 }: TodaysFocusCardProps) {
   const { data: todayQuestion } = useSelector(selectTodayQuestion);
+
+  const { t } = useTranslation();
+
+  const durationLabel = duration || t('app.locale.screen.misc.nMin');
+  const questionCountLabel =
+    questionCount || t('app.locale.screen.misc.questionCount');
+  const purposeLabel = purpose || t('app.locale.screen.misc.purposeLabel');
+  const outcomeLabel = outcome || t('app.locale.screen.misc.clarity');
 
   const getTodayFocusContent = useCallback(() => {
     const lastItem = [...(todayQuestion?.conversation ?? [])]
@@ -55,7 +64,7 @@ export function TodaysFocusCard({
         {/* Focus Content */}
         <View className="ml-4 flex-1">
           <AppText variant="lg" className="font-medium text-primary">
-            Today's Focus
+            {t('app.locale.screen.misc.todaysFocus')}
           </AppText>
 
           <AppText variant="md" className="mt-1 text-text">
@@ -78,8 +87,8 @@ export function TodaysFocusCard({
         <FocusStat
           icon={<AppIcon icon={Clock3} size={24} className="text-primary" />}
           iconClassName="border border-primary"
-          label="Time"
-          value={duration}
+          label={t('app.locale.screen.misc.time')}
+          value={durationLabel}
         />
 
         {/* Questions */}
@@ -88,24 +97,24 @@ export function TodaysFocusCard({
             <AppIcon icon={CircleHelp} size={24} className="text-primary" />
           }
           iconClassName="bg-primary/10"
-          label="Questions"
-          value={questionCount}
+          label={t('app.locale.screen.misc.questionsLabel')}
+          value={questionCountLabel}
         />
 
         {/* Purpose */}
         <FocusStat
           icon={<AppIcon icon={Star} size={24} className="text-primary" />}
           iconClassName="bg-primary/10"
-          label="Purpose"
-          value={purpose}
+          label={t('app.locale.screen.misc.purpose')}
+          value={purposeLabel}
         />
 
         {/* Outcome */}
         <FocusStat
           icon={<AppIcon icon={Sprout} size={24} className="text-primary" />}
           iconClassName="bg-primary/10"
-          label="Outcome"
-          value={outcome}
+          label={t('app.locale.screen.misc.outcome')}
+          value={outcomeLabel}
         />
       </View>
     </AppCard>

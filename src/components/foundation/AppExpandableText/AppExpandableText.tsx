@@ -4,19 +4,26 @@ import { TextLayoutEvent, View } from 'react-native';
 import { AppExpandableTextProps } from './types';
 import { AppPressable } from '../AppPressable';
 import { AppText } from '../AppText';
+import { useTranslation } from 'react-i18next';
 
 export function AppExpandableText({
   text,
   variant = 'md',
   collapsedLines = 1,
-  showMoreText = 'show more',
-  showLessText = 'show less',
+  showMoreText,
+  showLessText,
   textClassName = 'text-text',
   buttonClassName = 'mt-2',
   buttonTextClassName = 'text-primary',
 }: AppExpandableTextProps) {
   const [expanded, setExpanded] = useState(false);
   const [isExpandable, setIsExpandable] = useState(false);
+  const { t } = useTranslation();
+
+  const showMoreTextLabel =
+    showMoreText || t('app.locale.screen.misc.showMore');
+  const showLessTextLabel =
+    showLessText || t('app.locale.screen.misc.showLess');
 
   const handleTextLayout = (event: TextLayoutEvent) => {
     if (expanded) {
@@ -63,7 +70,7 @@ export function AppExpandableText({
           className={buttonClassName}
         >
           <AppText variant="md" className={buttonTextClassName}>
-            {expanded ? showLessText : showMoreText}
+            {expanded ? showLessTextLabel : showMoreTextLabel}
           </AppText>
         </AppPressable>
       )}

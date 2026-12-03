@@ -7,6 +7,7 @@ import { View } from 'react-native';
 import { getLastConversationByRole } from '@/utils';
 import { selectTodayQuestion } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 import uuid from 'react-native-uuid';
 
 interface QuickReply {
@@ -18,52 +19,58 @@ interface QuickFollowupReplyCardProps {
   createQuickReplyFollowupRecord?: (reply: string) => void;
 }
 
-const defaultReplies: QuickReply[] = [
-  {
-    id: '1',
-    text: 'It happened after a big fight',
-  },
-  {
-    id: '2',
-    text: 'I felt completely rejected',
-  },
-  {
-    id: '3',
-    text: 'I wished they had stayed',
-  },
-  {
-    id: '4',
-    text: 'I blamed myself',
-  },
-];
-
 export function QuickFollowupReplyCard({
   createQuickReplyFollowupRecord,
 }: QuickFollowupReplyCardProps) {
   const { data: todayQuestion } = useSelector(selectTodayQuestion);
 
-  const getReplies = useCallback((questions: typeof todayQuestion) => {
-    const lastAssistantConversation = getLastConversationByRole(
-      questions,
-      ConversationRole.Assistant,
-    );
-    if (!lastAssistantConversation?.quickReplies?.length) {
-      return defaultReplies;
-    }
+  const { t } = useTranslation();
 
-    return (
-      lastAssistantConversation?.quickReplies?.reduce((acc, curr) => {
-        const newId = uuid.v4();
-        return [
-          ...acc,
-          {
-            id: newId,
-            text: curr,
-          },
-        ];
-      }, [] as Array<QuickReply>) ?? []
-    );
-  }, []);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const defaultReplies: QuickReply[] = [
+    {
+      id: '1',
+      text: t('app.locale.screen.misc.itHappenedAfterABigFight'),
+    },
+    {
+      id: '2',
+      text: t('app.locale.screen.misc.iFeltCompletelyRejected'),
+    },
+    {
+      id: '3',
+      text: t('app.locale.screen.misc.iWishedTheyHadStayed'),
+    },
+    {
+      id: '4',
+      text: t('app.locale.screen.misc.iBlamedMyself'),
+    },
+  ];
+
+  const getReplies = useCallback(
+    (questions: typeof todayQuestion) => {
+      const lastAssistantConversation = getLastConversationByRole(
+        questions,
+        ConversationRole.Assistant,
+      );
+      if (!lastAssistantConversation?.quickReplies?.length) {
+        return defaultReplies;
+      }
+
+      return (
+        lastAssistantConversation?.quickReplies?.reduce((acc, curr) => {
+          const newId = uuid.v4();
+          return [
+            ...acc,
+            {
+              id: newId,
+              text: curr,
+            },
+          ];
+        }, [] as Array<QuickReply>) ?? []
+      );
+    },
+    [defaultReplies],
+  );
 
   const allReplyEntity = useMemo(() => {
     return getReplies(todayQuestion);
@@ -78,7 +85,7 @@ export function QuickFollowupReplyCard({
       <View className="flex-row items-center">
         <AppIcon icon={Sparkles} size={23} className="mr-2 text-link-v2" />
         <AppText variant="md" className="flex-1 font-semibold text-link-v2">
-          You can reply or try one of these
+          {t('app.locale.screen.misc.youCanReplyOrTryOneOfThese')}
         </AppText>
       </View>
 

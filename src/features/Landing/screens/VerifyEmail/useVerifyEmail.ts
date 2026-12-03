@@ -52,30 +52,18 @@ export const useVerifyEmail = () => {
       await getDeviceInfoSessionPayload();
 
     try {
-      const { data: verifyEmailOtpMutationResponse } =
+      const verifyEmailOtpMutationResponse =
         await triggerVerifyEmailOtpMutation({
           input: {
             email,
             otp: otp.join(''),
             ...deviceInfoSessionPayload,
           },
-        });
+        }).unwrap();
       setIsPending(false);
       // for mlp we are not building notification so skiping reminder screen
       // navigation.navigate('Reminder');
-      console.log(
-        `{
-        accessToken: verifyEmailOtpMutationResponse?.verifyEmailOtp.accessToken,
-        refreshToken:
-          verifyEmailOtpMutationResponse?.verifyEmailOtp.refreshToken,
-      }`,
-        {
-          accessToken:
-            verifyEmailOtpMutationResponse?.verifyEmailOtp.accessToken,
-          refreshToken:
-            verifyEmailOtpMutationResponse?.verifyEmailOtp.refreshToken,
-        },
-      );
+
       navigation.navigate('RecoveryStartsToday', {
         accessToken: verifyEmailOtpMutationResponse?.verifyEmailOtp.accessToken,
         refreshToken:

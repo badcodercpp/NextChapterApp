@@ -74,8 +74,8 @@ export const useJournalBootstrap = () => {
       });
 
       // refreshing history and recent journals
-      triggerRecentJournalEntriesQuery();
-      triggerLazyMyJournalEntriesQuery();
+      triggerRecentJournalEntriesQuery().unwrap();
+      triggerLazyMyJournalEntriesQuery().unwrap();
 
       setValue([]);
     } catch (e) {
@@ -95,7 +95,7 @@ export const useJournalBootstrap = () => {
   ]);
 
   useEffect(() => {
-    triggerRecentJournalEntriesQuery();
+    triggerRecentJournalEntriesQuery().unwrap();
   }, [triggerRecentJournalEntriesQuery]);
 
   useEffect(() => {

@@ -6,6 +6,7 @@ import { ConversationRole } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { selectTodayQuestion } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface FollowUpProgressCardProps {
   total: number;
@@ -15,10 +16,16 @@ interface FollowUpProgressCardProps {
 
 export function FollowUpProgressCard({
   total,
-  title = "You're doing great!",
-  message = 'Keep going, healing takes time.',
+  title,
+  message,
 }: FollowUpProgressCardProps) {
   const { data: todayQuestion } = useSelector(selectTodayQuestion);
+
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.youreDoingGreat');
+  const messageLabel =
+    message || t('app.locale.screen.misc.keepGoingHealingTakesTime');
 
   const getTotalTodayUserReplyContent = useCallback(
     (questions: typeof todayQuestion) => {
@@ -58,11 +65,11 @@ export function FollowUpProgressCard({
 
         <View className="ml-3 flex-1 border-l border-primary-v2/30 pl-3">
           <AppText variant="md" className="font-semibold text-text-v2">
-            {title}
+            {titleLabel}
           </AppText>
 
           <AppText variant="xs" className="mt-1 text-text-muted-v2">
-            {message}
+            {messageLabel}
           </AppText>
         </View>
 
@@ -72,7 +79,7 @@ export function FollowUpProgressCard({
           </AppText>
 
           <AppText variant="xs" className="mt-1 text-text-muted-v2">
-            Follow-ups
+            {t('app.locale.screen.misc.followUps')}
           </AppText>
         </View>
       </View>

@@ -13,14 +13,33 @@ import { View } from 'react-native';
 import { properCase } from '@/utils/strings';
 import { selectTodayMission } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export function MissionOverviewCard() {
   const { data: todayMission } = useSelector(selectTodayMission);
+  const { t } = useTranslation();
+
   const metadata = [
-    { label: 'Time', icon: Clock3, value: todayMission?.time },
-    { label: 'Difficulty', icon: BarChart3, value: todayMission?.difficulty },
-    { label: 'Impact', icon: Star, value: todayMission?.impact },
-    { label: 'Category', icon: RefreshCw, value: todayMission?.category },
+    {
+      label: t('app.locale.screen.misc.time'),
+      icon: Clock3,
+      value: todayMission?.time,
+    },
+    {
+      label: t('app.locale.screen.misc.difficulty'),
+      icon: BarChart3,
+      value: todayMission?.difficulty,
+    },
+    {
+      label: t('app.locale.screen.misc.impact'),
+      icon: Star,
+      value: todayMission?.impact,
+    },
+    {
+      label: t('app.locale.screen.misc.category'),
+      icon: RefreshCw,
+      value: todayMission?.category,
+    },
   ];
 
   return (
@@ -41,7 +60,7 @@ export function MissionOverviewCard() {
           variant="lg"
           className="ml-3 flex-1 border-l border-primary-v2/40 pl-3 font-bold text-link-v2"
         >
-          Mission Overview
+          {t('app.locale.screen.misc.missionOverview')}
         </AppText>
         <AppIcon
           icon={ClipboardCheck}
@@ -57,8 +76,8 @@ export function MissionOverviewCard() {
         textClassName="mt-4 leading-6 text-text-v2"
         buttonClassName="mt-3 self-start"
         buttonTextClassName="font-semibold text-link-v2"
-        showMoreText="Show more"
-        showLessText="Show less"
+        showMoreText={t('app.locale.screen.misc.showMore')}
+        showLessText={t('app.locale.screen.misc.showLess')}
       />
 
       <View className="mt-5 flex-row gap-2">

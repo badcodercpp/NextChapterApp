@@ -5,6 +5,7 @@ import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Flower2 } from 'lucide-react-native';
 import LinearGradient from 'react-native-linear-gradient';
+import { useTranslation } from 'react-i18next';
 
 type Props = {
   title?: string;
@@ -13,10 +14,13 @@ type Props = {
 
 const RING = 100;
 
-export function AppScreenLoader({
-  title = 'Please wait',
-  subtitle = 'Preparing your account...',
-}: Props) {
+export function AppScreenLoader({ title, subtitle }: Props) {
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.pleaseWaitLabel');
+  const subtitleLabel =
+    subtitle || t('app.locale.screen.misc.preparingYourAccount');
+
   const spin = useRef(new Animated.Value(0)).current;
   const pulse = useRef(new Animated.Value(0)).current;
 
@@ -107,10 +111,10 @@ export function AppScreenLoader({
       </View>
 
       <AppText variant="2xl" className="mt-8 font-bold text-white">
-        {title}
+        {titleLabel}
       </AppText>
       <AppText variant="md" className="mt-1 text-primary/70">
-        {subtitle}
+        {subtitleLabel}
       </AppText>
     </View>
   );

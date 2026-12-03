@@ -93,8 +93,8 @@ export const useEditJournalBootstrap = () => {
       });
 
       // refreshing history and recent journals
-      triggerRecentJournalEntriesQuery();
-      triggerLazyMyJournalEntriesQuery();
+      triggerRecentJournalEntriesQuery().unwrap();
+      triggerLazyMyJournalEntriesQuery().unwrap();
 
       setValue([]);
       navigation.goBack();

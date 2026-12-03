@@ -4,6 +4,7 @@ import { RefreshCw, WifiOff } from 'lucide-react-native';
 import { AppText } from '@/components';
 import React from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { useTranslation } from 'react-i18next';
 
 interface NoInternetScreenProps {
   onRetry: () => void;
@@ -14,6 +15,8 @@ export function NoInternetScreen({
   onRetry,
   isChecking,
 }: NoInternetScreenProps) {
+  const { t } = useTranslation();
+
   return (
     <SafeAreaView className="flex-1 bg-background">
       <View className="flex-1 items-center justify-center px-8">
@@ -22,15 +25,14 @@ export function NoInternetScreen({
         </View>
 
         <AppText variant="2xl" className="mb-3 text-center font-bold">
-          You're offline
+          {t('app.locale.screen.misc.youreOffline')}
         </AppText>
 
         <AppText
           variant="lg"
           className="max-w-80 text-center leading-6 text-muted-foreground"
         >
-          It looks like you've lost your internet connection. Check your
-          connection and try again.
+          {t('app.locale.screen.misc.youreOffline.desc')}
         </AppText>
 
         <Pressable
@@ -48,7 +50,7 @@ export function NoInternetScreen({
                 variant="sm"
                 className="font-semibold text-muted-foreground"
               >
-                Try again
+                {t('app.locale.screen.misc.tryAgain')}
               </AppText>
             </>
           )}
@@ -58,7 +60,7 @@ export function NoInternetScreen({
           variant="xs"
           className="absolute bottom-7 px-8 text-center text-muted-foreground"
         >
-          The journey back to you continues when you're connected.
+          {t('app.locale.screen.misc.tryAgain.desc')}
         </AppText>
       </View>
     </SafeAreaView>

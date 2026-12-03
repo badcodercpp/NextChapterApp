@@ -45,7 +45,7 @@ export const useDailySessionReflectStep = () => {
   const getCurrntSessionReflection = useCallback(async () => {
     try {
       setIsPendingCurrentSessionReflectionQuery(true);
-      await triggerLazyCurrentSessionReflectionQuery();
+      await triggerLazyCurrentSessionReflectionQuery().unwrap();
     } catch (error) {
       console.log('error', error);
     } finally {
@@ -69,7 +69,7 @@ export const useDailySessionReflectStep = () => {
           action,
           userMessage,
         },
-      });
+      }).unwrap();
       await triggerLazyCurrentSessionReflectionQuery();
       await triggerCompleteDailySessionMutation().unwrap();
       refreshAccess()

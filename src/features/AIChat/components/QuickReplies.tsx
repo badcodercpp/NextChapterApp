@@ -5,6 +5,7 @@ import { ScrollView, View } from 'react-native';
 import { SendAiChatMessageInput } from '@/__generated__/graphql';
 import { selectLatestAiChatMessage } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface QuickRepliesProps {
   onSend?: (input: SendAiChatMessageInput) => void;
@@ -41,6 +42,9 @@ export function QuickReplies({
   const { data: latestAiChatMessage, loading } = useSelector(
     selectLatestAiChatMessage,
   );
+
+  const { t } = useTranslation();
+
   const replies = latestAiChatMessage?.quickReplies?.length
     ? latestAiChatMessage.quickReplies
     : DEFAULT_REPLIES;
@@ -51,7 +55,7 @@ export function QuickReplies({
         variant="xs"
         className="mb-3 font-semibold tracking-wide text-text-secondary"
       >
-        QUICK REPLIES
+        {t('app.locale.screen.misc.quickReplies')}
       </AppText>
       {loading ? (
         <></>

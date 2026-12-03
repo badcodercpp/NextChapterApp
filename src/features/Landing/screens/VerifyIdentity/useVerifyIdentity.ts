@@ -48,12 +48,12 @@ export const useVerifyIdentity = () => {
     }
 
     try {
-      const { data } = await triggerVerifyForgotPasswordOtpMutation({
+      const data = await triggerVerifyForgotPasswordOtpMutation({
         input: {
           email: finalEmail,
           otp: finalOtp.join(''),
         },
-      });
+      }).unwrap();
       setIsPending(false);
 
       navigation.replace('CreateForgotPassword', {

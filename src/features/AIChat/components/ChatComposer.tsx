@@ -7,11 +7,13 @@ import {
 } from '@/components';
 import { Controller, useFormContext, useWatch } from 'react-hook-form';
 import { Lock, Plus, Send } from 'lucide-react-native';
+
 import { MasterFormData } from '@/form/types';
 import { SendAiChatMessageInput } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { emojiData } from '@hiraku-ai/react-native-emoji-picker';
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface ChatComposerProps {
   onSend?: (input: SendAiChatMessageInput) => void;
@@ -32,6 +34,9 @@ export function ChatComposer({
     clearErrors,
   } = useFormContext<MasterFormData>();
   const [emojiVisible, setEmojiVisible] = useState(false);
+
+  const { t } = useTranslation();
+
   const messageText = useWatch({ control, name: 'aiChat.message' });
   const isDisabled = disabled || !!isBootstrapPending;
   const canSend =
@@ -61,7 +66,7 @@ export function ChatComposer({
             render={({ field: { onChange, onBlur, value } }) => (
               <AppInput
                 accessibilityLabel="Message your AI coach"
-                placeholder="Type your message..."
+                placeholder={t('app.locale.screen.misc.typeYourMessage')}
                 autoCapitalize="sentences"
                 multiline
                 onBlur={onBlur}
@@ -94,7 +99,7 @@ export function ChatComposer({
       <View className="mt-3 flex-row items-center justify-center gap-2">
         <AppIcon icon={Lock} size={12} className="text-text-muted" />
         <AppText variant="xs" className="shrink text-center text-text-muted">
-          Your conversations are private & secure
+          {t('app.locale.screen.misc.yourConversationsArePrivate')}
         </AppText>
       </View>
       <AppEmojiPicker

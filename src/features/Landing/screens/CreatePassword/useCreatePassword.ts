@@ -107,7 +107,7 @@ export const useCreatePassword = () => {
           whatWouldYouLikeHelpWith,
           ...deviceInfoSessionPayload,
         },
-      });
+      }).unwrap();
       setIsPending(false);
       navigation.navigate('VerifyEmail');
     } catch (error) {

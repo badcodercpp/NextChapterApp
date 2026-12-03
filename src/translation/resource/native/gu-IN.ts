@@ -414,6 +414,159 @@ export const guLanguage = {
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'with?',
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.chooseWhatMatters':
     'Choose what matters most to you. You can always change it later.',
+
+  // misc locale
+  'app.locale.screen.misc.selectDateRange': 'Selected range',
+  'app.locale.screen.misc.selectEndDate': 'Select end date',
+  'app.locale.screen.misc.SelectStartDate': 'Select start date',
+  'app.locale.screen.misc.clear': 'Clear',
+  'app.locale.screen.misc.showMore': 'show more',
+  'app.locale.screen.misc.showLess': 'show less',
+  'app.locale.screen.misc.profilePhoto': 'Profile Photo',
+  'app.locale.screen.misc.viewPhoto': 'View Photo',
+  'app.locale.screen.misc.changePhoto': 'Change Photo',
+  'app.locale.screen.misc.cancel': 'Cancel',
+  'app.locale.screen.misc.seeYourCurrentPhoto': 'See your current photo',
+  'app.locale.screen.misc.pickANewPhotoFromYourLibrary':
+    'Pick a new photo from your library',
+  'app.locale.screen.misc.whatWouldYouLikeToDo': 'What would you like to do?',
+  'app.locale.screen.misc.pleaseWait': 'Please wait...',
+  'app.locale.screen.misc.pleaseWaitLabel': 'Please wait',
+  'app.locale.screen.misc.preparingYourAccount': 'Preparing your account...',
+  'app.locale.screen.misc.resendOtp': 'Resend OTP',
+  'app.locale.screen.misc.resendOtpLabel': 'Resend OTP',
+  'app.locale.screen.misc.resendOtpIn': 'Resend OTP in',
+  'app.locale.screen.misc.youreOffline': "You're offline",
+  'app.locale.screen.misc.youreOffline.desc':
+    "It looks like you've lost your internet connection. Check your connection and try again.",
+  'app.locale.screen.misc.tryAgain': 'Try again',
+  'app.locale.screen.misc.tryAgain.desc':
+    "The journey back to you continues when you're connected.",
+  'app.locale.screen.misc.coachIsTyping': 'Coach is typing...',
+  'app.locale.screen.misc.asCoachMessage':
+    "I'm your AI coach. You can talk to me about anything you're feeling. I'm here to listen, support, and guide you forward.",
+  'app.locale.screen.misc.hi': 'Hi',
+  'app.locale.screen.misc.online': 'Online',
+  'app.locale.screen.misc.avgResponse': 'Avg response',
+  'app.locale.screen.misc.yourConversationsArePrivate':
+    'Your conversations are private & secure',
+  'app.locale.screen.misc.typeYourMessage': 'Type your message...',
+  'app.locale.screen.misc.quickReplies': 'QUICK REPLIES',
+  'app.locale.screen.misc.insight': 'Insight',
+  'app.locale.screen.misc.reflection': 'Reflection',
+  'app.locale.screen.misc.canYouTellMeMore': 'Can you tell me more ...',
+  'app.locale.screen.misc.yourOverallMood': 'Your overall Mood',
+  'app.locale.screen.misc.howAreYouFeeling':
+    "How are you feeling after today's session?",
+  'app.locale.screen.misc.notSureWhereToStart': 'Not sure where to start?',
+  'app.locale.screen.misc.thoughtsToHelpYouReflect':
+    'Here are some thoughts to help you reflect.',
+  'app.locale.screen.misc.aSpecificMemory': 'A specific memory',
+  'app.locale.screen.misc.aConversation': 'A conversation',
+  'app.locale.screen.misc.aPerson': 'A person',
+  'app.locale.screen.misc.aMomentInTime': 'A moment in time',
+  'app.locale.screen.misc.youreDoingGreat': "You're doing great!",
+  'app.locale.screen.misc.keepGoingHealingTakesTime':
+    'Keep going, healing takes time.',
+  'app.locale.screen.misc.followUps': 'Follow-ups',
+  'app.locale.screen.misc.everyQuestionIsAStepTowardHealing':
+    'Every question is a step toward healing.',
+  'app.locale.screen.misc.missionOverview': 'Mission Overview',
+  'app.locale.screen.misc.time': 'Time',
+  'app.locale.screen.misc.difficulty': 'Difficulty',
+  'app.locale.screen.misc.impact': 'Impact',
+  'app.locale.screen.misc.category': 'Category',
+  'app.locale.screen.misc.yourProgress': 'Your Progress',
+  'app.locale.screen.misc.started': 'Started',
+  'app.locale.screen.misc.completed': 'Completed',
+  'app.locale.screen.misc.whyMission': 'Why mission?',
+  'app.locale.screen.misc.remember': 'Remember',
+  'app.locale.screen.misc.everyTimeYouChooseYourself':
+    'Every time you choose yourself, you heal a little more.',
+  'app.locale.screen.misc.whatYouWillDo': 'What You Will Do',
+  'app.locale.screen.misc.aSimple': 'A simple',
+  'app.locale.screen.misc.stepPlanForToday': 'step plan for today',
+  'app.locale.screen.misc.yourAnswerIsPrivate':
+    'Your answer is private and encrypted',
+  'app.locale.screen.misc.onlyYouAndYourAiCoach':
+    'Only you and your AI coach can see this.',
+  'app.locale.screen.misc.youCanReplyOrTryOneOfThese':
+    'You can reply or try one of these',
+  'app.locale.screen.misc.itHappenedAfterABigFight':
+    'It happened after a big fight',
+  'app.locale.screen.misc.iFeltCompletelyRejected':
+    'I felt completely rejected',
+  'app.locale.screen.misc.iWishedTheyHadStayed': 'I wished they had stayed',
+  'app.locale.screen.misc.iBlamedMyself': 'I blamed myself',
+  'app.locale.screen.misc.timeToReflect': 'Time to Reflect',
+  'app.locale.screen.misc.reflectOnTodaysSession':
+    "Let's pause and reflect on today's session.",
+  'app.locale.screen.misc.reflectionsHelpYouUnderstandYourself':
+    'Your reflections help you understand yourself better and track your growth.',
+  'app.locale.screen.misc.todaysReflection': "Today's Reflection",
+  'app.locale.screen.misc.yourReflection': 'Your reflection',
+  'app.locale.screen.misc.noReflectionYet': 'No reflection yet.',
+  'app.locale.screen.misc.save': 'Save',
+  'app.locale.screen.misc.whatToExpectInThisSession':
+    'What to expect in this session',
+  'app.locale.screen.misc.thoughtfulQuestions': 'Thoughtful questions',
+  'app.locale.screen.misc.answer': 'Answer',
+  'app.locale.screen.misc.mission': 'Mission',
+  'app.locale.screen.misc.takeActionWithASmallStep':
+    'Take action with a small step',
+  'app.locale.screen.misc.reflect': 'Reflect',
+  'app.locale.screen.misc.goDeeperWithFollowUps': 'Go deeper with follow-ups',
+  'app.locale.screen.misc.progress': 'Progress',
+  'app.locale.screen.misc.seeHowYoureGrowing': "See how you're growing",
+  'app.locale.screen.misc.questionLabel': 'Question',
+  'app.locale.screen.misc.followUpsLabel': 'Follow-ups',
+  'app.locale.screen.misc.missionLabel': 'Mission',
+  'app.locale.screen.misc.reflectLabel': 'Reflect',
+  'app.locale.screen.misc.completeLabel': 'Complete',
+  'app.locale.screen.misc.rememberLabel': 'Remember',
+  'app.locale.screen.misc.noRightOrWrongAnswers':
+    'There are no right or wrong answers, Be honest with yourself.',
+  'app.locale.screen.misc.stepTowardFeelingBetter':
+    "Let's take a step toward feeling better.",
+  'app.locale.screen.misc.answerAFewMindfulQuestions':
+    'Answer a few mindful questions, reflect and grow.',
+  'app.locale.screen.misc.day': 'Day',
+  'app.locale.screen.misc.of': 'of',
+  'app.locale.screen.misc.nMin': '10-15 min',
+  'app.locale.screen.misc.questionCount': '4-5',
+  'app.locale.screen.misc.purposeLabel': 'Reflection',
+  'app.locale.screen.misc.clarity': 'Clarity',
+  'app.locale.screen.misc.todaysFocus': "Today's Focus",
+  'app.locale.screen.misc.questionsLabel': 'Questions',
+  'app.locale.screen.misc.purpose': 'Purpose',
+  'app.locale.screen.misc.outcome': 'Outcome',
+  'app.locale.screen.misc.todaysQuestion': "Today's Question",
+  'app.locale.screen.misc.letGoOfWhatHurts': 'Let go of what hurts',
+  'app.locale.screen.misc.qNaDuration': '2-3 min',
+  'app.locale.screen.misc.memoryThatStillHurts':
+    "What's one moment or memory that still hurts when you think about it?",
+  'app.locale.screen.misc.noRightOrWrongAnswersBeHonest':
+    'There are no right or wrong answers.\nBe honest with yourself.',
+  'app.locale.screen.misc.dailySessionComplete': 'Daily session complete',
+  'app.locale.screen.misc.youShowedUpForYourselfToday':
+    'You showed up for yourself today.',
+  'app.locale.screen.misc.recognizeTheCareAndEffort':
+    'Take a moment to recognize the care and effort you put into your healing.',
+  'app.locale.screen.misc.aMomentWorthNoticing': 'A moment worth noticing',
+  'app.locale.screen.misc.youMadeSpaceToReflect':
+    'You made space to reflect, explore what matters, and take one thoughtful step forward.',
+  'app.locale.screen.misc.progressIsNotAlwaysVisible':
+    'Progress is not always visible, but every small step still matters.',
+  'app.locale.screen.misc.next': 'Next',
+  'app.locale.screen.misc.completeNFollowup': 'Please complete 5 followup!!',
+  'app.locale.screen.misc.answerNFollowupQuestions':
+    'We need you to answer 5 followup questions, it will help you to let go of pain.',
+  'app.locale.screen.misc.ok': 'Ok',
+  'app.locale.screen.misc.proceed': 'Proceed',
+  'app.locale.screen.misc.pleaseWaitCreateingFollowupRecord':
+    'Please wait createing followup record ...',
+  'app.locale.screen.misc.takeAMomentToReadSummryOfFollowups':
+    'Take a moment to red summry of followups!!',
 };
 
 export default guLanguage;

@@ -2,12 +2,15 @@ import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
 
 import { Lock } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface PrivateAnswerCardProps {
   onPress?: () => void;
 }
 
 export function PrivateAnswerCard({ onPress }: PrivateAnswerCardProps) {
+  const { t } = useTranslation();
+
   return (
     <AppCard
       decorated
@@ -27,11 +30,11 @@ export function PrivateAnswerCard({ onPress }: PrivateAnswerCardProps) {
             variant="sm"
             className="font-semibold leading-5 text-link-v2"
           >
-            Your answer is private and encrypted
+            {t('app.locale.screen.misc.yourAnswerIsPrivate')}
           </AppText>
 
           <AppText variant="xs" className="mt-1 leading-4 text-text-muted-v2">
-            Only you and your AI coach can see this.
+            {t('app.locale.screen.misc.onlyYouAndYourAiCoach')}
           </AppText>
         </View>
       </AppPressable>

@@ -1,11 +1,12 @@
 import { AppCard, AppExpandableText, AppIcon, AppText } from '@/components';
 import { CalendarCheck, List, ListChecks, Timer } from 'lucide-react-native';
-import { RememberCard } from '@/features/CommonFeature';
 
 import React from 'react';
+import { RememberCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { selectTodayMission } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export interface MissionStep {
   title: string;
@@ -19,10 +20,17 @@ interface MissionStepsCardProps {
 }
 
 export function MissionStepsCard({
-  rememberTitle = 'Remember',
-  rememberMessage = 'Every time you choose yourself, you heal a little more.',
+  rememberTitle,
+  rememberMessage,
 }: MissionStepsCardProps) {
   const { data: todayMission } = useSelector(selectTodayMission);
+
+  const { t } = useTranslation();
+
+  const rememberTitleLabel =
+    rememberTitle || t('app.locale.screen.misc.remember');
+  const rememberMessageLabel =
+    rememberMessage || t('app.locale.screen.misc.everyTimeYouChooseYourself');
 
   return (
     <AppCard
@@ -40,10 +48,12 @@ export function MissionStepsCard({
         </View>
         <View className="ml-3 flex-1 border-l border-primary-v2/40 pl-3">
           <AppText variant="lg" className="font-bold text-link-v2">
-            What You Will Do
+            {t('app.locale.screen.misc.whatYouWillDo')}
           </AppText>
           <AppText variant="sm" className="mt-1 text-text-muted-v2">
-            A simple {todayMission?.steps?.length ?? 0}-step plan for today
+            {t('app.locale.screen.misc.aSimple')}{' '}
+            {todayMission?.steps?.length ?? 0}-
+            {t('app.locale.screen.misc.stepPlanForToday')}
           </AppText>
         </View>
       </View>
@@ -97,7 +107,11 @@ export function MissionStepsCard({
       </View>
 
       {/* Remember */}
-      <RememberCard title={rememberTitle} message={rememberMessage} themed />
+      <RememberCard
+        title={rememberTitleLabel}
+        message={rememberMessageLabel}
+        themed
+      />
     </AppCard>
   );
 }

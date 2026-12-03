@@ -14,11 +14,12 @@ import {
   SessionProgress,
 } from '../components';
 
-import React from 'react';
 import { CardAccessBoundary } from '@/components/foundation/AppCard/CardAccess';
+import React from 'react';
 import { TodaysFollowUpInputCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useDailySessionFollowUpStep } from '../hooks/useDailySessionFollowUpStep';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionFollowUpStepScreen() {
   const {
@@ -33,6 +34,8 @@ export function DailySessionFollowUpStepScreen() {
     closeSummaryModal,
     lastAssistantConversation,
   } = useDailySessionFollowUpStep();
+
+  const { t } = useTranslation();
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -64,7 +67,7 @@ export function DailySessionFollowUpStepScreen() {
             variant="xs"
             className="shrink text-center text-text-muted-v2"
           >
-            Only you and your AI coach can see this.
+            {t('app.locale.screen.misc.onlyYouAndYourAiCoach')}
           </AppText>
         </View>
       </View>
@@ -73,7 +76,7 @@ export function DailySessionFollowUpStepScreen() {
       </View>
       <View className="mt-4">
         <AppButton
-          title="Next"
+          title={t('app.locale.screen.misc.next')}
           size="lg"
           fullWidth
           className="mb-0"
@@ -84,10 +87,10 @@ export function DailySessionFollowUpStepScreen() {
       </View>
       <AppConfirmModal
         visible={showProceedModal}
-        title="Please complete 5 followup!!"
-        message="We need you to answer 5 followup questions, it will help you to let go of pain."
-        confirmText="Ok"
-        cancelText="Cancel"
+        title={t('app.locale.screen.misc.completeNFollowup')}
+        message={t('app.locale.screen.misc.answerNFollowupQuestions')}
+        confirmText={t('app.locale.screen.misc.ok')}
+        cancelText={t('app.locale.screen.misc.cancel')}
         onCancel={closeProceedModal}
         onConfirm={() => {
           closeProceedModal();
@@ -96,14 +99,14 @@ export function DailySessionFollowUpStepScreen() {
       />
       <AppLoadingModal
         visible={isPending}
-        message="Please wait createing followup record ..."
+        message={t('app.locale.screen.misc.pleaseWaitCreateingFollowupRecord')}
       />
       <AppConfirmModal
         visible={showSummaryModal}
-        title="Take a moment to red summry of followups!!"
+        title={t('app.locale.screen.misc.takeAMomentToReadSummryOfFollowups')}
         message={lastAssistantConversation?.summary ?? ''}
-        confirmText="Proceed"
-        cancelText="Cancel"
+        confirmText={t('app.locale.screen.misc.proceed')}
+        cancelText={t('app.locale.screen.misc.cancel')}
         onCancel={closeSummaryModal}
         icon={Summary}
         onConfirm={() => {

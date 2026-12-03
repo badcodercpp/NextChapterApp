@@ -2,23 +2,28 @@ import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
 
 import { Lightbulb } from 'lucide-react-native';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface AnswerStarterCardProps {
   options?: string[];
   onSelect?: (option: string) => void;
 }
 
-const defaultOptions = [
-  'A specific memory',
-  'A conversation',
-  'A person',
-  'A moment in time',
-];
-
 export function AnswerStarterCard({
-  options = defaultOptions,
+  options,
   onSelect,
 }: AnswerStarterCardProps) {
+  const { t } = useTranslation();
+
+  const defaultOptions = [
+    t('app.locale.screen.misc.aSpecificMemory'),
+    t('app.locale.screen.misc.aConversation'),
+    t('app.locale.screen.misc.aPerson'),
+    t('app.locale.screen.misc.aMomentInTime'),
+  ];
+
+  const targetOptions = options || defaultOptions;
+
   return (
     <AppCard className="overflow-hidden rounded-[22px] border border-primary-v2/30 bg-background-v2 p-3.5">
       <View
@@ -32,17 +37,17 @@ export function AnswerStarterCard({
 
         <View className="ml-3 flex-1 border-l border-primary-v2/30 pl-3">
           <AppText variant="md" className="font-semibold text-text-v2">
-            Not sure where to start?
+            {t('app.locale.screen.misc.notSureWhereToStart')}
           </AppText>
 
           <AppText variant="xs" className="mt-1 leading-4 text-text-muted-v2">
-            Here are some thoughts to help you reflect.
+            {t('app.locale.screen.misc.thoughtsToHelpYouReflect')}
           </AppText>
         </View>
       </View>
 
       <View className="mt-3 flex-row flex-wrap gap-2">
-        {options.map(option => (
+        {targetOptions.map(option => (
           <AppPressable
             key={option}
             onPress={() => onSelect?.(option)}

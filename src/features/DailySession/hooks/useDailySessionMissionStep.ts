@@ -41,7 +41,7 @@ export const useDailySessionMissionStep = () => {
       setIsStartTodaysMissionPending(true);
       await triggerStartMissionMutation().unwrap();
       await triggerLazyTodayMissionQuery().unwrap();
-      triggerLazyActiveDailySessionQuery();
+      triggerLazyActiveDailySessionQuery().unwrap();
     } catch (error) {
       console.log('error', error);
       showToast('Something went wrong, Please try again later', 'error');
@@ -61,7 +61,7 @@ export const useDailySessionMissionStep = () => {
       await triggerCompleteMissionMutation().unwrap();
 
       await triggerLazyTodayMissionQuery().unwrap();
-      triggerLazyActiveDailySessionQuery();
+      triggerLazyActiveDailySessionQuery().unwrap();
     } catch (error) {
       console.log('Mission completion failed:', error);
       showToast(getApiErrorMessage(error), 'error');

@@ -1,42 +1,50 @@
-import { Camera, ChevronRight, Eye } from 'lucide-react-native';
-import { View } from 'react-native';
-
-import type { AppFileChooseModalProps } from './types';
-import { AppIcon } from '@/components/foundation/AppIcon';
 import {
   AppPhotoModalHeader,
   AppPhotoModalShell,
 } from '@/components/foundation/AppImagePreviewModal/AppImagePreviewModal';
+import { Camera, ChevronRight, Eye } from 'lucide-react-native';
+
+import type { AppFileChooseModalProps } from './types';
+import { AppIcon } from '@/components/foundation/AppIcon';
 import { AppPressable } from '@/components/foundation/AppPressable';
 import { AppText } from '@/components/foundation/AppText';
 import React from 'react';
+import { View } from 'react-native';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 export function AppFileChooseContent({
-  title = 'Profile Photo',
-  viewText = 'View Photo',
-  changeText = 'Change Photo',
-  cancelText = 'Cancel',
+  title,
+  viewText,
+  changeText,
+  cancelText,
   onView,
   onChange,
   onCancel,
   showView = true,
   showChange = true,
 }: Omit<AppFileChooseModalProps, 'visible' | 'onDismiss'>) {
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.profilePhoto');
+  const viewTextLabel = viewText || t('app.locale.screen.misc.viewPhoto');
+  const changeTextLabel = changeText || t('app.locale.screen.misc.changePhoto');
+  const cancelTextLabel = cancelText || t('app.locale.screen.misc.cancel');
+
   const options = [
     showView && {
       key: 'view',
       icon: Eye,
-      label: viewText,
-      hint: 'See your current photo',
+      label: viewTextLabel,
+      hint: t('app.locale.screen.misc.seeYourCurrentPhoto'),
       onPress: onView,
       primary: false,
     },
     showChange && {
       key: 'change',
       icon: Camera,
-      label: changeText,
-      hint: 'Pick a new photo from your library',
+      label: changeTextLabel,
+      hint: t('app.locale.screen.misc.pickANewPhotoFromYourLibrary'),
       onPress: onChange,
       primary: true,
     },
@@ -51,7 +59,10 @@ export function AppFileChooseContent({
 
   return (
     <>
-      <AppPhotoModalHeader title={title} message="What would you like to do?" />
+      <AppPhotoModalHeader
+        title={titleLabel}
+        message={t('app.locale.screen.misc.whatWouldYouLikeToDo')}
+      />
 
       <View className="mt-6 gap-3">
         {options.map(option => (
@@ -104,7 +115,7 @@ export function AppFileChooseContent({
         className="mt-5 items-center justify-center rounded-2xl border border-primary-v2/40 px-4 py-3.5"
       >
         <AppText variant="md" className="font-semibold text-link-v2">
-          {cancelText}
+          {cancelTextLabel}
         </AppText>
       </AppPressable>
     </>

@@ -4,17 +4,22 @@ import React, { useEffect, useRef, useState } from 'react';
 import { AppOtpTimerProps } from './types';
 import { AppText } from '@/components/foundation/AppText';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 export const AppOtpTimer: React.FC<AppOtpTimerProps> = ({
   minute,
   second,
-  labeltext = 'Resend OTP',
+  labeltext,
   onResendPress,
   textClassName,
 }) => {
   const [isTimerActive, setIsTimerActive] = useState<boolean>(false);
   const [timeLeft, setTimeLeft] = useState<number>(0);
   const timerRef = useRef<NodeJS.Timeout | null>(null);
+
+  const { t } = useTranslation();
+
+  const labeltextLabel = labeltext || t('app.locale.screen.misc.resendOtp');
 
   // Convert initial props to total seconds
   const totalSeconds = minute * 60 + second;
@@ -77,14 +82,16 @@ export const AppOtpTimer: React.FC<AppOtpTimerProps> = ({
             variant="md"
             className={cn('text-text-secondary', textClassName)}
           >
-            Resend OTP in - {formatTime(timeLeft)}
+            {t('app.locale.screen.misc.resendOtpIn')} - {formatTime(timeLeft)}
           </AppText>
         ) : (
           <AppText
             variant="md"
             className={cn('text-text-secondary underline', textClassName)}
           >
-            {labeltext.trim().length > 0 ? labeltext : 'Resend OTP'}
+            {labeltext && labeltext?.trim()?.length > 0
+              ? labeltextLabel
+              : t('app.locale.screen.misc.resendOtpLabel')}
           </AppText>
         )}
       </Pressable>

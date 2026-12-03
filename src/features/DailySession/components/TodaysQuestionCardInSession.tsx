@@ -1,6 +1,4 @@
 import { AppCard, AppIcon, AppText } from '@/components';
-import { useCallback, useMemo } from 'react';
-
 import { Clock3, MessageCircleQuestion, Sprout } from 'lucide-react-native';
 import Svg, {
   Circle,
@@ -9,11 +7,14 @@ import Svg, {
   Path,
   Stop,
 } from 'react-native-svg';
-import { useResolveClassNames } from 'uniwind';
+import { useCallback, useMemo } from 'react';
+
 import { ConversationRole } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { selectTodayQuestion } from '@/state/selectors';
+import { useResolveClassNames } from 'uniwind';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface TodaysQuestionCardInSessionProps {
   category?: string;
@@ -24,15 +25,25 @@ interface TodaysQuestionCardInSessionProps {
 }
 
 export function TodaysQuestionCardInSession({
-  category = "Today's Question",
-  focus = 'Let go of what hurts',
-  duration = '2-3 min',
-  question = "What's one moment or memory that still hurts when you think about it?",
-  helperText = 'There are no right or wrong answers.\nBe honest with yourself.',
+  category,
+  focus,
+  duration,
+  question,
+  helperText,
 }: TodaysQuestionCardInSessionProps) {
   const { data: todayQuestion } = useSelector(selectTodayQuestion);
   const { backgroundColor: accent } = useResolveClassNames('bg-primary-v2');
   const { color: highlight } = useResolveClassNames('text-link-v2');
+
+  const { t } = useTranslation();
+
+  const categoryLabel = category || t('app.locale.screen.misc.todaysQuestion');
+  const focusLabel = focus || t('app.locale.screen.misc.letGoOfWhatHurts');
+  const durationLabel = duration || t('app.locale.screen.misc.qNaDuration');
+  const questionLabel =
+    question || t('app.locale.screen.misc.memoryThatStillHurts');
+  const helperTextLabel =
+    helperText || t('app.locale.screen.misc.noRightOrWrongAnswersBeHonest');
 
   const getTodayQuestionContent = useCallback(() => {
     const firstItem = [...(todayQuestion?.conversation ?? [])].find(
@@ -66,11 +77,11 @@ export function TodaysQuestionCardInSession({
 
         <View className="flex-1 border-l border-primary-v2/30 pl-3">
           <AppText variant="md" className="font-semibold text-link-v2">
-            {category}
+            {categoryLabel}
           </AppText>
 
           <AppText variant="xs" className="mt-1 text-text-muted-v2">
-            {focus}
+            {focusLabel}
           </AppText>
         </View>
 
@@ -78,14 +89,14 @@ export function TodaysQuestionCardInSession({
           <AppIcon icon={Clock3} size={14} className="text-link-v2" />
 
           <AppText variant="xs" className="ml-1.5 font-medium text-text-v2">
-            {duration}
+            {durationLabel}
           </AppText>
         </View>
       </View>
 
       <View className="mt-5">
         <AppText variant="lg" className="font-semibold leading-7 text-text-v2">
-          {todayQuestionContent ?? question}
+          {todayQuestionContent ?? questionLabel}
         </AppText>
       </View>
 
@@ -129,7 +140,7 @@ export function TodaysQuestionCardInSession({
           variant="sm"
           className="flex-1 italic leading-5 text-text-muted-v2"
         >
-          {helperText}
+          {helperTextLabel}
         </AppText>
       </View>
     </AppCard>
