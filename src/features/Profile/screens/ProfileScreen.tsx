@@ -99,8 +99,8 @@ export function ProfileScreen() {
       </View>
       <AppConfirmModal
         visible={showProceedModal}
-        title="Please select Signout option"
-        message="You can sign out from the current device or all devices. Please select an option to proceed."
+        title="Please select Log Out option"
+        message="You can log out from the current device or all devices. Please select an option to proceed."
         confirmText="Current Device"
         cancelText="All Devices"
         onCancel={logoutAllDevices}

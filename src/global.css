@@ -125,16 +125,17 @@
     --elevation-md: 0 4px 12px rgba(0, 0, 0, 0.18);
     --elevation-lg: 0 8px 24px rgba(0, 0, 0, 0.24);
     --elevation-xl: 0 12px 40px rgba(0, 0, 0, 0.32);
-    --color-background-v2: #14213d;
-    --color-surface-v2: #222a50;
-    --color-input-v2: #2e3e5b;
+    /* Dark v2 surfaces match the legacy dark purple palette below. */
+    --color-background-v2: #141129;
+    --color-surface-v2: #1b1735;
+    --color-input-v2: #221d42;
     --color-selected-v2: #35305c;
-    --color-border-v2: #45516d;
+    --color-border-v2: #3c365f;
     --color-primary-v2: #7c3aed;
     --color-on-primary-v2: #ffffff;
     --color-link-v2: #d0a6ff;
     --color-text-v2: #ffffff;
-    --color-text-muted-v2: #a9b3c8;
+    --color-text-muted-v2: #a39cbf;
     --color-success-v2: #34d399;
     --color-rose-v2: #f472b6;
     --color-primary: #7c3aed;

@@ -26,23 +26,23 @@ export function AICoachCard({
   const card = (
     <AppCard
       decorated
-      className="rounded-3xl border border-primary-v2/40 bg-surface-v2 p-4 shadow-none"
+      className="rounded-3xl border border-primary/40 bg-surface p-4 shadow-none"
     >
       <View className="flex-row items-center gap-3">
-        <View className="h-10 w-10 items-center justify-center rounded-full bg-primary-v2">
+        <View className="h-10 w-10 items-center justify-center rounded-full bg-primary">
           <AppIcon icon={Sparkles} size={21} className="text-on-primary-v2" />
         </View>
-        <AppText variant="xl" className="flex-1 font-semibold text-text-v2">
+        <AppText variant="xl" className="flex-1 font-semibold text-text">
           Hi{displayName ? ` ${displayName}` : ''} 👋
         </AppText>
       </View>
       <View className="mt-3 flex-row items-center gap-3">
-        <AppText variant="md" className="flex-1 leading-6 text-text-muted-v2">
+        <AppText variant="md" className="flex-1 leading-6 text-text-secondary">
           {applicationConfig?.aiCoachMessage ?? description}
         </AppText>
         <View
           accessible={false}
-          className="h-20 w-20 items-center justify-center rounded-3xl border border-primary-v2/30 bg-selected-v2"
+          className="h-20 w-20 items-center justify-center rounded-3xl border border-primary/30 bg-primary/15"
         >
           <AppIcon
             icon={Bot}
@@ -50,7 +50,7 @@ export function AICoachCard({
             strokeWidth={1.4}
             className="text-link-v2"
           />
-          <View className="mt-1 h-1.5 w-6 rounded-full bg-primary-v2" />
+          <View className="mt-1 h-1.5 w-6 rounded-full bg-primary" />
         </View>
       </View>
       <View className="mt-4 flex-row flex-wrap items-center gap-2">
@@ -62,7 +62,7 @@ export function AICoachCard({
             </AppText>
           </View>
         )}
-        <AppText variant="xs" className="text-text-muted-v2">
+        <AppText variant="xs" className="text-text-secondary">
           Avg response {responseTime}
         </AppText>
       </View>

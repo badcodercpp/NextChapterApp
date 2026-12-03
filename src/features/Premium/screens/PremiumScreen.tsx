@@ -2,7 +2,6 @@ import {
   APP_PATTERN_ARTWORK_VARIANTS,
   AppHeroArtwork,
   AppIcon,
-  AppLoadingModal,
   AppMountainArtwork,
   AppPatternArtwork,
   AppPressable,
@@ -27,6 +26,7 @@ import { StyleSheet, View } from 'react-native';
 
 import LinearGradient from 'react-native-linear-gradient';
 import { AccessLevel, useMyAccessQuery } from '@/__generated__/graphql';
+import { PremiumPlansSkeleton } from '@/features/Premium/components/PremiumPlansSkeleton';
 import { cn } from '@/utils';
 import { useCallback } from 'react';
 import { useCSSVariable } from 'uniwind';
@@ -63,8 +63,11 @@ export function PremiumScreen() {
   useFocusEffect(refreshAccess);
 
   const plans = availablePlans ?? [];
+  // One loading state for both requests, so the list never shows half-ready.
+  const isLoading = isPending || isFetching || (!access && !isError);
+  const visiblePlans = isLoading ? [] : plans;
   const purchasablePlans = canChoose
-    ? plans.filter(plan => plan.id !== subscribedPlanId)
+    ? visiblePlans.filter(plan => plan.id !== subscribedPlanId)
     : [];
   const selectedPlan =
     purchasablePlans.find(plan => plan.id === selectedPlanId) ??
@@ -119,7 +122,7 @@ export function PremiumScreen() {
             <View className="flex-row items-center">
               <View className="flex-1">
                 <AppText variant="md" className="font-bold text-text-v2">
-                  Outdated
+                  KhudSe
                   <AppText variant="md" className="font-bold text-link-v2">
                     .me
                   </AppText>
@@ -172,31 +175,25 @@ export function PremiumScreen() {
           </View>
 
           <View className="mt-6">
-            {!canChoose && (
+            {isLoading && <PremiumPlansSkeleton />}
+            {!isLoading && !canChoose && (
               <View className="mb-2">
                 <AppText variant="sm" className="text-text-muted-v2">
-                  {isFetching || (!access && !isError)
-                    ? 'Checking your current plan...'
-                    : 'Unable to verify your current plan.'}
+                  Unable to verify your current plan.
                 </AppText>
-                {!isFetching && (isError || access) && (
-                  <AppPressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Retry checking your plan"
-                    onPress={refreshAccess}
-                    className="self-start py-2"
-                  >
-                    <AppText
-                      variant="sm"
-                      className="font-semibold text-link-v2"
-                    >
-                      Retry
-                    </AppText>
-                  </AppPressable>
-                )}
+                <AppPressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Retry checking your plan"
+                  onPress={refreshAccess}
+                  className="self-start py-2"
+                >
+                  <AppText variant="sm" className="font-semibold text-link-v2">
+                    Retry
+                  </AppText>
+                </AppPressable>
               </View>
             )}
-            {plans.map((plan, index) => {
+            {visiblePlans.map((plan, index) => {
               const active = plan.id === selectedPlan?.id;
               const subscribed = plan.id === subscribedPlanId;
               const disabled = subscribed || !canChoose;
@@ -423,10 +420,6 @@ export function PremiumScreen() {
           </View>
         </View>
       </View>
-      <AppLoadingModal
-        visible={isPending}
-        message="Please wait fetching plans ..."
-      />
     </>
   );
 }

@@ -32,13 +32,13 @@ export function DrawerStats() {
   ];
 
   return (
-    <View className="mx-4 flex-row rounded-3xl border border-primary/40 bg-primary/15 py-2">
+    <View className="mx-4 flex-row rounded-3xl border border-border bg-surface py-2">
       {stats.map((stat, index) => (
         <View
           key={stat.id}
           className={
             index > 0
-              ? 'flex-1 items-center border-l border-primary/30'
+              ? 'flex-1 items-center border-l border-border'
               : 'flex-1 items-center'
           }
         >

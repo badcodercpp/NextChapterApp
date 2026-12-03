@@ -1,5 +1,5 @@
 import { AppIcon, AppPressable, AppText } from '@/components';
-import { ArrowRight, Crown } from 'lucide-react-native';
+import { ArrowRight, Crown, Sparkles } from 'lucide-react-native';
 
 import React from 'react';
 import { View } from 'react-native';
@@ -24,10 +24,14 @@ export function DrawerPremiumCard({ onPress }: Props) {
       accessibilityRole="button"
       accessibilityLabel={label}
       onPress={onPress}
-      className="mx-4 flex-row items-center rounded-3xl border border-primary/60 bg-primary/25 p-3"
+      className="mx-4 flex-row items-center rounded-3xl border border-primary/60 bg-primary/15 p-3"
     >
-      <View className="h-14 w-14 items-center justify-center rounded-2xl bg-primary/40">
-        <AppIcon icon={Crown} size={28} className="text-text" />
+      <View className="h-14 w-14 items-center justify-center rounded-2xl bg-primary/25">
+        <AppIcon
+          icon={isPremium ? Crown : Sparkles}
+          size={28}
+          className="text-text"
+        />
       </View>
 
       <View className="ml-3 flex-1">
@@ -39,8 +43,8 @@ export function DrawerPremiumCard({ onPress }: Props) {
         </AppText>
       </View>
 
-      <View className="ml-2 h-9 w-9 items-center justify-center rounded-full bg-white">
-        <AppIcon icon={ArrowRight} size={18} className="text-primary" />
+      <View className="ml-2 h-9 w-9 items-center justify-center rounded-full bg-primary">
+        <AppIcon icon={ArrowRight} size={18} className="text-on-primary-v2" />
       </View>
     </AppPressable>
   );

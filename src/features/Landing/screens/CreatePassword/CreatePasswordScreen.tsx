@@ -11,7 +11,6 @@ import {
   CircleCheck,
   Eye,
   EyeOff,
-  KeyRound,
   Lightbulb,
   Lock,
   Mail,
@@ -20,7 +19,7 @@ import {
 import { Controller, useWatch } from 'react-hook-form';
 import { PASSWORD_RULES, PASSWORD_TIPS } from './rules';
 
-import { View } from 'react-native';
+import { Image, View } from 'react-native';
 import { cn } from '@/utils';
 import { useCreatePassword } from './useCreatePassword';
 import { useTranslation } from 'react-i18next';
@@ -57,31 +56,37 @@ export function CreatePasswordScreen() {
       keyboard
       safeArea={false}
       safeTop={false}
-      className="bg-background-v2"
-      contentClassName="grow items-center bg-background-v2 px-4 pb-8 pt-8"
+      className="bg-background"
+      contentClassName="grow items-center bg-background px-4 pb-8 pt-8"
     >
       <View className="w-full max-w-md">
         <View className="items-center pb-6 pt-1">
-          <View className="h-24 w-24 items-center justify-center rounded-3xl bg-primary-v2">
-            <AppIcon icon={KeyRound} size={40} className="text-on-primary-v2" />
-          </View>
+          <Image
+            source={require('@/assets/images/logo.png')}
+            resizeMode="contain"
+            className="h-24 w-24 rounded-3xl"
+            accessibilityLabel="KhudSe logo"
+          />
           <AppText
             variant="4xl"
-            className="mt-6 text-center font-bold text-text-v2"
+            className="mt-6 text-center font-bold text-text"
           >
             {t('app.locale.screen.createPassword.setPassword')}
           </AppText>
-          <AppText variant="md" className="mt-3 text-center text-text-muted-v2">
+          <AppText
+            variant="md"
+            className="mt-3 text-center text-text-secondary"
+          >
             {t(
               'app.locale.screen.createPassword.createAStrongNewPasswordForYourAccount',
             )}
           </AppText>
           {maskedEmail && (
-            <View className="mt-4 flex-row items-center rounded-full border border-primary-v2 bg-surface-v2 px-4 py-2">
-              <AppIcon icon={Mail} size={16} className="text-link-v2" />
+            <View className="mt-4 flex-row items-center rounded-full border border-primary bg-surface px-4 py-2">
+              <AppIcon icon={Mail} size={16} className="text-primary" />
               <AppText
                 variant="sm"
-                className="ml-2 shrink font-semibold text-link-v2"
+                className="ml-2 shrink font-semibold text-text"
               >
                 {maskedEmail}
               </AppText>
@@ -89,10 +94,10 @@ export function CreatePasswordScreen() {
           )}
         </View>
 
-        <View className="rounded-3xl border border-border-v2 bg-surface-v2 p-5">
+        <View className="rounded-3xl border border-border bg-surface p-5">
           <AppText
             variant="sm"
-            className="mb-2 font-semibold text-text-muted-v2"
+            className="mb-2 font-semibold text-text-secondary"
           >
             {t('app.locale.screen.createPassword.newPassword')}
           </AppText>
@@ -101,22 +106,25 @@ export function CreatePasswordScreen() {
             name="createPassword.password"
             render={({ field: { value, onBlur, onChange } }) => (
               <AppInput
-                variant="v2"
                 accessibilityLabel="New Password"
                 placeholder={t(
                   'app.locale.screen.createPassword.enterNewPassword',
                 )}
                 startIcon={Lock}
-                startIconClassName="text-text-muted-v2"
+                startIconClassName="text-text-secondary"
                 secureTextEntry={!showPassword}
                 endIcon={showPassword ? Eye : EyeOff}
-                endIconClassName="text-text-muted-v2"
+                endIconClassName="text-text-secondary"
                 onEndIconPress={() => setShowPassword(!showPassword)}
                 autoCapitalize="none"
                 autoCorrect={false}
                 autoComplete="new-password"
-                containerClassName="min-h-14 rounded-2xl bg-input-v2"
-                inputClassName="text-text-v2"
+                containerClassName={cn(
+                  'min-h-14 rounded-2xl bg-background',
+                  !errors?.createPassword?.password?.message &&
+                    'border-primary/50',
+                )}
+                inputClassName="text-text"
                 onFocus={() => clearErrors('createPassword.password')}
                 onBlur={onBlur}
                 onChangeText={onChange}
@@ -138,16 +146,14 @@ export function CreatePasswordScreen() {
                   key={index}
                   className={cn(
                     'h-1 flex-1 rounded-full',
-                    index < passwordInfo.score
-                      ? 'bg-primary-v2'
-                      : 'bg-border-v2',
+                    index < passwordInfo.score ? 'bg-primary' : 'bg-border',
                   )}
                 />
               ))}
             </View>
             <AppText
               variant="sm"
-              className="font-semibold capitalize text-link-v2"
+              className="font-semibold capitalize text-primary"
             >
               {passwordInfo.strength}
             </AppText>
@@ -170,20 +176,20 @@ export function CreatePasswordScreen() {
                       'h-5 w-5 items-center justify-center rounded-full border',
                       completed
                         ? 'border-success bg-success/10'
-                        : 'border-border-v2 bg-input-v2',
+                        : 'border-border bg-background',
                     )}
                   >
                     <AppIcon
                       icon={completed ? Check : X}
                       size={12}
                       className={
-                        completed ? 'text-success' : 'text-text-muted-v2'
+                        completed ? 'text-success' : 'text-text-secondary'
                       }
                     />
                   </View>
                   <AppText
                     variant="xs"
-                    className="ml-2 flex-1 text-text-muted-v2"
+                    className="ml-2 flex-1 text-text-secondary"
                   >
                     {rule.label}
                   </AppText>
@@ -194,7 +200,7 @@ export function CreatePasswordScreen() {
 
           <AppText
             variant="sm"
-            className="mb-2 font-semibold text-text-muted-v2"
+            className="mb-2 font-semibold text-text-secondary"
           >
             {t('app.locale.screen.createPassword.confirmNewPassword')}
           </AppText>
@@ -203,24 +209,27 @@ export function CreatePasswordScreen() {
             name="createPassword.confirmPassword"
             render={({ field: { value, onBlur, onChange } }) => (
               <AppInput
-                variant="v2"
                 accessibilityLabel="Confirm New Password"
                 placeholder={t(
                   'app.locale.screen.createPassword.reEnterNewPassword',
                 )}
                 startIcon={Lock}
-                startIconClassName="text-text-muted-v2"
+                startIconClassName="text-text-secondary"
                 secureTextEntry={!showConfirmPassword}
                 endIcon={showConfirmPassword ? Eye : EyeOff}
-                endIconClassName="text-text-muted-v2"
+                endIconClassName="text-text-secondary"
                 onEndIconPress={() =>
                   setShowConfirmPassword(!showConfirmPassword)
                 }
                 autoCapitalize="none"
                 autoCorrect={false}
                 autoComplete="new-password"
-                containerClassName="min-h-14 rounded-2xl bg-input-v2"
-                inputClassName="text-text-v2"
+                containerClassName={cn(
+                  'min-h-14 rounded-2xl bg-background',
+                  !errors?.createPassword?.confirmPassword?.message &&
+                    'border-primary/50',
+                )}
+                inputClassName="text-text"
                 onFocus={() => clearErrors('createPassword.confirmPassword')}
                 onBlur={onBlur}
                 onChangeText={onChange}
@@ -234,7 +243,7 @@ export function CreatePasswordScreen() {
             accessibilityRole="button"
             accessibilityLabel="Continue"
             disabled={isPending}
-            className="mt-5 min-h-14 flex-row items-center justify-center rounded-2xl bg-primary-v2 px-4 py-4"
+            className="mt-5 min-h-14 flex-row items-center justify-center rounded-2xl bg-primary px-4 py-4"
             onPress={submitCreatePassword}
           >
             <AppIcon
@@ -251,26 +260,28 @@ export function CreatePasswordScreen() {
           </AppPressable>
         </View>
 
-        <View className="mt-4 rounded-3xl border border-info/40 bg-surface-v2 p-4">
-          <View className="mb-3 flex-row items-center">
-            <AppIcon icon={Lightbulb} size={18} className="text-info" />
+        <View className="mt-4 rounded-3xl border border-primary/30 bg-primary/10 p-5">
+          <View className="mb-1 flex-row items-center">
+            <View className="h-8 w-8 items-center justify-center rounded-full bg-primary/20">
+              <AppIcon icon={Lightbulb} size={16} className="text-primary" />
+            </View>
             <AppText
               variant="sm"
-              className="ml-2 flex-1 font-semibold text-info"
+              className="ml-3 flex-1 font-semibold text-text"
             >
               {t('app.locale.common.tipsForAStrongPassword')}
             </AppText>
           </View>
           {PASSWORD_TIPS.map(tip => (
-            <View key={tip} className="mb-2 flex-row items-start">
-              <View className="mr-2 mt-2 h-1 w-1 rounded-full bg-info" />
-              <AppText variant="xs" className="flex-1 text-text-muted-v2">
+            <View key={tip} className="mt-2 flex-row items-start">
+              <View className="mr-3 mt-1.5 h-1.5 w-1.5 rounded-full bg-primary" />
+              <AppText variant="xs" className="flex-1 text-text-secondary">
                 {tip}
               </AppText>
             </View>
           ))}
         </View>
-        <AppText variant="xs" className="mt-5 text-center text-text-muted-v2">
+        <AppText variant="xs" className="mt-5 text-center text-text-muted">
           {t('app.locale.common.yourPrivacyIsOurPrivacy')}
         </AppText>
       </View>

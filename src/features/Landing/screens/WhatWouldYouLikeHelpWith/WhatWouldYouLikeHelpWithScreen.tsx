@@ -9,11 +9,10 @@ import {
   AppText,
 } from '@/components';
 import { ArrowRight, Check, Lock } from 'lucide-react-native';
-import { ScrollView, View } from 'react-native';
+import { Image, ScrollView, View } from 'react-native';
 
 import { Controller } from 'react-hook-form';
 import { GOALS } from '../../constants';
-import { LayoutTopImageComponent } from '@/features/Landing/components/LayoutTopImageComponent';
 import { cn } from '@/utils';
 import { useTranslation } from 'react-i18next';
 import { useWhatWouldYouLikeHelpWith } from './useWhatWouldYouLikeHelpWith';
@@ -31,11 +30,14 @@ export function WhatWouldYouLikeHelpWithScreen() {
       contentClassName="flex-1 bg-background"
       safeArea={false}
     >
-      <LayoutTopImageComponent
-        source={require('@/assets/images/landing-background.png')}
-      />
       <View className="flex-1 px-4">
-        <View className="mb-4 items-center">
+        <View className="mb-4 mt-4 items-center">
+          <Image
+            source={require('@/assets/images/logo.png')}
+            resizeMode="contain"
+            className="mb-4 h-24 w-24 rounded-3xl"
+            accessibilityLabel="KhudSe logo"
+          />
           <AppText variant="4xl" className="text-center font-bold text-text">
             {t(
               'app.locale.screen.whatWouldYouLikeHelpWithScreen.whatWouldYouLike',
@@ -65,14 +67,16 @@ export function WhatWouldYouLikeHelpWithScreen() {
             render={({ field: { value, onChange } }) => (
               <View className="flex-1">
                 {GOALS.map((goal, index) => {
-                  const selected = value.includes(goal.id);
+                  const selected = value?.includes(goal.id);
 
                   return (
                     <AppPressable
                       key={goal.id}
                       className="mb-3"
                       onPress={() =>
-                        onChange(Array.from(new Set([...value, goal.id])))
+                        onChange(
+                          Array.from(new Set([...(value ?? []), goal.id])),
+                        )
                       }
                     >
                       <AppCard
@@ -80,7 +84,7 @@ export function WhatWouldYouLikeHelpWithScreen() {
                           'flex-row items-center overflow-hidden rounded-2xl border p-3',
                           selected
                             ? 'border-primary bg-primary/25'
-                            : 'border-white/10 bg-white/5',
+                            : 'border-border bg-surface',
                         )}
                       >
                         <AppPatternArtwork
@@ -93,7 +97,7 @@ export function WhatWouldYouLikeHelpWithScreen() {
                           iconClassName="right-0 -bottom-4"
                           className="w-1/3 opacity-60"
                         />
-                        <View className="h-12 w-12 items-center justify-center rounded-xl bg-white/10">
+                        <View className="h-12 w-12 items-center justify-center rounded-xl bg-primary/10">
                           <AppIcon
                             icon={goal.icon}
                             size={24}
@@ -123,7 +127,7 @@ export function WhatWouldYouLikeHelpWithScreen() {
                             <AppIcon
                               icon={Check}
                               size={16}
-                              className="text-white"
+                              className="text-on-primary-v2"
                             />
                           )}
                         </View>

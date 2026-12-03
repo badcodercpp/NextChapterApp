@@ -20,7 +20,7 @@ interface AccountSettingsProps {
 const ACCOUNT_ITEMS: AccountSettingItem[] = [
   {
     id: 'sign-out',
-    title: 'Sign Out',
+    title: 'Log Out',
     subtitle: 'Log out of your account',
     icon: LogOut,
     destructive: true,

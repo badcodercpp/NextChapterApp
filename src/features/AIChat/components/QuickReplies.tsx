@@ -49,7 +49,7 @@ export function QuickReplies({
     <View className="pb-2 pt-2">
       <AppText
         variant="xs"
-        className="mb-3 font-semibold tracking-wide text-text-muted-v2"
+        className="mb-3 font-semibold tracking-wide text-text-secondary"
       >
         QUICK REPLIES
       </AppText>
@@ -57,11 +57,11 @@ export function QuickReplies({
         <></>
       ) : (
         <View className="flex-row  gap-2">
-          <ScrollView horizontal>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
             {replies.map((reply, index) => {
               const style = REPLY_STYLES[index] ?? {
                 icon: Sparkles,
-                container: 'border-border-v2 bg-surface-v2',
+                container: 'border-border bg-surface',
                 text: 'text-link-v2',
               };
               return (
@@ -74,7 +74,7 @@ export function QuickReplies({
                   onPress={() => {
                     if (!isBootstrapPending) onSend?.({ message: reply });
                   }}
-                  className={`mr-4 min-h-11 max-w-full flex-row items-center gap-2 rounded-full border px-3 py-2 ${
+                  className={`mr-2 min-h-11 max-w-full flex-row items-center gap-2 rounded-full border px-3 py-2 ${
                     style.container
                   } ${isBootstrapPending ? 'opacity-50' : ''}`}
                 >

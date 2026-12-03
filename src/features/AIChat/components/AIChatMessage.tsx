@@ -6,7 +6,7 @@ import { View } from 'react-native';
 
 export function CoachAvatar() {
   return (
-    <View className="mr-2 h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary-v2">
+    <View className="mr-2 h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary">
       <AppIcon icon={Bot} size={20} className="text-on-primary-v2" />
     </View>
   );
@@ -27,8 +27,8 @@ export function AIChatMessage({ message }: ChatMessageProps) {
           <View
             className={`rounded-3xl px-4 py-3 ${
               isUser
-                ? 'rounded-br-lg bg-primary-v2'
-                : 'rounded-bl-lg border border-border-v2 bg-input-v2'
+                ? 'rounded-br-lg bg-primary'
+                : 'rounded-bl-lg border border-border bg-surface'
             }`}
           >
             <AppExpandableText
@@ -36,7 +36,7 @@ export function AIChatMessage({ message }: ChatMessageProps) {
               variant="md"
               collapsedLines={6}
               textClassName={`leading-6 ${
-                isUser ? 'text-on-primary-v2' : 'text-text-v2'
+                isUser ? 'text-on-primary-v2' : 'text-text'
               }`}
               buttonTextClassName={
                 isUser ? 'text-on-primary-v2' : 'text-link-v2'
@@ -50,7 +50,7 @@ export function AIChatMessage({ message }: ChatMessageProps) {
           isUser ? 'justify-end' : 'ml-12'
         }`}
       >
-        <AppText variant="xs" className="text-text-muted-v2">
+        <AppText variant="xs" className="text-text-secondary">
           {message.createdAt}
         </AppText>
         {isUser && message.status && (
