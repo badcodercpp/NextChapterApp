@@ -1,3 +1,4 @@
+import { BE_API_URL } from '@env';
 import type { BaseQueryApi } from '@reduxjs/toolkit/query';
 import { GraphQLClient } from 'graphql-request';
 import { createApi } from '@reduxjs/toolkit/query/react';
@@ -18,7 +19,7 @@ interface GraphQLArgs {
   variables?: Record<string, unknown> | void;
 }
 
-const GRAPHQL_URL = 'http://localhost:3000/graphql';
+const GRAPHQL_URL = BE_API_URL;
 
 const client = new GraphQLClient(GRAPHQL_URL);
 

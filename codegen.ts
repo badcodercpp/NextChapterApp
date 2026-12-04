@@ -1,7 +1,19 @@
 import type { CodegenConfig } from '@graphql-codegen/cli';
+import dotenv from 'dotenv';
+import path from 'path';
+
+dotenv.config({
+  path: path.resolve(process.cwd(), '.env'),
+});
+
+const BE_API_URL = process.env.BE_API_URL;
+
+if (!BE_API_URL) {
+  throw new Error('BE_API_URL is missing from .env');
+}
 
 const config: CodegenConfig = {
-  schema: 'http://localhost:3000/graphql',
+  schema: process.env.BE_API_URL,
 
   documents: ['!src/__generated__/**', 'src/**/*.gql'],
 
