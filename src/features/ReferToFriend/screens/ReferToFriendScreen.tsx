@@ -234,7 +234,8 @@ export function ReferToFriendScreen() {
             Referral Rewards
           </AppText>
           <AppText variant="sm" className="text-text-muted-v2">
-            Both you and your friend unlock premium benefits.
+            You both earn a free daily session when your friend completes their
+            first session.
           </AppText>
         </View>
         <AppIcon icon={ChevronRight} size={22} className="text-text-muted-v2" />

@@ -29,12 +29,16 @@ export const useReferToFriend = () => {
   const referralLink = myReferral?.inviteLink ?? '';
   const referralCode = myReferral?.code ?? '';
 
+  const rewardDays = myReferral?.rewardDays ?? 1;
+  const rewardText =
+    rewardDays === 1
+      ? 'a free daily session'
+      : `${rewardDays} free daily sessions`;
+
   const handleInvite = async () => {
     try {
       await Share.share({
-        message: `Join me on KhudSe and let's support each other's wellness journey. Use my code ${referralCode} for ${
-          myReferral?.rewardDays ?? 1
-        } premium day: ${referralLink}`,
+        message: `Join me on KhudSe and let's support each other's wellness journey. Sign up with my code ${referralCode} — once you complete your first daily session, we both earn ${rewardText}: ${referralLink}`,
       });
     } catch {
       showToast('Unable to open the share sheet', 'error');
@@ -75,5 +79,7 @@ export const useReferToFriend = () => {
     referralLink,
     referralCode,
     copyToClipboard,
+    myReferral,
+    rewardText,
   };
 };
