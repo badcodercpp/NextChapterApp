@@ -9,6 +9,7 @@ import { selectActiveJourney, selectMyRecovery } from '@/state/selectors';
 
 import { View } from 'react-native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface ProfileStat {
   id: string;
@@ -24,33 +25,35 @@ export function ProfileStats({}: ProfileStatsProps) {
   const { data: activeJourney } = useSelector(selectActiveJourney);
   const { data: myRecovery } = useSelector(selectMyRecovery);
 
+  const { t } = useTranslation();
+
   const stats: ProfileStat[] = [
     {
       id: 'days-active',
       artwork: 'grid',
       value: activeJourney?.currentDay ?? 1,
-      label: 'Days',
+      label: t('app.locale.screen.misc.days'),
       icon: CalendarDays,
     },
     {
       id: 'tasks-completed',
       artwork: 'rings',
       value: 48,
-      label: 'Tasks Completed',
+      label: t('app.locale.screen.misc.tasksCompleted'),
       icon: CircleCheck,
     },
     {
       id: 'day-streak',
       artwork: 'waves',
       value: activeJourney?.currentDay ?? 1,
-      label: 'Day Streak',
+      label: t('app.locale.screen.misc.dayStreak'),
       icon: Flame,
     },
     {
       id: 'recovery-score',
       artwork: 'sparkles',
       value: myRecovery?.overallScore ?? 0,
-      label: 'Recovery Score',
+      label: t('app.locale.screen.misc.recoveryScore'),
       icon: Star,
     },
   ];

@@ -183,7 +183,9 @@ export function VerifyEmailScreen() {
                     className="mt-2 text-center text-error"
                   >
                     {error.message ||
-                      'Please enter the complete verification code.'}
+                      t(
+                        'app.locale.screen.misc.pleaseEnterCompleteVerificationCode',
+                      )}
                   </AppText>
                 )}
 

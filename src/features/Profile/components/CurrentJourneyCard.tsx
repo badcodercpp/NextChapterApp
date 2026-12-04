@@ -17,6 +17,7 @@ import { format } from 'date-fns';
 import { properCase } from '@/utils/strings';
 import { useCSSVariable } from 'uniwind';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface CurrentJourneyCardProps {
   onPress?: () => void;
@@ -25,6 +26,9 @@ interface CurrentJourneyCardProps {
 export function CurrentJourneyCard({ onPress }: CurrentJourneyCardProps) {
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const { data: activeJourney } = useSelector(selectActiveJourney);
+
+  const { t } = useTranslation();
+
   const primary = useCSSVariable('--color-primary-v2');
   const accent = typeof primary === 'string' ? primary : '#7c3aed';
 
@@ -81,7 +85,7 @@ export function CurrentJourneyCard({ onPress }: CurrentJourneyCardProps) {
 
         <View className="flex-1">
           <AppText variant="sm" className="font-semibold text-link-v2">
-            Current Journey
+            {t('app.locale.screen.misc.currentJourney')}
           </AppText>
           <AppText
             variant="xl"
@@ -110,8 +114,8 @@ export function CurrentJourneyCard({ onPress }: CurrentJourneyCardProps) {
 
       <View className="mt-4 flex-row items-center justify-between border-t border-border-v2 pt-3">
         <AppText variant="sm" className="text-text-muted-v2">
-          Day {activeJourney?.currentDay} of{' '}
-          {applicationConfig?.totalProgramDays}
+          {t('app.locale.screen.misc.day')} {activeJourney?.currentDay}{' '}
+          {t('app.locale.screen.misc.of')} {applicationConfig?.totalProgramDays}
         </AppText>
         <AppText variant="sm" className="font-semibold text-link-v2">
           {progress}%

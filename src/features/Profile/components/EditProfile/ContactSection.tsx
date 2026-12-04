@@ -6,6 +6,7 @@ import { MasterFormData } from '@/form/types';
 import { View } from 'react-native';
 import { selectMe } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface ContactSectionProps {}
 
@@ -15,6 +16,9 @@ export function ContactSection({}: ContactSectionProps) {
     formState: { errors },
     clearErrors,
   } = useFormContext<MasterFormData>();
+
+  const { t } = useTranslation();
+
   const { data: me } = useSelector(selectMe);
 
   return (
@@ -27,13 +31,13 @@ export function ContactSection({}: ContactSectionProps) {
           variant="md"
           className="font-semibold uppercase tracking-[2.5px] text-text-muted-v2"
         >
-          Contact
+          {t('app.locale.screen.misc.contact')}
         </AppText>
       </View>
 
       {/* Mobile Number */}
       <AppText variant="md" className="mb-2 px-2 text-text-v2">
-        Mobile Number
+        {t('app.locale.screen.misc.mobileNumber')}
       </AppText>
 
       <Controller
@@ -41,7 +45,7 @@ export function ContactSection({}: ContactSectionProps) {
         name="updateProfile.phone"
         render={({ field: { onChange, onBlur, value } }) => (
           <AppInput
-            placeholder="Enter your mobile number"
+            placeholder={t('app.locale.screen.misc.enterMobileNumber')}
             value={value ?? ''}
             onChangeText={onChange}
             onBlur={onBlur}
@@ -60,7 +64,7 @@ export function ContactSection({}: ContactSectionProps) {
 
       {/* Email */}
       <AppText variant="md" className="mb-2 px-2 text-text-v2">
-        Email Address
+        {t('app.locale.screen.misc.emailAddress')}
       </AppText>
       <AppInput
         value={me?.email}

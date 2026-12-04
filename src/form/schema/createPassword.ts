@@ -1,15 +1,17 @@
 import * as z from 'zod';
 
+import { getLocaleString } from '@/utils';
+
 export const passwordValidation = z
   .string()
-  .min(8, 'Password must be at least 8 characters long')
-  .max(20, 'Password must not exceed 20 characters')
-  .regex(/[A-Z]/, 'Password must contain at least one uppercase letter')
-  .regex(/[a-z]/, 'Password must contain at least one lowercase letter')
-  .regex(/[0-9]/, 'Password must contain at least one number')
+  .min(8, getLocaleString('app.locale.formError.passwordTooShort'))
+  .max(20, getLocaleString('app.locale.formError.passwordTooLong'))
+  .regex(/[A-Z]/, getLocaleString('app.locale.formError.passwordUppercase'))
+  .regex(/[a-z]/, getLocaleString('app.locale.formError.passwordLowercase'))
+  .regex(/[0-9]/, getLocaleString('app.locale.formError.passwordNumber'))
   .regex(
     /[^A-Za-z0-9]/,
-    'Password must contain at least one special character',
+    getLocaleString('app.locale.formError.passwordSpecialChar'),
   );
 
 export const createPasswordSchema = z
@@ -18,6 +20,6 @@ export const createPasswordSchema = z
     confirmPassword: passwordValidation,
   })
   .refine(data => data.password === data.confirmPassword, {
-    message: 'Passwords must match',
+    message: getLocaleString('app.locale.formError.passwordsMustMatch'),
     path: ['confirmPassword'], // Assigns the error to the confirm field
   });

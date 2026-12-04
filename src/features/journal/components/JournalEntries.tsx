@@ -11,6 +11,7 @@ import { JournalEntryCard } from './JournalEntryCard';
 import React from 'react';
 import { selectRecentJournalEntries } from '@/state/selectors/api/recentJournalEntries';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface JournalEntriesProps {
   origin: keyof typeof JournalRoutes;
@@ -22,6 +23,8 @@ export function JournalEntries({ origin, lockExempt }: JournalEntriesProps) {
     selectRecentJournalEntries,
   );
 
+  const { t } = useTranslation();
+
   const navigation = useNavigation<NavigationProp<JournalStackParamList>>();
 
   return (
@@ -31,7 +34,7 @@ export function JournalEntries({ origin, lockExempt }: JournalEntriesProps) {
         <View className="flex-1 flex-row items-center">
           <AppIcon icon={BookOpen} size={24} className="mr-2 text-link-v2" />
           <AppText variant="lg" className="flex-1 font-semibold text-text-v2">
-            Your Journal Entries
+            {t('app.locale.screen.misc.yourJournalEntries')}
           </AppText>
         </View>
         <Pressable
@@ -40,7 +43,7 @@ export function JournalEntries({ origin, lockExempt }: JournalEntriesProps) {
           className="flex-row items-center rounded-full border border-primary-v2/30 bg-primary-v2/5 px-3 py-2"
         >
           <AppText variant="sm" className="font-semibold text-link-v2">
-            View all
+            {t('app.locale.screen.misc.viewAll')}
           </AppText>
           <AppIcon
             icon={ChevronRight}

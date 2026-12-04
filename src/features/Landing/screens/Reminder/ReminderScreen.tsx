@@ -14,29 +14,32 @@ import { LandingNavigationProp } from '@/features/Landing/navigation/types';
 import { useNavigation } from '@react-navigation/native';
 import { useReminder } from './useReminder';
 import { useState } from 'react';
-
-const REMINDER_BENEFITS = [
-  {
-    icon: Heart,
-    title: 'Daily check-ins',
-    description: 'A gentle nudge to reflect and feel seen, every day.',
-  },
-  {
-    icon: CalendarDays,
-    title: 'Stay consistent',
-    description: 'Build healthy habits with small, meaningful reminders.',
-  },
-  {
-    icon: Moon,
-    title: "You're in control",
-    description: 'Choose what you receive and when. You can change it anytime.',
-  },
-];
+import { useTranslation } from 'react-i18next';
 
 export function ReminderScreen() {
   const [enabled, setEnabled] = useState(true);
   const { submitReminder, skipReminder } = useReminder();
   const navigation = useNavigation<LandingNavigationProp>();
+
+  const { t } = useTranslation();
+
+  const REMINDER_BENEFITS = [
+    {
+      icon: Heart,
+      title: t('app.locale.screen.misc.dailyCheckIns'),
+      description: t('app.locale.screen.misc.dailyCheckInsDescription'),
+    },
+    {
+      icon: CalendarDays,
+      title: t('app.locale.screen.misc.stayConsistent'),
+      description: t('app.locale.screen.misc.stayConsistentDescription'),
+    },
+    {
+      icon: Moon,
+      title: t('app.locale.screen.misc.youReInControl'),
+      description: t('app.locale.screen.misc.youReInControlDescription'),
+    },
+  ];
 
   return (
     <AppScreen
@@ -63,17 +66,16 @@ export function ReminderScreen() {
             variant="3xl"
             className="mt-5 text-center font-bold text-text-v2"
           >
-            Stay on track with
+            {t('app.locale.screen.misc.stayOnTrackWith')}
           </AppText>
           <AppText variant="3xl" className="text-center font-bold text-link-v2">
-            gentle reminders
+            {t('app.locale.screen.misc.gentleReminders')}
           </AppText>
           <AppText
             variant="sm"
             className="mt-3 text-center leading-body text-text-muted-v2"
           >
-            We'll send you kind, timely reminders to help you reflect, heal and
-            grow.
+            {t('app.locale.screen.misc.weWillSendYouReminders')}
           </AppText>
         </View>
 
@@ -110,7 +112,7 @@ export function ReminderScreen() {
                 variant="md"
                 className="ml-3 flex-1 font-semibold text-text-v2"
               >
-                Gentle reminders
+                {t('app.locale.screen.misc.gentleRemindersTitle')}
               </AppText>
             </View>
             <Switch
@@ -123,8 +125,7 @@ export function ReminderScreen() {
             />
           </View>
           <AppText variant="sm" className="mt-2 text-text-muted-v2">
-            Would you like to receive gentle reminders? You can turn this off
-            anytime in settings.
+            {t('app.locale.screen.misc.gentleRemindersDescription')}
           </AppText>
         </View>
 
@@ -136,7 +137,7 @@ export function ReminderScreen() {
             onPress={submitReminder}
           >
             <AppText variant="lg" className="font-semibold text-on-primary-v2">
-              Continue
+              {t('app.locale.common.continue')}
             </AppText>
             <View className="ml-3">
               <AppIcon
@@ -153,7 +154,7 @@ export function ReminderScreen() {
             onPress={skipReminder}
           >
             <AppText variant="sm" className="font-semibold text-link-v2">
-              Maybe later
+              {t('app.locale.screen.misc.maybeLater')}
             </AppText>
           </AppPressable>
           <View className="mt-2 flex-row items-center justify-center">
@@ -162,7 +163,7 @@ export function ReminderScreen() {
               variant="xs"
               className="ml-2 text-center text-text-muted-v2"
             >
-              Your privacy is our privacy.
+              {t('app.locale.common.yourPrivacyIsOurPrivacy')}
             </AppText>
           </View>
         </View>

@@ -1,8 +1,5 @@
 import { AppIcon, AppText } from '@/components';
 import { Pressable, View } from 'react-native';
-
-import { BookOpen } from 'lucide-react-native';
-import React from 'react';
 import Svg, {
   Defs,
   Ellipse,
@@ -11,7 +8,11 @@ import Svg, {
   Path,
   Stop,
 } from 'react-native-svg';
+
+import { BookOpen } from 'lucide-react-native';
+import React from 'react';
 import { useResolveClassNames } from 'uniwind';
+import { useTranslation } from 'react-i18next';
 
 interface JournalEmptyCardProps {
   onPress?: () => void;
@@ -23,6 +24,9 @@ export function JournalEmptyCard({ onPress }: JournalEmptyCardProps) {
   const { color: highlightColor } = useResolveClassNames('text-link-v2');
   const { backgroundColor: shadeColor } =
     useResolveClassNames('bg-selected-v2');
+
+  const { t } = useTranslation();
+
   const primary = primaryColor?.toString();
   const highlight = highlightColor?.toString();
   const shade = shadeColor?.toString();
@@ -51,11 +55,11 @@ export function JournalEmptyCard({ onPress }: JournalEmptyCardProps) {
             />
           </View>
           <AppText variant="xl" className="font-bold leading-7 text-text-v2">
-            Write. Reflect. Heal.
+            {t('app.locale.screen.misc.writeReflectHeal')}
           </AppText>
 
           <AppText variant="sm" className="mt-2 leading-5 text-text-muted-v2">
-            Your thoughts matter. Let it out, one step at a time.
+            {t('app.locale.screen.misc.yourThoughtsMatter')}
           </AppText>
         </View>
 

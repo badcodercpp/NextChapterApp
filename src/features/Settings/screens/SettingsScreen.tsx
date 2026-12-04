@@ -20,6 +20,7 @@ import React from 'react';
 import { TLanguageCode } from '@/translation/types';
 import { View } from 'react-native';
 import { useSettingsBootstrap } from '../hooks/useSettingsBootstrap';
+import { useTranslation } from 'react-i18next';
 
 export const SettingsScreen = () => {
   const {
@@ -35,10 +36,12 @@ export const SettingsScreen = () => {
     setShowThemeSheet,
   } = useSettingsBootstrap();
 
+  const { t } = useTranslation();
+
   const rows = [
     {
       key: 'language',
-      title: 'Language',
+      title: t('app.locale.screen.misc.language'),
       value: selectedLanguage,
       icon: Globe,
       artwork: 'grid' as const,
@@ -47,7 +50,7 @@ export const SettingsScreen = () => {
     },
     {
       key: 'theme',
-      title: 'Theme',
+      title: t('app.locale.screen.misc.theme'),
       value: selectedTheme,
       icon: Palette,
       artwork: 'bubbles' as const,
@@ -74,13 +77,13 @@ export const SettingsScreen = () => {
           </View>
           <View className="ml-4 flex-1">
             <AppText variant="xl" className="font-bold text-text-v2">
-              Make it{' '}
+              {t('app.locale.screen.misc.makeIt')}{' '}
               <AppText variant="xl" className="font-bold text-link-v2">
-                yours
+                {t('app.locale.screen.misc.yours')}
               </AppText>
             </AppText>
             <AppText variant="sm" className="mt-1 text-text-muted-v2">
-              Customize your KhudSe experience
+              {t('app.locale.screen.misc.customizeYourKhudSeExperience')}
             </AppText>
           </View>
         </View>
@@ -91,7 +94,7 @@ export const SettingsScreen = () => {
         variant="sm"
         className="mb-3 mt-6 px-1 font-semibold uppercase tracking-wide text-text-muted-v2"
       >
-        Preferences
+        {t('app.locale.screen.misc.preferences')}
       </AppText>
 
       <View className="gap-3">
@@ -129,11 +132,10 @@ export const SettingsScreen = () => {
           <AppIcon icon={Sparkles} size={20} className="text-link-v2" />
         </View>
         <AppText variant="md" className="mt-3 font-semibold text-text-v2">
-          Your journey, your way
+          {t('app.locale.screen.misc.yourJourneyYourWay')}
         </AppText>
         <AppText variant="sm" className="mt-1 pr-16 text-text-muted-v2">
-          Pick the language and look that feel most comfortable as you move
-          forward.
+          {t('app.locale.screen.misc.pickLanguageAndLook')}
         </AppText>
       </View>
 

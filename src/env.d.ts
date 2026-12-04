@@ -6,6 +6,8 @@ declare module '@env' {
   export const IPFY_API_URL: string;
   export const ANDROID_PACKAGE_ID: string;
   export const IOS_APP_STORE_URL: string;
+  export const SUPPORT_EMAIL: string;
+  export const APP_DISPLAY_NAME: string;
   // Add any other environment variables you use here, for example:
   // export const API_URL: string;
 }

@@ -1,26 +1,21 @@
+import { AppCardDecoration, AppIcon, AppText } from '@/components';
 import { Pressable, View } from 'react-native';
 import Svg, {
   Circle,
   Defs,
-  LinearGradient,
   Line,
+  LinearGradient,
   Path,
   Stop,
 } from 'react-native-svg';
 
-import { AppCardDecoration, AppIcon, AppText } from '@/components';
 import { ChartColumn } from 'lucide-react-native';
 import { format } from 'date-fns';
 import { selectMoodThisWeek } from '@/state/selectors';
+import { useCSSVariable } from 'uniwind';
 import { useSelector } from 'react-redux';
 import { useState } from 'react';
-import { useCSSVariable } from 'uniwind';
-
-const MOOD_FILTERS = [
-  { key: 'all', label: 'All' },
-  { key: 'before', label: 'Before' },
-  { key: 'after', label: 'After' },
-] as const;
+import { useTranslation } from 'react-i18next';
 
 interface MoodEntry {
   day: string;
@@ -54,6 +49,15 @@ export function MoodThisWeek({}: MoodThisWeekProps) {
   const primary = useCSSVariable('--color-primary-v2');
   const divider = useCSSVariable('--color-border-v2');
   const surface = useCSSVariable('--color-surface-v2');
+
+  const { t } = useTranslation();
+
+  const MOOD_FILTERS = [
+    { key: 'all', label: t('app.locale.screen.misc.all') },
+    { key: 'before', label: t('app.locale.screen.misc.before') },
+    { key: 'after', label: t('app.locale.screen.misc.after') },
+  ] as const;
+
   const chartColor = typeof primary === 'string' ? primary : '#A936FF';
   const gridColor = typeof divider === 'string' ? divider : '#6D5A91';
   const dotFill = typeof surface === 'string' ? surface : '#FFFFFF';
@@ -131,7 +135,7 @@ export function MoodThisWeek({}: MoodThisWeekProps) {
         <View className="flex-row items-center gap-2">
           <AppIcon icon={ChartColumn} size={20} className="text-link-v2" />
           <AppText variant="md" className="font-semibold text-text-v2">
-            Mood This Week
+            {t('app.locale.screen.misc.moodThisWeek')}
           </AppText>
         </View>
 

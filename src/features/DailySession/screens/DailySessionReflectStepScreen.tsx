@@ -22,6 +22,7 @@ import React from 'react';
 import { View } from 'react-native';
 import { useDailySessionReflectStep } from '../hooks/useDailySessionReflectStep';
 import { useOptimisticSessionEndMoodUpdate } from '../hooks/useOptimisticSessionEndMoodUpdate';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionReflectStepScreen() {
   const { optimisticDailySessionEndMoods, updateDailySessionEndMoods } =
@@ -32,6 +33,8 @@ export function DailySessionReflectStepScreen() {
     isPendingUpdateSessionReflectionQuery,
     goToNextStep,
   } = useDailySessionReflectStep();
+
+  const { t } = useTranslation();
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -48,7 +51,7 @@ export function DailySessionReflectStepScreen() {
         <MoodSelector
           variant="journal"
           collapsedCount={6}
-          description="Check in with your emotions right now."
+          description={t('app.locale.screen.misc.checkInWithYourEmotions')}
           value={optimisticDailySessionEndMoods}
           setValue={updateDailySessionEndMoods}
         />
@@ -62,7 +65,7 @@ export function DailySessionReflectStepScreen() {
               className="mr-2 text-link-v2"
             />
             <AppText variant="sm" className="flex-1 text-text-v2">
-              Anything else you want to say?
+              {t('app.locale.screen.misc.anythingElse')}
             </AppText>
           </View>
           <ReflectionAddiotionalUserMessageInputCard />
@@ -70,7 +73,7 @@ export function DailySessionReflectStepScreen() {
       </View>
       <View className="mt-4">
         <AppButton
-          title="Continue"
+          title={t('app.locale.common.continue')}
           size="lg"
           fullWidth
           className="mb-0"
@@ -81,17 +84,19 @@ export function DailySessionReflectStepScreen() {
       <View className="mt-4">
         <RememberCard
           themed
-          title="Remember"
-          message="Reflection turns experiences into growth."
+          title={t('app.locale.screen.misc.remember')}
+          message={t(
+            'app.locale.screen.misc.reflectionTurnsExperiencesIntoGrowth',
+          )}
         />
       </View>
       <AppLoadingModal
         visible={isPendingCurrentSessionReflectionQuery}
-        message="Please wait fetching your reflection ..."
+        message={t('app.locale.screen.misc.pleaseWaitFetchingReflection')}
       />
       <AppLoadingModal
         visible={isPendingUpdateSessionReflectionQuery}
-        message="Please wait updating your reflection ..."
+        message={t('app.locale.screen.misc.pleaseWaitUpdatingReflection')}
       />
     </AppAuthenticatedLayout>
   );

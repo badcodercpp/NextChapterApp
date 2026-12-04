@@ -3,6 +3,8 @@ import {
   Brain,
   Infinity as InfinityIcon,
 } from 'lucide-react-native';
+
+import { getLocaleString } from '@/utils';
 export type PlanId = 'annual' | 'quarterly' | 'monthly';
 
 export const PLANS = [
@@ -39,9 +41,9 @@ export const HIGHLIGHTS = [
 ];
 
 export const BENEFITS = [
-  'Access to all premium journeys',
-  'Personalized AI coaching & support',
-  'Advanced mood & recovery insights',
-  'Export your journal and progress',
-  'Cancel anytime',
+  getLocaleString('app.locale.screen.misc.accessToAllPremiumJourneys'),
+  getLocaleString('app.locale.screen.misc.personalizedAiCoaching'),
+  getLocaleString('app.locale.screen.misc.advancedMoodInsights'),
+  getLocaleString('app.locale.screen.misc.exportJournal'),
+  getLocaleString('app.locale.screen.misc.cancelAnytime'),
 ];

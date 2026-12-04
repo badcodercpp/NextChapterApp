@@ -8,6 +8,7 @@ import {
   AppScreen,
   AppText,
 } from '@/components';
+import { AccessLevel, useMyAccessQuery } from '@/__generated__/graphql';
 import {
   ArrowRight,
   CalendarDays,
@@ -24,21 +25,25 @@ import {
 import { BENEFITS, HIGHLIGHTS } from '@/features/Premium/constants/plans';
 import { StyleSheet, View } from 'react-native';
 
+import { APP_DISPLAY_NAME } from '@env';
 import LinearGradient from 'react-native-linear-gradient';
-import { AccessLevel, useMyAccessQuery } from '@/__generated__/graphql';
 import { PremiumPlansSkeleton } from '@/features/Premium/components/PremiumPlansSkeleton';
 import { cn } from '@/utils';
-import { useCallback } from 'react';
 import { useCSSVariable } from 'uniwind';
+import { useCallback } from 'react';
 import { useFocusEffect } from '@react-navigation/native';
 import { usePlan } from '@/features/Premium/hooks/usePlan';
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 const PLAN_ARTWORK_ICONS = [Sun, Sprout, Heart, Flower2, Sparkles, Star, Crown];
 
 export function PremiumScreen() {
   const [selectedPlanId, setSelectedPlanId] = useState<string | null>(null);
   const primary = useCSSVariable('--color-primary-v2');
+
+  const { t } = useTranslation();
+
   const accent =
     typeof primary === 'string' && /^#[0-9a-f]{6}$/i.test(primary)
       ? primary
@@ -122,17 +127,16 @@ export function PremiumScreen() {
             <View className="flex-row items-center">
               <View className="flex-1">
                 <AppText variant="md" className="font-bold text-text-v2">
-                  KhudSe
-                  <AppText variant="md" className="font-bold text-link-v2">
-                    .me
-                  </AppText>
+                  {APP_DISPLAY_NAME}
                 </AppText>
                 <AppText variant="3xl" className="mt-2 font-bold text-text-v2">
-                  Unlock Your Complete{' '}
+                  {t(
+                    'app.locale.screen.misc.unlockYourCompleteWellnessJourney',
+                  )}{' '}
                   <AppText variant="3xl" className="font-bold text-link-v2">
-                    Wellness
+                    {t('app.locale.screen.misc.wellness')}
                   </AppText>{' '}
-                  Journey
+                  {t('app.locale.screen.misc.journey')}
                 </AppText>
               </View>
               <View className="ml-2 h-24 w-24 items-center justify-center rounded-full bg-primary-v2/15">
@@ -149,8 +153,7 @@ export function PremiumScreen() {
               variant="sm"
               className="mt-3 max-w-[300px] text-text-muted-v2"
             >
-              Get powerful tools, deeper insights, and personalized support to
-              heal, grow, and feel your best.
+              {t('app.locale.screen.misc.getPowerfulTools')}
             </AppText>
           </View>
 
@@ -179,7 +182,7 @@ export function PremiumScreen() {
             {!isLoading && !canChoose && (
               <View className="mb-2">
                 <AppText variant="sm" className="text-text-muted-v2">
-                  Unable to verify your current plan.
+                  {t('app.locale.screen.misc.unableToVerifyPlan')}
                 </AppText>
                 <AppPressable
                   accessibilityRole="button"
@@ -188,7 +191,7 @@ export function PremiumScreen() {
                   className="self-start py-2"
                 >
                   <AppText variant="sm" className="font-semibold text-link-v2">
-                    Retry
+                    {t('app.locale.screen.misc.retry')}
                   </AppText>
                 </AppPressable>
               </View>
@@ -269,7 +272,8 @@ export function PremiumScreen() {
                             variant="xs"
                             className="ml-1.5 text-text-muted-v2"
                           >
-                            Full access for {duration}
+                            {t('app.locale.screen.misc.fullAccessFor')}{' '}
+                            {duration}
                           </AppText>
                         </View>
                         <View className="mt-2 flex-row flex-wrap items-center">
@@ -298,7 +302,8 @@ export function PremiumScreen() {
                               variant="xs"
                               className="font-semibold text-on-primary-v2"
                             >
-                              {plan.discountPercentage}% Off
+                              {plan.discountPercentage}%{' '}
+                              {t('app.locale.screen.misc.off')}
                             </AppText>
                           </View>
                         )}
@@ -308,7 +313,7 @@ export function PremiumScreen() {
                               variant="xs"
                               className="font-semibold text-link-v2"
                             >
-                              Subscribed
+                              {t('app.locale.screen.misc.subscribed')}
                             </AppText>
                           </View>
                         ) : (
@@ -345,7 +350,7 @@ export function PremiumScreen() {
                         variant="xs"
                         className="ml-1 font-semibold text-on-primary-v2"
                       >
-                        Best Value
+                        {t('app.locale.screen.misc.bestValue')}
                       </AppText>
                     </View>
                   )}
@@ -363,7 +368,7 @@ export function PremiumScreen() {
             />
             <AppMountainArtwork className="h-1/2 w-1/2" />
             <AppText variant="lg" className="mb-2 font-bold text-text-v2">
-              Everything in Premium
+              {t('app.locale.screen.misc.everythingInPremium')}
             </AppText>
             {BENEFITS.map(benefit => (
               <View key={benefit} className="my-1.5 flex-row items-center">
@@ -400,7 +405,7 @@ export function PremiumScreen() {
               variant="lg"
               className="mr-3 font-semibold text-on-primary-v2"
             >
-              Upgrade to Premium
+              {t('app.locale.screen.misc.upgradeToPremium')}
             </AppText>
             <AppIcon
               icon={ArrowRight}
@@ -415,7 +420,7 @@ export function PremiumScreen() {
               className="text-text-muted-v2"
             />
             <AppText variant="sm" className="ml-2 text-text-muted-v2">
-              Secure payment • Cancel anytime
+              {t('app.locale.screen.misc.securePayment')}
             </AppText>
           </View>
         </View>

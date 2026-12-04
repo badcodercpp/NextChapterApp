@@ -10,6 +10,7 @@ import {
 import { ArrowRight, Eye, EyeOff, Lock, Mail } from 'lucide-react-native';
 import { usePreventBackNavigation, useScreenHeader } from '@/navigation/hooks';
 
+import { APP_DISPLAY_NAME } from '@env';
 import { AuthHeader } from '@/features/Landing/components/AuthHeader';
 import { Controller } from 'react-hook-form';
 import { GoogleAuthButton } from '@/features/Landing/components/GoogleAuthButton';
@@ -53,8 +54,8 @@ export function LoginScreen() {
     >
       <View className="w-full max-w-md">
         <AuthHeader
-          title="KhudSe"
-          subtitle="Your healing journey starts here"
+          title={APP_DISPLAY_NAME}
+          subtitle={t('app.locale.screen.misc.yourHealingJourneyStartsHere')}
         />
 
         <View className="overflow-hidden rounded-3xl border border-primary-v2/25 bg-surface-v2 p-5">

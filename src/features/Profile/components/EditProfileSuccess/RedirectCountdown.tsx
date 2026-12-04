@@ -4,8 +4,9 @@ import { useEffect, useRef, useState } from 'react';
 
 import { AppText } from '@/components';
 import { ProfileNavigationProp } from '@/features/Profile/navigation/types';
-import { useNavigation } from '@react-navigation/native';
 import { useCSSVariable } from 'uniwind';
+import { useNavigation } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 
 interface RedirectCountdownProps {
   duration?: number;
@@ -20,7 +21,7 @@ const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 
 export function RedirectCountdown({
   duration = 5,
-  message = 'Redirecting to Profile...',
+  message,
   onComplete,
 }: RedirectCountdownProps) {
   const [seconds, setSeconds] = useState(duration);
@@ -28,9 +29,14 @@ export function RedirectCountdown({
   const ringColor = typeof primary === 'string' ? primary : '#A855F7';
   const trackColor = `${ringColor}1f`;
 
+  const { t } = useTranslation();
+
   const navigation = useNavigation<ProfileNavigationProp>();
 
   const progress = useRef(new Animated.Value(0)).current;
+
+  const messageLabel =
+    message || t('app.locale.screen.misc.redirectingToProfile');
 
   useEffect(() => {
     setSeconds(duration);
@@ -129,13 +135,13 @@ export function RedirectCountdown({
 
         {/* Seconds */}
         <AppText variant="md" className="mt-1 text-text-muted-v2">
-          sec
+          {t('app.locale.screen.misc.seconds')}
         </AppText>
       </View>
 
       {/* Redirect Message */}
       <AppText variant="lg" className="mt-5 text-center text-text-muted-v2">
-        {message}
+        {messageLabel}
       </AppText>
     </View>
   );

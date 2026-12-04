@@ -3,6 +3,7 @@ import { Sparkles, Star, Trophy } from 'lucide-react-native';
 
 import React from 'react';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface JournalPromptCardProps {
   prompt?: string;
@@ -11,10 +12,16 @@ interface JournalPromptCardProps {
 }
 
 export function JournalPromptCard({
-  prompt = 'What small win are you proud of today?',
-  description = 'Celebrate the progress, no matter how small.',
+  prompt,
+  description,
   lockExempt,
 }: JournalPromptCardProps) {
+  const { t } = useTranslation();
+  const promptLabel =
+    prompt || t('app.locale.screen.misc.whatSmallWinProudOfToday');
+  const descriptionLabel =
+    description || t('app.locale.screen.misc.celebrateProgress');
+
   return (
     <AppCard
       lockExempt={lockExempt}
@@ -47,12 +54,12 @@ export function JournalPromptCard({
         <View className="flex-1 border-l border-primary-v2/25 pl-4">
           {/* Prompt */}
           <AppText variant="lg" className="font-bold leading-6 text-text-v2">
-            {prompt}
+            {promptLabel}
           </AppText>
 
           {/* Description */}
           <AppText variant="sm" className="mt-2 leading-5 text-text-muted-v2">
-            {description}
+            {descriptionLabel}
           </AppText>
         </View>
       </View>

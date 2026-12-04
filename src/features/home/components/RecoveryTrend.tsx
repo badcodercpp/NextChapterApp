@@ -2,6 +2,7 @@ import { AppText } from '@/components';
 import { LineChart } from 'react-native-gifted-charts';
 import { View } from 'react-native';
 import { useResolveClassNames } from 'uniwind';
+import { useTranslation } from 'react-i18next';
 
 interface RecoveryTrendProps {
   data: number[];
@@ -17,6 +18,9 @@ export function RecoveryTrend({
   height = 32,
 }: RecoveryTrendProps) {
   const { color: chartPrimaryColor } = useResolveClassNames('text-primary-v2');
+
+  const { t } = useTranslation();
+
   const minValue = data.length ? Math.min(...data) : 0;
   const maxValue = data.length ? Math.max(...data) : 1;
   const valueRange = maxValue - minValue;
@@ -27,7 +31,7 @@ export function RecoveryTrend({
     return (
       <View className="flex items-center justify-center">
         <AppText className="text-xs text-muted-foreground text-center">
-          Your progress will appear here
+          {t('app.locale.screen.misc.yourProgressWillAppearHere')}
         </AppText>
       </View>
     );

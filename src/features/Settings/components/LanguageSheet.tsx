@@ -5,6 +5,7 @@ import { FlatList, Modal, View } from 'react-native';
 import { TLanguageCode } from '@/translation/types';
 import { availableLanguages } from '@/translation/config';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useTranslation } from 'react-i18next';
 
 type LanguageSheetProps = {
   selected: TLanguageCode;
@@ -18,6 +19,7 @@ export function LanguageSheet({
   onClose,
 }: LanguageSheetProps) {
   const { bottom } = useSafeAreaInsets();
+  const { t } = useTranslation();
 
   return (
     <Modal transparent animationType="slide" onRequestClose={onClose}>
@@ -41,7 +43,7 @@ export function LanguageSheet({
           {/* Header */}
           <View className="flex-row items-center justify-between px-4 py-4">
             <AppText variant="lg" className="font-bold text-text-v2">
-              Language
+              {t('app.locale.screen.misc.language')}
             </AppText>
 
             <AppPressable

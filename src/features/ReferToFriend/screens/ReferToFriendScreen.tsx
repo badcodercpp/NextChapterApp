@@ -21,29 +21,10 @@ import {
 } from 'lucide-react-native';
 import { StyleSheet, View } from 'react-native';
 
+import { APP_DISPLAY_NAME } from '@env';
 import LinearGradient from 'react-native-linear-gradient';
 import { useReferToFriend } from '../hooks/useReferToFriend';
-
-const STEPS = [
-  {
-    id: 'share',
-    icon: Link2,
-    title: 'Share',
-    subtitle: 'Send your referral link',
-  },
-  {
-    id: 'join',
-    icon: Users,
-    title: 'They Join',
-    subtitle: 'Your friend signs up',
-  },
-  {
-    id: 'grow',
-    icon: Star,
-    title: 'You Both Grow',
-    subtitle: 'Stay motivated and heal together',
-  },
-];
+import { useTranslation } from 'react-i18next';
 
 function CopyButton({
   label,
@@ -76,6 +57,7 @@ const styles = StyleSheet.create({
 });
 
 export function ReferToFriendScreen() {
+  const { t } = useTranslation();
   const {
     isPending,
     navigation,
@@ -85,6 +67,27 @@ export function ReferToFriendScreen() {
     referralCode,
     copyToClipboard,
   } = useReferToFriend();
+
+  const STEPS = [
+    {
+      id: 'share',
+      icon: Link2,
+      title: t('app.locale.screen.misc.share'),
+      subtitle: t('app.locale.screen.misc.sendYourReferralLinkOrCode'),
+    },
+    {
+      id: 'join',
+      icon: Users,
+      title: t('app.locale.screen.misc.theyJoin'),
+      subtitle: t('app.locale.screen.misc.theyJoinSubtitle'),
+    },
+    {
+      id: 'grow',
+      icon: Star,
+      title: t('app.locale.screen.misc.youBothEarn'),
+      subtitle: t('app.locale.screen.misc.theyFinishFirstDailySession'),
+    },
+  ];
 
   return (
     <AppScreen
@@ -97,14 +100,14 @@ export function ReferToFriendScreen() {
       <View className="flex-row items-center">
         <View className="flex-1 pr-3">
           <AppText variant="sm" className="font-semibold text-primary-v2">
-            KhudSe
+            {APP_DISPLAY_NAME}
           </AppText>
           <AppText variant="3xl" className="mt-1 font-bold text-text-v2">
-            Refer a Friend
+            {t('app.locale.screen.misc.referAFriend')}
           </AppText>
           <AppText variant="sm" className="mt-2 text-text-muted-v2">
-            Invite your friends to KhudSe and support each other's wellness
-            journey.
+            {t('app.locale.screen.misc.inviteYourFriendsTo')} {APP_DISPLAY_NAME}{' '}
+            {t('app.locale.screen.misc.andSupportEachOthersWellnessJourney')}
           </AppText>
         </View>
         <View className="h-28 w-28 items-center justify-center">
@@ -158,10 +161,10 @@ export function ReferToFriendScreen() {
           iconClassName="bottom-auto top-1 right-3"
         />
         <AppText variant="xl" className="font-bold text-text-v2">
-          Your Referral Link
+          {t('app.locale.screen.misc.yourReferralLink')}
         </AppText>
         <AppText variant="sm" className="mt-1 text-text-muted-v2">
-          Share this link or code with your friends.
+          {t('app.locale.screen.misc.shareThisLinkOrCodeWithYourFriends')}
         </AppText>
 
         <View className="mt-4 flex-row items-center rounded-2xl border border-border-v2 bg-input-v2 p-2 pl-3">
@@ -174,7 +177,7 @@ export function ReferToFriendScreen() {
             {referralLink}
           </AppText>
           <CopyButton
-            label="Share referral link"
+            label={t('app.locale.screen.misc.copyReferralLink')}
             handleShare={() => copyToClipboard(referralLink)}
           />
         </View>
@@ -182,7 +185,7 @@ export function ReferToFriendScreen() {
         <View className="my-4 flex-row items-center">
           <View className="h-px flex-1 bg-border-v2" />
           <AppText variant="sm" className="mx-3 text-text-muted-v2">
-            or
+            {t('app.locale.screen.misc.or')}
           </AppText>
           <View className="h-px flex-1 bg-border-v2" />
         </View>
@@ -191,14 +194,14 @@ export function ReferToFriendScreen() {
           <AppIcon icon={Ticket} size={22} className="text-primary-v2" />
           <View className="mx-3 flex-1">
             <AppText variant="xs" className="text-text-muted-v2">
-              Referral Code
+              {t('app.locale.screen.misc.referralCode')}
             </AppText>
             <AppText variant="lg" className="font-bold text-text-v2">
               {referralCode}
             </AppText>
           </View>
           <CopyButton
-            label="Share referral code"
+            label={t('app.locale.screen.misc.copyReferralCode')}
             handleShare={() => copyToClipboard(referralCode)}
           />
         </View>
@@ -206,7 +209,7 @@ export function ReferToFriendScreen() {
 
       <View className="mt-4">
         <AppButton
-          title="Invite Friends"
+          title={t('app.locale.screen.misc.inviteFriends')}
           size="lg"
           fullWidth
           leftIcon={Share2}
@@ -231,18 +234,17 @@ export function ReferToFriendScreen() {
         </View>
         <View className="ml-3 flex-1">
           <AppText variant="lg" className="font-semibold text-text-v2">
-            Referral Rewards
+            {t('app.locale.screen.misc.referralRewards')}
           </AppText>
           <AppText variant="sm" className="text-text-muted-v2">
-            You both earn a free daily session when your friend completes their
-            first session.
+            {t('app.locale.screen.misc.referralRewardsSubtitle')}
           </AppText>
         </View>
         <AppIcon icon={ChevronRight} size={22} className="text-text-muted-v2" />
       </AppPressable>
       <AppLoadingModal
         visible={isPending}
-        message={'Please wait loading your referral code'}
+        message={t('app.locale.screen.misc.pleaseWaitLoadingYourReferralCode')}
       />
     </AppScreen>
   );

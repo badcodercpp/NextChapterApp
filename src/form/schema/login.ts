@@ -1,6 +1,10 @@
 import * as z from 'zod';
 
+import { getLocaleString } from '@/utils';
+
 export const loginSchema = z.object({
-  email: z.email('Invalid email'),
-  password: z.string('Password is required').min(6, 'Password too short'),
+  email: z.email(getLocaleString('app.locale.formError.invalidEmail')),
+  password: z
+    .string(getLocaleString('app.locale.formError.passwordRequired'))
+    .min(6, getLocaleString('app.locale.formError.passwordTooShort')),
 });

@@ -5,6 +5,7 @@ import { cn, getUserUpdatedFieldIcon } from '@/utils';
 import { View } from 'react-native';
 import { selectUpdateProfileUpdatedFields } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface UpdatedItem {
   id: string;
@@ -22,6 +23,8 @@ export function ProfileUpdatedSummary({
 }: ProfileUpdatedSummaryProps) {
   const updateProfileUpdatedFields =
     useSelector(selectUpdateProfileUpdatedFields) ?? [];
+
+  const { t } = useTranslation();
 
   return (
     <AppCard
@@ -44,7 +47,7 @@ export function ProfileUpdatedSummary({
           text-text-muted-v2
         "
       >
-        What Was Updated
+        {t('app.locale.screen.misc.whatWasUpdated')}
       </AppText>
 
       {/* Updated Items */}

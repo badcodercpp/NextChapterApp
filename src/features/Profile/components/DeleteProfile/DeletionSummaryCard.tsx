@@ -9,6 +9,7 @@ import {
 } from 'lucide-react-native';
 
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface DeletionItem {
   id: string;
@@ -20,37 +21,40 @@ interface DeletionSummaryCardProps {
   items?: DeletionItem[];
 }
 
-const DEFAULT_ITEMS: DeletionItem[] = [
-  {
-    id: 'journal',
-    label: 'All journal entries & reflections',
-    icon: BookOpen,
-  },
-  {
-    id: 'progress',
-    label: 'Your recovery progress & stats',
-    icon: BarChart3,
-  },
-  {
-    id: 'achievements',
-    label: 'Achievements & streaks',
-    icon: Trophy,
-  },
-  {
-    id: 'sessions',
-    label: 'Session history & AI conversations',
-    icon: MessageCircle,
-  },
-  {
-    id: 'profile',
-    label: 'Profile information & settings',
-    icon: UserRound,
-  },
-];
+export function DeletionSummaryCard({ items }: DeletionSummaryCardProps) {
+  const { t } = useTranslation();
 
-export function DeletionSummaryCard({
-  items = DEFAULT_ITEMS,
-}: DeletionSummaryCardProps) {
+  const DEFAULT_ITEMS: DeletionItem[] = [
+    {
+      id: 'journal',
+      label: t('app.locale.screen.misc.allJournalEntries'),
+      icon: BookOpen,
+    },
+    {
+      id: 'progress',
+      label: t('app.locale.screen.misc.yourRecoveryProgress'),
+      icon: BarChart3,
+    },
+    {
+      id: 'achievements',
+      label: t('app.locale.screen.misc.achievementsAndStreaks'),
+      icon: Trophy,
+    },
+    {
+      id: 'sessions',
+      label: t('app.locale.screen.misc.sessionHistory'),
+      icon: MessageCircle,
+    },
+    {
+      id: 'profile',
+      label: t('app.locale.screen.misc.profileInformation'),
+      icon: UserRound,
+    },
+  ];
+
+  const targetItems =
+    items?.length && items?.length > 0 ? items : DEFAULT_ITEMS;
+
   return (
     <AppCard className="overflow-hidden rounded-[24px] border border-red-400/25 bg-red-500/[0.04] p-0">
       {/* Header */}
@@ -68,13 +72,13 @@ export function DeletionSummaryCard({
           variant="sm"
           className="font-semibold uppercase tracking-[2px] text-red-400"
         >
-          What Will Be Deleted
+          {t('app.locale.screen.misc.whatWillBeDeleted')}
         </AppText>
       </View>
 
       {/* Items */}
       <View className="px-4 pb-1 pt-4">
-        {items.map(item => (
+        {targetItems.map(item => (
           <View
             key={item.id}
             className="mb-4 py-1 flex-row items-center last:mb-0"

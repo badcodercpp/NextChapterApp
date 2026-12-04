@@ -107,7 +107,7 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
                 className="mr-1.5 text-link-v2"
               />
               <AppText variant="xs" className="text-text-v2">
-                {selectedDays} Day Trend
+                {selectedDays} {t('app.locale.screen.misc.dayTrend')}
               </AppText>
               <AppIcon
                 icon={ChevronDown}
@@ -132,8 +132,9 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
                 </AppText>
                 <AppText variant="xs" className="shrink leading-4 text-link-v2">
                   {properCase(isScoreUp ? 'up' : 'down')}{' '}
-                  {Math.round(Math.abs(selectedPeriodChange))}% over the last{' '}
-                  {selectedDays} days
+                  {Math.round(Math.abs(selectedPeriodChange))}%{' '}
+                  {t('app.locale.screen.misc.overTheLast')} {selectedDays}{' '}
+                  {t('app.locale.screen.misc.days')}
                 </AppText>
               </View>
             </View>
@@ -166,7 +167,7 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
               variant="sm"
               className="border-b border-border-v2 px-4 py-3 font-semibold text-text-v2"
             >
-              Choose trend range
+              {t('app.locale.screen.misc.chooseTrendRange')}
             </AppText>
             {RANGE_OPTIONS.map(option => (
               <AppPressable
@@ -190,7 +191,7 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
                       : 'text-text-v2'
                   }
                 >
-                  {option.days} Day Trend
+                  {option.days} {t('app.locale.screen.misc.dayTrend')}
                 </AppText>
               </AppPressable>
             ))}

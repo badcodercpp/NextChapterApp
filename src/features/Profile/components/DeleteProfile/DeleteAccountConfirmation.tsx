@@ -2,6 +2,8 @@ import { AlertTriangle, X } from 'lucide-react-native';
 import { AppCard, AppIcon, AppText } from '@/components';
 import { Image, View } from 'react-native';
 
+import { useTranslation } from 'react-i18next';
+
 interface DeleteAccountConfirmationProps {
   name: string;
   email: string;
@@ -15,6 +17,8 @@ export function DeleteAccountConfirmation({
   memberSince,
   avatarUri,
 }: DeleteAccountConfirmationProps) {
+  const { t } = useTranslation();
+
   return (
     <View className="flex-1 bg-background-v2 px-0">
       {/* Warning Icon */}
@@ -39,7 +43,7 @@ export function DeleteAccountConfirmation({
         variant="xl"
         className="mt-4 text-center font-semibold text-text-v2"
       >
-        Are you sure?
+        {t('app.locale.screen.misc.areYouSure')}
       </AppText>
 
       {/* Description */}
@@ -47,8 +51,7 @@ export function DeleteAccountConfirmation({
         variant="lg"
         className="mt-4 text-center leading-8 text-text-muted-v2"
       >
-        Deleting your account is permanent and cannot be undone. All your data
-        will be lost.
+        {t('app.locale.screen.misc.deletionWarning')}
       </AppText>
 
       {/* Account Card */}
@@ -103,7 +106,7 @@ export function DeleteAccountConfirmation({
 
             {memberSince && (
               <AppText variant="xs" className="mt-0.5 text-text-muted-v2">
-                Member since {memberSince}
+                {t('app.locale.screen.misc.memberSince')} {memberSince}
               </AppText>
             )}
           </View>

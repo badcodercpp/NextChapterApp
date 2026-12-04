@@ -3,6 +3,7 @@ import { Pressable, View } from 'react-native';
 
 import React from 'react';
 import { Search } from 'lucide-react-native';
+import { useTranslation } from 'react-i18next';
 
 interface JournalHeaderProps {
   onSearchPress?: () => void;
@@ -17,17 +18,19 @@ export function JournalHeader({
   title,
   description,
 }: JournalHeaderProps) {
+  const { t } = useTranslation();
+
   return (
     <View className="bg-background">
       <View className="flex-row items-center justify-between">
         {/* Title */}
         <View className="flex-1">
           <AppText className="text-2xl text-primary">
-            {title ?? 'Journal'}
+            {title ?? t('app.locale.screen.misc.journal')}
           </AppText>
 
           <AppText className="text-sm text-text-secondary">
-            {description ?? 'Your safe space to heal and grow'}
+            {description ?? t('app.locale.screen.misc.yourSafeSpace')}
           </AppText>
         </View>
 

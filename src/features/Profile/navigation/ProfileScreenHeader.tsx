@@ -1,15 +1,19 @@
+import { AppIcon, AppPressable, AppText } from '@/components';
+
+import { ChevronLeft } from 'lucide-react-native';
 import { DrawerActions } from '@react-navigation/native';
 import { NativeStackHeaderProps } from '@react-navigation/native-stack';
-import { ChevronLeft } from 'lucide-react-native';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { AppIcon, AppPressable, AppText } from '@/components';
+import { useTranslation } from 'react-i18next';
 
 export function ProfileScreenHeader({
   navigation,
   options,
 }: NativeStackHeaderProps) {
   const { top } = useSafeAreaInsets();
+
+  const { t } = useTranslation();
 
   const handleBack = () => {
     if (navigation.canGoBack()) {
@@ -36,7 +40,7 @@ export function ProfileScreenHeader({
           className="font-bold text-text"
           accessibilityRole="header"
         >
-          {options.title ?? 'Profile'}
+          {options.title ?? t('app.locale.screen.misc.profile')}
         </AppText>
       </View>
     </View>

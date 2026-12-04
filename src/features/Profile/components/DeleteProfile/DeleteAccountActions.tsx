@@ -3,6 +3,7 @@ import { ArrowLeft, Delete, Trash2 } from 'lucide-react-native';
 
 import { View } from 'react-native';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 interface DeleteAccountActionsProps {
   confirmationText: string;
@@ -22,12 +23,14 @@ export function DeleteAccountActions({
   deleting = false,
 }: DeleteAccountActionsProps) {
   const canDelete = confirmationText.trim().toUpperCase() === 'DELETE';
+  const { t } = useTranslation();
 
   return (
     <View className="w-full">
       {/* Confirmation Label */}
       <AppText variant="lg" className="mb-2 font-semibold text-text-muted-v2">
-        Type DELETE to confirm
+        {t('app.locale.screen.misc.type')} DELETE{' '}
+        {t('app.locale.screen.misc.toConfirm')}
       </AppText>
 
       {/* Confirmation Input */}
@@ -64,7 +67,9 @@ export function DeleteAccountActions({
         />
 
         <AppText variant="xl" className="font-semibold text-white">
-          {deleting ? 'Deleting Account...' : 'Permanently Delete Account'}
+          {deleting
+            ? t('app.locale.screen.misc.deletingAccount')
+            : t('app.locale.screen.misc.permanentlyDeleteAccount')}
         </AppText>
       </AppPressable>
 
@@ -90,7 +95,7 @@ export function DeleteAccountActions({
         />
 
         <AppText variant="xl" className="font-semibold text-text-muted-v2">
-          Keep My Account
+          {t('app.locale.screen.misc.keepMyAccount')}
         </AppText>
       </AppPressable>
     </View>

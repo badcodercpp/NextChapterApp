@@ -20,12 +20,14 @@ import React from 'react';
 import { RecoveryScoreChartComponent } from './RecoveryScoreChartComponent';
 import { formatLongDate } from '@/utils';
 import { useRecoveryScoreChart } from '../hooks/useRecoveryScoreChart';
+import { useTranslation } from 'react-i18next';
 
 export interface RecoveryScoreChartProps {
   title?: string;
 }
 
 export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
+  const { t } = useTranslation();
   const {
     selectedRange,
     // setSelectedRange,
@@ -72,10 +74,10 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
           </View>
           <View className="flex-1">
             <AppText variant="md" className="font-bold text-text-v2">
-              Recovery Score Over Time
+              {t('app.locale.screen.misc.recoveryScoreOverTime')}
             </AppText>
             <AppText variant="xs" className="mt-1 text-text-muted-v2">
-              Your healing and resilience progress.
+              {t('app.locale.screen.misc.recoveryScoreDescription')}
             </AppText>
           </View>
         </View>
@@ -120,7 +122,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
                   {scoreChange} pts
                 </AppText>
                 <AppText variant="xs" className="text-text-muted-v2">
-                  in this period
+                  {t('app.locale.screen.misc.inThisPeriod')}
                 </AppText>
               </View>
             </View>
@@ -141,13 +143,13 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
           <View className="h-56 items-center justify-center">
             <ActivityIndicator />
             <AppText variant="sm" className="mt-3 text-text-muted-v2">
-              Loading recovery scores...
+              {t('app.locale.screen.misc.loadingRecoveryScores')}
             </AppText>
           </View>
         ) : isError ? (
           <View className="h-56 items-center justify-center">
             <AppText variant="sm" className="text-error">
-              Unable to load recovery scores. Select a range to retry.
+              {t('app.locale.screen.misc.unableToLoadRecoveryScores')}
             </AppText>
           </View>
         ) : chartData.length > 0 ? (
@@ -161,7 +163,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
         ) : (
           <View className="items-center justify-center py-12">
             <AppText variant="md" className="text-text-muted-v2">
-              Your recovery progress will appear here.
+              {t('app.locale.screen.misc.recoveryProgressPlaceholder')}
             </AppText>
           </View>
         )}
@@ -181,7 +183,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
           <View className="w-full max-w-[380px] max-h-[75%] rounded-[28px] border border-primary-v2/40 bg-background-v2 p-4">
             <View className="mb-3 flex-row items-center justify-between">
               <AppText variant="lg" className="font-bold text-text-v2">
-                Time range
+                {t('app.locale.screen.misc.timeRange')}
               </AppText>
               <Pressable
                 accessibilityRole="button"
@@ -244,7 +246,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
             {/* Modal Header */}
             <View className="flex-row items-center justify-between">
               <AppText variant="xl" className="font-semibold text-text-v2">
-                Custom Range
+                {t('app.locale.screen.misc.customRange')}
               </AppText>
 
               <Pressable
@@ -256,13 +258,13 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
             </View>
 
             <AppText variant="sm" className="mt-2 text-text-muted-v2">
-              Enter the date range you want to view.
+              {t('app.locale.screen.misc.enterDateRange')}
             </AppText>
 
             {/* Start Date */}
             <View className="mt-6">
               <AppText variant="sm" className="mb-2 font-medium text-text-v2">
-                Start Date
+                {t('app.locale.screen.misc.startDate')}
               </AppText>
 
               <AppPressable className="rounded-2xl border border-border-v2 bg-input-v2 px-4 py-4">
@@ -275,7 +277,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
             {/* End Date */}
             <View className="mt-4">
               <AppText variant="sm" className="mb-2 font-medium text-text-v2">
-                End Date
+                {t('app.locale.screen.misc.endDate')}
               </AppText>
 
               <AppPressable className="rounded-2xl border border-border-v2 bg-input-v2 px-4 py-4">
@@ -294,7 +296,7 @@ export function RecoveryScoreChart({}: RecoveryScoreChartProps) {
                 variant="md"
                 className="font-semibold text-on-primary-v2"
               >
-                Apply Range
+                {t('app.locale.screen.misc.applyRange')}
               </AppText>
             </AppPressable>
           </View>

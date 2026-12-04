@@ -6,12 +6,13 @@ import {
 } from '@/state/selectors';
 import { useCallback, useMemo } from 'react';
 
-import { PieChart } from 'react-native-gifted-charts';
 import { CalendarDays } from 'lucide-react-native';
+import { PieChart } from 'react-native-gifted-charts';
 import { View } from 'react-native';
 import { cn } from '@/utils';
 import { useResolveClassNames } from 'uniwind';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface RecoveryProgressCardProps {
   message?: string;
@@ -22,6 +23,7 @@ const RING_RADIUS = 42;
 const RING_WIDTH = 12;
 
 function RecoveryProgressChartLabel({ progress }: { progress: number }) {
+  const { t } = useTranslation();
   return (
     <View className="items-center justify-center">
       <AppText variant="md" className="font-bold text-link-v2">
@@ -29,19 +31,23 @@ function RecoveryProgressChartLabel({ progress }: { progress: number }) {
       </AppText>
 
       <AppText variant="xs" className="mt-1 text-text-muted-v2">
-        Overall
+        {t('app.locale.screen.misc.overall')}
       </AppText>
     </View>
   );
 }
 
 export function RecoveryProgressCard({
-  message = "Healing isn't linear, but every step forward matters. Keep going!",
+  message,
   className,
 }: RecoveryProgressCardProps) {
   const { data: me } = useSelector(selectMe);
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const { data: activeJourney } = useSelector(selectActiveJourney);
+
+  const { t } = useTranslation();
+
+  const messageLabel = message || t('app.locale.screen.misc.healingIsntLinear');
 
   const calculateProgress = useCallback(() => {
     if (!activeJourney || !applicationConfig) {
@@ -112,12 +118,13 @@ export function RecoveryProgressCard({
         <View className="ml-3 flex-1">
           {/* Heading */}
           <AppText variant="lg" className="font-bold leading-6 text-text-v2">
-            You're doing incredible, {me?.displayName}!
+            {t('app.locale.screen.misc.youreDoingIncredible')},{' '}
+            {me?.displayName}!
           </AppText>
 
           {/* Description */}
           <AppText variant="sm" className="mt-2 leading-5 text-text-muted-v2">
-            {message}
+            {messageLabel}
           </AppText>
         </View>
       </View>
@@ -145,12 +152,13 @@ export function RecoveryProgressCard({
 
         <View className="flex-1">
           <AppText variant="md" className="font-semibold text-link-v2">
-            Day {activeJourney?.currentDay} of{' '}
+            {t('app.locale.screen.misc.day')} {activeJourney?.currentDay}{' '}
+            {t('app.locale.screen.misc.of')}{' '}
             {applicationConfig?.totalProgramDays}
           </AppText>
 
           <AppText variant="xs" className="mt-1 text-text-muted-v2">
-            Keep showing up for yourself.
+            {t('app.locale.screen.misc.keepShowingUp')}
           </AppText>
         </View>
       </View>

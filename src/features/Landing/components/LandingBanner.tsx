@@ -1,3 +1,4 @@
+import { APP_DISPLAY_NAME } from '@env';
 import AppLogo from '@/assets/icons/svg/app_logo.svg';
 import { AppText } from '@/components';
 import { View } from 'react-native';
@@ -17,7 +18,7 @@ export function LandingBanner() {
 
       <View className="mt-6 items-center">
         <AppText variant="5xl" className="text-center text-text-v2 font-bold">
-          KhudSe
+          {APP_DISPLAY_NAME}
         </AppText>
 
         <AppText

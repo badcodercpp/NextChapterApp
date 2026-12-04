@@ -1,8 +1,8 @@
 import {
   APP_PATTERN_ARTWORK_VARIANTS,
-  AppPatternArtwork,
   AppHeroArtwork,
   AppIcon,
+  AppPatternArtwork,
   AppPressable,
   AppScreen,
   AppText,
@@ -16,18 +16,21 @@ import {
 } from 'lucide-react-native';
 import { HELP_TOPICS, getHelpTopic } from '../data/helpTopics';
 import { RouteProp, useNavigation, useRoute } from '@react-navigation/native';
-import { View } from 'react-native';
-import { Lightbulb } from 'lucide-react-native';
-import { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { showToast } from '@/components/Toast';
 
 import type { HelpStackParamList } from '../navigation/types';
+import { Lightbulb } from 'lucide-react-native';
+import { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { View } from 'react-native';
+import { showToast } from '@/components/Toast';
+import { useTranslation } from 'react-i18next';
 
 export function HelpTopicScreen() {
   const navigation =
     useNavigation<NativeStackNavigationProp<HelpStackParamList>>();
   const { params } = useRoute<RouteProp<HelpStackParamList, 'HelpTopic'>>();
   const topic = getHelpTopic(params.topicId);
+
+  const { t } = useTranslation();
 
   if (!topic) {
     return null;
@@ -54,7 +57,7 @@ export function HelpTopicScreen() {
           >
             <AppIcon icon={House} size={16} className="text-text-muted-v2" />
             <AppText variant="sm" className="ml-1.5 text-text-muted-v2">
-              Help
+              {t('app.locale.screen.misc.help')}
             </AppText>
           </AppPressable>
           <AppIcon
@@ -68,7 +71,7 @@ export function HelpTopicScreen() {
             onPress={() => navigation.popToTop()}
           >
             <AppText variant="sm" className="text-text-muted-v2">
-              Popular Topics
+              {t('app.locale.screen.misc.popularTopics')}
             </AppText>
           </AppPressable>
           <AppIcon
@@ -106,14 +109,14 @@ export function HelpTopicScreen() {
       </View>
 
       <AppText variant="xl" className="mt-6 font-bold text-text-v2">
-        Quick Overview
+        {t('app.locale.screen.misc.quickOverview')}
       </AppText>
       <AppText variant="md" className="mt-2 text-text-muted-v2">
         {topic.overview}
       </AppText>
 
       <AppText variant="xl" className="mb-3 mt-6 font-bold text-text-v2">
-        Step-by-Step Guide
+        {t('app.locale.screen.misc.stepByStepGuide')}
       </AppText>
       {topic.steps.map((step, index) => (
         <View key={step.title} className="mb-2 flex-row items-stretch">
@@ -163,7 +166,7 @@ export function HelpTopicScreen() {
         </View>
         <View className="ml-3 flex-1">
           <AppText variant="md" className="font-semibold text-primary-v2">
-            Pro Tip
+            {t('app.locale.screen.misc.proTip')}
           </AppText>
           <AppText variant="sm" className="text-text-muted-v2">
             {topic.tip}
@@ -179,7 +182,7 @@ export function HelpTopicScreen() {
           iconClassName="right-36"
         />
         <AppText variant="lg" className="font-bold text-text-v2">
-          Was this helpful?
+          {t('app.locale.screen.misc.wasThisHelpful')}
         </AppText>
         <View className="flex-row gap-2">
           <AppPressable
@@ -190,7 +193,7 @@ export function HelpTopicScreen() {
           >
             <AppIcon icon={ThumbsUp} size={18} className="text-primary-v2" />
             <AppText variant="sm" className="ml-2 text-text-v2">
-              Yes
+              {t('app.locale.screen.misc.yes')}
             </AppText>
           </AppPressable>
           <AppPressable
@@ -203,14 +206,14 @@ export function HelpTopicScreen() {
           >
             <AppIcon icon={ThumbsDown} size={18} className="text-primary-v2" />
             <AppText variant="sm" className="ml-2 text-text-v2">
-              No
+              {t('app.locale.screen.misc.no')}
             </AppText>
           </AppPressable>
         </View>
       </View>
 
       <AppText variant="xl" className="mb-3 mt-6 font-bold text-text-v2">
-        Related Articles
+        {t('app.locale.screen.misc.relatedArticles')}
       </AppText>
       {related.map((item, index) => (
         <AppPressable

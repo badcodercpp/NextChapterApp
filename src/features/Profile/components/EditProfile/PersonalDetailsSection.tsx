@@ -1,35 +1,18 @@
 import { AppIcon, AppPressable, AppText } from '@/components';
-import { Controller, useFormContext } from 'react-hook-form';
-import { Modal, Pressable, ScrollView, View } from 'react-native';
-
 import { Calendar, ChevronDown } from 'lucide-react-native';
+import { Controller, useFormContext } from 'react-hook-form';
 import { Calendar as DateCalendar, DateData } from 'react-native-calendars';
+import { Modal, Pressable, ScrollView, View } from 'react-native';
 import { format, isValid, parseISO } from 'date-fns';
+
 import { Gender } from '@/__generated__/graphql';
 import { MasterFormData } from '@/form/types';
-import { useState } from 'react';
 import { cn } from '@/utils';
 import { useCSSVariable } from 'uniwind';
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface PersonalDetailsSectionProps {}
-
-const GENDER_OPTIONS: {
-  value: Gender;
-  label: string;
-}[] = [
-  {
-    value: Gender.Female,
-    label: 'Female',
-  },
-  {
-    value: Gender.Male,
-    label: 'Male',
-  },
-  {
-    value: Gender.Other,
-    label: 'Other',
-  },
-];
 
 const MINIMUM_BIRTH_YEAR = 1965;
 
@@ -55,6 +38,27 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
       '--color-text-muted-v2',
       '--color-on-primary-v2',
     ]) as (string | undefined)[];
+
+  const { t } = useTranslation();
+
+  const GENDER_OPTIONS: {
+    value: Gender;
+    label: string;
+  }[] = [
+    {
+      value: Gender.Female,
+      label: t('app.locale.screen.misc.female'),
+    },
+    {
+      value: Gender.Male,
+      label: t('app.locale.screen.misc.male'),
+    },
+    {
+      value: Gender.Other,
+      label: t('app.locale.screen.misc.other'),
+    },
+  ];
+
   const today = new Date();
   const currentYear = today.getFullYear();
   const yearOptions = Array.from(
@@ -78,14 +82,14 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
           variant="md"
           className="font-semibold uppercase tracking-[2.5px] text-text-muted-v2"
         >
-          Personal Details
+          {t('app.locale.screen.misc.personalDetails')}
         </AppText>
       </View>
 
       {/* Gender */}
       <View className="mb-6">
         <AppText variant="md" className="mb-2 px-2 text-text-v2">
-          Gender
+          {t('app.locale.screen.misc.gender')}
         </AppText>
 
         <ScrollView
@@ -138,7 +142,7 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
 
       {/* Date of Birth */}
       <AppText variant="md" className="mb-2 px-2 text-text-v2">
-        Date of Birth
+        {t('app.locale.screen.misc.dateOfBirth')}
       </AppText>
 
       <Controller
@@ -178,7 +182,7 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
                 >
                   {selectedDate
                     ? format(selectedDate, 'MMM d, yyyy')
-                    : 'Enter your date of birth'}
+                    : t('app.locale.screen.misc.enterDateOfBirth')}
                 </AppText>
                 <AppIcon
                   icon={ChevronDown}
@@ -212,7 +216,7 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
                         variant="lg"
                         className="font-semibold text-text-v2"
                       >
-                        Date of Birth
+                        {t('app.locale.screen.misc.dateOfBirth')}
                       </AppText>
                       <AppPressable
                         onPress={() => setChoosingYear(current => !current)}
@@ -344,7 +348,7 @@ export function PersonalDetailsSection({}: PersonalDetailsSectionProps) {
                         variant="sm"
                         className="font-semibold text-text-muted-v2"
                       >
-                        Cancel
+                        {t('app.locale.common.cancel')}
                       </AppText>
                     </AppPressable>
                   </View>

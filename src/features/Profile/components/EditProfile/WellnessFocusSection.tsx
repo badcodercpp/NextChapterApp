@@ -3,6 +3,7 @@ import { Save, Trash2 } from 'lucide-react-native';
 
 import { View } from 'react-native';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 interface WellnessFocusSectionProps {
   onSave?: () => void;
@@ -16,6 +17,8 @@ export function WellnessFocusSection({
   onDeleteAccount,
   saving = false,
 }: WellnessFocusSectionProps) {
+  const { t } = useTranslation();
+
   return (
     <View className="w-full">
       {/* Save Changes */}
@@ -38,7 +41,9 @@ export function WellnessFocusSection({
           />
 
           <AppText variant="lg" className="font-semibold text-on-primary-v2">
-            {saving ? 'Saving...' : 'Save Changes'}
+            {saving
+              ? t('app.locale.screen.misc.saving')
+              : t('app.locale.screen.misc.saveChanges')}
           </AppText>
         </AppPressable>
       )}
@@ -54,7 +59,7 @@ export function WellnessFocusSection({
           )}
         >
           <AppText variant="lg" className="mb-2 font-semibold text-red-400">
-            Danger Zone
+            {t('app.locale.screen.misc.dangerZone')}
           </AppText>
 
           <AppPressable
@@ -69,7 +74,7 @@ export function WellnessFocusSection({
             />
 
             <AppText variant="sm" className="font-semibold text-red-400">
-              Delete my account
+              {t('app.locale.screen.misc.deleteMyAccount')}
             </AppText>
           </AppPressable>
         </View>

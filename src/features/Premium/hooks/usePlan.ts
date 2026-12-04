@@ -55,7 +55,7 @@ export const usePlan = () => {
         orderId: createPurchaseResult.razorpayOrderId,
         amount: createPurchaseResult.amount,
         currency: createPurchaseResult.currency,
-        name: 'OutdatedMe',
+        name: 'KhudSe',
         description: 'Premium Recovery Plan',
         email: me?.email ?? '',
         contact: me?.phone ?? '',

@@ -34,12 +34,16 @@ import { getMoodEmojiByValue } from '@/utils';
 import { properCase } from '@/utils/strings';
 import { useResolveClassNames } from 'uniwind';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionHistoryScreen() {
   const { backgroundColor: accent } = useResolveClassNames('bg-primary-v2');
   const { data: journey } = useSelector(selectActiveJourney);
   const { data: config } = useSelector(selectApplicationConfig);
   const [pickedDay, setPickedDay] = useState<number | null>(null);
+
+  const { t } = useTranslation();
+
   const latestDay = Math.max(
     1,
     Math.min(
@@ -58,11 +62,24 @@ export function DailySessionHistoryScreen() {
     { skip: !journey, refetchOnMountOrArgChange: true },
   );
   const history = currentData?.dailySessionHistoryByDay;
+
   const reflections = [
-    { label: 'What I learned', value: history?.reflection?.realization },
-    { label: 'What felt meaningful', value: history?.reflection?.feeling },
-    { label: 'What was challenging', value: history?.reflection?.need },
-    { label: 'What I will carry forward', value: history?.reflection?.action },
+    {
+      label: t('app.locale.screen.misc.whatILearned'),
+      value: history?.reflection?.realization,
+    },
+    {
+      label: t('app.locale.screen.misc.whatfeltMeaningful'),
+      value: history?.reflection?.feeling,
+    },
+    {
+      label: t('app.locale.screen.misc.whatWasChallenging'),
+      value: history?.reflection?.need,
+    },
+    {
+      label: t('app.locale.screen.misc.whatWillCarryForward'),
+      value: history?.reflection?.action,
+    },
   ];
 
   return (
@@ -78,11 +95,11 @@ export function DailySessionHistoryScreen() {
               <AppIcon icon={History} size={28} className="text-link-v2" />
             </View>
             <AppText variant="xl" className="font-bold text-text-v2 pl-3">
-              Every step tells a story.
+              {t('app.locale.screen.misc.everyStepTellsAStory')}
             </AppText>
           </View>
           <AppText variant="sm" className="mt-1 leading-5 text-text-muted-v2">
-            Revisit your conversations, small wins, and moments of growth.
+            {t('app.locale.screen.misc.revisitYourConversations')}
           </AppText>
         </AppCard>
 
@@ -134,7 +151,7 @@ export function DailySessionHistoryScreen() {
                 />
                 <View className="shrink">
                   <AppText variant="xs" className="mb-0.5 text-text-muted-v2">
-                    Session day
+                    {t('app.locale.screen.misc.sessionDay')}
                   </AppText>
                   <AppText
                     variant="md"
@@ -142,9 +159,11 @@ export function DailySessionHistoryScreen() {
                     adjustsFontSizeToFit
                     className="font-bold text-text-v2"
                   >
-                    Day {day}
+                    {t('app.locale.screen.misc.day')} {day}
                     {config?.totalProgramDays
-                      ? ` of ${config.totalProgramDays}`
+                      ? ` ${t('app.locale.screen.misc.of')} ${
+                          config.totalProgramDays
+                        }`
                       : ''}
                   </AppText>
                 </View>
@@ -172,7 +191,7 @@ export function DailySessionHistoryScreen() {
           <View className="items-center py-12">
             <ActivityIndicator />
             <AppText variant="sm" className="mt-3 text-text-muted-v2">
-              Loading your session...
+              {t('app.locale.screen.misc.loadingYourSession')}
             </AppText>
           </View>
         ) : isError ? (
@@ -181,10 +200,10 @@ export function DailySessionHistoryScreen() {
             className="rounded-[24px] border border-border-v2 bg-background-v2 p-5"
           >
             <AppText variant="md" className="text-error">
-              Unable to load this session.
+              {t('app.locale.screen.misc.unableToLoadSession')}
             </AppText>
             <AppButton
-              title="Try again"
+              title={t('app.locale.screen.misc.tryAgain')}
               variant="primary"
               className="mt-4"
               onPress={() => refetch()}
@@ -197,21 +216,20 @@ export function DailySessionHistoryScreen() {
           >
             <AppIcon icon={Sprout} size={42} className="text-link-v2" />
             <AppText variant="lg" className="mt-4 font-semibold text-text-v2">
-              No session saved for this day
+              {t('app.locale.screen.misc.noSessionSaved')}
             </AppText>
             <AppText
               variant="sm"
               className="mt-2 text-center leading-5 text-text-muted-v2"
             >
-              Your saved daily sessions will appear here. Choose another day to
-              look back.
+              {t('app.locale.screen.misc.yourSavedSessions')}
             </AppText>
           </AppCard>
         ) : (
           <>
             <View className="flex-row items-center justify-between px-1">
               <AppText variant="lg" className="font-bold text-text-v2">
-                Your session
+                {t('app.locale.screen.misc.yourSession')}
               </AppText>
               <View className="flex-row items-center rounded-full bg-primary-v2/15 px-3 py-1.5">
                 {history.dailySession.status ===
@@ -233,7 +251,7 @@ export function DailySessionHistoryScreen() {
                 className="rounded-[24px] border border-primary-v2/25 bg-background-v2 p-4"
               >
                 <AppText variant="md" className="font-semibold text-link-v2">
-                  How you felt before
+                  {t('app.locale.screen.misc.howYouFeltBefore')}
                 </AppText>
                 <View className="mt-3 flex-row flex-wrap gap-2">
                   {history.dailySession.startMoods.map(mood => (
@@ -261,7 +279,7 @@ export function DailySessionHistoryScreen() {
                     className="mr-2 text-link-v2"
                   />
                   <AppText variant="lg" className="font-semibold text-link-v2">
-                    Your conversation
+                    {t('app.locale.screen.misc.yourConversation')}
                   </AppText>
                 </View>
                 {history.question.conversation.map((message, index) => (
@@ -313,7 +331,7 @@ export function DailySessionHistoryScreen() {
                     className="mr-2 text-link-v2"
                   />
                   <AppText variant="lg" className="font-semibold text-link-v2">
-                    Your mission
+                    {t('app.locale.screen.misc.yourMission')}
                   </AppText>
                 </View>
                 <AppText variant="md" className="font-bold text-text-v2">
@@ -359,7 +377,7 @@ export function DailySessionHistoryScreen() {
                     className="mr-2 text-link-v2"
                   />
                   <AppText variant="lg" className="font-semibold text-link-v2">
-                    Your reflections
+                    {t('app.locale.screen.misc.yourReflections')}
                   </AppText>
                 </View>
                 {reflections
@@ -391,7 +409,7 @@ export function DailySessionHistoryScreen() {
                 className="rounded-[24px] border border-primary-v2/25 bg-background-v2 p-4"
               >
                 <AppText variant="md" className="font-semibold text-link-v2">
-                  How you felt afterwards
+                  {t('app.locale.screen.misc.howYouFeltAfterwards')}
                 </AppText>
                 <View className="mt-3 flex-row flex-wrap gap-2">
                   {history.dailySession.endMoods.map(mood => (

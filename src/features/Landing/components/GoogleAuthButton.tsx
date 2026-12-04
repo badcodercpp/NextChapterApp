@@ -1,6 +1,8 @@
 import { AppPressable, AppText } from '@/components';
 import Svg, { Path } from 'react-native-svg';
 
+import { useTranslation } from 'react-i18next';
+
 type GoogleAuthButtonProps = {
   loading: boolean;
   disabled: boolean;
@@ -12,6 +14,8 @@ export function GoogleAuthButton({
   disabled,
   onPress,
 }: GoogleAuthButtonProps) {
+  const { t } = useTranslation();
+
   return (
     <AppPressable
       accessibilityRole="button"
@@ -43,7 +47,9 @@ export function GoogleAuthButton({
         variant="md"
         className="ml-3 shrink text-center font-semibold text-text-v2"
       >
-        {loading ? 'Connecting...' : 'Continue with Google'}
+        {loading
+          ? t('app.locale.screen.misc.connecting')
+          : t('app.locale.screen.misc.continueWithGoogle')}
       </AppText>
     </AppPressable>
   );

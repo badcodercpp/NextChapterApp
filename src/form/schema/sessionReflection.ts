@@ -1,13 +1,21 @@
 import * as z from 'zod';
 
+import { getLocaleString } from '@/utils';
+
 export const sessionReflectionSchema = z.object({
   realization: z
-    .string('Realization is required')
-    .min(2, 'Realization too short'),
-  feeling: z.string('Feeling is required').min(2, 'Feeling too short'),
-  need: z.string('Need is required').min(2, 'Need too short'),
-  action: z.string('Action is required').min(2, 'Action too short'),
+    .string(getLocaleString('app.locale.formError.realizationRequired'))
+    .min(2, getLocaleString('app.locale.formError.realizationTooShort')),
+  feeling: z
+    .string(getLocaleString('app.locale.formError.feelingRequired'))
+    .min(2, getLocaleString('app.locale.formError.feelingTooShort')),
+  need: z
+    .string(getLocaleString('app.locale.formError.needRequired'))
+    .min(2, getLocaleString('app.locale.formError.needTooShort')),
+  action: z
+    .string(getLocaleString('app.locale.formError.actionRequired'))
+    .min(2, getLocaleString('app.locale.formError.actionTooShort')),
   userMessage: z
-    .string('User Message is required')
-    .min(2, 'User Message too short'),
+    .string(getLocaleString('app.locale.formError.userMessageRequired'))
+    .min(2, getLocaleString('app.locale.formError.userMessageTooShort')),
 });

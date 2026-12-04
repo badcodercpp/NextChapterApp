@@ -1,8 +1,10 @@
 import { AppIcon, AppPressable, AppText } from '@/components';
 import { ChevronRight, LogOut, UserRound } from 'lucide-react-native';
 
+import { APP_DISPLAY_NAME } from '@env';
 import { View } from 'react-native';
 import { cn } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 export interface AccountSettingItem {
   id: string;
@@ -16,16 +18,6 @@ interface AccountSettingsProps {
   onItemPress?: (item: AccountSettingItem) => void;
   version?: string;
 }
-
-const ACCOUNT_ITEMS: AccountSettingItem[] = [
-  {
-    id: 'sign-out',
-    title: 'Log Out',
-    subtitle: 'Log out of your account',
-    icon: LogOut,
-    destructive: true,
-  },
-];
 
 function AccountRow({
   item,
@@ -101,6 +93,18 @@ export function AccountSettings({
   onItemPress,
   version = 'v1.2.0',
 }: AccountSettingsProps) {
+  const { t } = useTranslation();
+
+  const ACCOUNT_ITEMS: AccountSettingItem[] = [
+    {
+      id: 'sign-out',
+      title: t('app.locale.screen.misc.signOut'),
+      subtitle: t('app.locale.screen.misc.signOutDescription'),
+      icon: LogOut,
+      destructive: true,
+    },
+  ];
+
   return (
     <View className="flex-1">
       {/* Settings Card */}
@@ -118,7 +122,8 @@ export function AccountSettings({
       {/* Footer */}
       <View className="mt-4 items-center px-4">
         <AppText variant="sm" className="text-center text-text-muted-v2/60">
-          KhudSe {version} • Made with 💜 Naz
+          {APP_DISPLAY_NAME} {version} •{' '}
+          {t('app.locale.screen.misc.madeWithLove')}
         </AppText>
       </View>
     </View>

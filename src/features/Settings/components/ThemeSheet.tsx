@@ -4,6 +4,7 @@ import { Check, X } from 'lucide-react-native';
 import { Modal, View } from 'react-native';
 
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useTranslation } from 'react-i18next';
 
 type ThemeSheetProps = {
   selected: AppTheme;
@@ -13,6 +14,8 @@ type ThemeSheetProps = {
 
 export function ThemeSheet({ selected, onSelect, onClose }: ThemeSheetProps) {
   const { bottom } = useSafeAreaInsets();
+
+  const { t } = useTranslation();
 
   return (
     <Modal transparent animationType="slide" onRequestClose={onClose}>
@@ -30,7 +33,7 @@ export function ThemeSheet({ selected, onSelect, onClose }: ThemeSheetProps) {
         >
           <View className="mb-4 flex-row items-center justify-between">
             <AppText variant="lg" className="font-bold text-text-v2">
-              Theme
+              {t('app.locale.screen.misc.theme')}
             </AppText>
 
             <AppPressable

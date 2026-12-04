@@ -1,11 +1,12 @@
 import { AppAvatar, AppPressable, AppText } from '@/components';
-import type { AppAvatarPhotoActionsHandle } from '@/components/foundation/AppAvatar/types';
-import { useRef } from 'react';
 
+import type { AppAvatarPhotoActionsHandle } from '@/components/foundation/AppAvatar/types';
 import { View } from 'react-native';
 import { selectMe } from '@/state/selectors';
 import { toHttpsURL } from '@/utils';
+import { useRef } from 'react';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 interface ProfilePhotoPickerProps {
   title?: string;
@@ -13,11 +14,18 @@ interface ProfilePhotoPickerProps {
 }
 
 export function ProfilePhotoPicker({
-  title = 'Change photo',
-  description = 'JPG, PNG or GIF · Max 5MB',
+  title,
+  description,
 }: ProfilePhotoPickerProps) {
   const { data: me } = useSelector(selectMe);
   const photoActionsRef = useRef<AppAvatarPhotoActionsHandle>(null);
+
+  const { t } = useTranslation();
+
+  const titleLabel = title || t('app.locale.screen.misc.changePhoto');
+  const descriptionLabel =
+    description || t('app.locale.screen.misc.supportedFormats');
+
   return (
     <View className="items-center">
       {/* Profile Image */}
@@ -45,13 +53,13 @@ export function ProfilePhotoPicker({
         className="mt-5"
       >
         <AppText variant="lg" className="font-semibold text-link-v2">
-          {title}
+          {titleLabel}
         </AppText>
       </AppPressable>
 
       {/* Supported Formats */}
       <AppText variant="md" className="mt-1 text-center text-text-muted-v2">
-        {description}
+        {descriptionLabel}
       </AppText>
     </View>
   );

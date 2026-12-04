@@ -17,6 +17,7 @@ import { cn } from '@/utils';
 import { useCardAccess } from '@/components/foundation/AppCard/CardAccess';
 import { useResolveClassNames } from 'uniwind';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 type JourneyStat = {
   id: string;
@@ -45,6 +46,8 @@ export function JourneySummaryCard({
     useResolveClassNames('bg-background-v2');
   const { backgroundColor: accent } = useResolveClassNames('bg-primary-v2');
 
+  const { t } = useTranslation();
+
   const JOURNEY_STATS = (
     daysActive: number,
     tasksCompleted: number,
@@ -54,7 +57,7 @@ export function JourneySummaryCard({
     {
       id: 'days-active',
       value: daysActive,
-      label: 'Days Active',
+      label: t('app.locale.screen.misc.daysActive'),
       icon: MessageCircle,
       iconColorClassName: 'text-link-v2',
       iconBackgroundClassName: 'bg-primary-v2/15',
@@ -62,7 +65,7 @@ export function JourneySummaryCard({
     {
       id: 'tasks-completed',
       value: tasksCompleted,
-      label: 'Tasks Completed',
+      label: t('app.locale.screen.misc.tasksCompleted'),
       icon: CheckCircle,
       iconColorClassName: 'text-link-v2',
       iconBackgroundClassName: 'bg-primary-v2/15',
@@ -70,7 +73,7 @@ export function JourneySummaryCard({
     {
       id: 'journal-entries',
       value: journalEntries,
-      label: 'Journal Entries',
+      label: t('app.locale.screen.misc.journalEntries'),
       icon: BookOpen,
       iconColorClassName: 'text-link-v2',
       iconBackgroundClassName: 'bg-primary-v2/15',
@@ -78,7 +81,7 @@ export function JourneySummaryCard({
     {
       id: 'reflections',
       value: reflections,
-      label: 'Reflections',
+      label: t('app.locale.screen.misc.reflections'),
       icon: Heart,
       iconColorClassName: 'text-link-v2',
       iconBackgroundClassName: 'bg-primary-v2/15',
@@ -122,12 +125,13 @@ export function JourneySummaryCard({
       {/* Header */}
       <View className="mb-4">
         <AppText variant="lg" className="font-bold text-text-v2">
-          Your Journey Summary
+          {t('app.locale.screen.misc.yourJourneySummary')}
         </AppText>
 
         <View className="mt-1 flex-row items-center">
           <AppText variant="sm" className="font-medium text-link-v2">
-            Day {activeJourney?.currentDay} of{' '}
+            {t('app.locale.screen.misc.day')} {activeJourney?.currentDay}{' '}
+            {t('app.locale.screen.misc.of')}{' '}
             {applicationConfig?.totalProgramDays}
           </AppText>
 

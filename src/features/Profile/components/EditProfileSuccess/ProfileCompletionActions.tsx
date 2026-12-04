@@ -5,6 +5,7 @@ import { ProfileNavigationProp } from '@/features/Profile/navigation/types';
 import { View } from 'react-native';
 import { cn } from '@/utils';
 import { useNavigation } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 
 interface ProfileCompletionActionsProps {
   disabled?: boolean;
@@ -14,6 +15,8 @@ export function ProfileCompletionActions({
   disabled = false,
 }: ProfileCompletionActionsProps) {
   const navigation = useNavigation<ProfileNavigationProp>();
+
+  const { t } = useTranslation();
 
   return (
     <View className="w-full">
@@ -33,7 +36,7 @@ export function ProfileCompletionActions({
         accessibilityLabel="Go to Dashboard"
       >
         <AppText variant="lg" className="font-semibold text-on-primary-v2">
-          Go to Profile Now
+          {t('app.locale.screen.misc.goToProfileNow')}
         </AppText>
 
         <AppIcon
@@ -67,7 +70,7 @@ export function ProfileCompletionActions({
         />
 
         <AppText variant="md" className="font-semibold text-text-muted-v2">
-          Edit Profile Again
+          {t('app.locale.screen.misc.editProfileAgain')}
         </AppText>
       </AppPressable>
     </View>

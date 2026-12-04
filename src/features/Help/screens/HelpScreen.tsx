@@ -1,3 +1,4 @@
+import { APP_DISPLAY_NAME, SUPPORT_EMAIL } from '@env';
 import {
   APP_PATTERN_ARTWORK_VARIANTS,
   AppHeroArtwork,
@@ -25,29 +26,7 @@ import { showToast } from '@/components/Toast';
 import { useCSSVariable } from 'uniwind';
 import { useNavigation } from '@react-navigation/native';
 import { useState } from 'react';
-
-const SUPPORT_EMAIL = 'support@KhudSe';
-
-const FAQS = [
-  {
-    id: 'free',
-    question: 'Is KhudSe free to use?',
-    answer:
-      'Yes, you can get started for free. Premium unlocks all journeys and insights.',
-  },
-  {
-    id: 'journey',
-    question: 'How does the 90-day journey work?',
-    answer:
-      'You follow a guided daily plan over 90 days, with check-ins and tasks that help you heal at your own pace.',
-  },
-  {
-    id: 'privacy',
-    question: 'Is my data private and secure?',
-    answer:
-      'Your data is encrypted and never sold. You can delete your account and data at any time.',
-  },
-];
+import { useTranslation } from 'react-i18next';
 
 export function HelpScreen() {
   const navigation =
@@ -55,6 +34,26 @@ export function HelpScreen() {
   const [query, setQuery] = useState('');
   const [openFaq, setOpenFaq] = useState<string | null>(null);
   const placeholderColor = useCSSVariable('--color-text-muted-v2');
+
+  const { t } = useTranslation();
+
+  const FAQS = [
+    {
+      id: 'free',
+      question: t('app.locale.screen.misc.isKhudSeFree'),
+      answer: t('app.locale.screen.misc.khudSeFreeAnswer'),
+    },
+    {
+      id: 'journey',
+      question: t('app.locale.screen.misc.howDoes90DayJourneyWork'),
+      answer: t('app.locale.screen.misc.nine0DayJourneyAnswer'),
+    },
+    {
+      id: 'privacy',
+      question: t('app.locale.screen.misc.privacyQuestion'),
+      answer: t('app.locale.screen.misc.privacyAnswer'),
+    },
+  ];
 
   const search = query.trim().toLowerCase();
   const topics = TOPICS.filter(
@@ -84,13 +83,14 @@ export function HelpScreen() {
       <View className="-mx-4 -mt-4 px-4 pb-1 pt-4">
         <AppHeroArtwork />
         <AppText variant="sm" className="font-semibold text-primary-v2">
-          KhudSe
+          {APP_DISPLAY_NAME}
         </AppText>
         <AppText variant="3xl" className="mt-1 font-bold text-text-v2">
-          How can we help?
+          {t('app.locale.screen.misc.howCanWeHelp')}
         </AppText>
         <AppText variant="sm" className="mt-1 max-w-[300px] text-text-muted-v2">
-          Find answers, get support, and make the most of KhudSe.
+          {t('app.locale.screen.misc.findAnswersGetSupport')} {APP_DISPLAY_NAME}
+          .
         </AppText>
       </View>
 
@@ -99,7 +99,7 @@ export function HelpScreen() {
         <TextInput
           value={query}
           onChangeText={setQuery}
-          placeholder="Search for help, topics, or questions..."
+          placeholder={t('app.locale.screen.misc.searchForHelp')}
           placeholderTextColor={
             typeof placeholderColor === 'string' ? placeholderColor : undefined
           }
@@ -111,7 +111,7 @@ export function HelpScreen() {
       {topics.length > 0 && (
         <>
           <AppText variant="xl" className="mb-3 mt-6 font-bold text-text-v2">
-            Popular Topics
+            {t('app.locale.screen.misc.popularTopics')}
           </AppText>
           {topics.map((topic, index) => (
             <AppPressable
@@ -156,7 +156,7 @@ export function HelpScreen() {
       {faqs.length > 0 && (
         <>
           <AppText variant="xl" className="mb-3 mt-5 font-bold text-text-v2">
-            Frequently Asked Questions
+            {t('app.locale.screen.misc.frequentlyAskedQuestions')}
           </AppText>
           <View className="overflow-hidden rounded-2xl border border-primary-v2/30 bg-surface-v2 px-4">
             <AppPatternArtwork
@@ -204,7 +204,7 @@ export function HelpScreen() {
 
       {topics.length === 0 && faqs.length === 0 && (
         <AppText variant="md" className="mt-10 text-center text-text-muted-v2">
-          No results found. Try a different search or contact support.
+          {t('app.locale.screen.misc.noResultsFound')}
         </AppText>
       )}
 
@@ -220,7 +220,7 @@ export function HelpScreen() {
             variant="lg"
             className="ml-3 font-semibold text-on-primary-v2"
           >
-            Contact Support
+            {t('app.locale.screen.misc.contactSupport')}
           </AppText>
         </AppPressable>
         <View className="mt-3 flex-row items-center justify-center">

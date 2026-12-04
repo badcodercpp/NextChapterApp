@@ -569,6 +569,342 @@ export const taLanguage = {
     'Please wait createing followup record ...',
   'app.locale.screen.misc.takeAMomentToReadSummryOfFollowups':
     'Take a moment to red summry of followups!!',
+  'app.locale.screen.misc.anythingElse': 'Anything else you want to say?',
+  'app.locale.screen.misc.checkInWithYourEmotions':
+    'Check in with your emotions right now.',
+  'app.locale.screen.misc.reflectionTurnsExperiencesIntoGrowth':
+    'Reflection turns experiences into growth.',
+  'app.locale.screen.misc.pleaseWaitFetchingReflection':
+    'Please wait fetching your reflection ...',
+  'app.locale.screen.misc.pleaseWaitUpdatingReflection':
+    'Please wait updating your reflection ...',
+  'app.locale.screen.misc.everyStepTellsAStory': 'Every step tells a story.',
+  'app.locale.screen.misc.revisitYourConversations':
+    'Revisit your conversations, small wins, and moments of growth.',
+  'app.locale.screen.misc.sessionDay': 'Session day',
+  'app.locale.screen.misc.loadingYourSession': 'Loading your session...',
+  'app.locale.screen.misc.unableToLoadSession': 'Unable to load this session.',
+  'app.locale.screen.misc.noSessionSaved': 'No session saved for this day.',
+  'app.locale.screen.misc.yourSavedSessions':
+    'Your saved daily sessions will appear here. Choose another day to look back.',
+  'app.locale.screen.misc.yourSession': 'Your session',
+  'app.locale.screen.misc.howYouFeltBefore': 'How you felt before',
+  'app.locale.screen.misc.yourConversation': 'Your conversation',
+  'app.locale.screen.misc.yourMission': 'Your mission',
+  'app.locale.screen.misc.yourReflections': 'Your reflections',
+  'app.locale.screen.misc.howYouFeltAfterwards': 'How you felt afterwards',
+  'app.locale.screen.misc.howCanWeHelp': 'How can we help?',
+  'app.locale.screen.misc.whatILearned': 'What I learned',
+  'app.locale.screen.misc.whatfeltMeaningful': 'What felt meaningful',
+  'app.locale.screen.misc.whatWasChallenging': 'What was challenging',
+  'app.locale.screen.misc.whatWillCarryForward': 'What I will carry forward',
+  'app.locale.screen.misc.findAnswersGetSupport':
+    'Find answers, get support, and make the most of',
+  'app.locale.screen.misc.searchForHelp':
+    'Search for help, topics, or questions...',
+  'app.locale.screen.misc.popularTopics': 'Popular Topics',
+  'app.locale.screen.misc.frequentlyAskedQuestions':
+    'Frequently Asked Questions',
+  'app.locale.screen.misc.noResultsFound':
+    'No results found. Try a different search or contact support.',
+  'app.locale.screen.misc.contactSupport': 'Contact Support',
+  'app.locale.screen.misc.isKhudSeFree': 'Is KhudSe free to use?',
+  'app.locale.screen.misc.khudSeFreeAnswer':
+    'Yes, you can get started for free. Premium unlocks all journeys and insights.',
+  'app.locale.screen.misc.howDoes90DayJourneyWork':
+    'How does the 90-day journey work?',
+  'app.locale.screen.misc.nine0DayJourneyAnswer':
+    'You follow a guided daily plan over 90 days, with check-ins and tasks that help you heal at your own pace.',
+  'app.locale.screen.misc.privacyQuestion': 'Is my data private and secure?',
+  'app.locale.screen.misc.privacyAnswer':
+    'Your data is encrypted and never sold. You can delete your account and data at any time.',
+  'app.locale.screen.misc.help': 'Help',
+  'app.locale.screen.misc.quickOverview': 'Quick Overview',
+  'app.locale.screen.misc.stepByStepGuide': 'Step-by-Step Guide',
+  'app.locale.screen.misc.proTip': 'Pro Tip',
+  'app.locale.screen.misc.wasThisHelpful': 'Was this helpful?',
+  'app.locale.screen.misc.yes': 'Yes',
+  'app.locale.screen.misc.no': 'No',
+  'app.locale.screen.misc.relatedArticles': 'Related Articles',
+  'app.locale.screen.misc.dayTrend': 'Day Trend',
+  'app.locale.screen.misc.overTheLast': 'over the last',
+  'app.locale.screen.misc.days': 'days',
+  'app.locale.screen.misc.chooseTrendRange': 'Choose trend range',
+  'app.locale.screen.misc.yourProgressWillAppearHere':
+    'Your progress will appear here',
+  'app.locale.screen.misc.title': 'Title',
+  'app.locale.screen.misc.enterJournalTitle': 'Enter Journal title',
+  'app.locale.screen.misc.content': 'Content',
+  'app.locale.screen.misc.characters': 'characters',
+  'app.locale.screen.misc.writeReflectHeal': 'Write. Reflect. Heal.',
+  'app.locale.screen.misc.yourThoughtsMatter':
+    'Your thoughts matter. Let it out, one step at a time.',
+  'app.locale.screen.misc.yourJournalEntries': 'Your Journal Entries',
+  'app.locale.screen.misc.viewAll': 'View all',
+  'app.locale.screen.misc.edit': 'Edit',
+  'app.locale.screen.misc.delete': 'Delete',
+  'app.locale.screen.misc.journal': 'Journal',
+  'app.locale.screen.misc.yourSafeSpace': 'Your safe space to heal and grow',
+  'app.locale.screen.misc.whatSmallWinProudOfToday':
+    'What small win are you proud of today?',
+  'app.locale.screen.misc.celebrateProgress':
+    'Celebrate the progress, no matter how small.',
+  'app.locale.screen.misc.connecting': 'Connecting...',
+  'app.locale.screen.misc.continueWithGoogle': 'Continue with Google',
+  'app.locale.screen.misc.yourHealingJourneyStartsHere':
+    'Your healing journey starts here',
+  'app.locale.screen.misc.stayOnTrackWith': 'Stay on track with',
+  'app.locale.screen.misc.gentleReminders': 'gentle reminders',
+  'app.locale.screen.misc.weWillSendYouReminders':
+    "We'll send you kind, timely reminders to help you reflect, heal and grow.",
+  'app.locale.screen.misc.gentleRemindersTitle': 'Gentle reminders',
+  'app.locale.screen.misc.gentleRemindersDescription':
+    'Would you like to receive gentle reminders? You can turn this off anytime in settings.',
+  'app.locale.screen.misc.maybeLater': 'Maybe later',
+  'app.locale.screen.misc.dailyCheckIns': 'Daily check-ins',
+  'app.locale.screen.misc.dailyCheckInsDescription':
+    'A gentle nudge to reflect and feel seen, every day.',
+  'app.locale.screen.misc.stayConsistent': 'Stay consistent',
+  'app.locale.screen.misc.stayConsistentDescription':
+    'Build healthy habits with small, meaningful reminders.',
+  'app.locale.screen.misc.youReInControl': "You're in control",
+  'app.locale.screen.misc.youReInControlDescription':
+    'Choose what you receive and when. You can change it anytime.',
+  'app.locale.screen.misc.pleaseEnterCompleteVerificationCode':
+    'Please enter the complete verification code.',
+  'app.locale.screen.misc.unlockYourCompleteWellnessJourney':
+    'Unlock Your Complete Wellness Journey',
+  'app.locale.screen.misc.wellness': 'Wellness',
+  'app.locale.screen.misc.journey': 'Journey',
+  'app.locale.screen.misc.getPowerfulTools':
+    'Get powerful tools, deeper insights, and personalized support to heal, grow, and feel your best.',
+  'app.locale.screen.misc.unableToVerifyPlan':
+    'Unable to verify your current plan.',
+  'app.locale.screen.misc.retry': 'Retry',
+  'app.locale.screen.misc.fullAccessFor': 'Full access for',
+  'app.locale.screen.misc.off': 'Off',
+  'app.locale.screen.misc.subscribed': 'Subscribed',
+  'app.locale.screen.misc.bestValue': 'Best Value',
+  'app.locale.screen.misc.everythingInPremium': 'Everything in Premium',
+  'app.locale.screen.misc.upgradeToPremium': 'Upgrade to Premium',
+  'app.locale.screen.misc.securePayment': 'Secure payment • Cancel anytime',
+  'app.locale.screen.misc.accessToAllPremiumJourneys':
+    'Access to all premium journeys',
+  'app.locale.screen.misc.personalizedAiCoaching':
+    'Personalized AI coaching & support',
+  'app.locale.screen.misc.advancedMoodInsights':
+    'Advanced mood & recovery insights',
+  'app.locale.screen.misc.exportJournal': 'Export your journal and progress',
+  'app.locale.screen.misc.cancelAnytime': 'Cancel anytime',
+  'app.locale.screen.misc.madeWithLove': 'Made with 💜',
+  'app.locale.screen.misc.signOut': 'Sign Out',
+  'app.locale.screen.misc.signOutDescription': 'Sign out of your account',
+  'app.locale.screen.misc.achievements': 'Achievements',
+  'app.locale.screen.misc.currentJourney': 'Current Journey',
+  'app.locale.screen.misc.moodThisWeek': 'Mood This Week',
+  'app.locale.screen.misc.all': 'All',
+  'app.locale.screen.misc.before': 'Before',
+  'app.locale.screen.misc.after': 'After',
+  'app.locale.screen.misc.tasksCompleted': 'Tasks Completed',
+  'app.locale.screen.misc.dayStreak': 'Day Streak',
+  'app.locale.screen.misc.recoveryScore': 'Recovery Score',
+  'app.locale.screen.misc.type': 'Type',
+  'app.locale.screen.misc.toConfirm': 'to confirm',
+  'app.locale.screen.misc.deletingAccount': 'Deleting Account...',
+  'app.locale.screen.misc.permanentlyDeleteAccount':
+    'Permanently Delete Account',
+  'app.locale.screen.misc.keepMyAccount': 'Keep My Account',
+  'app.locale.screen.misc.areYouSure': 'Are you sure?',
+  'app.locale.screen.misc.deletionWarning':
+    'Deleting your account is permanent and cannot be undone. All your data will be lost.',
+  'app.locale.screen.misc.memberSince': 'Member since',
+  'app.locale.screen.misc.whatWillBeDeleted': 'What Will Be Deleted',
+  'app.locale.screen.misc.allJournalEntries':
+    'All journal entries & reflections',
+  'app.locale.screen.misc.yourRecoveryProgress':
+    'Your recovery progress & stats',
+  'app.locale.screen.misc.achievementsAndStreaks': 'Achievements & streaks',
+  'app.locale.screen.misc.sessionHistory': 'Session history & AI conversations',
+  'app.locale.screen.misc.profileInformation': 'Profile information & settings',
+  'app.locale.screen.misc.basicInfo': 'Basic Info',
+  'app.locale.screen.misc.fullName': 'Full Name',
+  'app.locale.screen.misc.enterFullName': 'Enter your full name',
+  'app.locale.screen.misc.bio': 'Bio',
+  'app.locale.screen.misc.enterBio': 'Enter your bio',
+  'app.locale.screen.misc.contact': 'Contact',
+  'app.locale.screen.misc.mobileNumber': 'Mobile Number',
+  'app.locale.screen.misc.enterMobileNumber': 'Enter your mobile number',
+  'app.locale.screen.misc.emailAddress': 'Email Address',
+  'app.locale.screen.misc.personalDetails': 'Personal Details',
+  'app.locale.screen.misc.gender': 'Gender',
+  'app.locale.screen.misc.dateOfBirth': 'Date of Birth',
+  'app.locale.screen.misc.enterDateOfBirth': 'Enter your date of birth',
+  'app.locale.screen.misc.female': 'Female',
+  'app.locale.screen.misc.male': 'Male',
+  'app.locale.screen.misc.other': 'Other',
+  'app.locale.screen.misc.supportedFormats': 'JPG, PNG or GIF · Max 5MB',
+  'app.locale.screen.misc.saving': 'Saving...',
+  'app.locale.screen.misc.saveChanges': 'Save Changes',
+  'app.locale.screen.misc.dangerZone': 'Danger Zone',
+  'app.locale.screen.misc.deleteMyAccount': 'Delete my account',
+  'app.locale.screen.misc.goToProfileNow': 'Go to Profile Now',
+  'app.locale.screen.misc.editProfileAgain': 'Edit Profile Again',
+  'app.locale.screen.misc.whatWasUpdated': 'What Was Updated',
+  'app.locale.screen.misc.profileUpdatedSuccessfully':
+    'Profile Updated Successfully!',
+  'app.locale.screen.misc.profileUpdateDescription':
+    "Your profile is all set. Everything looks great — you're ready to dive in.",
+  'app.locale.screen.misc.seconds': 'seconds',
+  'app.locale.screen.misc.redirectingToProfile': 'Redirecting to Profile...',
+  'app.locale.screen.misc.profile': 'Profile',
+  'app.locale.screen.misc.your': 'Your',
+  'app.locale.screen.misc.trackYourProgress':
+    'Track your progress, celebrate milestones, and stay motivated on your journey.',
+  'app.locale.screen.misc.unlocked': 'Unlocked',
+  'app.locale.screen.misc.unlockedEverything':
+    'You unlocked everything. Amazing!',
+  'app.locale.screen.misc.youre': "You're",
+  'app.locale.screen.misc.ofTheWayThere': 'of the way there! Keep going!',
+  'app.locale.screen.misc.enjoying': 'Enjoying',
+  'app.locale.screen.misc.feedbackDescription':
+    'Your feedback helps us make the app better for you.',
+  'app.locale.screen.misc.tapAStarToRate': 'Tap a star to rate',
+  'app.locale.screen.misc.feedbackPlaceholder':
+    'Tell us what you like or how we can improve (optional)',
+  'app.locale.screen.misc.submitRating': 'Submit Rating',
+  'app.locale.screen.misc.yourJourneySummary': 'Your Journey Summary',
+  'app.locale.screen.misc.daysActive': 'Days Active',
+  'app.locale.screen.misc.journalEntries': 'Journal Entries',
+  'app.locale.screen.misc.reflections': 'Reflections',
+  'app.locale.screen.misc.overall': 'Overall',
+  'app.locale.screen.misc.youreDoingIncredible': "You're doing incredible",
+  'app.locale.screen.misc.keepShowingUp': 'Keep showing up for yourself.',
+  'app.locale.screen.misc.healingIsntLinear':
+    "Healing isn't linear, but every step forward matters. Keep going!",
+  'app.locale.screen.misc.recoveryProgress': 'Recovery Progress',
+  'app.locale.screen.misc.trackYourHealingJourney':
+    'Track your healing journey',
+  'app.locale.screen.misc.recoveryScoreOverTime': 'Recovery Score Over Time',
+  'app.locale.screen.misc.recoveryScoreDescription':
+    'Your healing and resilience progress.',
+  'app.locale.screen.misc.inThisPeriod': 'in this period',
+  'app.locale.screen.misc.loadingRecoveryScores': 'Loading recovery scores...',
+  'app.locale.screen.misc.unableToLoadRecoveryScores':
+    'Unable to load recovery scores. Select a range to retry.',
+  'app.locale.screen.misc.recoveryProgressPlaceholder':
+    'Your recovery progress will appear here.',
+  'app.locale.screen.misc.timeRange': 'Time range',
+  'app.locale.screen.misc.customRange': 'Custom Range',
+  'app.locale.screen.misc.enterDateRange':
+    'Enter the date range you want to view.',
+  'app.locale.screen.misc.startDate': 'Start Date',
+  'app.locale.screen.misc.endDate': 'End Date',
+  'app.locale.screen.misc.applyRange': 'Apply Range',
+  'app.locale.screen.misc.earnRewards': 'Earn Rewards',
+  'app.locale.screen.misc.together': 'Together 🎁',
+  'app.locale.screen.misc.inviteFriendsToJoin': 'Invite friends to join',
+  'app.locale.screen.misc.andEarnFreeDailySessions':
+    'and earn free daily sessions for both of you.',
+  'app.locale.screen.misc.howItWorks': 'How It Works',
+  'app.locale.screen.misc.yourRewards': 'Your Rewards',
+  'app.locale.screen.misc.referralProgress': 'Referral Progress',
+  'app.locale.screen.misc.referralsRewarded': 'referrals rewarded',
+  'app.locale.screen.misc.inviteFriends': 'Invite Friends',
+  'app.locale.screen.misc.share': 'Share',
+  'app.locale.screen.misc.sendYourReferralLinkOrCode':
+    'Send your referral link or code',
+  'app.locale.screen.misc.theyJoin': 'They Join',
+  'app.locale.screen.misc.theyJoinSubtitle':
+    'Your friend signs up with your code',
+  'app.locale.screen.misc.youBothEarn': 'You Both Earn',
+  'app.locale.screen.misc.theyFinishFirstDailySession':
+    'They finish their first daily session and you both get rewarded',
+  'app.locale.screen.misc.forYou': 'For You',
+  'app.locale.screen.misc.freeDailySession': 'Free Daily Session',
+  'app.locale.screen.misc.forThem': 'For Them',
+  'app.locale.screen.misc.friendHas': 'friend has',
+  'app.locale.screen.misc.friendsHave': 'friends have',
+  'app.locale.screen.misc.joinedOnceTheyCompleteTheirFirstDailySessionYouBothEarn':
+    'joined — once they complete their first daily session, you both earn',
+  'app.locale.screen.misc.youveEarned': "You've earned",
+  'app.locale.screen.misc.for': 'for',
+  'app.locale.screen.misc.yourRewardedReferral': 'your rewarded referral',
+  'app.locale.screen.misc.eachOfYour': 'each of your',
+  'app.locale.screen.misc.rewardedReferrals': 'rewarded referrals',
+  'app.locale.screen.misc.inviteFriendsEarnTogether':
+    'Invite friends — each one who joins and completes their first daily session earns you both',
+  'app.locale.screen.misc.referAFriend': 'Refer a Friend',
+  'app.locale.screen.misc.inviteYourFriendsTo':
+    'Invite your friends to {APP_DISPLAY_NAME}',
+  'app.locale.screen.misc.andSupportEachOthersWellnessJourney':
+    "and support each other's wellness journey.",
+  'app.locale.screen.misc.yourReferralLink': 'Your Referral Link',
+  'app.locale.screen.misc.shareThisLinkOrCodeWithYourFriends':
+    'Share this link or code with your friends.',
+  'app.locale.screen.misc.copyReferralLink': 'Copy referral link',
+  'app.locale.screen.misc.or': 'or',
+  'app.locale.screen.misc.referralCode': 'Referral Code',
+  'app.locale.screen.misc.copyReferralCode': 'Copy referral code',
+  'app.locale.screen.misc.referralRewards': 'Referral Rewards',
+  'app.locale.screen.misc.referralRewardsSubtitle':
+    'You both earn a free daily session when your friend completes their first session.',
+  'app.locale.screen.misc.pleaseWaitLoadingYourReferralCode':
+    'Please wait loading your referral code...',
+  'app.locale.screen.misc.language': 'Language',
+  'app.locale.screen.misc.theme': 'Theme',
+  'app.locale.screen.misc.makeIt': 'Make it',
+  'app.locale.screen.misc.yours': 'yours',
+  'app.locale.screen.misc.customizeYourKhudSeExperience':
+    'Customize your KhudSe experience',
+  'app.locale.screen.misc.preferences': 'Preferences',
+  'app.locale.screen.misc.yourJourneyYourWay': 'Your journey, your way',
+  'app.locale.screen.misc.pickLanguageAndLook':
+    'Pick the language and look that feel most comfortable as you move forward.',
+  'app.locale.screen.misc.unlockAllJourneys': 'Unlock all journeys.',
+  'app.locale.screen.misc.recovery': 'Recovery',
+  'app.locale.screen.recoveryStartsTodayScreen.daysCaps': 'Days',
+
+  // form error messages
+  'app.locale.formError.messageRequired': 'Message is required',
+  'app.locale.formError.messageTooShort': 'Message too short',
+  'app.locale.formError.invalidEmail': 'Invalid email',
+  'app.locale.formError.nameRequired': 'Name is required',
+  'app.locale.formError.nameTooShort': 'Name too short',
+  'app.locale.formError.passwordRequired': 'Password is required',
+  'app.locale.formError.passwordTooShort':
+    'Password must be at least 8 characters long',
+  'app.locale.formError.passwordTooLong':
+    'Password must not exceed 20 characters',
+  'app.locale.formError.passwordUppercase':
+    'Password must contain at least one uppercase letter',
+  'app.locale.formError.passwordLowercase':
+    'Password must contain at least one lowercase letter',
+  'app.locale.formError.passwordNumber':
+    'Password must contain at least one number',
+  'app.locale.formError.passwordSpecialChar':
+    'Password must contain at least one special character',
+  'app.locale.formError.passwordsMustMatch': 'Passwords must match',
+  'app.locale.formError.titleRequired': 'Title is required',
+  'app.locale.formError.titleTooShort': 'Title too short',
+  'app.locale.formError.contentRequired': 'Content is required',
+  'app.locale.formError.contentTooShort': 'Content too short',
+  'app.locale.formError.realizationRequired': 'Realization is required',
+  'app.locale.formError.realizationTooShort': 'Realization too short',
+  'app.locale.formError.feelingRequired': 'Feeling is required',
+  'app.locale.formError.feelingTooShort': 'Feeling too short',
+  'app.locale.formError.needRequired': 'Need is required',
+  'app.locale.formError.needTooShort': 'Need too short',
+  'app.locale.formError.actionRequired': 'Action is required',
+  'app.locale.formError.actionTooShort': 'Action too short',
+  'app.locale.formError.userMessageRequired': 'User Message is required',
+  'app.locale.formError.userMessageTooShort': 'User Message too short',
+  'app.locale.formError.answerRequired': 'Answer is required',
+  'app.locale.formError.answerTooShort': 'Answer too short',
+  'app.locale.formError.displayNameRequired': 'Display name is required',
+  'app.locale.formError.displayNameTooShort': 'Display name too short',
+  'app.locale.formError.displayNameTooLong': 'Display name too long',
+  'app.locale.formError.phoneTooLong': 'Phone number too long',
+  'app.locale.formError.otpRequired': 'OTP field is required',
 };
 
 export default taLanguage;

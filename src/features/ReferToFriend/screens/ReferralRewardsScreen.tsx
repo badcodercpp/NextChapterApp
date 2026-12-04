@@ -19,47 +19,11 @@ import {
 } from 'lucide-react-native';
 import { StyleSheet, View } from 'react-native';
 
+import { APP_DISPLAY_NAME } from '@env';
 import LinearGradient from 'react-native-linear-gradient';
 import { showToast } from '@/components/Toast';
 import { useReferToFriend } from '../hooks/useReferToFriend';
-
-const STEPS = [
-  {
-    id: 'share',
-    icon: Link2,
-    title: 'Share',
-    subtitle: 'Send your referral link or code',
-  },
-  {
-    id: 'join',
-    icon: UserPlus,
-    title: 'They Join',
-    subtitle: 'Your friend signs up with your code',
-  },
-  {
-    id: 'reward',
-    icon: Crown,
-    title: 'You Both Earn',
-    subtitle: 'They finish their first daily session and you both get rewarded',
-  },
-];
-
-const buildRewards = (rewardText: string) => [
-  {
-    id: 'you',
-    icon: Crown,
-    tag: 'For You',
-    title: 'Free Daily Session',
-    description: `Earn ${rewardText} when your friend completes their first daily session.`,
-  },
-  {
-    id: 'them',
-    icon: Gift,
-    tag: 'For Them',
-    title: 'Free Daily Session',
-    description: `Your friend also earns ${rewardText} to keep their wellness journey going.`,
-  },
-];
+import { useTranslation } from 'react-i18next';
 
 const styles = StyleSheet.create({
   giftTile: {
@@ -77,6 +41,46 @@ export function ReferralRewardsScreen() {
   const { heroColors, handleInvite, myReferral, rewardText } =
     useReferToFriend();
 
+  const { t } = useTranslation();
+
+  const STEPS = [
+    {
+      id: 'share',
+      icon: Link2,
+      title: t('app.locale.screen.misc.share'),
+      subtitle: t('app.locale.screen.misc.sendYourReferralLinkOrCode'),
+    },
+    {
+      id: 'join',
+      icon: UserPlus,
+      title: t('app.locale.screen.misc.theyJoin'),
+      subtitle: t('app.locale.screen.misc.theyJoinSubtitle'),
+    },
+    {
+      id: 'reward',
+      icon: Crown,
+      title: t('app.locale.screen.misc.youBothEarn'),
+      subtitle: t('app.locale.screen.misc.theyFinishFirstDailySession'),
+    },
+  ];
+
+  const buildRewards = (text: string) => [
+    {
+      id: 'you',
+      icon: Crown,
+      tag: t('app.locale.screen.misc.forYou'),
+      title: t('app.locale.screen.misc.freeDailySession'),
+      description: `Earn ${text} when your friend completes their first daily session.`,
+    },
+    {
+      id: 'them',
+      icon: Gift,
+      tag: t('app.locale.screen.misc.forThem'),
+      title: t('app.locale.screen.misc.freeDailySession'),
+      description: `Your friend also earns ${text} to keep their wellness journey going.`,
+    },
+  ];
+
   const totalReferrals = myReferral?.total ?? 0;
   const rewardedReferrals = myReferral?.rewarded ?? 0;
   const pendingReferrals = myReferral?.pending ?? 0;
@@ -87,15 +91,27 @@ export function ReferralRewardsScreen() {
   const progressCaption =
     pendingReferrals > 0
       ? `${pendingReferrals} ${
-          pendingReferrals === 1 ? 'friend has' : 'friends have'
-        } joined — once they complete their first daily session, you both earn ${rewardText}! 🎉`
+          pendingReferrals === 1
+            ? t('app.locale.screen.misc.friendHas')
+            : t('app.locale.screen.misc.friendsHave')
+        } ${t(
+          'app.locale.screen.misc.joinedOnceTheyCompleteTheirFirstDailySessionYouBothEarn',
+        )} ${rewardText}! 🎉`
       : rewardedReferrals > 0
-        ? `You've earned ${rewardText} for ${
-            rewardedReferrals === 1
-              ? 'your rewarded referral'
-              : `each of your ${rewardedReferrals} rewarded referrals`
-          }! 🎉`
-        : `Invite friends — each one who joins and completes their first daily session earns you both ${rewardText}! 🎉`;
+      ? `${t('app.locale.screen.misc.youveEarned')} ${rewardText} ${t(
+          'app.locale.screen.misc.for',
+        )} ${
+          rewardedReferrals === 1
+            ? t('app.locale.screen.misc.yourRewardedReferral')
+            : `${t(
+                'app.locale.screen.misc.eachOfYour',
+              )} ${rewardedReferrals} ${t(
+                'app.locale.screen.misc.rewardedReferrals',
+              )}`
+        }! 🎉`
+      : `${t(
+          'app.locale.screen.misc.inviteFriendsEarnTogether',
+        )} ${rewardText}! 🎉`;
 
   return (
     <AppScreen
@@ -108,13 +124,13 @@ export function ReferralRewardsScreen() {
       <View className="flex-row items-center">
         <View className="flex-1 pr-2">
           <AppText variant="md" className="font-semibold text-primary-v2">
-            KhudSe
+            {APP_DISPLAY_NAME}
           </AppText>
           <AppText variant="4xl" className="mt-2 font-bold text-text-v2">
-            Earn Rewards
+            {t('app.locale.screen.misc.earnRewards')}
           </AppText>
           <AppText variant="4xl" className="font-bold text-primary-v2">
-            Together 🎁
+            {t('app.locale.screen.misc.together')}
           </AppText>
         </View>
         <View className="h-36 w-36 items-center justify-center">
@@ -139,11 +155,11 @@ export function ReferralRewardsScreen() {
         </View>
       </View>
       <AppText variant="md" className="mt-3 text-text-muted-v2">
-        Invite friends to join{' '}
+        {t('app.locale.screen.misc.inviteFriendsToJoin')}{' '}
         <AppText variant="md" className="font-semibold text-text-v2">
-          KhudSe
+          {APP_DISPLAY_NAME}
         </AppText>{' '}
-        and earn free daily sessions for both of you.
+        {t('app.locale.screen.misc.andEarnFreeDailySessions')}
       </AppText>
 
       <View className="mt-5 overflow-hidden rounded-3xl border border-primary-v2/25 bg-primary-v2/10 p-4">
@@ -154,7 +170,7 @@ export function ReferralRewardsScreen() {
           iconClassName="bottom-auto -top-2 right-3"
         />
         <AppText variant="xl" className="font-bold text-text-v2">
-          How It Works
+          {t('app.locale.screen.misc.howItWorks')}
         </AppText>
         <View className="mt-3 flex-row items-start">
           {STEPS.map((step, index) => (
@@ -200,7 +216,7 @@ export function ReferralRewardsScreen() {
           className="bottom-auto top-0 h-20 w-28"
         />
         <AppText variant="xl" className="mb-3 font-bold text-text-v2">
-          Your Rewards
+          {t('app.locale.screen.misc.yourRewards')}
         </AppText>
         {rewards.map((reward, index) => (
           <View
@@ -247,7 +263,7 @@ export function ReferralRewardsScreen() {
         />
         <View className="mb-3 flex-row items-center justify-between">
           <AppText variant="xl" className="font-bold text-text-v2">
-            Referral Progress
+            {t('app.locale.screen.misc.referralProgress')}
           </AppText>
           <AppPressable
             accessibilityRole="button"
@@ -277,7 +293,7 @@ export function ReferralRewardsScreen() {
             <AppText variant="2xl" className="font-bold text-primary-v2">
               {totalReferrals}
             </AppText>
-            {'  referrals rewarded'}
+            {`  ${t('app.locale.screen.misc.referralsRewarded')}`}
           </AppText>
           <View className="mr-16 mt-2 h-2.5 overflow-hidden rounded-full bg-primary-v2/15">
             <View
@@ -293,7 +309,7 @@ export function ReferralRewardsScreen() {
 
       <View className="mt-5">
         <AppButton
-          title="Invite Friends"
+          title={t('app.locale.screen.misc.inviteFriends')}
           size="lg"
           fullWidth
           leftIcon={Share2}

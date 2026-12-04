@@ -39,7 +39,7 @@ export function DrawerPremiumCard({ onPress }: Props) {
           {label}
         </AppText>
         <AppText variant="xs" className="text-text-secondary">
-          Unlock all journeys.
+          {t('app.locale.screen.misc.unlockAllJourneys')}
         </AppText>
       </View>
 

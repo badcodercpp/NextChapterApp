@@ -7,6 +7,7 @@ import { RecentJournalEntriesQuery } from '@/__generated__/graphql';
 import { View } from 'react-native';
 import { format } from 'date-fns';
 import { getMoodEmojiByValue } from '@/utils';
+import { useTranslation } from 'react-i18next';
 
 type JournalEntry = RecentJournalEntriesQuery['recentJournalEntries'][0];
 
@@ -19,6 +20,8 @@ export function JournalEntryCard({
   origin: keyof typeof JournalRoutes;
   lockExempt?: boolean;
 }) {
+  const { t } = useTranslation();
+
   return (
     <AppCard
       lockExempt={lockExempt}
@@ -59,7 +62,7 @@ export function JournalEntryCard({
               variant="xs"
               className="rounded-full bg-primary-v2/15 px-2 py-1 font-semibold text-primary-v2"
             >
-              Day {entry.day}
+              {t('app.locale.screen.misc.day')} {entry.day}
             </AppText>
           </View>
 

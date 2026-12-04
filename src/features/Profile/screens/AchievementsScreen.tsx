@@ -27,9 +27,11 @@ import {
 import React, { useState } from 'react';
 import Svg, { Circle } from 'react-native-svg';
 
+import { APP_DISPLAY_NAME } from '@env';
 import { formatDistanceToNowStrict } from 'date-fns';
 import { getAchievementTypeIcon } from '@/utils';
 import { useCSSVariable } from 'uniwind';
+import { useTranslation } from 'react-i18next';
 
 type Achievement = MyAchievementsQuery['myAchievements'][0];
 type NextAchievement = NonNullable<NextAchievementQuery['nextAchievement']>;
@@ -61,6 +63,7 @@ function ProgressBar({ progress }: { progress: number }) {
 }
 
 function HeroHeader() {
+  const { t } = useTranslation();
   return (
     <View className="-mx-4 mt-2 flex-row items-center overflow-hidden px-4 pb-2">
       <View
@@ -73,17 +76,16 @@ function HeroHeader() {
       />
       <View className="flex-1 pr-2">
         <AppText variant="md" className="font-semibold text-link-v2">
-          KhudSe
+          {APP_DISPLAY_NAME}
         </AppText>
         <AppText variant="3xl" className="mt-1 font-bold text-text-v2">
-          Your{' '}
+          {t('app.locale.screen.misc.your')}{' '}
           <AppText variant="3xl" className="font-bold text-link-v2">
-            Achievements
+            {t('app.locale.screen.misc.achievements')}
           </AppText>
         </AppText>
         <AppText variant="sm" className="mt-2 leading-5 text-text-muted-v2">
-          Track your progress, celebrate milestones, and stay motivated on your
-          journey.
+          {t('app.locale.screen.misc.trackYourProgress')}
         </AppText>
       </View>
       <View
@@ -114,6 +116,9 @@ function HeroHeader() {
 
 function SummaryCard({ unlocked, total }: { unlocked: number; total: number }) {
   const { color, track } = usePrimaryColor();
+
+  const { t } = useTranslation();
+
   const progress = total ? unlocked / total : 0;
   const percent = Math.round(progress * 100);
 
@@ -153,12 +158,15 @@ function SummaryCard({ unlocked, total }: { unlocked: number; total: number }) {
       <View className="mx-4 h-16 w-px bg-border-v2" />
       <View className="flex-1">
         <AppText variant="lg" className="font-bold text-text-v2">
-          {unlocked} of {total} Unlocked
+          {unlocked} {t('app.locale.screen.misc.of')} {total}{' '}
+          {t('app.locale.screen.misc.unlocked')}
         </AppText>
         <AppText variant="sm" className="mb-3 mt-1 text-text-muted-v2">
           {percent === 100
-            ? 'You unlocked everything. Amazing!'
-            : `You're ${percent}% of the way there! Keep going!`}
+            ? t('app.locale.screen.misc.unlockedEverything')
+            : `${t('app.locale.screen.misc.youre')} ${percent}% ${t(
+                'app.locale.screen.misc.ofTheWayThere',
+              )}`}
         </AppText>
         <View className="flex-row">
           <ProgressBar progress={progress} />

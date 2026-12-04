@@ -5,29 +5,32 @@ import { selectActiveJourney, selectMyRecovery } from '@/state/selectors';
 import React from 'react';
 import { View } from 'react-native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export function DrawerStats() {
   const { data: activeJourney } = useSelector(selectActiveJourney);
   const { data: myRecovery } = useSelector(selectMyRecovery);
+
+  const { t } = useTranslation();
 
   const stats = [
     {
       id: 'days',
       icon: CalendarDays,
       value: activeJourney?.currentDay ?? 1,
-      label: 'Days',
+      label: t('app.locale.screen.recoveryStartsTodayScreen.daysCaps'),
     },
     {
       id: 'streak',
       icon: Flame,
       value: activeJourney?.currentDay ?? 1,
-      label: 'Day Streak',
+      label: t('app.locale.screen.misc.dayStreak'),
     },
     {
       id: 'recovery',
       icon: Star,
       value: myRecovery?.overallScore ?? 0,
-      label: 'Recovery',
+      label: t('app.locale.screen.misc.recovery'),
     },
   ];
 

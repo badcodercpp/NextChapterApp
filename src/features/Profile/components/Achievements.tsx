@@ -1,12 +1,13 @@
 import { AppIcon, AppPressable, AppText } from '@/components';
+import { ChevronRight, Lock, Trophy } from 'lucide-react-native';
 import { ScrollView, View } from 'react-native';
 
-import { ChevronRight, Lock, Trophy } from 'lucide-react-native';
 import { MyAchievementsQuery } from '@/__generated__/graphql';
 import { formatDistanceToNowStrict } from 'date-fns';
 import { getAchievementTypeIcon } from '@/utils';
 import { selectMyAchievements } from '@/state/selectors';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 type Achievement = MyAchievementsQuery['myAchievements'][0];
 
@@ -97,6 +98,8 @@ export function Achievements({
 }: AchievementsProps) {
   const { data: myAchievements } = useSelector(selectMyAchievements);
 
+  const { t } = useTranslation();
+
   return (
     <View className="w-full">
       {/* Header */}
@@ -104,7 +107,7 @@ export function Achievements({
         <View className="flex-row items-center gap-2">
           <AppIcon icon={Trophy} size={22} className="text-link-v2" />
           <AppText variant="lg" className="font-semibold text-text-v2">
-            Achievements
+            {t('app.locale.screen.misc.achievements')}
           </AppText>
         </View>
 
@@ -113,7 +116,7 @@ export function Achievements({
           className="flex-row items-center gap-0.5"
         >
           <AppText variant="md" className="font-semibold text-link-v2">
-            View All
+            {t('app.locale.screen.misc.viewAll')}
           </AppText>
           <AppIcon icon={ChevronRight} size={18} className="text-link-v2" />
         </AppPressable>

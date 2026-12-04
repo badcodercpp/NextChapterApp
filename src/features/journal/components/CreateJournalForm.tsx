@@ -5,6 +5,7 @@ import { PencilLine, Tag } from 'lucide-react-native';
 import { JournalAnswerInputCard } from '@/features/CommonFeature';
 import { MasterFormData } from '@/form/types';
 import { View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 
 interface CreateJournalFormProps {
   lockExempt?: boolean;
@@ -16,6 +17,9 @@ export function CreateJournalForm({ lockExempt }: CreateJournalFormProps) {
     formState: { errors },
     clearErrors,
   } = useFormContext<MasterFormData>();
+
+  const { t } = useTranslation();
+
   const content = useWatch({ control, name: 'createOrUpdateJournal.content' });
   return (
     <AppCard
@@ -33,7 +37,7 @@ export function CreateJournalForm({ lockExempt }: CreateJournalFormProps) {
       <View className="mb-2 flex-row items-center">
         <AppIcon icon={Tag} size={20} className="mr-2 text-link-v2" />
         <AppText variant="md" className="font-semibold text-text-v2">
-          Title
+          {t('app.locale.screen.misc.title')}
         </AppText>
       </View>
       <Controller
@@ -44,7 +48,7 @@ export function CreateJournalForm({ lockExempt }: CreateJournalFormProps) {
             variant="v2"
             containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
             inputClassName="text-text-v2 leading-5"
-            placeholder="Enter Journal title"
+            placeholder={t('app.locale.screen.misc.enterJournalTitle')}
             onChangeText={onChange}
             onBlur={onBlur}
             value={value}
@@ -58,7 +62,7 @@ export function CreateJournalForm({ lockExempt }: CreateJournalFormProps) {
       <View className="mb-2 mt-5 flex-row items-center">
         <AppIcon icon={PencilLine} size={20} className="mr-2 text-link-v2" />
         <AppText variant="md" className="font-semibold text-text-v2">
-          Content
+          {t('app.locale.screen.misc.content')}
         </AppText>
       </View>
       <JournalAnswerInputCard
@@ -67,7 +71,7 @@ export function CreateJournalForm({ lockExempt }: CreateJournalFormProps) {
         inputClassName="min-h-[160px] text-text-v2 leading-6"
       />
       <AppText variant="xs" className="mt-2 text-right text-text-muted-v2">
-        {content?.length ?? 0} characters
+        {content?.length ?? 0} {t('app.locale.screen.misc.characters')}
       </AppText>
     </AppCard>
   );
