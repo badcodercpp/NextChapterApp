@@ -17,19 +17,11 @@ import {
   UserPlus,
   Users,
 } from 'lucide-react-native';
-import {
-  REFERRALS_FOR_REWARD,
-  buildInviteMessage,
-  buildReferralCode,
-  shareText,
-} from '../referral';
 import { StyleSheet, View } from 'react-native';
 
 import LinearGradient from 'react-native-linear-gradient';
-import { selectMe } from '@/state/selectors';
 import { showToast } from '@/components/Toast';
-import { useCSSVariable } from 'uniwind';
-import { useSelector } from 'react-redux';
+import { useReferToFriend } from '../hooks/useReferToFriend';
 
 const STEPS = [
   {
@@ -42,36 +34,32 @@ const STEPS = [
     id: 'join',
     icon: UserPlus,
     title: 'They Join',
-    subtitle: 'Your friend signs up',
+    subtitle: 'Your friend signs up with your code',
   },
   {
     id: 'reward',
     icon: Crown,
-    title: 'You Both Get Rewards',
-    subtitle: 'Unlock premium benefits together',
+    title: 'You Both Earn',
+    subtitle: 'They finish their first daily session and you both get rewarded',
   },
 ];
 
-const REWARDS = [
+const buildRewards = (rewardText: string) => [
   {
     id: 'you',
     icon: Crown,
     tag: 'For You',
-    title: 'Premium Access',
-    description: 'Get premium for a limited time when your friend joins.',
+    title: 'Free Daily Session',
+    description: `Earn ${rewardText} when your friend completes their first daily session.`,
   },
   {
     id: 'them',
     icon: Gift,
     tag: 'For Them',
-    title: 'Premium Access',
-    description:
-      'Your friend also gets premium benefits to start their wellness journey.',
+    title: 'Free Daily Session',
+    description: `Your friend also earns ${rewardText} to keep their wellness journey going.`,
   },
 ];
-
-// No referral-tracking API yet, so progress is static.
-const REFERRAL_COUNT = 0;
 
 const styles = StyleSheet.create({
   giftTile: {
@@ -86,15 +74,28 @@ const styles = StyleSheet.create({
 });
 
 export function ReferralRewardsScreen() {
-  const { data: me } = useSelector(selectMe);
-  const code = buildReferralCode(me?.displayName);
-  const primary = useCSSVariable('--color-primary-v2');
-  const secondary = useCSSVariable('--color-secondary');
-  const heroColors = [
-    typeof primary === 'string' ? primary : '#7c3aed',
-    typeof secondary === 'string' ? secondary : '#5b21b6',
-  ];
-  const progress = Math.min(REFERRAL_COUNT / REFERRALS_FOR_REWARD, 1);
+  const { heroColors, handleInvite, myReferral, rewardText } =
+    useReferToFriend();
+
+  const totalReferrals = myReferral?.total ?? 0;
+  const rewardedReferrals = myReferral?.rewarded ?? 0;
+  const pendingReferrals = myReferral?.pending ?? 0;
+  const rewards = buildRewards(rewardText);
+  const progress =
+    totalReferrals > 0 ? Math.min(rewardedReferrals / totalReferrals, 1) : 0;
+
+  const progressCaption =
+    pendingReferrals > 0
+      ? `${pendingReferrals} ${
+          pendingReferrals === 1 ? 'friend has' : 'friends have'
+        } joined — once they complete their first daily session, you both earn ${rewardText}! 🎉`
+      : rewardedReferrals > 0
+        ? `You've earned ${rewardText} for ${
+            rewardedReferrals === 1
+              ? 'your rewarded referral'
+              : `each of your ${rewardedReferrals} rewarded referrals`
+          }! 🎉`
+        : `Invite friends — each one who joins and completes their first daily session earns you both ${rewardText}! 🎉`;
 
   return (
     <AppScreen
@@ -142,7 +143,7 @@ export function ReferralRewardsScreen() {
         <AppText variant="md" className="font-semibold text-text-v2">
           KhudSe
         </AppText>{' '}
-        and unlock premium benefits for both of you.
+        and earn free daily sessions for both of you.
       </AppText>
 
       <View className="mt-5 overflow-hidden rounded-3xl border border-primary-v2/25 bg-primary-v2/10 p-4">
@@ -201,7 +202,7 @@ export function ReferralRewardsScreen() {
         <AppText variant="xl" className="mb-3 font-bold text-text-v2">
           Your Rewards
         </AppText>
-        {REWARDS.map((reward, index) => (
+        {rewards.map((reward, index) => (
           <View
             key={reward.id}
             className="mb-2 flex-row items-center overflow-hidden rounded-2xl border border-primary-v2/30 bg-primary-v2/10 p-3"
@@ -254,7 +255,7 @@ export function ReferralRewardsScreen() {
             hitSlop={12}
             onPress={() =>
               showToast(
-                `A referral counts when a friend signs up with your link or code. Refer ${REFERRALS_FOR_REWARD} friends to unlock 1 month of Premium.`,
+                `A referral is rewarded when your friend signs up with your link or code and completes their first daily session. You both earn ${rewardText} for each rewarded referral.`,
                 'info',
               )
             }
@@ -268,15 +269,15 @@ export function ReferralRewardsScreen() {
           </View>
           <AppText variant="md" className="text-text-muted-v2">
             <AppText variant="2xl" className="font-bold text-primary-v2">
-              {REFERRAL_COUNT}
+              {rewardedReferrals}
             </AppText>
             <AppText variant="2xl" className="text-text-muted-v2">
               {' / '}
             </AppText>
             <AppText variant="2xl" className="font-bold text-primary-v2">
-              {REFERRALS_FOR_REWARD}
+              {totalReferrals}
             </AppText>
-            {'  referrals'}
+            {'  referrals rewarded'}
           </AppText>
           <View className="mr-16 mt-2 h-2.5 overflow-hidden rounded-full bg-primary-v2/15">
             <View
@@ -285,7 +286,7 @@ export function ReferralRewardsScreen() {
             />
           </View>
           <AppText variant="sm" className="mt-3 pr-14 text-text-muted-v2">
-            Refer {REFERRALS_FOR_REWARD} friends to get 1 month of Premium! 🎉
+            {progressCaption}
           </AppText>
         </View>
       </View>
@@ -296,7 +297,7 @@ export function ReferralRewardsScreen() {
           size="lg"
           fullWidth
           leftIcon={Share2}
-          onPress={() => shareText(buildInviteMessage(code))}
+          onPress={handleInvite}
         />
       </View>
     </AppScreen>
