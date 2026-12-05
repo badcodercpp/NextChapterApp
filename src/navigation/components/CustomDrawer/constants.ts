@@ -15,6 +15,7 @@ import {
 import { DrawerMenuItem } from './types';
 import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
 import { TabRoutes } from '@/navigation/Tab/TabRoutes';
+import { getLocaleString } from '@/utils';
 
 export const MAIN_MENU: DrawerMenuItem[] = [
   {
@@ -52,31 +53,31 @@ export const MAIN_MENU: DrawerMenuItem[] = [
 export const SETTINGS_MENU: DrawerMenuItem[] = [
   {
     id: 'profile',
-    title: 'Profile',
+    title: getLocaleString('app.locale.settingMenu.profile'),
     route: DrawerRoutes.Profile,
     icon: User,
   },
   {
     id: 'settings',
-    title: 'Settings',
+    title: getLocaleString('app.locale.settingMenu.settings'),
     route: DrawerRoutes.Settings,
     icon: SettingsIcon,
   },
   {
     id: 'rateus',
-    title: 'Rate Us',
+    title: getLocaleString('app.locale.settingMenu.rateUs'),
     route: DrawerRoutes.RateUs,
     icon: StarPlus,
   },
   {
     id: 'refertofriend',
-    title: 'Refer to Friend',
+    title: getLocaleString('app.locale.settingMenu.referToFriend'),
     route: DrawerRoutes.ReferToFriend,
     icon: Share2,
   },
   {
     id: 'help',
-    title: 'Help',
+    title: getLocaleString('app.locale.settingMenu.help'),
     route: DrawerRoutes.Help,
     icon: HelpCircleIcon,
   },
@@ -84,7 +85,7 @@ export const SETTINGS_MENU: DrawerMenuItem[] = [
 
 export const LOGOUT_ITEM: DrawerMenuItem = {
   id: 'logout',
-  title: 'Logout',
+  title: getLocaleString('app.locale.settingMenu.signOut'),
   route: '',
   icon: LogOutIcon,
 };

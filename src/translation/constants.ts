@@ -16,6 +16,9 @@ export const LANGUAGE_CODE = {
   SA_IN: 'sa-IN',
   TA_IN: 'ta-IN',
   TE_IN: 'te-IN',
+  MAI_IN: 'mai-IN', // Maithili
+  BGC_IN: 'bgc-IN', // Bajjika
+  BHO_IN: 'bho-IN', // Bhojpuri
 } as const;
 
 export const LANGUAGE_TO_APPLICATION_LANGUAGE: Record<
@@ -37,6 +40,9 @@ export const LANGUAGE_TO_APPLICATION_LANGUAGE: Record<
   [LANGUAGE_CODE.SA_IN]: 'SaIn',
   [LANGUAGE_CODE.TA_IN]: 'TaIn',
   [LANGUAGE_CODE.TE_IN]: 'TeIn',
+  [LANGUAGE_CODE.MAI_IN]: 'MaiIn', // Maithili
+  [LANGUAGE_CODE.BGC_IN]: 'BgcIn', // Bajjika
+  [LANGUAGE_CODE.BHO_IN]: 'BhoIn', // Bhojpuri
 } as const satisfies Record<string, keyof typeof ApplicationLanguage>;
 
 export const APPLICATION_LANGUAGE_TO_APP_LANGUAGE: Record<
@@ -58,4 +64,7 @@ export const APPLICATION_LANGUAGE_TO_APP_LANGUAGE: Record<
   SaIn: LANGUAGE_CODE.SA_IN,
   TaIn: LANGUAGE_CODE.TA_IN,
   TeIn: LANGUAGE_CODE.TE_IN,
+  MaiIn: LANGUAGE_CODE.MAI_IN, // Maithili
+  BgcIn: LANGUAGE_CODE.BGC_IN, // Bajjika
+  BhoIn: LANGUAGE_CODE.BHO_IN, // Bhojpuri
 };

@@ -12,6 +12,8 @@ export function AppText({
   ...props
 }: AppTextProps) {
   const defaultColorClassName = 'text-text';
+  const normalizedChildren =
+    typeof children === 'string' ? children.replace(/\\n/g, '\n') : children;
   return (
     <Text
       {...props}
@@ -22,7 +24,7 @@ export function AppText({
         className,
       )}
     >
-      {children}
+      {normalizedChildren}
     </Text>
   );
 }

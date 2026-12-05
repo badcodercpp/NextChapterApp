@@ -106,7 +106,10 @@ export function ReferToFriendScreen() {
             {t('app.locale.screen.misc.referAFriend')}
           </AppText>
           <AppText variant="sm" className="mt-2 text-text-muted-v2">
-            {t('app.locale.screen.misc.inviteYourFriendsTo')} {APP_DISPLAY_NAME}{' '}
+            {t('app.locale.screen.misc.inviteYourFriendsTo').replaceAll(
+              '{APP_DISPLAY_NAME}',
+              APP_DISPLAY_NAME,
+            )}{' '}
             {t('app.locale.screen.misc.andSupportEachOthersWellnessJourney')}
           </AppText>
         </View>

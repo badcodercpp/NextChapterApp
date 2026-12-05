@@ -27,6 +27,8 @@ export enum AiChatRole {
 /** Application language preference */
 export enum ApplicationLanguage {
   AsIn = 'AsIn',
+  BgcIn = 'BgcIn',
+  BhoIn = 'BhoIn',
   BnIn = 'BnIn',
   EnIn = 'EnIn',
   EnUs = 'EnUs',
@@ -34,6 +36,7 @@ export enum ApplicationLanguage {
   HiIn = 'HiIn',
   KnIn = 'KnIn',
   KokIn = 'KokIn',
+  MaiIn = 'MaiIn',
   MlIn = 'MlIn',
   MrIn = 'MrIn',
   OrIn = 'OrIn',

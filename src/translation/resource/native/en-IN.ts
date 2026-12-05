@@ -903,6 +903,17 @@ export const enLanguage = {
   'app.locale.formError.displayNameTooLong': 'Display name too long',
   'app.locale.formError.phoneTooLong': 'Phone number too long',
   'app.locale.formError.otpRequired': 'OTP field is required',
+
+  // setting menu
+  'app.locale.settingMenu.profile': 'Profile',
+  'app.locale.settingMenu.settings': 'Settings',
+  'app.locale.settingMenu.rateUs': 'Rate Us',
+  'app.locale.settingMenu.referToFriend': 'Refer to Friend',
+  'app.locale.settingMenu.help': 'Help',
+  'app.locale.settingMenu.signOut': 'Sign out',
+
+  // route and navigation locale
+  'app.locale.route.home': 'Home',
 };
 
 export default enLanguage;

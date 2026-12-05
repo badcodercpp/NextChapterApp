@@ -6,22 +6,22 @@
 
 export const mlLanguage = {
   // Common
-  'app.locale.common.next': 'Next',
-  'app.locale.common.cancel': 'Cancel',
-  'app.locale.common.continue': 'Continue',
-  'app.locale.common.back': 'Back',
-  'app.locale.common.done': 'Done',
-  'app.locale.common.save': 'Save',
-  'app.locale.common.close': 'Close',
-  'app.locale.common.retry': 'Retry',
-  'app.locale.premium.unlockCard': 'Upgrade to Premium',
-  'app.locale.premium.badge': 'Premium member',
-  'app.locale.premium.plan': 'Premium',
-  'app.locale.premium.freePlan': 'Free Plan',
-  'app.locale.premium.go': 'Go Premium',
-  'app.locale.premium.upgrade': 'Premium User',
-  'app.locale.common.completed': 'Completed',
-  'app.locale.common.started': 'Started',
+  'app.locale.common.next': 'അടുത്തത്',
+  'app.locale.common.cancel': 'റദ്ദാക്കുക',
+  'app.locale.common.continue': 'തുടരുക',
+  'app.locale.common.back': 'തിരികെ',
+  'app.locale.common.done': 'പൂർത്തിയായി',
+  'app.locale.common.save': 'സേവ് ചെയ്യുക',
+  'app.locale.common.close': 'അടയ്ക്കുക',
+  'app.locale.common.retry': 'വീണ്ടും ശ്രമിക്കുക',
+  'app.locale.premium.unlockCard': 'പ്രീമിയത്തിലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യുക',
+  'app.locale.premium.badge': 'പ്രീമിയം അംഗം',
+  'app.locale.premium.plan': 'പ്രീമിയം',
+  'app.locale.premium.freePlan': 'സൗജന്യ പ്ലാൻ',
+  'app.locale.premium.go': 'പ്രീമിയം നേടുക',
+  'app.locale.premium.upgrade': 'പ്രീമിയം ഉപയോക്താവ്',
+  'app.locale.common.completed': 'പൂർത്തിയാക്കി',
+  'app.locale.common.started': 'ആരംഭിച്ചു',
 
   // common mission
   'app.locale.common.mission.noContact.title':
@@ -32,7 +32,7 @@ export const mlLanguage = {
 
   // Navigation
   'app.locale.navigation.home': 'ഹോം',
-  'app.locale.navigation.journal': 'ജേർണൽ',
+  'app.locale.navigation.journal': 'ഡയറി',
   'app.locale.navigation.ai': 'AI',
   'app.locale.navigation.progress': 'പുരോഗതി',
   'app.locale.navigation.profile': 'പ്രൊഫൈൽ',
@@ -43,38 +43,38 @@ export const mlLanguage = {
   'app.locale.home.greeting.afternoon': 'ശുഭ ഉച്ചതിരിഞ്ഞ്',
   'app.locale.home.greeting.evening': 'ശുഭ സായാഹ്നം',
   'app.locale.home.greeting.twilight': 'ശുഭ സന്ധ്യ',
-  'app.locale.home.greeting.lateEvening': 'ശുഭ സായാഹ്നം',
-  'app.locale.home.greeting.night': 'ശുഭ രാത്രി',
+  'app.locale.home.greeting.lateEvening': 'ശുഭ രാത്രി',
+  'app.locale.home.greeting.night': 'ശുഭരാത്രി',
   'app.locale.home.continueSession': 'ദൈനംദിന സെഷൻ തുടരുക',
 
-  // Home recovery score
+  // Home recovry score
   'app.locale.home.recoveryScore.encouragement':
-    'നിങ്ങൾക്ക് ഇത് ചെയ്യാൻ കഴിയും.\nഓരോ ഘട്ടമായി മുന്നോട്ട് പോകൂ.',
-  'app.locale.home.recoveryScore.scoreTitle': 'വീണ്ടെടുക്കൽ സ്കോർ',
+    'നിങ്ങൾക്ക് ഇത് ചെയ്യാൻ കഴിയും.\nഓരോ ഘട്ടവും ഒന്നൊന്നായി.',
+  'app.locale.home.recoveryScore.scoreTitle': 'വീണ്ടെടുപ്പ് സ്കോർ',
   'app.locale.home.recoveryScore.fromYesterday': 'ഇന്നലെയെ അപേക്ഷിച്ച്',
   'app.locale.home.recoveryScore.trend': '7 ദിവസത്തെ പ്രവണത',
 
   // Home Today's focus
   'app.locale.home.todayFocus.title': 'ഇന്നത്തെ ശ്രദ്ധ',
+  'app.locale.home.todayFocus.reflectNow': 'ഇപ്പോൾ ചിന്തിക്കൂ',
   'app.locale.home.todayFocus.dayLabel': 'ദിവസം',
   'app.locale.home.todayFocus.ofLabel': 'ൽ',
 
   // Home Quick Action Card
-  'app.locale.home.quickActionCard.journal.title': 'ജേർണൽ',
+  'app.locale.home.quickActionCard.journal.title': 'ഡയറി',
   'app.locale.home.quickActionCard.journal.description':
-    'ഇന്ന് നിങ്ങൾ ഏത് വികാരമാണ് വിട്ടുകളയാൻ തയ്യാറായിരിക്കുന്നത്?',
-  'app.locale.home.quickActionCard.journal.actionLabel':
-    'ജേർണൽ എഴുതാൻ തുടങ്ങുക',
-  'app.locale.home.quickActionCard.aiCoachName': 'S^2(AI Coach)',
+    'ഇന്ന് നിങ്ങൾ വിട്ടുകളയാൻ തയ്യാറായ ഒരു വികാരം ഏതാണ്?',
+  'app.locale.home.quickActionCard.journal.actionLabel': 'ഡയറി എഴുതിത്തുടങ്ങുക',
+  'app.locale.home.quickActionCard.aiCoachName': 'S^2(AI കോച്ച്)',
   'app.locale.home.quickActionCard.aiCoachMessage':
-    'ഞാൻ നിങ്ങളുടെ AI കോച്ചാണ്. നിങ്ങൾക്ക് അനുഭവപ്പെടുന്ന എന്തിനെക്കുറിച്ചും എന്നോട് സംസാരിക്കാം. നിങ്ങളെ കേൾക്കാനും പിന്തുണയ്ക്കാനും മുന്നോട്ട് പോകാൻ മാർഗനിർദേശം നൽകാനും ഞാൻ ഇവിടെയുണ്ട്.',
+    'ഞാൻ നിങ്ങളുടെ AI കോച്ചാണ്. നിങ്ങൾക്ക് അനുഭവപ്പെടുന്ന എന്തിനെക്കുറിച്ചും എന്നോട് സംസാരിക്കാം. കേൾക്കാനും പിന്തുണയ്ക്കാനും മുന്നോട്ട് നയിക്കാനും ഞാൻ ഇവിടെയുണ്ട്.',
   'app.locale.home.quickActionCard.aiCoach.actionLabel':
     'ഇപ്പോൾ ചാറ്റ് ചെയ്യുക',
 
   // Home Quick Action Section
-  'app.locale.home.quickAction.title': 'ദ്രുത പ്രവർത്തനങ്ങൾ',
-  'app.locale.home.quickAction.edit': 'എഡിറ്റ് ചെയ്യുക',
-  'app.locale.home.quickAction.checkIn': 'ചെക്ക്-ഇൻ',
+  'app.locale.home.quickAction.title': 'പെട്ടെന്നുള്ള പ്രവർത്തനങ്ങൾ',
+  'app.locale.home.quickAction.edit': 'തിരുത്തുക',
+  'app.locale.home.quickAction.checkIn': 'വികാരനില രേഖപ്പെടുത്തുക',
   'app.locale.home.quickAction.night': 'രാത്രി',
   'app.locale.home.quickAction.breathe': 'ശ്വസിക്കുക',
   'app.locale.home.quickAction.progress': 'പുരോഗതി',
@@ -82,9 +82,9 @@ export const mlLanguage = {
 
   // Home Daily Affirmation Card
   'app.locale.home.dailyAffirmationCard.title':
-    'എല്ലാ ദിവസവും എടുക്കുന്ന ചെറിയ ചുവടുകൾ വലിയ മാറ്റങ്ങളിലേക്ക് നയിക്കുന്നു.',
+    'ഓരോ ദിവസത്തെയും ചെറിയ ചുവടുകൾ വലിയ മാറ്റങ്ങളിലേക്ക് നയിക്കുന്നു.',
   'app.locale.home.dailyAffirmationCard.description':
-    'നിങ്ങൾ കരുതുന്നതിലും കൂടുതൽ ശക്തരാണ് നിങ്ങൾ.',
+    'നിങ്ങൾ കരുതുന്നതിലും ശക്തരാണ് നിങ്ങൾ.',
 
   // Daily Session
   'app.locale.dailySession.title': 'ദൈനംദിന സെഷൻ',
@@ -93,43 +93,43 @@ export const mlLanguage = {
   'app.locale.dailySession.continue': 'തുടരുക',
 
   // Daily Session - Exit Confirmation
-  'app.locale.dailySession.exit.title': 'അടുത്ത ഘട്ടത്തിനായി തയ്യാറാണോ?',
+  'app.locale.dailySession.exit.title': 'അടുത്ത ഘട്ടത്തിലേക്ക് തയ്യാറാണോ?',
   'app.locale.dailySession.exit.description':
-    'ഇതിനെക്കുറിച്ച് ഒരു നിമിഷം ചിന്തിക്കുക. നിങ്ങൾ തയ്യാറാകുമ്പോൾ അടുത്ത ഘട്ടത്തിലേക്ക് തുടരുക.',
+    'ഇതിനെക്കുറിച്ച് ഒന്ന് ചിന്തിക്കാൻ സമയമെടുക്കൂ. തയ്യാറാകുമ്പോൾ അടുത്ത ഘട്ടത്തിലേക്ക് തുടരുക.',
   'app.locale.dailySession.exit.cancel': 'ഇവിടെ തുടരുക',
   'app.locale.dailySession.exit.next': 'അടുത്തത്',
 
   // Journal
-  'app.locale.journal.title': 'ജേർണൽ',
-  'app.locale.journal.empty.title': 'നിങ്ങളുടെ ജേർണൽ ശൂന്യമാണ്',
+  'app.locale.journal.title': 'ഡയറി',
+  'app.locale.journal.empty.title': 'നിങ്ങളുടെ ഡയറി ശൂന്യമാണ്',
   'app.locale.journal.empty.description':
-    'നിങ്ങളുടെ ചിന്തകളും വികാരങ്ങളും രേഖപ്പെടുത്താൻ എഴുതാൻ തുടങ്ങുക.',
+    'നിങ്ങളുടെ ചിന്തകളും വികാരങ്ങളും കുറിച്ചുവെക്കാൻ എഴുതിത്തുടങ്ങൂ.',
 
   // AI
   'app.locale.ai.title': 'AI',
-  'app.locale.ai.placeholder': 'എന്നോട് എന്തും ചോദിക്കാം...',
+  'app.locale.ai.placeholder': 'എന്തും എന്നോട് ചോദിക്കൂ...',
 
   // Progress
   'app.locale.progress.title': 'നിങ്ങളുടെ പുരോഗതി',
-  'app.locale.progress.empty.title': 'നിങ്ങളുടെ യാത്ര ഇവിടെ ആരംഭിക്കുന്നു',
+  'app.locale.progress.empty.title': 'നിങ്ങളുടെ യാത്ര ഇവിടെ തുടങ്ങുന്നു',
   'app.locale.progress.empty.description':
-    'നിങ്ങളുടെ പുരോഗതി കാണാൻ ദൈനംദിന സെഷനുകൾ പൂർത്തിയാക്കുക.',
+    'നിങ്ങളുടെ പുരോഗതി കാണാൻ ദൈനംദിന സെഷനുകൾ പൂർത്തിയാക്കൂ.',
 
   // Profile
   'app.locale.profile.title': 'പ്രൊഫൈൽ',
-  'app.locale.profile.edit': 'പ്രൊഫൈൽ എഡിറ്റ് ചെയ്യുക',
+  'app.locale.profile.edit': 'പ്രൊഫൈൽ തിരുത്തുക',
   'app.locale.profile.settings': 'ക്രമീകരണങ്ങൾ',
-  'app.locale.profile.logout': 'ലോഗ് ഔട്ട്',
+  'app.locale.profile.logout': 'പുറത്തുകടക്കുക',
 
   // Mentors
   'app.locale.mentors.title': 'മാർഗദർശകർ',
   'app.locale.mentors.empty.title': 'ഇതുവരെ മാർഗദർശകരില്ല',
   'app.locale.mentors.empty.description':
-    'നിങ്ങളുടെ മാർഗദർശകർ ഇവിടെ കാണിക്കും.',
+    'നിങ്ങളുടെ മാർഗദർശകർ ഇവിടെ കാണപ്പെടും.',
 
   // Common feedback
-  'app.locale.feedback.success': 'വിജയകരം',
-  'app.locale.feedback.error': 'എന്തോ തെറ്റ് സംഭവിച്ചു',
+  'app.locale.feedback.success': 'വിജയം',
+  'app.locale.feedback.error': 'എന്തോ പിശക് സംഭവിച്ചു',
   'app.locale.feedback.loading': 'ലോഡ് ചെയ്യുന്നു...',
 
   // Common confirmations
@@ -140,772 +140,837 @@ export const mlLanguage = {
 
   // locked state details
   'app.locale.locked.todaysQuestion.desc':
-    'Your next question is waiting for you. Unlock Premium to continue exploring your emotions.',
-  'app.locale.locked.todaysMission.title': 'Your Next Mission',
+    'നിങ്ങളുടെ അടുത്ത ചോദ്യം നിങ്ങളെ കാത്തിരിക്കുന്നു. നിങ്ങളുടെ വികാരങ്ങൾ കൂടുതൽ മനസ്സിലാക്കാൻ പ്രീമിയം അൺലോക്ക് ചെയ്യൂ.',
+  'app.locale.locked.todaysMission.title': 'നിങ്ങളുടെ അടുത്ത ദൗത്യം',
   'app.locale.locked.todaysMission.desc':
-    'A new step in your healing journey is waiting. Unlock Premium to continue your daily growth.',
+    'നിങ്ങളുടെ സുഖം പ്രാപിക്കുന്ന യാത്രയിലെ പുതിയൊരു ഘട്ടം നിങ്ങളെ കാത്തിരിക്കുന്നു. ദൈനംദിന വളർച്ച തുടരാൻ പ്രീമിയം അൺലോക്ക് ചെയ്യൂ.',
 
   // common strings
-  'app.locale.common.appTagLine': 'The journey back to you.',
-  'app.locale.common.signIn': 'Sign In',
-  'app.locale.common.signingIn': 'Signing in...',
-  'app.locale.common.createAccount': 'Create Account',
-  'app.locale.common.email': 'Email',
-  'app.locale.common.password': 'Password',
-  'app.locale.common.forgotPassword': 'Forgot Password?',
-  'app.locale.common.yourPrivacyIsOurPrivacy': 'Your privacy is our privacy.',
-  'app.locale.common.fullName': 'Full Name',
-  'app.locale.common.emailAddress': 'Email Address',
-  'app.locale.common.tipsForAStrongPassword': 'Tips for a strong password',
-  'app.locale.common.sendOtp': 'Send OTP',
+  'app.locale.common.appTagLine':
+    'സ്വയം കണ്ടെത്തിയുള്ള തിരിച്ചുപോക്കിന്റെ യാത്ര.',
+  'app.locale.common.signIn': 'സൈൻ ഇൻ ചെയ്യുക',
+  'app.locale.common.signingIn': 'സൈൻ ഇൻ ചെയ്യുന്നു...',
+  'app.locale.common.createAccount': 'അക്കൗണ്ട് സൃഷ്ടിക്കുക',
+  'app.locale.common.email': 'ഇമെയിൽ',
+  'app.locale.common.password': 'പാസ്‌വേഡ്',
+  'app.locale.common.forgotPassword': 'പാസ്‌വേഡ് മറന്നോ?',
+  'app.locale.common.yourPrivacyIsOurPrivacy':
+    'നിങ്ങളുടെ സ്വകാര്യതയാണ് ഞങ്ങളുടെയും സ്വകാര്യത.',
+  'app.locale.common.fullName': 'പൂർണ്ണ പേര്',
+  'app.locale.common.emailAddress': 'ഇമെയിൽ വിലാസം',
+  'app.locale.common.tipsForAStrongPassword':
+    'ശക്തമായ പാസ്‌വേഡിനുള്ള നിർദ്ദേശങ്ങൾ',
+  'app.locale.common.sendOtp': 'OTP അയയ്ക്കുക',
 
   // password rules
-  'app.locale.passwordrules.minLength': 'At least 8 characters long',
-  'app.locale.passwordrules.uppercase': 'Include uppercase letter',
-  'app.locale.passwordrules.lowercase': 'Include lowercase letter',
-  'app.locale.passwordrules.number': 'Include at least one number',
-  'app.locale.passwordrules.special': 'Include at least one special char',
+  'app.locale.passwordrules.minLength': 'കുറഞ്ഞത് 8 അക്ഷരങ്ങൾ ഉണ്ടായിരിക്കണം',
+  'app.locale.passwordrules.uppercase': 'ഒരു വലിയക്ഷരം ഉൾപ്പെടുത്തുക',
+  'app.locale.passwordrules.lowercase': 'ഒരു ചെറിയക്ഷരം ഉൾപ്പെടുത്തുക',
+  'app.locale.passwordrules.number':
+    'കുറഞ്ഞത് ഒരു സംഖ്യയെങ്കിലും ഉൾപ്പെടുത്തുക',
+  'app.locale.passwordrules.special':
+    'കുറഞ്ഞത് ഒരു പ്രത്യേക ചിഹ്നമെങ്കിലും ഉൾപ്പെടുത്തുക',
 
   // password tips
   'app.locale.passwordtips.mixOfLetters':
-    'Use a mix of letters, numbers & symbols',
+    'അക്ഷരങ്ങൾ, സംഖ്യകൾ, ചിഹ്നങ്ങൾ എന്നിവ ചേർത്ത് ഉപയോഗിക്കുക',
   'app.locale.passwordtips.avoidUsingPersonalInfo':
-    'Avoid using personal info like your name or birthday',
+    'നിങ്ങളുടെ പേരോ ജന്മദിനമോ പോലുള്ള വ്യക്തിഗത വിവരങ്ങൾ ഉപയോഗിക്കരുത്',
   'app.locale.passwordtips.dontReusePasswords':
-    "Don't reuse passwords from other accounts",
+    'മറ്റ് അക്കൗണ്ടുകളിലെ പാസ്‌വേഡുകൾ വീണ്ടും ഉപയോഗിക്കരുത്',
 
   // feeling strings
-  'app.locale.feelings.heartbroken.title': 'Heartbroken',
-  'app.locale.feelings.heartbroken.desc': 'Overwhelmed with sadness',
-  'app.locale.feelings.sad.title': 'Sad',
-  'app.locale.feelings.sad.desc': 'Feeling down and low',
-  'app.locale.feelings.angry.title': 'Angry',
-  'app.locale.feelings.angry.desc': 'Frustrated or irritated',
-  'app.locale.feelings.anxious.title': 'Anxious',
-  'app.locale.feelings.anxious.desc': 'Worried and overthinking',
-  'app.locale.feelings.lonely.title': 'Lonely',
-  'app.locale.feelings.lonely.desc': 'Feeling alone and empty',
-  'app.locale.feelings.numb.title': 'Numb',
-  'app.locale.feelings.numb.desc': 'Feeling empty or nothing',
-  'app.locale.feelings.hopeful.title': 'Hopeful',
-  'app.locale.feelings.hopeful.desc': 'Positive about the future',
-  'app.locale.feelings.grateful.title': 'Grateful',
-  'app.locale.feelings.grateful.desc': 'Thankful and appreciative',
-  'app.locale.feelings.confident.title': 'Confident',
-  'app.locale.feelings.confident.desc': 'Feeling strong and ready',
+  'app.locale.feelings.heartbroken.title': 'ഹൃദയം തകർന്നത്',
+  'app.locale.feelings.heartbroken.desc':
+    'ദുഃഖം താങ്ങാനാവാത്തവിധം അനുഭവപ്പെടുന്നു',
+  'app.locale.feelings.sad.title': 'ദുഃഖം',
+  'app.locale.feelings.sad.desc': 'മനസ്സ് വല്ലാതെ വിഷമിച്ചിരിക്കുന്നു',
+  'app.locale.feelings.angry.title': 'കോപം',
+  'app.locale.feelings.angry.desc': 'നിരാശയോ അസ്വസ്ഥതയോ തോന്നുന്നു',
+  'app.locale.feelings.anxious.title': 'ആകുലത',
+  'app.locale.feelings.anxious.desc': 'ആശങ്കയും അമിതചിന്തയും',
+  'app.locale.feelings.lonely.title': 'ഏകാന്തത',
+  'app.locale.feelings.lonely.desc': 'ഒറ്റപ്പെട്ടും ശൂന്യമായും തോന്നുന്നു',
+  'app.locale.feelings.numb.title': 'വികാരശൂന്യത',
+  'app.locale.feelings.numb.desc': 'ശൂന്യതയോ ഒന്നും തോന്നാത്ത അവസ്ഥയോ',
+  'app.locale.feelings.hopeful.title': 'പ്രതീക്ഷയുള്ളത്',
+  'app.locale.feelings.hopeful.desc': 'ഭാവിയെക്കുറിച്ച് പ്രതീക്ഷയുണ്ട്',
+  'app.locale.feelings.grateful.title': 'കൃതജ്ഞതയുള്ളത്',
+  'app.locale.feelings.grateful.desc': 'നന്ദിയും വിലമതിപ്പും തോന്നുന്നു',
+  'app.locale.feelings.confident.title': 'ആത്മവിശ്വാസം',
+  'app.locale.feelings.confident.desc':
+    'ശക്തിയും തയ്യാറെടുപ്പും അനുഭവപ്പെടുന്നു',
 
   // recovery program strings
-  'app.locale.recoveryprogram.breakup.title': 'Going through a breakup',
+  'app.locale.recoveryprogram.breakup.title':
+    'പ്രണയബന്ധം വേർപിരിയലിലൂടെ കടന്നുപോകുന്നു',
   'app.locale.recoveryprogram.breakup.desc':
-    'Heal from heartbreak and move forward.',
-  'app.locale.recoveryprogram.divorce.title': 'Divorce / Separation',
+    'ഹൃദയവേദനയിൽ നിന്ന് മുക്തരായി മുന്നോട്ട് പോകുക.',
+  'app.locale.recoveryprogram.divorce.title': 'വിവാഹമോചനം / വേർപിരിയൽ',
   'app.locale.recoveryprogram.divorce.desc':
-    'Find peace after a relationship ends.',
-  'app.locale.recoveryprogram.grief.title': 'Grief & Loss',
-  'app.locale.recoveryprogram.grief.desc': 'Navigate loss with gentle support.',
-  'app.locale.recoveryprogram.lonely.title': 'Feeling Lonely',
+    'ഒരു ബന്ധം അവസാനിച്ചതിന് ശേഷം മനസ്സമാധാനം കണ്ടെത്തുക.',
+  'app.locale.recoveryprogram.grief.title': 'ദുഃഖവും നഷ്ടവും',
+  'app.locale.recoveryprogram.grief.desc':
+    'സ്നേഹപൂർവമായ പിന്തുണയോടെ നഷ്ടത്തെ നേരിടുക.',
+  'app.locale.recoveryprogram.lonely.title': 'ഏകാന്തത അനുഭവപ്പെടുന്നു',
   'app.locale.recoveryprogram.lonely.desc':
-    'Reconnect with yourself and others.',
-  'app.locale.recoveryprogram.burnout.title': 'Burnout',
+    'സ്വയം നിങ്ങളുമായും മറ്റുള്ളവരുമായും വീണ്ടും ബന്ധപ്പെടുക.',
+  'app.locale.recoveryprogram.burnout.title': 'മാനസിക-ശാരീരിക തളർച്ച',
   'app.locale.recoveryprogram.burnout.desc':
-    'Recharge mentally and emotionally.',
-  'app.locale.recoveryprogram.growth.title': 'Personal Growth',
+    'മാനസികമായും വൈകാരികമായും വീണ്ടും ഊർജം നേടുക.',
+  'app.locale.recoveryprogram.growth.title': 'വ്യക്തിഗത വളർച്ച',
   'app.locale.recoveryprogram.growth.desc':
-    'Become the best version of yourself.',
+    'നിങ്ങളുടെ ഏറ്റവും മികച്ച വ്യക്തിത്വമായി വളരുക.',
 
   // recovery reason timeline
-  'app.locale.recoveryreasontimeline.today.title': 'Today',
-  'app.locale.recoveryreasontimeline.today.desc': 'It just happened',
-  'app.locale.recoveryreasontimeline.week.title': 'This week',
-  'app.locale.recoveryreasontimeline.week.desc': 'Within the last 7 days',
-  'app.locale.recoveryreasontimeline.month.title': 'This month',
-  'app.locale.recoveryreasontimeline.month.desc': 'Within the last 30 days',
-  'app.locale.recoveryreasontimeline.months.title': 'A few months',
-  'app.locale.recoveryreasontimeline.months.desc': '2 to 6 months ago',
-  'app.locale.recoveryreasontimeline.year.title': 'Over a year',
-  'app.locale.recoveryreasontimeline.year.desc': 'More than 12 months ago',
+  'app.locale.recoveryreasontimeline.today.title': 'ഇന്ന്',
+  'app.locale.recoveryreasontimeline.today.desc': 'ഇത് ഇപ്പോഴാണ് സംഭവിച്ചത്',
+  'app.locale.recoveryreasontimeline.week.title': 'ഈ ആഴ്ച',
+  'app.locale.recoveryreasontimeline.week.desc': 'കഴിഞ്ഞ 7 ദിവസത്തിനുള്ളിൽ',
+  'app.locale.recoveryreasontimeline.month.title': 'ഈ മാസം',
+  'app.locale.recoveryreasontimeline.month.desc': 'കഴിഞ്ഞ 30 ദിവസത്തിനുള്ളിൽ',
+  'app.locale.recoveryreasontimeline.months.title':
+    'കുറച്ച് മാസങ്ങൾക്ക് മുമ്പ്',
+  'app.locale.recoveryreasontimeline.months.desc': '2 മുതൽ 6 മാസം മുമ്പ്',
+  'app.locale.recoveryreasontimeline.year.title': 'ഒരു വർഷത്തിലധികം',
+  'app.locale.recoveryreasontimeline.year.desc': '12 മാസത്തിലധികം മുമ്പ്',
 
   // recovery reason end goal
-  'app.locale.recoveryreasonendgoal.overthinking.title': 'Stop overthinking',
+  'app.locale.recoveryreasonendgoal.overthinking.title':
+    'അമിതമായി ചിന്തിക്കുന്നത് നിർത്തുക',
   'app.locale.recoveryreasonendgoal.overthinking.desc':
-    'Calm my mind and find peace',
-  'app.locale.recoveryreasonendgoal.sleep.title': 'Sleep better',
+    'മനസ്സ് ശാന്തമാക്കി സമാധാനം കണ്ടെത്തുക',
+  'app.locale.recoveryreasonendgoal.sleep.title': 'നന്നായി ഉറങ്ങുക',
   'app.locale.recoveryreasonendgoal.sleep.desc':
-    'Rest deeply and wake up refreshed',
+    'ആഴത്തിൽ വിശ്രമിച്ച് ഉന്മേഷത്തോടെ ഉണരുക',
   'app.locale.recoveryreasonendgoal.profile.title':
-    'Stop checking their profile',
+    'അവരുടെ പ്രൊഫൈൽ പരിശോധിക്കുന്നത് നിർത്തുക',
   'app.locale.recoveryreasonendgoal.profile.desc':
-    'Break the habit and move on',
-  'app.locale.recoveryreasonendgoal.confidence.title': 'Build confidence',
-  'app.locale.recoveryreasonendgoal.confidence.desc': 'Believe in myself again',
-  'app.locale.recoveryreasonendgoal.heal.title': 'Heal emotionally',
+    'ഈ ശീലം ഉപേക്ഷിച്ച് മുന്നോട്ട് പോകുക',
+  'app.locale.recoveryreasonendgoal.confidence.title': 'ആത്മവിശ്വാസം വളർത്തുക',
+  'app.locale.recoveryreasonendgoal.confidence.desc':
+    'വീണ്ടും എന്നിൽ വിശ്വസിക്കുക',
+  'app.locale.recoveryreasonendgoal.heal.title': 'വൈകാരികമായി സുഖം പ്രാപിക്കുക',
   'app.locale.recoveryreasonendgoal.heal.desc':
-    'Process my emotions and let go',
-  'app.locale.recoveryreasonendgoal.moveon.title': 'Move on',
+    'എന്റെ വികാരങ്ങളെ മനസ്സിലാക്കി വിട്ടുകളയുക',
+  'app.locale.recoveryreasonendgoal.moveon.title': 'മുന്നോട്ട് പോകുക',
   'app.locale.recoveryreasonendgoal.moveon.desc':
-    'Let go of the past and look ahead',
-  'app.locale.recoveryreasonendgoal.motivation.title': 'Daily motivation',
+    'കഴിഞ്ഞുപോയത് വിട്ട് ഭാവിയിലേക്ക് നോക്കുക',
+  'app.locale.recoveryreasonendgoal.motivation.title': 'ദൈനംദിന പ്രചോദനം',
   'app.locale.recoveryreasonendgoal.motivation.desc':
-    'Stay inspired and keep going',
+    'പ്രചോദിതരായി മുന്നോട്ട് തുടരുക',
 
   // app ai feature
-  'app.locale.appaifeature.judgement.title': 'No judgement',
-  'app.locale.appaifeature.judgement.desc': 'You can be 100% real with me.',
-  'app.locale.appaifeature.always.title': 'Always here',
+  'app.locale.appaifeature.judgement.title': 'വിധിക്കില്ല',
+  'app.locale.appaifeature.judgement.desc':
+    'നിങ്ങൾക്ക് എന്നോട് 100% തുറന്നുപറയാം.',
+  'app.locale.appaifeature.always.title': 'എപ്പോഴും ഇവിടെ',
   'app.locale.appaifeature.always.desc':
-    "Whenever you need to talk,\nI'm here for you.",
-  'app.locale.appaifeature.personalized.title': 'Personalized for you',
+    'സംസാരിക്കണമെന്ന് തോന്നുമ്പോഴെല്ലാം,\nഞാൻ നിങ്ങൾക്കൊപ്പം ഉണ്ടാകും.',
+  'app.locale.appaifeature.personalized.title':
+    'നിങ്ങൾക്കായി വ്യക്തിഗതമാക്കിയത്',
   'app.locale.appaifeature.personalized.desc':
-    'I learn and grow with you to\ngive better support.',
-  'app.locale.appaifeature.privacy.title': 'Your privacy matters',
+    'കൂടുതൽ മികച്ച പിന്തുണ നൽകാൻ\nഞാൻ നിങ്ങളോടൊപ്പം പഠിക്കുകയും വളരുകയും ചെയ്യുന്നു.',
+  'app.locale.appaifeature.privacy.title': 'നിങ്ങളുടെ സ്വകാര്യത പ്രധാനമാണ്',
   'app.locale.appaifeature.privacy.desc':
-    'Everything you share stays\nprivate and secure.',
+    'നിങ്ങൾ പങ്കിടുന്നതെല്ലാം\nസ്വകാര്യവും സുരക്ഷിതവുമായി തുടരും.',
 
   // Landing screen
 
-  'app.locale.screen.landing.aiCompanion': 'An AI Companion',
-  'app.locale.screen.landing.healGrowMoveForward': 'Heal • Grow • Move Forward',
-  'app.locale.screen.landing.beginYourJourney': 'Begin Your Journey',
-  'app.locale.screen.landing.alreadyHaveAnAccount': 'Already have an account?',
+  'app.locale.screen.landing.aiCompanion': 'ഒരു AI കൂട്ടാളി',
+  'app.locale.screen.landing.healGrowMoveForward':
+    'സുഖം പ്രാപിക്കൂ • വളരൂ • മുന്നോട്ട് പോകൂ',
+  'app.locale.screen.landing.beginYourJourney': 'നിങ്ങളുടെ യാത്ര ആരംഭിക്കൂ',
+  'app.locale.screen.landing.alreadyHaveAnAccount': 'ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?',
 
   // Login screen
-  'app.locale.screen.login.enterYourEmailAddress': 'Enter your email address',
-  'app.locale.screen.login.enterYourPassword': 'Enter your password',
-  'app.locale.screen.login.orContinueWith': 'or continue with',
-  'app.locale.screen.login.dontHaveAnAccount': "Don't have an account?",
-  'app.locale.screen.login.createOne': 'Create one',
+  'app.locale.screen.login.enterYourEmailAddress':
+    'നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക',
+  'app.locale.screen.login.enterYourPassword': 'നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക',
+  'app.locale.screen.login.orContinueWith': 'അല്ലെങ്കിൽ ഇതുപയോഗിച്ച് തുടരുക',
+  'app.locale.screen.login.dontHaveAnAccount': 'അക്കൗണ്ട് ഇല്ലേ?',
+  'app.locale.screen.login.createOne': 'ഒന്ന് സൃഷ്ടിക്കൂ',
 
   // Create Account screen
-  'app.locale.screen.createAccount.createAccount': 'Create Account',
+  'app.locale.screen.createAccount.createAccount': 'അക്കൗണ്ട് സൃഷ്ടിക്കുക',
   'app.locale.screen.createAccount.beginYourHealingJourneyToday':
-    'Begin your healing journey today',
-  'app.locale.screen.createAccount.enterYourFullName': 'Enter your full name',
+    'ഇന്ന് തന്നെ നിങ്ങളുടെ സുഖപ്രാപ്തിയുടെ യാത്ര ആരംഭിക്കൂ',
+  'app.locale.screen.createAccount.enterYourFullName':
+    'നിങ്ങളുടെ പൂർണ്ണ പേര് നൽകുക',
   'app.locale.screen.createAccount.enterYourEmailAddress':
-    'Enter your email address',
+    'നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക',
   'app.locale.screen.createAccount.weWillSendAVerificationCodeToThisEmail':
-    'We will send a verification code to this email.',
-  'app.locale.screen.createAccount.orSignUpWith': 'or sign up with',
+    'ഈ ഇമെയിലിലേക്ക് ഞങ്ങൾ ഒരു സ്ഥിരീകരണ കോഡ് അയയ്ക്കും.',
+  'app.locale.screen.createAccount.orSignUpWith':
+    'അല്ലെങ്കിൽ ഇതുപയോഗിച്ച് സൈൻ അപ്പ് ചെയ്യുക',
   'app.locale.screen.createAccount.alreadyHaveAnAccount':
-    'Already have an account?',
+    'ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?',
 
   // Create Forgot Password screen
-  'app.locale.screen.createForgotPassword.setPassword': 'Set New Password',
+  'app.locale.screen.createForgotPassword.setPassword':
+    'പുതിയ പാസ്‌വേഡ് സജ്ജമാക്കുക',
   'app.locale.screen.createForgotPassword.createAStrongNewPasswordForYourAccount':
-    'Create a strong new password for your account',
-  'app.locale.screen.createForgotPassword.newPassword': 'New Password',
+    'നിങ്ങളുടെ അക്കൗണ്ടിനായി ശക്തമായ പുതിയ പാസ്‌വേഡ് സൃഷ്ടിക്കുക',
+  'app.locale.screen.createForgotPassword.newPassword': 'പുതിയ പാസ്‌വേഡ്',
   'app.locale.screen.createForgotPassword.enterNewPassword':
-    'Enter new password',
+    'പുതിയ പാസ്‌വേഡ് നൽകുക',
   'app.locale.screen.createForgotPassword.confirmNewPassword':
-    'Confirm New Password',
+    'പുതിയ പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക',
   'app.locale.screen.createForgotPassword.reEnterNewPassword':
-    'Re-enter new password',
+    'പുതിയ പാസ്‌വേഡ് വീണ്ടും നൽകുക',
   'app.locale.screen.createForgotPassword.pleaseWaitChangingYourPassword':
-    'Please wait changing your password ...',
+    'നിങ്ങളുടെ പാസ്‌വേഡ് മാറ്റുന്നു, ദയവായി കാത്തിരിക്കുക ...',
 
   // Create Password screen
-  'app.locale.screen.createPassword.setPassword': 'Set Password',
+  'app.locale.screen.createPassword.setPassword': 'പാസ്‌വേഡ് സജ്ജമാക്കുക',
   'app.locale.screen.createPassword.createAStrongNewPasswordForYourAccount':
-    'Create a strong new password for your account',
-  'app.locale.screen.createPassword.newPassword': 'New Password',
-  'app.locale.screen.createPassword.enterNewPassword': 'Enter new password',
-  'app.locale.screen.createPassword.confirmNewPassword': 'Confirm New Password',
+    'നിങ്ങളുടെ അക്കൗണ്ടിനായി ശക്തമായ പുതിയ പാസ്‌വേഡ് സൃഷ്ടിക്കുക',
+  'app.locale.screen.createPassword.newPassword': 'പുതിയ പാസ്‌വേഡ്',
+  'app.locale.screen.createPassword.enterNewPassword': 'പുതിയ പാസ്‌വേഡ് നൽകുക',
+  'app.locale.screen.createPassword.confirmNewPassword':
+    'പുതിയ പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക',
   'app.locale.screen.createPassword.reEnterNewPassword':
-    'Re-enter new password',
+    'പുതിയ പാസ്‌വേഡ് വീണ്ടും നൽകുക',
   'app.locale.screen.createPassword.pleaseWaitAttemptingToOnboardYou':
-    'Please wait attempting to onboard you ...',
+    'നിങ്ങളെ സജ്ജമാക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
 
   // Forgot Password Screen
-  'app.locale.screen.forgotPassword.forgotYour': 'Forgot your',
-  'app.locale.screen.forgotPassword.password': 'password?',
+  'app.locale.screen.forgotPassword.forgotYour': 'മറന്നുപോയോ',
+  'app.locale.screen.forgotPassword.password': 'പാസ്‌വേഡ്?',
   'app.locale.screen.forgotPassword.noWorries':
-    'No worries! Enter your email address',
+    'വിഷമിക്കേണ്ട! നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക',
   'app.locale.screen.forgotPassword.sendYouAVerificationCode':
-    "and we'll send you a verification code.",
+    'ഞങ്ങൾ നിങ്ങൾക്ക് ഒരു സ്ഥിരീകരണ കോഡ് അയയ്ക്കാം.',
   'app.locale.screen.forgotPassword.enterYourEmailAddress':
-    'Enter your email address',
+    'നിങ്ങളുടെ ഇമെയിൽ വിലാസം നൽകുക',
   'app.locale.screen.forgotPassword.nDigitVerificationCode':
-    "We'll send a 4-digit verification code to this email address.",
+    'ഈ ഇമെയിൽ വിലാസത്തിലേക്ക് 4 അക്കങ്ങളുള്ള സ്ഥിരീകരണ കോഡ് അയയ്ക്കും.',
   'app.locale.screen.forgotPassword.sendingOtpToYourEmail':
-    'Please wait sending otp to your email ...',
+    'നിങ്ങളുടെ ഇമെയിലിലേക്ക് OTP അയയ്ക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
 
   // How Are You Feeling Screen
-  'app.locale.screen.howAreYouFeelingScreen.howAreYou': 'How are you',
-  'app.locale.screen.howAreYouFeelingScreen.feeling': 'feeling',
-  'app.locale.screen.howAreYouFeelingScreen.today': 'today?',
+  'app.locale.screen.howAreYouFeelingScreen.howAreYou': 'നിങ്ങൾക്ക് എങ്ങനെ',
+  'app.locale.screen.howAreYouFeelingScreen.feeling': 'തോന്നുന്നു',
+  'app.locale.screen.howAreYouFeelingScreen.today': 'ഇന്ന്?',
   'app.locale.screen.howAreYouFeelingScreen.yourFeelingsMatter':
-    'Your feelings matter. Select all that apply.',
+    'നിങ്ങളുടെ വികാരങ്ങൾ പ്രധാനമാണ്. അനുയോജ്യമായവയെല്ലാം തിരഞ്ഞെടുക്കുക.',
 
   // How Long Has It Been Screen
-  'app.locale.screen.howLongHasItBeenScreen.howLongHasItBeen':
-    'How long has it been?',
+  'app.locale.screen.howLongHasItBeenScreen.howLongHasItBeen': 'എത്ര കാലമായി?',
   'app.locale.screen.howLongHasItBeenScreen.helpsUsSupportYou':
-    'This helps us support you better and personalize your journey.',
+    'നിങ്ങൾക്ക് മികച്ച പിന്തുണ നൽകാനും നിങ്ങളുടെ യാത്ര വ്യക്തിഗതമാക്കാനും ഇത് ഞങ്ങളെ സഹായിക്കും.',
 
   // Meet Your AI Screen
-  'app.locale.screen.meetYourAIScreen.yourPersonal': 'Your Personal',
-  'app.locale.screen.meetYourAIScreen.aICompanion': 'AI Companion',
+  'app.locale.screen.meetYourAIScreen.yourPersonal': 'നിങ്ങളുടെ വ്യക്തിഗത',
+  'app.locale.screen.meetYourAIScreen.aICompanion': 'AI കൂട്ടാളി',
   'app.locale.screen.meetYourAIScreen.understandingPartner':
-    'A supportive, understanding partner for your wellness journey 💜',
+    'നിങ്ങളുടെ ക്ഷേമയാത്രയിൽ പിന്തുണയും മനസ്സിലാക്കലും നൽകുന്ന കൂട്ടാളി 💜',
   'app.locale.screen.meetYourAIScreen.goThroughThisAlone':
-    "You don't have to go through this alone. I'm with you.",
+    'നിങ്ങൾ ഇതെല്ലാം ഒറ്റയ്ക്ക് നേരിടേണ്ടതില്ല. ഞാൻ നിങ്ങളോടൊപ്പമുണ്ട്.',
   'app.locale.screen.meetYourAIScreen.oneStepAtATime':
-    "Let's take this one step at a time.",
+    'നമുക്ക് ഓരോ ഘട്ടവും ഒന്നൊന്നായി മുന്നോട്ട് പോകാം.',
 
   // Recovery Starts Today Screen
   'app.locale.screen.recoveryStartsTodayScreen.yourRecoveryStarts':
-    'Your recovery starts',
-  'app.locale.screen.recoveryStartsTodayScreen.today': 'today',
+    'നിങ്ങളുടെ വീണ്ടെടുപ്പ് ആരംഭിക്കുന്നു',
+  'app.locale.screen.recoveryStartsTodayScreen.today': 'ഇന്ന്',
   'app.locale.screen.recoveryStartsTodayScreen.buildsAStrongerHappierYou':
-    'Every small step you take today builds a stronger, happier you.',
-  'app.locale.screen.recoveryStartsTodayScreen.day': 'Day',
+    'ഇന്ന് നിങ്ങൾ എടുക്കുന്ന ഓരോ ചെറിയ ചുവടും നിങ്ങളെ കൂടുതൽ ശക്തനും സന്തോഷവാനുമാക്കും.',
+  'app.locale.screen.recoveryStartsTodayScreen.day': 'ദിവസം',
   'app.locale.screen.recoveryStartsTodayScreen.firstDayOfYourNewBeginning':
-    'The first day of your new beginning',
-  'app.locale.screen.recoveryStartsTodayScreen.of': 'of',
-  'app.locale.screen.recoveryStartsTodayScreen.days': 'days',
-  'app.locale.screen.recoveryStartsTodayScreen.focus': 'Focus',
+    'നിങ്ങളുടെ പുതിയ തുടക്കത്തിന്റെ ആദ്യ ദിവസം',
+  'app.locale.screen.recoveryStartsTodayScreen.of': 'ൽ',
+  'app.locale.screen.recoveryStartsTodayScreen.days': 'ദിവസങ്ങൾ',
+  'app.locale.screen.recoveryStartsTodayScreen.focus': 'ശ്രദ്ധ',
   'app.locale.screen.recoveryStartsTodayScreen.oneDayOneStep':
-    'One day, one step, one better you.',
-  'app.locale.screen.recoveryStartsTodayScreen.uRNotAlone': "You're not alone",
+    'ഒരു ദിവസം, ഒരു ചുവട്, കൂടുതൽ മെച്ചപ്പെട്ട നിങ്ങൾ.',
+  'app.locale.screen.recoveryStartsTodayScreen.uRNotAlone':
+    'നിങ്ങൾ ഒറ്റയ്ക്കല്ല',
   'app.locale.screen.recoveryStartsTodayScreen.weAreWithYou':
-    "We're with you, every step of the way.",
+    'ഓരോ ഘട്ടത്തിലും ഞങ്ങൾ നിങ്ങളോടൊപ്പമുണ്ട്.',
   'app.locale.screen.recoveryStartsTodayScreen.healingIsNotARace':
-    'Healing is not a race.',
+    'സുഖം പ്രാപിക്കൽ ഒരു മത്സരമല്ല.',
   'app.locale.screen.recoveryStartsTodayScreen.beProudOfShowingUp':
-    'Be proud of showing up for yourself.',
+    'നിങ്ങൾക്കായി മുന്നോട്ടുവന്നതിൽ അഭിമാനിക്കൂ.',
   'app.locale.screen.recoveryStartsTodayScreen.startMyJourney':
-    'Start My Journey',
+    'എന്റെ യാത്ര ആരംഭിക്കുക',
 
   // Verify Email Screen
-  'app.locale.screen.verifyEmailScreen.enterOtp': 'Enter OTP',
-  'app.locale.screen.verifyEmailScreen.weSent': 'We sent a',
+  'app.locale.screen.verifyEmailScreen.enterOtp': 'OTP നൽകുക',
+  'app.locale.screen.verifyEmailScreen.weSent': 'ഞങ്ങൾ അയച്ചത്',
   'app.locale.screen.verifyEmailScreen.nDigitCode':
-    'digit code to your email address',
-  'app.locale.screen.verifyEmailScreen.changeEmail': 'Change',
-  'app.locale.screen.verifyEmailScreen.verifyOtp': 'Verify OTP',
+    'അക്കങ്ങളുള്ള കോഡ് നിങ്ങളുടെ ഇമെയിൽ വിലാസത്തിലേക്ക്',
+  'app.locale.screen.verifyEmailScreen.changeEmail': 'മാറ്റുക',
+  'app.locale.screen.verifyEmailScreen.verifyOtp': 'OTP സ്ഥിരീകരിക്കുക',
   'app.locale.screen.verifyEmailScreen.didntReceiveTheCode':
-    "Didn't receive the code? Check your spam folder or resend the code.",
-  'app.locale.screen.verifyEmailScreen.orEnterManually': 'Or enter manually',
+    'കോഡ് ലഭിച്ചില്ലേ? സ്പാം ഫോൾഡർ പരിശോധിക്കുകയോ കോഡ് വീണ്ടും അയയ്ക്കുകയോ ചെയ്യുക.',
+  'app.locale.screen.verifyEmailScreen.orEnterManually':
+    'അല്ലെങ്കിൽ സ്വയം നൽകുക',
   'app.locale.screen.verifyEmailScreen.waitVerifyingYourEmail':
-    'Please wait verifying your email otp ...',
+    'നിങ്ങളുടെ ഇമെയിൽ OTP സ്ഥിരീകരിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
 
   // Verify Identity Screen
-  'app.locale.screen.verifyIdentityScreen.verifyYour': 'Verify your',
-  'app.locale.screen.verifyIdentityScreen.identity': 'identity',
+  'app.locale.screen.verifyIdentityScreen.verifyYour': 'നിങ്ങളുടെ',
+  'app.locale.screen.verifyIdentityScreen.identity': 'തിരിച്ചറിയൽ',
   'app.locale.screen.verifyIdentityScreen.nDigitVerificationCode':
-    "We've sent a 4 digit verification code to",
+    'ഞങ്ങൾ 4 അക്ക സ്ഥിരീകരണ കോഡ് അയച്ചത്',
   'app.locale.screen.verifyIdentityScreen.codeWillExpireIn':
-    'Code will expire in',
-  'app.locale.screen.verifyIdentityScreen.nMinute': '5:00 minute',
+    'കോഡ് കാലഹരണപ്പെടാൻ ബാക്കി',
+  'app.locale.screen.verifyIdentityScreen.nMinute': '5:00 മിനിറ്റ്',
   'app.locale.screen.verifyIdentityScreen.didntReceiveTheCode':
-    "Didn't receive the code? Check your spam folder or resend the code.",
-  'app.locale.screen.verifyIdentityScreen.verifyOtp': 'Verify OTP',
+    'കോഡ് ലഭിച്ചില്ലേ? സ്പാം ഫോൾഡർ പരിശോധിക്കുകയോ കോഡ് വീണ്ടും അയയ്ക്കുകയോ ചെയ്യുക.',
+  'app.locale.screen.verifyIdentityScreen.verifyOtp': 'OTP സ്ഥിരീകരിക്കുക',
   'app.locale.screen.verifyIdentityScreen.rememberYourPassword':
-    'Remember your password?',
+    'നിങ്ങളുടെ പാസ്‌വേഡ് ഓർമ്മയുണ്ടോ?',
   'app.locale.screen.verifyIdentityScreen.waitVerifyingYourEmail':
-    'Please wait verifying your email otp ...',
+    'നിങ്ങളുടെ ഇമെയിൽ OTP സ്ഥിരീകരിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
 
   // What Brings You Here Screen
   'app.locale.screen.whatBringsYouHereScreen.whatBringsYouHere':
-    'What brings you here?',
+    'നിങ്ങൾ ഇവിടെ എത്താൻ കാരണമെന്താണ്?',
   'app.locale.screen.whatBringsYouHereScreen.everyonesJourneyIsDifferent':
-    "Everyone's journey is different. Let's personalize yours.",
+    'ഓരോരുത്തരുടെയും യാത്ര വ്യത്യസ്തമാണ്. നിങ്ങളുടെ യാത്ര വ്യക്തിഗതമാക്കാം.',
 
   // What Would You Like Help With Screen
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.whatWouldYouLike':
-    'What would you like',
-  'app.locale.screen.whatWouldYouLikeHelpWithScreen.help': 'help',
-  'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'with?',
+    'നിങ്ങൾക്ക് എന്താണ്',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.help': 'സഹായം',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'വേണ്ടത്?',
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.chooseWhatMatters':
-    'Choose what matters most to you. You can always change it later.',
+    'നിങ്ങൾക്ക് ഏറ്റവും പ്രധാനപ്പെട്ടത് തിരഞ്ഞെടുക്കൂ. പിന്നീട് എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.',
 
   // misc locale
-  'app.locale.screen.misc.selectDateRange': 'Selected range',
-  'app.locale.screen.misc.selectEndDate': 'Select end date',
-  'app.locale.screen.misc.SelectStartDate': 'Select start date',
-  'app.locale.screen.misc.clear': 'Clear',
-  'app.locale.screen.misc.showMore': 'show more',
-  'app.locale.screen.misc.showLess': 'show less',
-  'app.locale.screen.misc.profilePhoto': 'Profile Photo',
-  'app.locale.screen.misc.viewPhoto': 'View Photo',
-  'app.locale.screen.misc.changePhoto': 'Change Photo',
-  'app.locale.screen.misc.cancel': 'Cancel',
-  'app.locale.screen.misc.seeYourCurrentPhoto': 'See your current photo',
+  'app.locale.screen.misc.selectDateRange': 'തിരഞ്ഞെടുത്ത പരിധി',
+  'app.locale.screen.misc.selectEndDate': 'അവസാന തീയതി തിരഞ്ഞെടുക്കുക',
+  'app.locale.screen.misc.SelectStartDate': 'ആരംഭ തീയതി തിരഞ്ഞെടുക്കുക',
+  'app.locale.screen.misc.clear': 'മായ്ക്കുക',
+  'app.locale.screen.misc.showMore': 'കൂടുതൽ കാണിക്കുക',
+  'app.locale.screen.misc.showLess': 'കുറച്ച് കാണിക്കുക',
+  'app.locale.screen.misc.profilePhoto': 'പ്രൊഫൈൽ ചിത്രം',
+  'app.locale.screen.misc.viewPhoto': 'ചിത്രം കാണുക',
+  'app.locale.screen.misc.changePhoto': 'ചിത്രം മാറ്റുക',
+  'app.locale.screen.misc.cancel': 'റദ്ദാക്കുക',
+  'app.locale.screen.misc.seeYourCurrentPhoto':
+    'നിങ്ങളുടെ നിലവിലെ ചിത്രം കാണുക',
   'app.locale.screen.misc.pickANewPhotoFromYourLibrary':
-    'Pick a new photo from your library',
-  'app.locale.screen.misc.whatWouldYouLikeToDo': 'What would you like to do?',
-  'app.locale.screen.misc.pleaseWait': 'Please wait...',
-  'app.locale.screen.misc.pleaseWaitLabel': 'Please wait',
-  'app.locale.screen.misc.preparingYourAccount': 'Preparing your account...',
-  'app.locale.screen.misc.resendOtp': 'Resend OTP',
-  'app.locale.screen.misc.resendOtpLabel': 'Resend OTP',
-  'app.locale.screen.misc.resendOtpIn': 'Resend OTP in',
-  'app.locale.screen.misc.youreOffline': "You're offline",
+    'നിങ്ങളുടെ ഗാലറിയിൽ നിന്ന് പുതിയൊരു ചിത്രം തിരഞ്ഞെടുക്കുക',
+  'app.locale.screen.misc.whatWouldYouLikeToDo':
+    'നിങ്ങൾക്ക് എന്താണ് ചെയ്യേണ്ടത്?',
+  'app.locale.screen.misc.pleaseWait': 'ദയവായി കാത്തിരിക്കുക...',
+  'app.locale.screen.misc.pleaseWaitLabel': 'ദയവായി കാത്തിരിക്കുക',
+  'app.locale.screen.misc.preparingYourAccount':
+    'നിങ്ങളുടെ അക്കൗണ്ട് തയ്യാറാക്കുന്നു...',
+  'app.locale.screen.misc.resendOtp': 'OTP വീണ്ടും അയയ്ക്കുക',
+  'app.locale.screen.misc.resendOtpLabel': 'OTP വീണ്ടും അയയ്ക്കുക',
+  'app.locale.screen.misc.resendOtpIn': 'OTP വീണ്ടും അയയ്ക്കാൻ',
+  'app.locale.screen.misc.youreOffline': 'നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്',
   'app.locale.screen.misc.youreOffline.desc':
-    "It looks like you've lost your internet connection. Check your connection and try again.",
-  'app.locale.screen.misc.tryAgain': 'Try again',
+    'നിങ്ങളുടെ ഇന്റർനെറ്റ് കണക്ഷൻ നഷ്ടപ്പെട്ടതായി തോന്നുന്നു. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.',
+  'app.locale.screen.misc.tryAgain': 'വീണ്ടും ശ്രമിക്കുക',
   'app.locale.screen.misc.tryAgain.desc':
-    "The journey back to you continues when you're connected.",
-  'app.locale.screen.misc.coachIsTyping': 'Coach is typing...',
+    'കണക്റ്റ് ചെയ്താൽ നിങ്ങളിലേക്കുള്ള മടക്കയാത്ര തുടരും.',
+  'app.locale.screen.misc.coachIsTyping': 'കോച്ച് ടൈപ്പ് ചെയ്യുന്നു...',
   'app.locale.screen.misc.asCoachMessage':
-    "I'm your AI coach. You can talk to me about anything you're feeling. I'm here to listen, support, and guide you forward.",
-  'app.locale.screen.misc.hi': 'Hi',
-  'app.locale.screen.misc.online': 'Online',
-  'app.locale.screen.misc.avgResponse': 'Avg response',
+    'ഞാൻ നിങ്ങളുടെ AI കോച്ചാണ്. നിങ്ങൾക്ക് അനുഭവപ്പെടുന്ന എന്തിനെക്കുറിച്ചും എന്നോട് സംസാരിക്കാം. കേൾക്കാനും പിന്തുണയ്ക്കാനും മുന്നോട്ട് നയിക്കാനും ഞാൻ ഇവിടെയുണ്ട്.',
+  'app.locale.screen.misc.hi': 'ഹായ്',
+  'app.locale.screen.misc.online': 'ഓൺലൈൻ',
+  'app.locale.screen.misc.avgResponse': 'ശരാശരി പ്രതികരണ സമയം',
   'app.locale.screen.misc.yourConversationsArePrivate':
-    'Your conversations are private & secure',
-  'app.locale.screen.misc.typeYourMessage': 'Type your message...',
-  'app.locale.screen.misc.quickReplies': 'QUICK REPLIES',
-  'app.locale.screen.misc.insight': 'Insight',
-  'app.locale.screen.misc.reflection': 'Reflection',
-  'app.locale.screen.misc.canYouTellMeMore': 'Can you tell me more ...',
-  'app.locale.screen.misc.yourOverallMood': 'Your overall Mood',
+    'നിങ്ങളുടെ സംഭാഷണങ്ങൾ സ്വകാര്യവും സുരക്ഷിതവുമാണ്',
+  'app.locale.screen.misc.typeYourMessage':
+    'നിങ്ങളുടെ സന്ദേശം ടൈപ്പ് ചെയ്യുക...',
+  'app.locale.screen.misc.quickReplies': 'പെട്ടെന്നുള്ള മറുപടികൾ',
+  'app.locale.screen.misc.insight': 'ഉൾക്കാഴ്ച',
+  'app.locale.screen.misc.reflection': 'ആത്മപരിശോധന',
+  'app.locale.screen.misc.canYouTellMeMore': 'കുറച്ചുകൂടി വിശദീകരിക്കാമോ ...',
+  'app.locale.screen.misc.yourOverallMood':
+    'നിങ്ങളുടെ മൊത്തത്തിലുള്ള മാനസികാവസ്ഥ',
   'app.locale.screen.misc.howAreYouFeeling':
-    "How are you feeling after today's session?",
-  'app.locale.screen.misc.notSureWhereToStart': 'Not sure where to start?',
+    'ഇന്നത്തെ സെഷനുശേഷം നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നു?',
+  'app.locale.screen.misc.notSureWhereToStart':
+    'എവിടെ നിന്ന് തുടങ്ങണമെന്ന് അറിയില്ലേ?',
   'app.locale.screen.misc.thoughtsToHelpYouReflect':
-    'Here are some thoughts to help you reflect.',
-  'app.locale.screen.misc.aSpecificMemory': 'A specific memory',
-  'app.locale.screen.misc.aConversation': 'A conversation',
-  'app.locale.screen.misc.aPerson': 'A person',
-  'app.locale.screen.misc.aMomentInTime': 'A moment in time',
-  'app.locale.screen.misc.youreDoingGreat': "You're doing great!",
+    'ചിന്തിക്കാൻ സഹായിക്കുന്ന ചില ആശയങ്ങൾ ഇതാ.',
+  'app.locale.screen.misc.aSpecificMemory': 'ഒരു പ്രത്യേക ഓർമ്മ',
+  'app.locale.screen.misc.aConversation': 'ഒരു സംഭാഷണം',
+  'app.locale.screen.misc.aPerson': 'ഒരു വ്യക്തി',
+  'app.locale.screen.misc.aMomentInTime': 'ഒരു പ്രത്യേക നിമിഷം',
+  'app.locale.screen.misc.youreDoingGreat': 'നിങ്ങൾ വളരെ നന്നായി ചെയ്യുന്നു!',
   'app.locale.screen.misc.keepGoingHealingTakesTime':
-    'Keep going, healing takes time.',
-  'app.locale.screen.misc.followUps': 'Follow-ups',
+    'തുടരൂ, സുഖപ്പെടാൻ സമയമെടുക്കും.',
+  'app.locale.screen.misc.followUps': 'തുടർചോദ്യങ്ങൾ',
   'app.locale.screen.misc.everyQuestionIsAStepTowardHealing':
-    'Every question is a step toward healing.',
-  'app.locale.screen.misc.missionOverview': 'Mission Overview',
-  'app.locale.screen.misc.time': 'Time',
-  'app.locale.screen.misc.difficulty': 'Difficulty',
-  'app.locale.screen.misc.impact': 'Impact',
-  'app.locale.screen.misc.category': 'Category',
-  'app.locale.screen.misc.yourProgress': 'Your Progress',
-  'app.locale.screen.misc.started': 'Started',
-  'app.locale.screen.misc.completed': 'Completed',
-  'app.locale.screen.misc.whyMission': 'Why mission?',
-  'app.locale.screen.misc.remember': 'Remember',
+    'ഓരോ ചോദ്യവും സുഖപ്പെടലിലേക്കുള്ള ഒരു ചുവടാണ്.',
+  'app.locale.screen.misc.missionOverview': 'ദൗത്യത്തിന്റെ അവലോകനം',
+  'app.locale.screen.misc.time': 'സമയം',
+  'app.locale.screen.misc.difficulty': 'ബുദ്ധിമുട്ട്',
+  'app.locale.screen.misc.impact': 'സ്വാധീനം',
+  'app.locale.screen.misc.category': 'വിഭാഗം',
+  'app.locale.screen.misc.yourProgress': 'നിങ്ങളുടെ പുരോഗതി',
+  'app.locale.screen.misc.started': 'ആരംഭിച്ചു',
+  'app.locale.screen.misc.completed': 'പൂർത്തിയായി',
+  'app.locale.screen.misc.whyMission': 'ഈ ദൗത്യം എന്തിന്?',
+  'app.locale.screen.misc.remember': 'ഓർക്കുക',
   'app.locale.screen.misc.everyTimeYouChooseYourself':
-    'Every time you choose yourself, you heal a little more.',
-  'app.locale.screen.misc.whatYouWillDo': 'What You Will Do',
-  'app.locale.screen.misc.aSimple': 'A simple',
-  'app.locale.screen.misc.stepPlanForToday': 'step plan for today',
+    'ഓരോ തവണയും നിങ്ങൾ നിങ്ങളെത്തന്നെ തിരഞ്ഞെടുക്കുമ്പോൾ, കുറച്ചുകൂടി സുഖപ്പെടുന്നു.',
+  'app.locale.screen.misc.whatYouWillDo': 'നിങ്ങൾ ചെയ്യേണ്ടത്',
+  'app.locale.screen.misc.aSimple': 'ലളിതമായ',
+  'app.locale.screen.misc.stepPlanForToday':
+    'ഇന്നത്തേക്കുള്ള ഘട്ടംഘട്ടമായ പദ്ധതി',
   'app.locale.screen.misc.yourAnswerIsPrivate':
-    'Your answer is private and encrypted',
+    'നിങ്ങളുടെ ഉത്തരം സ്വകാര്യവും എൻക്രിപ്റ്റ് ചെയ്തതുമാണ്',
   'app.locale.screen.misc.onlyYouAndYourAiCoach':
-    'Only you and your AI coach can see this.',
+    'നിങ്ങൾക്കും നിങ്ങളുടെ AI കോച്ചിനും മാത്രമേ ഇത് കാണാൻ കഴിയൂ.',
   'app.locale.screen.misc.youCanReplyOrTryOneOfThese':
-    'You can reply or try one of these',
+    'നിങ്ങൾക്ക് മറുപടി നൽകാം, അല്ലെങ്കിൽ ഇവയിൽ ഒന്ന് പരീക്ഷിക്കാം',
   'app.locale.screen.misc.itHappenedAfterABigFight':
-    'It happened after a big fight',
+    'ഒരു വലിയ വഴക്കിന് ശേഷമാണ് ഇത് സംഭവിച്ചത്',
   'app.locale.screen.misc.iFeltCompletelyRejected':
-    'I felt completely rejected',
-  'app.locale.screen.misc.iWishedTheyHadStayed': 'I wished they had stayed',
-  'app.locale.screen.misc.iBlamedMyself': 'I blamed myself',
-  'app.locale.screen.misc.timeToReflect': 'Time to Reflect',
+    'എന്നെ പൂർണ്ണമായും നിരസിച്ചതായി എനിക്ക് തോന്നി',
+  'app.locale.screen.misc.iWishedTheyHadStayed':
+    'അവർ തുടരണമെന്ന് ഞാൻ ആഗ്രഹിച്ചു',
+  'app.locale.screen.misc.iBlamedMyself': 'ഞാൻ എന്നെത്തന്നെ കുറ്റപ്പെടുത്തി',
+  'app.locale.screen.misc.timeToReflect': 'ചിന്തിക്കാനുള്ള സമയം',
   'app.locale.screen.misc.reflectOnTodaysSession':
-    "Let's pause and reflect on today's session.",
+    'ഇന്നത്തെ സെഷനെക്കുറിച്ച് ഒന്ന് നിർത്തി ചിന്തിക്കാം.',
   'app.locale.screen.misc.reflectionsHelpYouUnderstandYourself':
-    'Your reflections help you understand yourself better and track your growth.',
-  'app.locale.screen.misc.todaysReflection': "Today's Reflection",
-  'app.locale.screen.misc.yourReflection': 'Your reflection',
-  'app.locale.screen.misc.noReflectionYet': 'No reflection yet.',
-  'app.locale.screen.misc.save': 'Save',
+    'നിങ്ങളെ കൂടുതൽ നന്നായി മനസ്സിലാക്കാനും വളർച്ച പിന്തുടരാനും നിങ്ങളുടെ ചിന്തകൾ സഹായിക്കുന്നു.',
+  'app.locale.screen.misc.todaysReflection': 'ഇന്നത്തെ ആത്മപരിശോധന',
+  'app.locale.screen.misc.yourReflection': 'നിങ്ങളുടെ ചിന്തകൾ',
+  'app.locale.screen.misc.noReflectionYet': 'ഇതുവരെ ആത്മപരിശോധനയൊന്നുമില്ല.',
+  'app.locale.screen.misc.save': 'സേവ് ചെയ്യുക',
   'app.locale.screen.misc.whatToExpectInThisSession':
-    'What to expect in this session',
-  'app.locale.screen.misc.thoughtfulQuestions': 'Thoughtful questions',
-  'app.locale.screen.misc.answer': 'Answer',
-  'app.locale.screen.misc.mission': 'Mission',
+    'ഈ സെഷനിൽ എന്താണ് പ്രതീക്ഷിക്കേണ്ടത്',
+  'app.locale.screen.misc.thoughtfulQuestions': 'ചിന്തിപ്പിക്കുന്ന ചോദ്യങ്ങൾ',
+  'app.locale.screen.misc.answer': 'ഉത്തരം',
+  'app.locale.screen.misc.mission': 'ദൗത്യം',
   'app.locale.screen.misc.takeActionWithASmallStep':
-    'Take action with a small step',
-  'app.locale.screen.misc.reflect': 'Reflect',
-  'app.locale.screen.misc.goDeeperWithFollowUps': 'Go deeper with follow-ups',
-  'app.locale.screen.misc.progress': 'Progress',
-  'app.locale.screen.misc.seeHowYoureGrowing': "See how you're growing",
-  'app.locale.screen.misc.questionLabel': 'Question',
-  'app.locale.screen.misc.followUpsLabel': 'Follow-ups',
-  'app.locale.screen.misc.missionLabel': 'Mission',
-  'app.locale.screen.misc.reflectLabel': 'Reflect',
-  'app.locale.screen.misc.completeLabel': 'Complete',
-  'app.locale.screen.misc.rememberLabel': 'Remember',
+    'ഒരു ചെറിയ ചുവടിലൂടെ പ്രവർത്തിക്കുക',
+  'app.locale.screen.misc.reflect': 'ചിന്തിക്കുക',
+  'app.locale.screen.misc.goDeeperWithFollowUps':
+    'തുടർചോദ്യങ്ങളിലൂടെ കൂടുതൽ ആഴത്തിൽ പോകുക',
+  'app.locale.screen.misc.progress': 'പുരോഗതി',
+  'app.locale.screen.misc.seeHowYoureGrowing':
+    'നിങ്ങൾ എങ്ങനെ വളരുന്നുവെന്ന് കാണുക',
+  'app.locale.screen.misc.questionLabel': 'ചോദ്യം',
+  'app.locale.screen.misc.followUpsLabel': 'തുടർചോദ്യങ്ങൾ',
+  'app.locale.screen.misc.missionLabel': 'ദൗത്യം',
+  'app.locale.screen.misc.reflectLabel': 'ചിന്തിക്കുക',
+  'app.locale.screen.misc.completeLabel': 'പൂർത്തിയാക്കുക',
+  'app.locale.screen.misc.rememberLabel': 'ഓർക്കുക',
   'app.locale.screen.misc.noRightOrWrongAnswers':
-    'There are no right or wrong answers, Be honest with yourself.',
+    'ശരിയോ തെറ്റോ എന്ന ഉത്തരങ്ങളില്ല. നിങ്ങളോട് സത്യസന്ധരായിരിക്കുക.',
   'app.locale.screen.misc.stepTowardFeelingBetter':
-    "Let's take a step toward feeling better.",
+    'നമുക്ക് മെച്ചപ്പെട്ട അനുഭവത്തിലേക്ക് ഒരു ചുവട് വെക്കാം.',
   'app.locale.screen.misc.answerAFewMindfulQuestions':
-    'Answer a few mindful questions, reflect and grow.',
-  'app.locale.screen.misc.day': 'Day',
-  'app.locale.screen.misc.of': 'of',
-  'app.locale.screen.misc.nMin': '10-15 min',
+    'ചില ശ്രദ്ധാപൂർവമായ ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകി ചിന്തിക്കുകയും വളരുകയും ചെയ്യൂ.',
+  'app.locale.screen.misc.day': 'ദിവസം',
+  'app.locale.screen.misc.of': 'ൽ',
+  'app.locale.screen.misc.nMin': '10-15 മിനിറ്റ്',
   'app.locale.screen.misc.questionCount': '4-5',
-  'app.locale.screen.misc.purposeLabel': 'Reflection',
-  'app.locale.screen.misc.clarity': 'Clarity',
-  'app.locale.screen.misc.todaysFocus': "Today's Focus",
-  'app.locale.screen.misc.questionsLabel': 'Questions',
-  'app.locale.screen.misc.purpose': 'Purpose',
-  'app.locale.screen.misc.outcome': 'Outcome',
-  'app.locale.screen.misc.todaysQuestion': "Today's Question",
-  'app.locale.screen.misc.letGoOfWhatHurts': 'Let go of what hurts',
-  'app.locale.screen.misc.qNaDuration': '2-3 min',
+  'app.locale.screen.misc.purposeLabel': 'ആത്മപരിശോധന',
+  'app.locale.screen.misc.clarity': 'വ്യക്തത',
+  'app.locale.screen.misc.todaysFocus': 'ഇന്നത്തെ ശ്രദ്ധ',
+  'app.locale.screen.misc.questionsLabel': 'ചോദ്യങ്ങൾ',
+  'app.locale.screen.misc.purpose': 'ലക്ഷ്യം',
+  'app.locale.screen.misc.outcome': 'ഫലം',
+  'app.locale.screen.misc.todaysQuestion': 'ഇന്നത്തെ ചോദ്യം',
+  'app.locale.screen.misc.letGoOfWhatHurts': 'വേദനിപ്പിക്കുന്നതിനെ വിട്ടുകളയുക',
+  'app.locale.screen.misc.qNaDuration': '2-3 മിനിറ്റ്',
   'app.locale.screen.misc.memoryThatStillHurts':
-    "What's one moment or memory that still hurts when you think about it?",
+    'അതിനെക്കുറിച്ച് ചിന്തിക്കുമ്പോൾ ഇപ്പോഴും വേദനിപ്പിക്കുന്ന ഒരു നിമിഷമോ ഓർമ്മയോ ഏതാണ്?',
   'app.locale.screen.misc.noRightOrWrongAnswersBeHonest':
-    'There are no right or wrong answers.\nBe honest with yourself.',
-  'app.locale.screen.misc.dailySessionComplete': 'Daily session complete',
+    'ശരിയോ തെറ്റോ എന്ന ഉത്തരങ്ങളില്ല.\nനിങ്ങളോട് സത്യസന്ധരായിരിക്കുക.',
+  'app.locale.screen.misc.dailySessionComplete': 'ദൈനംദിന സെഷൻ പൂർത്തിയായി',
   'app.locale.screen.misc.youShowedUpForYourselfToday':
-    'You showed up for yourself today.',
+    'ഇന്ന് നിങ്ങൾ നിങ്ങൾക്കായി സമയം കണ്ടെത്തി.',
   'app.locale.screen.misc.recognizeTheCareAndEffort':
-    'Take a moment to recognize the care and effort you put into your healing.',
-  'app.locale.screen.misc.aMomentWorthNoticing': 'A moment worth noticing',
+    'നിങ്ങളുടെ സുഖപ്പെടലിനായി നിങ്ങൾ നൽകിയ കരുതലും പരിശ്രമവും തിരിച്ചറിയാൻ ഒരു നിമിഷം ചെലവഴിക്കൂ.',
+  'app.locale.screen.misc.aMomentWorthNoticing': 'ശ്രദ്ധിക്കേണ്ട ഒരു നിമിഷം',
   'app.locale.screen.misc.youMadeSpaceToReflect':
-    'You made space to reflect, explore what matters, and take one thoughtful step forward.',
+    'ചിന്തിക്കാനും പ്രധാനപ്പെട്ട കാര്യങ്ങൾ അന്വേഷിക്കാനും മുന്നോട്ട് ഒരു ചിന്താപൂർവമായ ചുവട് വെക്കാനും നിങ്ങൾ സമയം കണ്ടെത്തി.',
   'app.locale.screen.misc.progressIsNotAlwaysVisible':
-    'Progress is not always visible, but every small step still matters.',
-  'app.locale.screen.misc.next': 'Next',
-  'app.locale.screen.misc.completeNFollowup': 'Please complete 5 followup!!',
+    'പുരോഗതി എല്ലായ്പ്പോഴും കാണാനാവണമെന്നില്ല, പക്ഷേ ഓരോ ചെറിയ ചുവടും പ്രധാനമാണ്.',
+  'app.locale.screen.misc.next': 'അടുത്തത്',
+  'app.locale.screen.misc.completeNFollowup':
+    'ദയവായി 5 തുടർചോദ്യങ്ങൾ പൂർത്തിയാക്കുക!!',
   'app.locale.screen.misc.answerNFollowupQuestions':
-    'We need you to answer 5 followup questions, it will help you to let go of pain.',
-  'app.locale.screen.misc.ok': 'Ok',
-  'app.locale.screen.misc.proceed': 'Proceed',
+    '5 തുടർചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകണം. വേദന വിട്ടുകളയാൻ ഇത് നിങ്ങളെ സഹായിക്കും.',
+  'app.locale.screen.misc.ok': 'ശരി',
+  'app.locale.screen.misc.proceed': 'മുന്നോട്ട് പോകുക',
   'app.locale.screen.misc.pleaseWaitCreateingFollowupRecord':
-    'Please wait createing followup record ...',
+    'തുടർചോദ്യങ്ങളുടെ രേഖ സൃഷ്ടിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
   'app.locale.screen.misc.takeAMomentToReadSummryOfFollowups':
-    'Take a moment to red summry of followups!!',
-  'app.locale.screen.misc.anythingElse': 'Anything else you want to say?',
+    'തുടർചോദ്യങ്ങളുടെ സംഗ്രഹം വായിക്കാൻ ഒരു നിമിഷം ചെലവഴിക്കൂ!!',
+  'app.locale.screen.misc.anythingElse': 'മറ്റെന്തെങ്കിലും പറയാനുണ്ടോ?',
   'app.locale.screen.misc.checkInWithYourEmotions':
-    'Check in with your emotions right now.',
+    'ഇപ്പോൾ നിങ്ങളുടെ വികാരങ്ങൾ ശ്രദ്ധിക്കുക.',
   'app.locale.screen.misc.reflectionTurnsExperiencesIntoGrowth':
-    'Reflection turns experiences into growth.',
+    'ആത്മപരിശോധന അനുഭവങ്ങളെ വളർച്ചയാക്കി മാറ്റുന്നു.',
   'app.locale.screen.misc.pleaseWaitFetchingReflection':
-    'Please wait fetching your reflection ...',
+    'നിങ്ങളുടെ ആത്മപരിശോധന ലഭ്യമാക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
   'app.locale.screen.misc.pleaseWaitUpdatingReflection':
-    'Please wait updating your reflection ...',
-  'app.locale.screen.misc.everyStepTellsAStory': 'Every step tells a story.',
+    'നിങ്ങളുടെ ആത്മപരിശോധന പുതുക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
+  'app.locale.screen.misc.everyStepTellsAStory': 'ഓരോ ചുവടും ഒരു കഥ പറയുന്നു.',
   'app.locale.screen.misc.revisitYourConversations':
-    'Revisit your conversations, small wins, and moments of growth.',
-  'app.locale.screen.misc.sessionDay': 'Session day',
-  'app.locale.screen.misc.loadingYourSession': 'Loading your session...',
-  'app.locale.screen.misc.unableToLoadSession': 'Unable to load this session.',
-  'app.locale.screen.misc.noSessionSaved': 'No session saved for this day.',
+    'നിങ്ങളുടെ സംഭാഷണങ്ങളും ചെറിയ വിജയങ്ങളും വളർച്ചയുടെ നിമിഷങ്ങളും വീണ്ടും കാണുക.',
+  'app.locale.screen.misc.sessionDay': 'സെഷൻ ദിവസം',
+  'app.locale.screen.misc.loadingYourSession':
+    'നിങ്ങളുടെ സെഷൻ ലോഡ് ചെയ്യുന്നു...',
+  'app.locale.screen.misc.unableToLoadSession':
+    'ഈ സെഷൻ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല.',
+  'app.locale.screen.misc.noSessionSaved':
+    'ഈ ദിവസത്തേക്ക് സെഷൻ സേവ് ചെയ്തിട്ടില്ല.',
   'app.locale.screen.misc.yourSavedSessions':
-    'Your saved daily sessions will appear here. Choose another day to look back.',
-  'app.locale.screen.misc.yourSession': 'Your session',
-  'app.locale.screen.misc.howYouFeltBefore': 'How you felt before',
-  'app.locale.screen.misc.yourConversation': 'Your conversation',
-  'app.locale.screen.misc.yourMission': 'Your mission',
-  'app.locale.screen.misc.yourReflections': 'Your reflections',
-  'app.locale.screen.misc.howYouFeltAfterwards': 'How you felt afterwards',
-  'app.locale.screen.misc.howCanWeHelp': 'How can we help?',
-  'app.locale.screen.misc.whatILearned': 'What I learned',
-  'app.locale.screen.misc.whatfeltMeaningful': 'What felt meaningful',
-  'app.locale.screen.misc.whatWasChallenging': 'What was challenging',
-  'app.locale.screen.misc.whatWillCarryForward': 'What I will carry forward',
+    'നിങ്ങളുടെ സേവ് ചെയ്ത ദൈനംദിന സെഷനുകൾ ഇവിടെ കാണാം. പഴയത് കാണാൻ മറ്റൊരു ദിവസം തിരഞ്ഞെടുക്കുക.',
+  'app.locale.screen.misc.yourSession': 'നിങ്ങളുടെ സെഷൻ',
+  'app.locale.screen.misc.howYouFeltBefore': 'മുമ്പ് നിങ്ങൾക്ക് എങ്ങനെ തോന്നി',
+  'app.locale.screen.misc.yourConversation': 'നിങ്ങളുടെ സംഭാഷണം',
+  'app.locale.screen.misc.yourMission': 'നിങ്ങളുടെ ദൗത്യം',
+  'app.locale.screen.misc.yourReflections': 'നിങ്ങളുടെ ആത്മപരിശോധനകൾ',
+  'app.locale.screen.misc.howYouFeltAfterwards':
+    'ശേഷം നിങ്ങൾക്ക് എങ്ങനെ തോന്നി',
+  'app.locale.screen.misc.howCanWeHelp': 'ഞങ്ങൾക്ക് എങ്ങനെ സഹായിക്കാനാകും?',
+  'app.locale.screen.misc.whatILearned': 'ഞാൻ പഠിച്ചത്',
+  'app.locale.screen.misc.whatfeltMeaningful': 'അർത്ഥവത്തായി തോന്നിയത്',
+  'app.locale.screen.misc.whatWasChallenging': 'വെല്ലുവിളിയായത്',
+  'app.locale.screen.misc.whatWillCarryForward':
+    'ഞാൻ മുന്നോട്ട് കൊണ്ടുപോകുന്നത്',
   'app.locale.screen.misc.findAnswersGetSupport':
-    'Find answers, get support, and make the most of',
+    'ഉത്തരങ്ങൾ കണ്ടെത്തുക, പിന്തുണ നേടുക, ഇതിന്റെ പരമാവധി പ്രയോജനപ്പെടുത്തുക',
   'app.locale.screen.misc.searchForHelp':
-    'Search for help, topics, or questions...',
-  'app.locale.screen.misc.popularTopics': 'Popular Topics',
+    'സഹായം, വിഷയങ്ങൾ, അല്ലെങ്കിൽ ചോദ്യങ്ങൾ തിരയുക...',
+  'app.locale.screen.misc.popularTopics': 'ജനപ്രിയ വിഷയങ്ങൾ',
   'app.locale.screen.misc.frequentlyAskedQuestions':
-    'Frequently Asked Questions',
+    'പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ',
   'app.locale.screen.misc.noResultsFound':
-    'No results found. Try a different search or contact support.',
-  'app.locale.screen.misc.contactSupport': 'Contact Support',
-  'app.locale.screen.misc.isKhudSeFree': 'Is KhudSe free to use?',
+    'ഫലങ്ങളൊന്നും കണ്ടെത്തിയില്ല. മറ്റൊരു തിരച്ചിൽ ശ്രമിക്കുകയോ പിന്തുണയുമായി ബന്ധപ്പെടുകയോ ചെയ്യുക.',
+  'app.locale.screen.misc.contactSupport': 'പിന്തുണയുമായി ബന്ധപ്പെടുക',
+  'app.locale.screen.misc.isKhudSeFree': 'KhudSe സൗജന്യമായി ഉപയോഗിക്കാമോ?',
   'app.locale.screen.misc.khudSeFreeAnswer':
-    'Yes, you can get started for free. Premium unlocks all journeys and insights.',
+    'അതെ, സൗജന്യമായി ആരംഭിക്കാം. പ്രീമിയം എല്ലാ യാത്രകളും ഉൾക്കാഴ്ചകളും തുറക്കുന്നു.',
   'app.locale.screen.misc.howDoes90DayJourneyWork':
-    'How does the 90-day journey work?',
+    '90 ദിവസത്തെ യാത്ര എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്?',
   'app.locale.screen.misc.nine0DayJourneyAnswer':
-    'You follow a guided daily plan over 90 days, with check-ins and tasks that help you heal at your own pace.',
-  'app.locale.screen.misc.privacyQuestion': 'Is my data private and secure?',
+    'നിങ്ങളുടെ വേഗത്തിൽ സുഖപ്പെടാൻ സഹായിക്കുന്ന ചെക്ക്-ഇന്നുകളും ജോലികളും ഉൾപ്പെട്ട 90 ദിവസത്തെ മാർഗനിർദേശമുള്ള ദൈനംദിന പദ്ധതി പിന്തുടരുക.',
+  'app.locale.screen.misc.privacyQuestion':
+    'എന്റെ ഡാറ്റ സ്വകാര്യവും സുരക്ഷിതവുമാണോ?',
   'app.locale.screen.misc.privacyAnswer':
-    'Your data is encrypted and never sold. You can delete your account and data at any time.',
-  'app.locale.screen.misc.help': 'Help',
-  'app.locale.screen.misc.quickOverview': 'Quick Overview',
-  'app.locale.screen.misc.stepByStepGuide': 'Step-by-Step Guide',
-  'app.locale.screen.misc.proTip': 'Pro Tip',
-  'app.locale.screen.misc.wasThisHelpful': 'Was this helpful?',
-  'app.locale.screen.misc.yes': 'Yes',
-  'app.locale.screen.misc.no': 'No',
-  'app.locale.screen.misc.relatedArticles': 'Related Articles',
-  'app.locale.screen.misc.dayTrend': 'Day Trend',
-  'app.locale.screen.misc.overTheLast': 'over the last',
-  'app.locale.screen.misc.days': 'days',
-  'app.locale.screen.misc.chooseTrendRange': 'Choose trend range',
+    'നിങ്ങളുടെ ഡാറ്റ എൻക്രിപ്റ്റ് ചെയ്തിരിക്കുന്നു, ഒരിക്കലും വിൽക്കില്ല. എപ്പോൾ വേണമെങ്കിലും നിങ്ങളുടെ അക്കൗണ്ടും ഡാറ്റയും ഇല്ലാതാക്കാം.',
+  'app.locale.screen.misc.help': 'സഹായം',
+  'app.locale.screen.misc.quickOverview': 'ദ്രുത അവലോകനം',
+  'app.locale.screen.misc.stepByStepGuide': 'ഘട്ടംഘട്ടമായ മാർഗ്ഗനിർദ്ദേശം',
+  'app.locale.screen.misc.proTip': 'പ്രധാന ഉപദേശം',
+  'app.locale.screen.misc.wasThisHelpful': 'ഇത് സഹായകരമായിരുന്നോ?',
+  'app.locale.screen.misc.yes': 'അതെ',
+  'app.locale.screen.misc.no': 'ഇല്ല',
+  'app.locale.screen.misc.relatedArticles': 'ബന്ധപ്പെട്ട ലേഖനങ്ങൾ',
+  'app.locale.screen.misc.dayTrend': 'ദിവസങ്ങളുടെ പ്രവണത',
+  'app.locale.screen.misc.overTheLast': 'കഴിഞ്ഞ',
+  'app.locale.screen.misc.days': 'ദിവസങ്ങളിൽ',
+  'app.locale.screen.misc.chooseTrendRange': 'പ്രവണതയുടെ പരിധി തിരഞ്ഞെടുക്കുക',
   'app.locale.screen.misc.yourProgressWillAppearHere':
-    'Your progress will appear here',
-  'app.locale.screen.misc.title': 'Title',
-  'app.locale.screen.misc.enterJournalTitle': 'Enter Journal title',
-  'app.locale.screen.misc.content': 'Content',
-  'app.locale.screen.misc.characters': 'characters',
-  'app.locale.screen.misc.writeReflectHeal': 'Write. Reflect. Heal.',
+    'നിങ്ങളുടെ പുരോഗതി ഇവിടെ കാണാം',
+  'app.locale.screen.misc.title': 'തലക്കെട്ട്',
+  'app.locale.screen.misc.enterJournalTitle': 'ഡയറിയുടെ തലക്കെട്ട് നൽകുക',
+  'app.locale.screen.misc.content': 'ഉള്ളടക്കം',
+  'app.locale.screen.misc.characters': 'അക്ഷരങ്ങൾ',
+  'app.locale.screen.misc.writeReflectHeal': 'എഴുതുക. ചിന്തിക്കുക. സുഖപ്പെടുക.',
   'app.locale.screen.misc.yourThoughtsMatter':
-    'Your thoughts matter. Let it out, one step at a time.',
-  'app.locale.screen.misc.yourJournalEntries': 'Your Journal Entries',
-  'app.locale.screen.misc.viewAll': 'View all',
-  'app.locale.screen.misc.edit': 'Edit',
-  'app.locale.screen.misc.delete': 'Delete',
-  'app.locale.screen.misc.journal': 'Journal',
-  'app.locale.screen.misc.yourSafeSpace': 'Your safe space to heal and grow',
+    'നിങ്ങളുടെ ചിന്തകൾക്ക് വിലയുണ്ട്. ഓരോ ഘട്ടമായി മനസ്സിലുള്ളത് തുറന്നുപറയൂ.',
+  'app.locale.screen.misc.yourJournalEntries': 'നിങ്ങളുടെ ഡയറി കുറിപ്പുകൾ',
+  'app.locale.screen.misc.viewAll': 'എല്ലാം കാണുക',
+  'app.locale.screen.misc.edit': 'തിരുത്തുക',
+  'app.locale.screen.misc.delete': 'ഇല്ലാതാക്കുക',
+  'app.locale.screen.misc.journal': 'ഡയറി',
+  'app.locale.screen.misc.yourSafeSpace':
+    'സുഖപ്പെടാനും വളരാനുമുള്ള നിങ്ങളുടെ സുരക്ഷിത ഇടം',
   'app.locale.screen.misc.whatSmallWinProudOfToday':
-    'What small win are you proud of today?',
+    'ഇന്ന് നിങ്ങൾ അഭിമാനിക്കുന്ന ചെറിയ വിജയം ഏതാണ്?',
   'app.locale.screen.misc.celebrateProgress':
-    'Celebrate the progress, no matter how small.',
-  'app.locale.screen.misc.connecting': 'Connecting...',
-  'app.locale.screen.misc.continueWithGoogle': 'Continue with Google',
+    'പുരോഗതി എത്ര ചെറുതായാലും ആഘോഷിക്കൂ.',
+  'app.locale.screen.misc.connecting': 'ബന്ധിപ്പിക്കുന്നു...',
+  'app.locale.screen.misc.continueWithGoogle': 'Google ഉപയോഗിച്ച് തുടരുക',
   'app.locale.screen.misc.yourHealingJourneyStartsHere':
-    'Your healing journey starts here',
-  'app.locale.screen.misc.stayOnTrackWith': 'Stay on track with',
-  'app.locale.screen.misc.gentleReminders': 'gentle reminders',
+    'നിങ്ങളുടെ സുഖപ്പെടൽ യാത്ര ഇവിടെ തുടങ്ങുന്നു',
+  'app.locale.screen.misc.stayOnTrackWith':
+    'ഇതിലൂടെ നിങ്ങളുടെ പതിവ് നിലനിർത്തൂ',
+  'app.locale.screen.misc.gentleReminders': 'മൃദുവായ ഓർമ്മപ്പെടുത്തലുകൾ',
   'app.locale.screen.misc.weWillSendYouReminders':
-    "We'll send you kind, timely reminders to help you reflect, heal and grow.",
-  'app.locale.screen.misc.gentleRemindersTitle': 'Gentle reminders',
+    'ചിന്തിക്കാനും സുഖപ്പെടാനും വളരാനും സഹായിക്കുന്ന സൗമ്യവും സമയോചിതവുമായ ഓർമ്മപ്പെടുത്തലുകൾ ഞങ്ങൾ അയയ്ക്കും.',
+  'app.locale.screen.misc.gentleRemindersTitle': 'സൗമ്യമായ ഓർമ്മപ്പെടുത്തലുകൾ',
   'app.locale.screen.misc.gentleRemindersDescription':
-    'Would you like to receive gentle reminders? You can turn this off anytime in settings.',
-  'app.locale.screen.misc.maybeLater': 'Maybe later',
-  'app.locale.screen.misc.dailyCheckIns': 'Daily check-ins',
+    'സൗമ്യമായ ഓർമ്മപ്പെടുത്തലുകൾ ലഭിക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ? ക്രമീകരണങ്ങളിൽ എപ്പോൾ വേണമെങ്കിലും ഇത് ഓഫ് ചെയ്യാം.',
+  'app.locale.screen.misc.maybeLater': 'പിന്നീട് ആവാം',
+  'app.locale.screen.misc.dailyCheckIns': 'ദൈനംദിന ചെക്ക്-ഇന്നുകൾ',
   'app.locale.screen.misc.dailyCheckInsDescription':
-    'A gentle nudge to reflect and feel seen, every day.',
-  'app.locale.screen.misc.stayConsistent': 'Stay consistent',
+    'എല്ലാ ദിവസവും ചിന്തിക്കാനും മനസ്സിലാക്കപ്പെടുന്നുവെന്ന് അനുഭവിക്കാനും ഒരു ചെറിയ ഓർമ്മപ്പെടുത്തൽ.',
+  'app.locale.screen.misc.stayConsistent': 'സ്ഥിരത പുലർത്തുക',
   'app.locale.screen.misc.stayConsistentDescription':
-    'Build healthy habits with small, meaningful reminders.',
-  'app.locale.screen.misc.youReInControl': "You're in control",
+    'ചെറുതും അർത്ഥവത്തുമായ ഓർമ്മപ്പെടുത്തലുകളിലൂടെ ആരോഗ്യകരമായ ശീലങ്ങൾ വളർത്തുക.',
+  'app.locale.screen.misc.youReInControl': 'നിയന്ത്രണം നിങ്ങളുടെ കൈകളിലാണ്',
   'app.locale.screen.misc.youReInControlDescription':
-    'Choose what you receive and when. You can change it anytime.',
+    'എന്ത് ലഭിക്കണമെന്നും എപ്പോൾ ലഭിക്കണമെന്നും തിരഞ്ഞെടുക്കുക. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.',
   'app.locale.screen.misc.pleaseEnterCompleteVerificationCode':
-    'Please enter the complete verification code.',
+    'ദയവായി പൂർണ്ണമായ സ്ഥിരീകരണ കോഡ് നൽകുക.',
   'app.locale.screen.misc.unlockYourCompleteWellnessJourney':
-    'Unlock Your Complete Wellness Journey',
-  'app.locale.screen.misc.wellness': 'Wellness',
-  'app.locale.screen.misc.journey': 'Journey',
+    'നിങ്ങളുടെ സമ്പൂർണ്ണ ക്ഷേമയാത്ര തുറക്കൂ',
+  'app.locale.screen.misc.wellness': 'ക്ഷേമം',
+  'app.locale.screen.misc.journey': 'യാത്ര',
   'app.locale.screen.misc.getPowerfulTools':
-    'Get powerful tools, deeper insights, and personalized support to heal, grow, and feel your best.',
+    'സുഖപ്പെടാനും വളരാനും മികച്ചതായി അനുഭവിക്കാനും ശക്തമായ ഉപകരണങ്ങളും ആഴത്തിലുള്ള ഉൾക്കാഴ്ചകളും വ്യക്തിഗത പിന്തുണയും നേടൂ.',
   'app.locale.screen.misc.unableToVerifyPlan':
-    'Unable to verify your current plan.',
-  'app.locale.screen.misc.retry': 'Retry',
-  'app.locale.screen.misc.fullAccessFor': 'Full access for',
-  'app.locale.screen.misc.off': 'Off',
-  'app.locale.screen.misc.subscribed': 'Subscribed',
-  'app.locale.screen.misc.bestValue': 'Best Value',
-  'app.locale.screen.misc.everythingInPremium': 'Everything in Premium',
-  'app.locale.screen.misc.upgradeToPremium': 'Upgrade to Premium',
-  'app.locale.screen.misc.securePayment': 'Secure payment • Cancel anytime',
+    'നിങ്ങളുടെ നിലവിലെ പ്ലാൻ സ്ഥിരീകരിക്കാൻ കഴിഞ്ഞില്ല.',
+  'app.locale.screen.misc.retry': 'വീണ്ടും ശ്രമിക്കുക',
+  'app.locale.screen.misc.fullAccessFor': 'പൂർണ്ണ ആക്‌സസ്',
+  'app.locale.screen.misc.off': 'ഓഫ്',
+  'app.locale.screen.misc.subscribed': 'സബ്‌സ്‌ക്രൈബ് ചെയ്തു',
+  'app.locale.screen.misc.bestValue': 'ഏറ്റവും മികച്ച മൂല്യം',
+  'app.locale.screen.misc.everythingInPremium': 'പ്രീമിയത്തിലുള്ള എല്ലാം',
+  'app.locale.screen.misc.upgradeToPremium':
+    'പ്രീമിയത്തിലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യുക',
+  'app.locale.screen.misc.securePayment':
+    'സുരക്ഷിത പേയ്‌മെന്റ് • എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം',
   'app.locale.screen.misc.accessToAllPremiumJourneys':
-    'Access to all premium journeys',
+    'എല്ലാ പ്രീമിയം യാത്രകളിലേക്കും പ്രവേശനം',
   'app.locale.screen.misc.personalizedAiCoaching':
-    'Personalized AI coaching & support',
+    'വ്യക്തിഗത AI കോച്ചിംഗും പിന്തുണയും',
   'app.locale.screen.misc.advancedMoodInsights':
-    'Advanced mood & recovery insights',
-  'app.locale.screen.misc.exportJournal': 'Export your journal and progress',
-  'app.locale.screen.misc.cancelAnytime': 'Cancel anytime',
-  'app.locale.screen.misc.madeWithLove': 'Made with 💜',
-  'app.locale.screen.misc.signOut': 'Sign Out',
-  'app.locale.screen.misc.signOutDescription': 'Sign out of your account',
-  'app.locale.screen.misc.achievements': 'Achievements',
-  'app.locale.screen.misc.currentJourney': 'Current Journey',
-  'app.locale.screen.misc.moodThisWeek': 'Mood This Week',
-  'app.locale.screen.misc.all': 'All',
-  'app.locale.screen.misc.before': 'Before',
-  'app.locale.screen.misc.after': 'After',
-  'app.locale.screen.misc.tasksCompleted': 'Tasks Completed',
-  'app.locale.screen.misc.dayStreak': 'Day Streak',
-  'app.locale.screen.misc.recoveryScore': 'Recovery Score',
-  'app.locale.screen.misc.type': 'Type',
-  'app.locale.screen.misc.toConfirm': 'to confirm',
-  'app.locale.screen.misc.deletingAccount': 'Deleting Account...',
+    'വിപുലമായ മാനസികാവസ്ഥയും വീണ്ടെടുപ്പ് ഉൾക്കാഴ്ചകളും',
+  'app.locale.screen.misc.exportJournal':
+    'നിങ്ങളുടെ ഡയറിയും പുരോഗതിയും എക്സ്പോർട്ട് ചെയ്യുക',
+  'app.locale.screen.misc.cancelAnytime': 'എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം',
+  'app.locale.screen.misc.madeWithLove': '💜 ചേർത്ത് നിർമ്മിച്ചത്',
+  'app.locale.screen.misc.signOut': 'സൈൻ ഔട്ട് ചെയ്യുക',
+  'app.locale.screen.misc.signOutDescription':
+    'നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് സൈൻ ഔട്ട് ചെയ്യുക',
+  'app.locale.screen.misc.achievements': 'നേട്ടങ്ങൾ',
+  'app.locale.screen.misc.currentJourney': 'നിലവിലെ യാത്ര',
+  'app.locale.screen.misc.moodThisWeek': 'ഈ ആഴ്ചയിലെ മാനസികാവസ്ഥ',
+  'app.locale.screen.misc.all': 'എല്ലാം',
+  'app.locale.screen.misc.before': 'മുമ്പ്',
+  'app.locale.screen.misc.after': 'ശേഷം',
+  'app.locale.screen.misc.tasksCompleted': 'പൂർത്തിയാക്കിയ ജോലികൾ',
+  'app.locale.screen.misc.dayStreak': 'തുടർച്ചയായ ദിവസങ്ങൾ',
+  'app.locale.screen.misc.recoveryScore': 'വീണ്ടെടുപ്പ് സ്കോർ',
+  'app.locale.screen.misc.type': 'തരം',
+  'app.locale.screen.misc.toConfirm': 'സ്ഥിരീകരിക്കാൻ',
+  'app.locale.screen.misc.deletingAccount': 'അക്കൗണ്ട് ഇല്ലാതാക്കുന്നു...',
   'app.locale.screen.misc.permanentlyDeleteAccount':
-    'Permanently Delete Account',
-  'app.locale.screen.misc.keepMyAccount': 'Keep My Account',
-  'app.locale.screen.misc.areYouSure': 'Are you sure?',
+    'അക്കൗണ്ട് ശാശ്വതമായി ഇല്ലാതാക്കുക',
+  'app.locale.screen.misc.keepMyAccount': 'എന്റെ അക്കൗണ്ട് നിലനിർത്തുക',
+  'app.locale.screen.misc.areYouSure': 'നിങ്ങൾക്ക് ഉറപ്പാണോ?',
   'app.locale.screen.misc.deletionWarning':
-    'Deleting your account is permanent and cannot be undone. All your data will be lost.',
-  'app.locale.screen.misc.memberSince': 'Member since',
-  'app.locale.screen.misc.whatWillBeDeleted': 'What Will Be Deleted',
+    'നിങ്ങളുടെ അക്കൗണ്ട് ഇല്ലാതാക്കുന്നത് ശാശ്വതമാണ്, പഴയപടിയാക്കാനാവില്ല. നിങ്ങളുടെ എല്ലാ ഡാറ്റയും നഷ്ടപ്പെടും.',
+  'app.locale.screen.misc.memberSince': 'അംഗമായത് മുതൽ',
+  'app.locale.screen.misc.whatWillBeDeleted': 'ഇല്ലാതാക്കപ്പെടുന്നത്',
   'app.locale.screen.misc.allJournalEntries':
-    'All journal entries & reflections',
+    'എല്ലാ ഡയറി കുറിപ്പുകളും ആത്മപരിശോധനകളും',
   'app.locale.screen.misc.yourRecoveryProgress':
-    'Your recovery progress & stats',
-  'app.locale.screen.misc.achievementsAndStreaks': 'Achievements & streaks',
-  'app.locale.screen.misc.sessionHistory': 'Session history & AI conversations',
-  'app.locale.screen.misc.profileInformation': 'Profile information & settings',
-  'app.locale.screen.misc.basicInfo': 'Basic Info',
-  'app.locale.screen.misc.fullName': 'Full Name',
-  'app.locale.screen.misc.enterFullName': 'Enter your full name',
-  'app.locale.screen.misc.bio': 'Bio',
-  'app.locale.screen.misc.enterBio': 'Enter your bio',
-  'app.locale.screen.misc.contact': 'Contact',
-  'app.locale.screen.misc.mobileNumber': 'Mobile Number',
-  'app.locale.screen.misc.enterMobileNumber': 'Enter your mobile number',
-  'app.locale.screen.misc.emailAddress': 'Email Address',
-  'app.locale.screen.misc.personalDetails': 'Personal Details',
-  'app.locale.screen.misc.gender': 'Gender',
-  'app.locale.screen.misc.dateOfBirth': 'Date of Birth',
-  'app.locale.screen.misc.enterDateOfBirth': 'Enter your date of birth',
-  'app.locale.screen.misc.female': 'Female',
-  'app.locale.screen.misc.male': 'Male',
-  'app.locale.screen.misc.other': 'Other',
-  'app.locale.screen.misc.supportedFormats': 'JPG, PNG or GIF · Max 5MB',
-  'app.locale.screen.misc.saving': 'Saving...',
-  'app.locale.screen.misc.saveChanges': 'Save Changes',
-  'app.locale.screen.misc.dangerZone': 'Danger Zone',
-  'app.locale.screen.misc.deleteMyAccount': 'Delete my account',
-  'app.locale.screen.misc.goToProfileNow': 'Go to Profile Now',
-  'app.locale.screen.misc.editProfileAgain': 'Edit Profile Again',
-  'app.locale.screen.misc.whatWasUpdated': 'What Was Updated',
+    'നിങ്ങളുടെ വീണ്ടെടുപ്പ് പുരോഗതിയും സ്ഥിതിവിവരക്കണക്കുകളും',
+  'app.locale.screen.misc.achievementsAndStreaks': 'നേട്ടങ്ങളും തുടർച്ചകളും',
+  'app.locale.screen.misc.sessionHistory': 'സെഷൻ ചരിത്രവും AI സംഭാഷണങ്ങളും',
+  'app.locale.screen.misc.profileInformation':
+    'പ്രൊഫൈൽ വിവരങ്ങളും ക്രമീകരണങ്ങളും',
+  'app.locale.screen.misc.basicInfo': 'അടിസ്ഥാന വിവരങ്ങൾ',
+  'app.locale.screen.misc.fullName': 'പൂർണ്ണ പേര്',
+  'app.locale.screen.misc.enterFullName': 'നിങ്ങളുടെ പൂർണ്ണ പേര് നൽകുക',
+  'app.locale.screen.misc.bio': 'ജീവചരിത്രം',
+  'app.locale.screen.misc.enterBio': 'നിങ്ങളുടെ ജീവചരിത്രം നൽകുക',
+  'app.locale.screen.misc.contact': 'ബന്ധപ്പെടാനുള്ള വിവരം',
+  'app.locale.screen.misc.mobileNumber': 'മൊബൈൽ നമ്പർ',
+  'app.locale.screen.misc.enterMobileNumber': 'നിങ്ങളുടെ മൊബൈൽ നമ്പർ നൽകുക',
+  'app.locale.screen.misc.emailAddress': 'ഇമെയിൽ വിലാസം',
+  'app.locale.screen.misc.personalDetails': 'വ്യക്തിഗത വിവരങ്ങൾ',
+  'app.locale.screen.misc.gender': 'ലിംഗം',
+  'app.locale.screen.misc.dateOfBirth': 'ജനനത്തീയതി',
+  'app.locale.screen.misc.enterDateOfBirth': 'നിങ്ങളുടെ ജനനത്തീയതി നൽകുക',
+  'app.locale.screen.misc.female': 'സ്ത്രീ',
+  'app.locale.screen.misc.male': 'പുരുഷൻ',
+  'app.locale.screen.misc.other': 'മറ്റുള്ളവ',
+  'app.locale.screen.misc.supportedFormats':
+    'JPG, PNG അല്ലെങ്കിൽ GIF · പരമാവധി 5MB',
+  'app.locale.screen.misc.saving': 'സേവ് ചെയ്യുന്നു...',
+  'app.locale.screen.misc.saveChanges': 'മാറ്റങ്ങൾ സേവ് ചെയ്യുക',
+  'app.locale.screen.misc.dangerZone': 'അപകടസാധ്യതയുള്ള മേഖല',
+  'app.locale.screen.misc.deleteMyAccount': 'എന്റെ അക്കൗണ്ട് ഇല്ലാതാക്കുക',
+  'app.locale.screen.misc.goToProfileNow': 'ഇപ്പോൾ പ്രൊഫൈലിലേക്ക് പോകുക',
+  'app.locale.screen.misc.editProfileAgain': 'വീണ്ടും പ്രൊഫൈൽ തിരുത്തുക',
+  'app.locale.screen.misc.whatWasUpdated': 'അപ്ഡേറ്റ് ചെയ്തത്',
   'app.locale.screen.misc.profileUpdatedSuccessfully':
-    'Profile Updated Successfully!',
+    'പ്രൊഫൈൽ വിജയകരമായി അപ്ഡേറ്റ് ചെയ്തു!',
   'app.locale.screen.misc.profileUpdateDescription':
-    "Your profile is all set. Everything looks great — you're ready to dive in.",
-  'app.locale.screen.misc.seconds': 'seconds',
-  'app.locale.screen.misc.redirectingToProfile': 'Redirecting to Profile...',
-  'app.locale.screen.misc.profile': 'Profile',
-  'app.locale.screen.misc.your': 'Your',
+    'നിങ്ങളുടെ പ്രൊഫൈൽ തയ്യാറാണ്. എല്ലാം മികച്ചതായി തോന്നുന്നു — ഇനി മുന്നോട്ട് പോകാം.',
+  'app.locale.screen.misc.seconds': 'സെക്കൻഡുകൾ',
+  'app.locale.screen.misc.redirectingToProfile':
+    'പ്രൊഫൈലിലേക്ക് തിരിച്ചുവിടുന്നു...',
+  'app.locale.screen.misc.profile': 'പ്രൊഫൈൽ',
+  'app.locale.screen.misc.your': 'നിങ്ങളുടെ',
   'app.locale.screen.misc.trackYourProgress':
-    'Track your progress, celebrate milestones, and stay motivated on your journey.',
-  'app.locale.screen.misc.unlocked': 'Unlocked',
-  'app.locale.screen.misc.unlockedEverything':
-    'You unlocked everything. Amazing!',
-  'app.locale.screen.misc.youre': "You're",
-  'app.locale.screen.misc.ofTheWayThere': 'of the way there! Keep going!',
-  'app.locale.screen.misc.enjoying': 'Enjoying',
+    'നിങ്ങളുടെ പുരോഗതി പിന്തുടരുക, നേട്ടങ്ങൾ ആഘോഷിക്കുക, യാത്രയിൽ പ്രചോദിതരായി തുടരുക.',
+  'app.locale.screen.misc.unlocked': 'തുറന്നു',
+  'app.locale.screen.misc.unlockedEverything': 'എല്ലാം തുറന്നു. അതിശയം!',
+  'app.locale.screen.misc.youre': 'നിങ്ങൾ',
+  'app.locale.screen.misc.ofTheWayThere':
+    'വഴിയുടെ ഇത്രയും ഭാഗം പിന്നിട്ടു! തുടരൂ!',
+  'app.locale.screen.misc.enjoying': 'ആസ്വദിക്കുന്നുണ്ടോ',
   'app.locale.screen.misc.feedbackDescription':
-    'Your feedback helps us make the app better for you.',
-  'app.locale.screen.misc.tapAStarToRate': 'Tap a star to rate',
+    'നിങ്ങളുടെ അഭിപ്രായങ്ങൾ ആപ്പ് കൂടുതൽ മെച്ചപ്പെടുത്താൻ ഞങ്ങളെ സഹായിക്കുന്നു.',
+  'app.locale.screen.misc.tapAStarToRate':
+    'റേറ്റുചെയ്യാൻ ഒരു നക്ഷത്രം ടാപ്പ് ചെയ്യുക',
   'app.locale.screen.misc.feedbackPlaceholder':
-    'Tell us what you like or how we can improve (optional)',
-  'app.locale.screen.misc.submitRating': 'Submit Rating',
-  'app.locale.screen.misc.yourJourneySummary': 'Your Journey Summary',
-  'app.locale.screen.misc.daysActive': 'Days Active',
-  'app.locale.screen.misc.journalEntries': 'Journal Entries',
-  'app.locale.screen.misc.reflections': 'Reflections',
-  'app.locale.screen.misc.overall': 'Overall',
-  'app.locale.screen.misc.youreDoingIncredible': "You're doing incredible",
-  'app.locale.screen.misc.keepShowingUp': 'Keep showing up for yourself.',
+    'നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ടത് അല്ലെങ്കിൽ ഞങ്ങൾക്ക് എങ്ങനെ മെച്ചപ്പെടുത്താമെന്ന് പറയൂ (ഐച്ഛികം)',
+  'app.locale.screen.misc.submitRating': 'റേറ്റിംഗ് സമർപ്പിക്കുക',
+  'app.locale.screen.misc.yourJourneySummary': 'നിങ്ങളുടെ യാത്രയുടെ സംഗ്രഹം',
+  'app.locale.screen.misc.daysActive': 'സജീവമായ ദിവസങ്ങൾ',
+  'app.locale.screen.misc.journalEntries': 'ഡയറി കുറിപ്പുകൾ',
+  'app.locale.screen.misc.reflections': 'ആത്മപരിശോധനകൾ',
+  'app.locale.screen.misc.overall': 'മൊത്തത്തിൽ',
+  'app.locale.screen.misc.youreDoingIncredible':
+    'നിങ്ങൾ അത്ഭുതകരമായി മുന്നേറുന്നു',
+  'app.locale.screen.misc.keepShowingUp':
+    'നിങ്ങൾക്കായി തുടർന്നും സമയം കണ്ടെത്തൂ.',
   'app.locale.screen.misc.healingIsntLinear':
-    "Healing isn't linear, but every step forward matters. Keep going!",
-  'app.locale.screen.misc.recoveryProgress': 'Recovery Progress',
+    'സുഖപ്പെടൽ നേരായ പാതയല്ല, പക്ഷേ മുന്നോട്ടുള്ള ഓരോ ചുവടും പ്രധാനമാണ്. തുടരൂ!',
+  'app.locale.screen.misc.recoveryProgress': 'വീണ്ടെടുപ്പ് പുരോഗതി',
   'app.locale.screen.misc.trackYourHealingJourney':
-    'Track your healing journey',
-  'app.locale.screen.misc.recoveryScoreOverTime': 'Recovery Score Over Time',
+    'നിങ്ങളുടെ സുഖപ്പെടൽ യാത്ര പിന്തുടരുക',
+  'app.locale.screen.misc.recoveryScoreOverTime':
+    'കാലക്രമത്തിലുള്ള വീണ്ടെടുപ്പ് സ്കോർ',
   'app.locale.screen.misc.recoveryScoreDescription':
-    'Your healing and resilience progress.',
-  'app.locale.screen.misc.inThisPeriod': 'in this period',
-  'app.locale.screen.misc.loadingRecoveryScores': 'Loading recovery scores...',
+    'നിങ്ങളുടെ സുഖപ്പെടലിന്റെയും പ്രതിരോധശേഷിയുടെയും പുരോഗതി.',
+  'app.locale.screen.misc.inThisPeriod': 'ഈ കാലയളവിൽ',
+  'app.locale.screen.misc.loadingRecoveryScores':
+    'വീണ്ടെടുപ്പ് സ്കോറുകൾ ലോഡ് ചെയ്യുന്നു...',
   'app.locale.screen.misc.unableToLoadRecoveryScores':
-    'Unable to load recovery scores. Select a range to retry.',
+    'വീണ്ടെടുപ്പ് സ്കോറുകൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കാൻ ഒരു പരിധി തിരഞ്ഞെടുക്കുക.',
   'app.locale.screen.misc.recoveryProgressPlaceholder':
-    'Your recovery progress will appear here.',
-  'app.locale.screen.misc.timeRange': 'Time range',
-  'app.locale.screen.misc.customRange': 'Custom Range',
+    'നിങ്ങളുടെ വീണ്ടെടുപ്പ് പുരോഗതി ഇവിടെ കാണാം.',
+  'app.locale.screen.misc.timeRange': 'സമയപരിധി',
+  'app.locale.screen.misc.customRange': 'ഇഷ്ടാനുസൃത പരിധി',
   'app.locale.screen.misc.enterDateRange':
-    'Enter the date range you want to view.',
-  'app.locale.screen.misc.startDate': 'Start Date',
-  'app.locale.screen.misc.endDate': 'End Date',
-  'app.locale.screen.misc.applyRange': 'Apply Range',
-  'app.locale.screen.misc.earnRewards': 'Earn Rewards',
-  'app.locale.screen.misc.together': 'Together 🎁',
-  'app.locale.screen.misc.inviteFriendsToJoin': 'Invite friends to join',
+    'നിങ്ങൾ കാണാൻ ആഗ്രഹിക്കുന്ന തീയതി പരിധി നൽകുക.',
+  'app.locale.screen.misc.startDate': 'ആരംഭ തീയതി',
+  'app.locale.screen.misc.endDate': 'അവസാന തീയതി',
+  'app.locale.screen.misc.applyRange': 'പരിധി പ്രയോഗിക്കുക',
+  'app.locale.screen.misc.earnRewards': 'സമ്മാനങ്ങൾ നേടുക',
+  'app.locale.screen.misc.together': 'ഒരുമിച്ച് 🎁',
+  'app.locale.screen.misc.inviteFriendsToJoin':
+    'ചേരാൻ സുഹൃത്തുക്കളെ ക്ഷണിക്കുക',
   'app.locale.screen.misc.andEarnFreeDailySessions':
-    'and earn free daily sessions for both of you.',
-  'app.locale.screen.misc.howItWorks': 'How It Works',
-  'app.locale.screen.misc.yourRewards': 'Your Rewards',
-  'app.locale.screen.misc.referralProgress': 'Referral Progress',
-  'app.locale.screen.misc.referralsRewarded': 'referrals rewarded',
-  'app.locale.screen.misc.inviteFriends': 'Invite Friends',
-  'app.locale.screen.misc.share': 'Share',
+    'നിങ്ങൾ രണ്ടുപേർക്കും സൗജന്യ ദൈനംദിന സെഷനുകൾ നേടാം.',
+  'app.locale.screen.misc.howItWorks': 'ഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു',
+  'app.locale.screen.misc.yourRewards': 'നിങ്ങളുടെ സമ്മാനങ്ങൾ',
+  'app.locale.screen.misc.referralProgress': 'റഫറൽ പുരോഗതി',
+  'app.locale.screen.misc.referralsRewarded': 'സമ്മാനം ലഭിച്ച റഫറലുകൾ',
+  'app.locale.screen.misc.inviteFriends': 'സുഹൃത്തുക്കളെ ക്ഷണിക്കുക',
+  'app.locale.screen.misc.share': 'പങ്കിടുക',
   'app.locale.screen.misc.sendYourReferralLinkOrCode':
-    'Send your referral link or code',
-  'app.locale.screen.misc.theyJoin': 'They Join',
+    'നിങ്ങളുടെ റഫറൽ ലിങ്കോ കോഡോ അയയ്ക്കുക',
+  'app.locale.screen.misc.theyJoin': 'അവർ ചേരുന്നു',
   'app.locale.screen.misc.theyJoinSubtitle':
-    'Your friend signs up with your code',
-  'app.locale.screen.misc.youBothEarn': 'You Both Earn',
+    'നിങ്ങളുടെ കോഡ് ഉപയോഗിച്ച് സുഹൃത്ത് സൈൻ അപ്പ് ചെയ്യുന്നു',
+  'app.locale.screen.misc.youBothEarn': 'നിങ്ങൾ രണ്ടുപേർക്കും ലഭിക്കും',
   'app.locale.screen.misc.theyFinishFirstDailySession':
-    'They finish their first daily session and you both get rewarded',
-  'app.locale.screen.misc.forYou': 'For You',
-  'app.locale.screen.misc.freeDailySession': 'Free Daily Session',
-  'app.locale.screen.misc.forThem': 'For Them',
-  'app.locale.screen.misc.friendHas': 'friend has',
-  'app.locale.screen.misc.friendsHave': 'friends have',
+    'അവർ ആദ്യ ദൈനംദിന സെഷൻ പൂർത്തിയാക്കുമ്പോൾ നിങ്ങൾ രണ്ടുപേർക്കും സമ്മാനം ലഭിക്കും',
+  'app.locale.screen.misc.forYou': 'നിങ്ങൾക്ക്',
+  'app.locale.screen.misc.freeDailySession': 'സൗജന്യ ദൈനംദിന സെഷൻ',
+  'app.locale.screen.misc.forThem': 'അവർക്കായി',
+  'app.locale.screen.misc.friendHas': 'സുഹൃത്തിന് ഉണ്ട്',
+  'app.locale.screen.misc.friendsHave': 'സുഹൃത്തുക്കൾക്ക് ഉണ്ട്',
   'app.locale.screen.misc.joinedOnceTheyCompleteTheirFirstDailySessionYouBothEarn':
-    'joined — once they complete their first daily session, you both earn',
-  'app.locale.screen.misc.youveEarned': "You've earned",
-  'app.locale.screen.misc.for': 'for',
-  'app.locale.screen.misc.yourRewardedReferral': 'your rewarded referral',
-  'app.locale.screen.misc.eachOfYour': 'each of your',
-  'app.locale.screen.misc.rewardedReferrals': 'rewarded referrals',
+    'ചേർന്നു — അവർ ആദ്യ ദൈനംദിന സെഷൻ പൂർത്തിയാക്കിയാൽ നിങ്ങൾ രണ്ടുപേർക്കും ലഭിക്കും',
+  'app.locale.screen.misc.youveEarned': 'നിങ്ങൾ നേടി',
+  'app.locale.screen.misc.for': 'വേണ്ടി',
+  'app.locale.screen.misc.yourRewardedReferral':
+    'നിങ്ങളുടെ സമ്മാനം ലഭിച്ച റഫറലിന്',
+  'app.locale.screen.misc.eachOfYour': 'നിങ്ങളുടെ ഓരോ',
+  'app.locale.screen.misc.rewardedReferrals': 'സമ്മാനം ലഭിച്ച റഫറലുകൾ',
   'app.locale.screen.misc.inviteFriendsEarnTogether':
-    'Invite friends — each one who joins and completes their first daily session earns you both',
-  'app.locale.screen.misc.referAFriend': 'Refer a Friend',
+    'സുഹൃത്തുക്കളെ ക്ഷണിക്കൂ — ചേരുകയും ആദ്യ ദൈനംദിന സെഷൻ പൂർത്തിയാക്കുകയും ചെയ്യുന്ന ഓരോരുത്തരിലൂടെയും നിങ്ങൾ രണ്ടുപേർക്കും ലഭിക്കും',
+  'app.locale.screen.misc.referAFriend': 'ഒരു സുഹൃത്തിനെ ക്ഷണിക്കുക',
   'app.locale.screen.misc.inviteYourFriendsTo':
-    'Invite your friends to {APP_DISPLAY_NAME}',
+    'നിങ്ങളുടെ സുഹൃത്തുക്കളെ {APP_DISPLAY_NAME} ലേക്ക് ക്ഷണിക്കുക',
   'app.locale.screen.misc.andSupportEachOthersWellnessJourney':
-    "and support each other's wellness journey.",
-  'app.locale.screen.misc.yourReferralLink': 'Your Referral Link',
+    'പരസ്പരം ക്ഷേമയാത്രയിൽ പിന്തുണയ്ക്കുകയും ചെയ്യുക.',
+  'app.locale.screen.misc.yourReferralLink': 'നിങ്ങളുടെ റഫറൽ ലിങ്ക്',
   'app.locale.screen.misc.shareThisLinkOrCodeWithYourFriends':
-    'Share this link or code with your friends.',
-  'app.locale.screen.misc.copyReferralLink': 'Copy referral link',
-  'app.locale.screen.misc.or': 'or',
-  'app.locale.screen.misc.referralCode': 'Referral Code',
-  'app.locale.screen.misc.copyReferralCode': 'Copy referral code',
-  'app.locale.screen.misc.referralRewards': 'Referral Rewards',
+    'ഈ ലിങ്കോ കോഡോ സുഹൃത്തുക്കളുമായി പങ്കിടുക.',
+  'app.locale.screen.misc.copyReferralLink': 'റഫറൽ ലിങ്ക് പകർത്തുക',
+  'app.locale.screen.misc.or': 'അല്ലെങ്കിൽ',
+  'app.locale.screen.misc.referralCode': 'റഫറൽ കോഡ്',
+  'app.locale.screen.misc.copyReferralCode': 'റഫറൽ കോഡ് പകർത്തുക',
+  'app.locale.screen.misc.referralRewards': 'റഫറൽ സമ്മാനങ്ങൾ',
   'app.locale.screen.misc.referralRewardsSubtitle':
-    'You both earn a free daily session when your friend completes their first session.',
+    'നിങ്ങളുടെ സുഹൃത്ത് ആദ്യ സെഷൻ പൂർത്തിയാക്കുമ്പോൾ നിങ്ങൾ രണ്ടുപേർക്കും സൗജന്യ ദൈനംദിന സെഷൻ ലഭിക്കും.',
   'app.locale.screen.misc.pleaseWaitLoadingYourReferralCode':
-    'Please wait loading your referral code...',
-  'app.locale.screen.misc.language': 'Language',
-  'app.locale.screen.misc.theme': 'Theme',
-  'app.locale.screen.misc.makeIt': 'Make it',
-  'app.locale.screen.misc.yours': 'yours',
+    'നിങ്ങളുടെ റഫറൽ കോഡ് ലോഡ് ചെയ്യുന്നു, ദയവായി കാത്തിരിക്കുക...',
+  'app.locale.screen.misc.language': 'ഭാഷ',
+  'app.locale.screen.misc.theme': 'തീം',
+  'app.locale.screen.misc.makeIt': 'ഇത് ആക്കൂ',
+  'app.locale.screen.misc.yours': 'നിങ്ങളുടേത്',
   'app.locale.screen.misc.customizeYourKhudSeExperience':
-    'Customize your KhudSe experience',
-  'app.locale.screen.misc.preferences': 'Preferences',
-  'app.locale.screen.misc.yourJourneyYourWay': 'Your journey, your way',
+    'നിങ്ങളുടെ KhudSe അനുഭവം ഇഷ്ടാനുസൃതമാക്കുക',
+  'app.locale.screen.misc.preferences': 'മുൻഗണനകൾ',
+  'app.locale.screen.misc.yourJourneyYourWay':
+    'നിങ്ങളുടെ യാത്ര, നിങ്ങളുടെ രീതിയിൽ',
   'app.locale.screen.misc.pickLanguageAndLook':
-    'Pick the language and look that feel most comfortable as you move forward.',
-  'app.locale.screen.misc.unlockAllJourneys': 'Unlock all journeys.',
-  'app.locale.screen.misc.recovery': 'Recovery',
-  'app.locale.screen.recoveryStartsTodayScreen.daysCaps': 'Days',
+    'മുന്നോട്ട് പോകുമ്പോൾ നിങ്ങൾക്ക് ഏറ്റവും സൗകര്യപ്രദമെന്ന് തോന്നുന്ന ഭാഷയും രൂപവും തിരഞ്ഞെടുക്കുക.',
+  'app.locale.screen.misc.unlockAllJourneys': 'എല്ലാ യാത്രകളും തുറക്കൂ.',
+  'app.locale.screen.misc.recovery': 'വീണ്ടെടുപ്പ്',
+  'app.locale.screen.recoveryStartsTodayScreen.daysCaps': 'ദിവസങ്ങൾ',
 
   // form error messages
-  'app.locale.formError.messageRequired': 'Message is required',
-  'app.locale.formError.messageTooShort': 'Message too short',
-  'app.locale.formError.invalidEmail': 'Invalid email',
-  'app.locale.formError.nameRequired': 'Name is required',
-  'app.locale.formError.nameTooShort': 'Name too short',
-  'app.locale.formError.passwordRequired': 'Password is required',
+  'app.locale.formError.messageRequired': 'സന്ദേശം നൽകേണ്ടതാണ്',
+  'app.locale.formError.messageTooShort': 'സന്ദേശം വളരെ ചെറുതാണ്',
+  'app.locale.formError.invalidEmail': 'അസാധുവായ ഇമെയിൽ',
+  'app.locale.formError.nameRequired': 'പേര് നൽകേണ്ടതാണ്',
+  'app.locale.formError.nameTooShort': 'പേര് വളരെ ചെറുതാണ്',
+  'app.locale.formError.passwordRequired': 'പാസ്‌വേഡ് നൽകേണ്ടതാണ്',
   'app.locale.formError.passwordTooShort':
-    'Password must be at least 8 characters long',
-  'app.locale.formError.passwordTooLong':
-    'Password must not exceed 20 characters',
+    'പാസ്‌വേഡിന് കുറഞ്ഞത് 8 അക്ഷരങ്ങൾ ഉണ്ടായിരിക്കണം',
+  'app.locale.formError.passwordTooLong': 'പാസ്‌വേഡ് 20 അക്ഷരങ്ങളിൽ കവിയരുത്',
   'app.locale.formError.passwordUppercase':
-    'Password must contain at least one uppercase letter',
+    'പാസ്‌വേഡിൽ കുറഞ്ഞത് ഒരു വലിയക്ഷരം ഉണ്ടായിരിക്കണം',
   'app.locale.formError.passwordLowercase':
-    'Password must contain at least one lowercase letter',
+    'പാസ്‌വേഡിൽ കുറഞ്ഞത് ഒരു ചെറിയക്ഷരം ഉണ്ടായിരിക്കണം',
   'app.locale.formError.passwordNumber':
-    'Password must contain at least one number',
+    'പാസ്‌വേഡിൽ കുറഞ്ഞത് ഒരു സംഖ്യ ഉണ്ടായിരിക്കണം',
   'app.locale.formError.passwordSpecialChar':
-    'Password must contain at least one special character',
-  'app.locale.formError.passwordsMustMatch': 'Passwords must match',
-  'app.locale.formError.titleRequired': 'Title is required',
-  'app.locale.formError.titleTooShort': 'Title too short',
-  'app.locale.formError.contentRequired': 'Content is required',
-  'app.locale.formError.contentTooShort': 'Content too short',
-  'app.locale.formError.realizationRequired': 'Realization is required',
-  'app.locale.formError.realizationTooShort': 'Realization too short',
-  'app.locale.formError.feelingRequired': 'Feeling is required',
-  'app.locale.formError.feelingTooShort': 'Feeling too short',
-  'app.locale.formError.needRequired': 'Need is required',
-  'app.locale.formError.needTooShort': 'Need too short',
-  'app.locale.formError.actionRequired': 'Action is required',
-  'app.locale.formError.actionTooShort': 'Action too short',
-  'app.locale.formError.userMessageRequired': 'User Message is required',
-  'app.locale.formError.userMessageTooShort': 'User Message too short',
-  'app.locale.formError.answerRequired': 'Answer is required',
-  'app.locale.formError.answerTooShort': 'Answer too short',
-  'app.locale.formError.displayNameRequired': 'Display name is required',
-  'app.locale.formError.displayNameTooShort': 'Display name too short',
-  'app.locale.formError.displayNameTooLong': 'Display name too long',
-  'app.locale.formError.phoneTooLong': 'Phone number too long',
-  'app.locale.formError.otpRequired': 'OTP field is required',
+    'പാസ്‌വേഡിൽ കുറഞ്ഞത് ഒരു പ്രത്യേക ചിഹ്നം ഉണ്ടായിരിക്കണം',
+  'app.locale.formError.passwordsMustMatch': 'പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടണം',
+  'app.locale.formError.titleRequired': 'തലക്കെട്ട് നൽകേണ്ടതാണ്',
+  'app.locale.formError.titleTooShort': 'തലക്കെട്ട് വളരെ ചെറുതാണ്',
+  'app.locale.formError.contentRequired': 'ഉള്ളടക്കം നൽകേണ്ടതാണ്',
+  'app.locale.formError.contentTooShort': 'ഉള്ളടക്കം വളരെ ചെറുതാണ്',
+  'app.locale.formError.realizationRequired': 'തിരിച്ചറിവ് നൽകേണ്ടതാണ്',
+  'app.locale.formError.realizationTooShort': 'തിരിച്ചറിവ് വളരെ ചെറുതാണ്',
+  'app.locale.formError.feelingRequired': 'വികാരം നൽകേണ്ടതാണ്',
+  'app.locale.formError.feelingTooShort': 'വികാരം വളരെ ചെറുതാണ്',
+  'app.locale.formError.needRequired': 'ആവശ്യം നൽകേണ്ടതാണ്',
+  'app.locale.formError.needTooShort': 'ആവശ്യം വളരെ ചെറുതാണ്',
+  'app.locale.formError.actionRequired': 'പ്രവർത്തനം നൽകേണ്ടതാണ്',
+  'app.locale.formError.actionTooShort': 'പ്രവർത്തനം വളരെ ചെറുതാണ്',
+  'app.locale.formError.userMessageRequired': 'ഉപയോക്തൃ സന്ദേശം നൽകേണ്ടതാണ്',
+  'app.locale.formError.userMessageTooShort': 'ഉപയോക്തൃ സന്ദേശം വളരെ ചെറുതാണ്',
+  'app.locale.formError.answerRequired': 'ഉത്തരം നൽകേണ്ടതാണ്',
+  'app.locale.formError.answerTooShort': 'ഉത്തരം വളരെ ചെറുതാണ്',
+  'app.locale.formError.displayNameRequired': 'പ്രദർശന നാമം നൽകേണ്ടതാണ്',
+  'app.locale.formError.displayNameTooShort': 'പ്രദർശന നാമം വളരെ ചെറുതാണ്',
+  'app.locale.formError.displayNameTooLong': 'പ്രദർശന നാമം വളരെ വലുതാണ്',
+  'app.locale.formError.phoneTooLong': 'ഫോൺ നമ്പർ വളരെ വലുതാണ്',
+  'app.locale.formError.otpRequired': 'OTP ഫീൽഡ് പൂരിപ്പിക്കേണ്ടതാണ്',
+
+  // setting menu
+  'app.locale.settingMenu.profile': 'പ്രൊഫൈൽ',
+  'app.locale.settingMenu.settings': 'ക്രമീകരണങ്ങൾ',
+  'app.locale.settingMenu.rateUs': 'ഞങ്ങൾക്ക് റേറ്റിംഗ് നൽകുക',
+  'app.locale.settingMenu.referToFriend': 'നിങ്ങളുടെ സുഹൃത്തിനോട് പറയുക',
+  'app.locale.settingMenu.help': 'സഹായം',
+  'app.locale.settingMenu.signOut': 'സൈൻ ഔട്ട് ചെയ്യുക',
+
+  // route and navigation locale
+  'app.locale.route.home': 'ഹോം',
 };
 
 export default mlLanguage;

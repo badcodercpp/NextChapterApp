@@ -6,32 +6,32 @@
 
 export const taLanguage = {
   // Common
-  'app.locale.common.next': 'Next',
-  'app.locale.common.cancel': 'Cancel',
-  'app.locale.common.continue': 'Continue',
-  'app.locale.common.back': 'Back',
-  'app.locale.common.done': 'Done',
-  'app.locale.common.save': 'Save',
-  'app.locale.common.close': 'Close',
-  'app.locale.common.retry': 'Retry',
-  'app.locale.premium.unlockCard': 'Upgrade to Premium',
-  'app.locale.premium.badge': 'Premium member',
-  'app.locale.premium.plan': 'Premium',
-  'app.locale.premium.freePlan': 'Free Plan',
-  'app.locale.premium.go': 'Go Premium',
-  'app.locale.premium.upgrade': 'Premium User',
-  'app.locale.common.completed': 'Completed',
-  'app.locale.common.started': 'Started',
+  'app.locale.common.next': 'அடுத்து',
+  'app.locale.common.cancel': 'ரத்துசெய்',
+  'app.locale.common.continue': 'தொடர்க',
+  'app.locale.common.back': 'பின்னால்',
+  'app.locale.common.done': 'முடிந்தது',
+  'app.locale.common.save': 'சேமி',
+  'app.locale.common.close': 'மூடு',
+  'app.locale.common.retry': 'மீண்டும் முயற்சி செய்',
+  'app.locale.premium.unlockCard': 'பிரீமியம் திட்டத்திற்கு மேம்படுத்து',
+  'app.locale.premium.badge': 'பிரீமியம் உறுப்பினர்',
+  'app.locale.premium.plan': 'பிரீமியம்',
+  'app.locale.premium.freePlan': 'இலவசத் திட்டம்',
+  'app.locale.premium.go': 'பிரீமியம் பெறுக',
+  'app.locale.premium.upgrade': 'பிரீமியம் பயனர்',
+  'app.locale.common.completed': 'நிறைவடைந்தது',
+  'app.locale.common.started': 'தொடங்கப்பட்டது',
 
   // common mission
-  'app.locale.common.mission.noContact.title': 'தொடர்பு கொள்ளாத சவால்',
+  'app.locale.common.mission.noContact.title': 'தொடர்பில்லா சவால்',
   'app.locale.common.mission.noContact.description':
-    'இன்று உங்கள் முன்னாள் துணையின் சுயவிவரம் அல்லது சமூக ஊடகங்களைப் பார்ப்பதைத் தவிர்க்கவும்.',
+    'இன்று உங்கள் முன்னாள் துணையின் சுயவிவரத்தையோ சமூக ஊடகங்களையோ பார்க்க வேண்டாம்.',
   'app.locale.common.mission.todayMission.title': 'இன்றைய பணி',
 
   // Navigation
   'app.locale.navigation.home': 'முகப்பு',
-  'app.locale.navigation.journal': 'நாட்குறிப்பு',
+  'app.locale.navigation.journal': 'நாள்குறிப்பு',
   'app.locale.navigation.ai': 'AI',
   'app.locale.navigation.progress': 'முன்னேற்றம்',
   'app.locale.navigation.profile': 'சுயவிவரம்',
@@ -41,78 +41,77 @@ export const taLanguage = {
   'app.locale.home.greeting.morning': 'காலை வணக்கம்',
   'app.locale.home.greeting.afternoon': 'மதிய வணக்கம்',
   'app.locale.home.greeting.evening': 'மாலை வணக்கம்',
-  'app.locale.home.greeting.twilight': 'அந்தி வணக்கம்',
-  'app.locale.home.greeting.lateEvening': 'இனிய மாலை வணக்கம்',
+  'app.locale.home.greeting.twilight': 'அந்தி மாலை வணக்கம்',
+  'app.locale.home.greeting.lateEvening': 'இனிய இரவு நேரம்',
   'app.locale.home.greeting.night': 'இனிய இரவு',
   'app.locale.home.continueSession': 'தினசரி அமர்வைத் தொடரவும்',
 
   // Home recovry score
   'app.locale.home.recoveryScore.encouragement':
-    'உங்களால் இதைச் செய்ய முடியும்.\nஒவ்வொரு அடியாக முன்னேறுங்கள்.',
+    'உங்களால் இதைச் செய்ய முடியும்.\nஒவ்வொரு முறையும் ஒரு சிறிய படி.',
   'app.locale.home.recoveryScore.scoreTitle': 'மீட்பு மதிப்பெண்',
-  'app.locale.home.recoveryScore.fromYesterday': 'நேற்றுடன் ஒப்பிடும்போது',
-  'app.locale.home.recoveryScore.trend': '7 நாள் போக்கு',
+  'app.locale.home.recoveryScore.fromYesterday': 'நேற்றுடன் ஒப்பிடுகையில்',
+  'app.locale.home.recoveryScore.trend': 'கடந்த 7 நாட்களின் போக்கு',
 
   // Home Today's focus
   'app.locale.home.todayFocus.title': 'இன்றைய கவனம்',
+  'app.locale.home.todayFocus.reflectNow': 'இப்போதே சிந்தியுங்கள்',
   'app.locale.home.todayFocus.dayLabel': 'நாள்',
   'app.locale.home.todayFocus.ofLabel': 'இல்',
 
   // Home Quick Action Card
-  'app.locale.home.quickActionCard.journal.title': 'நாட்குறிப்பு',
+  'app.locale.home.quickActionCard.journal.title': 'நாள்குறிப்பு',
   'app.locale.home.quickActionCard.journal.description':
-    'இன்று நீங்கள் விட்டுவிடத் தயாராக இருக்கும் ஒரு உணர்வு என்ன?',
-  'app.locale.home.quickActionCard.journal.actionLabel':
-    'நாட்குறிப்பு எழுதத் தொடங்குங்கள்',
-  'app.locale.home.quickActionCard.aiCoachName': 'S^2(AI Coach)',
+    'இன்று நீங்கள் விட்டுவிடத் தயாராக இருக்கும் ஒரு உணர்வு எது?',
+  'app.locale.home.quickActionCard.journal.actionLabel': 'எழுதத் தொடங்குங்கள்',
+  'app.locale.home.quickActionCard.aiCoachName': 'S^2(AI பயிற்சியாளர்)',
   'app.locale.home.quickActionCard.aiCoachMessage':
-    'நான் உங்கள் AI பயிற்சியாளர். நீங்கள் உணரும் எதைப் பற்றியும் என்னிடம் பேசலாம். உங்கள் பேச்சைக் கேட்கவும், உங்களுக்கு ஆதரவளிக்கவும், முன்னேற உங்களுக்கு வழிகாட்டவும் நான் இங்கே இருக்கிறேன்.',
-  'app.locale.home.quickActionCard.aiCoach.actionLabel':
-    'இப்போது அரட்டையடிக்கவும்',
+    'நான் உங்கள் AI பயிற்சியாளர். நீங்கள் உணரும் எதைப் பற்றியும் என்னிடம் பேசலாம். உங்கள் பேச்சைக் கேட்கவும், ஆதரவளிக்கவும், முன்னேற வழிகாட்டவும் நான் இங்கே இருக்கிறேன்.',
+  'app.locale.home.quickActionCard.aiCoach.actionLabel': 'இப்போதே உரையாடுங்கள்',
 
   // Home Quick Action Section
   'app.locale.home.quickAction.title': 'விரைவு செயல்கள்',
   'app.locale.home.quickAction.edit': 'திருத்து',
-  'app.locale.home.quickAction.checkIn': 'செக்-இன்',
+  'app.locale.home.quickAction.checkIn': 'உங்கள் நிலையைப் பகிருங்கள்',
   'app.locale.home.quickAction.night': 'இரவு',
-  'app.locale.home.quickAction.breathe': 'சுவாசிக்கவும்',
+  'app.locale.home.quickAction.breathe': 'மூச்சுப் பயிற்சி',
   'app.locale.home.quickAction.progress': 'முன்னேற்றம்',
   'app.locale.home.quickAction.friend': 'நண்பர்',
 
   // Home Daily Affirmation Card
   'app.locale.home.dailyAffirmationCard.title':
-    'ஒவ்வொரு நாளும் எடுக்கும் சிறிய அடிகள் பெரிய மாற்றங்களுக்கு வழிவகுக்கும்.',
+    'ஒவ்வொரு நாளும் எடுக்கும் சிறிய படிகள் பெரிய மாற்றங்களை உருவாக்கும்.',
   'app.locale.home.dailyAffirmationCard.description':
-    'நீங்கள் நினைப்பதைவிட நீங்கள் வலிமையானவர்.',
+    'நீங்கள் நினைப்பதை விட நீங்கள் வலிமையானவர்.',
 
   // Daily Session
   'app.locale.dailySession.title': 'தினசரி அமர்வு',
   'app.locale.dailySession.next': 'அடுத்து',
-  'app.locale.dailySession.cancel': 'ரத்து செய்',
-  'app.locale.dailySession.continue': 'தொடரவும்',
+  'app.locale.dailySession.cancel': 'ரத்துசெய்',
+  'app.locale.dailySession.continue': 'தொடர்க',
 
   // Daily Session - Exit Confirmation
   'app.locale.dailySession.exit.title': 'அடுத்த படிக்குத் தயாரா?',
   'app.locale.dailySession.exit.description':
-    'இதைப் பற்றி சிந்திக்க சிறிது நேரம் எடுத்துக்கொள்ளுங்கள். நீங்கள் தயாரானதும் அடுத்த படிக்குத் தொடருங்கள்.',
+    'இதனைப் பற்றி சிந்திக்கச் சிறிது நேரம் எடுத்துக்கொள்ளுங்கள். நீங்கள் தயாரானதும் அடுத்த படிக்குத் தொடருங்கள்.',
   'app.locale.dailySession.exit.cancel': 'இங்கேயே இருங்கள்',
   'app.locale.dailySession.exit.next': 'அடுத்து',
 
   // Journal
-  'app.locale.journal.title': 'நாட்குறிப்பு',
-  'app.locale.journal.empty.title': 'உங்கள் நாட்குறிப்பு காலியாக உள்ளது',
+  'app.locale.journal.title': 'நாள்குறிப்பு',
+  'app.locale.journal.empty.title': 'உங்கள் நாள்குறிப்பு காலியாக உள்ளது',
   'app.locale.journal.empty.description':
     'உங்கள் எண்ணங்களையும் உணர்வுகளையும் பதிவு செய்ய எழுதத் தொடங்குங்கள்.',
 
   // AI
   'app.locale.ai.title': 'AI',
-  'app.locale.ai.placeholder': 'எதையும் என்னிடம் கேளுங்கள்...',
+  'app.locale.ai.placeholder': 'எதை வேண்டுமானாலும் என்னிடம் கேளுங்கள்...',
 
   // Progress
   'app.locale.progress.title': 'உங்கள் முன்னேற்றம்',
   'app.locale.progress.empty.title': 'உங்கள் பயணம் இங்கே தொடங்குகிறது',
   'app.locale.progress.empty.description':
-    'உங்கள் முன்னேற்றத்தைக் காண தினசரி அமர்வுகளை முடிக்கவும்.',
+    'உங்கள் முன்னேற்றத்தைக் காண தினசரி அமர்வுகளை நிறைவு செய்யுங்கள்.',
 
   // Profile
   'app.locale.profile.title': 'சுயவிவரம்',
@@ -122,789 +121,870 @@ export const taLanguage = {
 
   // Mentors
   'app.locale.mentors.title': 'வழிகாட்டிகள்',
-  'app.locale.mentors.empty.title': 'இதுவரை வழிகாட்டிகள் இல்லை',
+  'app.locale.mentors.empty.title': 'இன்னும் வழிகாட்டிகள் இல்லை',
   'app.locale.mentors.empty.description':
     'உங்கள் வழிகாட்டிகள் இங்கே தோன்றுவார்கள்.',
 
   // Common feedback
   'app.locale.feedback.success': 'வெற்றி',
-  'app.locale.feedback.error': 'ஏதோ தவறு ஏற்பட்டது',
+  'app.locale.feedback.error': 'ஏதோ தவறு நடந்துவிட்டது',
   'app.locale.feedback.loading': 'ஏற்றப்படுகிறது...',
 
   // Common confirmations
-  'app.locale.confirm.cancel': 'ரத்து செய்',
+  'app.locale.confirm.cancel': 'ரத்துசெய்',
   'app.locale.confirm.confirm': 'உறுதிப்படுத்து',
   'app.locale.confirm.next': 'அடுத்து',
   'app.locale.confirm.stay': 'இங்கேயே இருங்கள்',
 
   // locked state details
   'app.locale.locked.todaysQuestion.desc':
-    'Your next question is waiting for you. Unlock Premium to continue exploring your emotions.',
-  'app.locale.locked.todaysMission.title': 'Your Next Mission',
+    'உங்களுக்கான அடுத்த கேள்வி காத்திருக்கிறது. உங்கள் உணர்வுகளைத் தொடர்ந்து ஆராய பிரீமியம் திட்டத்தைத் திறக்கவும்.',
+  'app.locale.locked.todaysMission.title': 'உங்கள் அடுத்த பணி',
   'app.locale.locked.todaysMission.desc':
-    'A new step in your healing journey is waiting. Unlock Premium to continue your daily growth.',
+    'உங்கள் மனநல மீட்புப் பயணத்தில் ஒரு புதிய படி காத்திருக்கிறது. உங்கள் தினசரி வளர்ச்சியைத் தொடர பிரீமியம் திட்டத்தைத் திறக்கவும்.',
 
   // common strings
-  'app.locale.common.appTagLine': 'The journey back to you.',
-  'app.locale.common.signIn': 'Sign In',
-  'app.locale.common.signingIn': 'Signing in...',
-  'app.locale.common.createAccount': 'Create Account',
-  'app.locale.common.email': 'Email',
-  'app.locale.common.password': 'Password',
-  'app.locale.common.forgotPassword': 'Forgot Password?',
-  'app.locale.common.yourPrivacyIsOurPrivacy': 'Your privacy is our privacy.',
-  'app.locale.common.fullName': 'Full Name',
-  'app.locale.common.emailAddress': 'Email Address',
-  'app.locale.common.tipsForAStrongPassword': 'Tips for a strong password',
-  'app.locale.common.sendOtp': 'Send OTP',
+  'app.locale.common.appTagLine':
+    'உங்களை மீண்டும் உங்களிடமே அழைத்துச் செல்லும் பயணம்.',
+  'app.locale.common.signIn': 'உள்நுழைக',
+  'app.locale.common.signingIn': 'உள்நுழைகிறது...',
+  'app.locale.common.createAccount': 'கணக்கை உருவாக்கு',
+  'app.locale.common.email': 'மின்னஞ்சல்',
+  'app.locale.common.password': 'கடவுச்சொல்',
+  'app.locale.common.forgotPassword': 'கடவுச்சொல் மறந்துவிட்டதா?',
+  'app.locale.common.yourPrivacyIsOurPrivacy':
+    'உங்கள் தனியுரிமையே எங்கள் தனியுரிமை.',
+  'app.locale.common.fullName': 'முழுப் பெயர்',
+  'app.locale.common.emailAddress': 'மின்னஞ்சல் முகவரி',
+  'app.locale.common.tipsForAStrongPassword':
+    'வலுவான கடவுச்சொல்லுக்கான குறிப்புகள்',
+  'app.locale.common.sendOtp': 'OTP அனுப்பு',
 
   // password rules
-  'app.locale.passwordrules.minLength': 'At least 8 characters long',
-  'app.locale.passwordrules.uppercase': 'Include uppercase letter',
-  'app.locale.passwordrules.lowercase': 'Include lowercase letter',
-  'app.locale.passwordrules.number': 'Include at least one number',
-  'app.locale.passwordrules.special': 'Include at least one special char',
+  'app.locale.passwordrules.minLength':
+    'குறைந்தது 8 எழுத்துகள் இருக்க வேண்டும்',
+  'app.locale.passwordrules.uppercase':
+    'குறைந்தது ஒரு பெரிய எழுத்தைச் சேர்க்கவும்',
+  'app.locale.passwordrules.lowercase':
+    'குறைந்தது ஒரு சிறிய எழுத்தைச் சேர்க்கவும்',
+  'app.locale.passwordrules.number': 'குறைந்தது ஒரு எண்ணைச் சேர்க்கவும்',
+  'app.locale.passwordrules.special':
+    'குறைந்தது ஒரு சிறப்பு எழுத்தைச் சேர்க்கவும்',
 
   // password tips
   'app.locale.passwordtips.mixOfLetters':
-    'Use a mix of letters, numbers & symbols',
+    'எழுத்துகள், எண்கள் மற்றும் குறியீடுகளைக் கலந்து பயன்படுத்துங்கள்',
   'app.locale.passwordtips.avoidUsingPersonalInfo':
-    'Avoid using personal info like your name or birthday',
+    'உங்கள் பெயர் அல்லது பிறந்தநாள் போன்ற தனிப்பட்ட விவரங்களைப் பயன்படுத்துவதைத் தவிர்க்கவும்',
   'app.locale.passwordtips.dontReusePasswords':
-    "Don't reuse passwords from other accounts",
+    'மற்ற கணக்குகளின் கடவுச்சொற்களை மீண்டும் பயன்படுத்த வேண்டாம்',
 
   // feeling strings
-  'app.locale.feelings.heartbroken.title': 'Heartbroken',
-  'app.locale.feelings.heartbroken.desc': 'Overwhelmed with sadness',
-  'app.locale.feelings.sad.title': 'Sad',
-  'app.locale.feelings.sad.desc': 'Feeling down and low',
-  'app.locale.feelings.angry.title': 'Angry',
-  'app.locale.feelings.angry.desc': 'Frustrated or irritated',
-  'app.locale.feelings.anxious.title': 'Anxious',
-  'app.locale.feelings.anxious.desc': 'Worried and overthinking',
-  'app.locale.feelings.lonely.title': 'Lonely',
-  'app.locale.feelings.lonely.desc': 'Feeling alone and empty',
-  'app.locale.feelings.numb.title': 'Numb',
-  'app.locale.feelings.numb.desc': 'Feeling empty or nothing',
-  'app.locale.feelings.hopeful.title': 'Hopeful',
-  'app.locale.feelings.hopeful.desc': 'Positive about the future',
-  'app.locale.feelings.grateful.title': 'Grateful',
-  'app.locale.feelings.grateful.desc': 'Thankful and appreciative',
-  'app.locale.feelings.confident.title': 'Confident',
-  'app.locale.feelings.confident.desc': 'Feeling strong and ready',
+  'app.locale.feelings.heartbroken.title': 'மனமுடைந்த நிலை',
+  'app.locale.feelings.heartbroken.desc': 'ஆழ்ந்த சோகத்தால் துயருறுதல்',
+  'app.locale.feelings.sad.title': 'சோகம்',
+  'app.locale.feelings.sad.desc': 'மனச்சோர்வாகவும் வருத்தமாகவும் உணர்தல்',
+  'app.locale.feelings.angry.title': 'கோபம்',
+  'app.locale.feelings.angry.desc': 'எரிச்சலாக அல்லது விரக்தியாக உணர்தல்',
+  'app.locale.feelings.anxious.title': 'பதற்றம்',
+  'app.locale.feelings.anxious.desc':
+    'கவலையுடனும் அளவுக்கு அதிகமாகச் சிந்தித்தலும்',
+  'app.locale.feelings.lonely.title': 'தனிமை',
+  'app.locale.feelings.lonely.desc': 'தனியாகவும் வெறுமையாகவும் உணர்தல்',
+  'app.locale.feelings.numb.title': 'உணர்வற்ற நிலை',
+  'app.locale.feelings.numb.desc':
+    'வெறுமையாக அல்லது எந்த உணர்வும் இல்லாமல் இருத்தல்',
+  'app.locale.feelings.hopeful.title': 'நம்பிக்கை',
+  'app.locale.feelings.hopeful.desc': 'எதிர்காலத்தைப் பற்றி நேர்மறையாக உணர்தல்',
+  'app.locale.feelings.grateful.title': 'நன்றியுணர்வு',
+  'app.locale.feelings.grateful.desc':
+    'நன்றியுடனும் மதிப்புணர்வுடனும் இருத்தல்',
+  'app.locale.feelings.confident.title': 'தன்னம்பிக்கை',
+  'app.locale.feelings.confident.desc': 'வலிமையாகவும் தயாராகவும் உணர்தல்',
 
   // recovery program strings
-  'app.locale.recoveryprogram.breakup.title': 'Going through a breakup',
+  'app.locale.recoveryprogram.breakup.title':
+    'காதல் உறவு முறிவை எதிர்கொள்கிறேன்',
   'app.locale.recoveryprogram.breakup.desc':
-    'Heal from heartbreak and move forward.',
-  'app.locale.recoveryprogram.divorce.title': 'Divorce / Separation',
+    'மனவேதனையிலிருந்து மீண்டு, வாழ்க்கையில் முன்னேறுங்கள்.',
+  'app.locale.recoveryprogram.divorce.title': 'விவாகரத்து / பிரிவு',
   'app.locale.recoveryprogram.divorce.desc':
-    'Find peace after a relationship ends.',
-  'app.locale.recoveryprogram.grief.title': 'Grief & Loss',
-  'app.locale.recoveryprogram.grief.desc': 'Navigate loss with gentle support.',
-  'app.locale.recoveryprogram.lonely.title': 'Feeling Lonely',
+    'உறவு முடிவடைந்த பிறகு மன அமைதியைக் கண்டறியுங்கள்.',
+  'app.locale.recoveryprogram.grief.title': 'துயரமும் இழப்பும்',
+  'app.locale.recoveryprogram.grief.desc':
+    'மென்மையான ஆதரவுடன் இழப்பை எதிர்கொள்ளுங்கள்.',
+  'app.locale.recoveryprogram.lonely.title': 'தனிமை உணர்வு',
   'app.locale.recoveryprogram.lonely.desc':
-    'Reconnect with yourself and others.',
-  'app.locale.recoveryprogram.burnout.title': 'Burnout',
+    'உங்களுடனும் மற்றவர்களுடனும் மீண்டும் தொடர்பை ஏற்படுத்துங்கள்.',
+  'app.locale.recoveryprogram.burnout.title': 'மனச்சோர்வு மற்றும் களைப்பு',
   'app.locale.recoveryprogram.burnout.desc':
-    'Recharge mentally and emotionally.',
-  'app.locale.recoveryprogram.growth.title': 'Personal Growth',
+    'மனதளவிலும் உணர்வுபூர்வமாகவும் புத்துணர்ச்சி பெறுங்கள்.',
+  'app.locale.recoveryprogram.growth.title': 'தனிப்பட்ட வளர்ச்சி',
   'app.locale.recoveryprogram.growth.desc':
-    'Become the best version of yourself.',
+    'உங்களின் சிறந்த வடிவமாக மாறுங்கள்.',
 
   // recovery reason timeline
-  'app.locale.recoveryreasontimeline.today.title': 'Today',
-  'app.locale.recoveryreasontimeline.today.desc': 'It just happened',
-  'app.locale.recoveryreasontimeline.week.title': 'This week',
-  'app.locale.recoveryreasontimeline.week.desc': 'Within the last 7 days',
-  'app.locale.recoveryreasontimeline.month.title': 'This month',
-  'app.locale.recoveryreasontimeline.month.desc': 'Within the last 30 days',
-  'app.locale.recoveryreasontimeline.months.title': 'A few months',
-  'app.locale.recoveryreasontimeline.months.desc': '2 to 6 months ago',
-  'app.locale.recoveryreasontimeline.year.title': 'Over a year',
-  'app.locale.recoveryreasontimeline.year.desc': 'More than 12 months ago',
+  'app.locale.recoveryreasontimeline.today.title': 'இன்று',
+  'app.locale.recoveryreasontimeline.today.desc': 'இப்போதுதான் நடந்தது',
+  'app.locale.recoveryreasontimeline.week.title': 'இந்த வாரம்',
+  'app.locale.recoveryreasontimeline.week.desc': 'கடந்த 7 நாட்களுக்குள்',
+  'app.locale.recoveryreasontimeline.month.title': 'இந்த மாதம்',
+  'app.locale.recoveryreasontimeline.month.desc': 'கடந்த 30 நாட்களுக்குள்',
+  'app.locale.recoveryreasontimeline.months.title': 'சில மாதங்களுக்கு முன்பு',
+  'app.locale.recoveryreasontimeline.months.desc':
+    '2 முதல் 6 மாதங்களுக்கு முன்பு',
+  'app.locale.recoveryreasontimeline.year.title': 'ஒரு வருடத்திற்கும் மேல்',
+  'app.locale.recoveryreasontimeline.year.desc': '12 மாதங்களுக்கும் முன்பு',
 
   // recovery reason end goal
-  'app.locale.recoveryreasonendgoal.overthinking.title': 'Stop overthinking',
+  'app.locale.recoveryreasonendgoal.overthinking.title':
+    'அளவுக்கு அதிகமாகச் சிந்திப்பதை நிறுத்து',
   'app.locale.recoveryreasonendgoal.overthinking.desc':
-    'Calm my mind and find peace',
-  'app.locale.recoveryreasonendgoal.sleep.title': 'Sleep better',
+    'என் மனதை அமைதிப்படுத்தி நிம்மதியைக் கண்டறிய வேண்டும்',
+  'app.locale.recoveryreasonendgoal.sleep.title': 'நன்றாகத் தூங்கு',
   'app.locale.recoveryreasonendgoal.sleep.desc':
-    'Rest deeply and wake up refreshed',
+    'ஆழ்ந்து ஓய்வெடுத்து புத்துணர்ச்சியுடன் விழித்தெழு',
   'app.locale.recoveryreasonendgoal.profile.title':
-    'Stop checking their profile',
+    'அவர்களின் சுயவிவரத்தைப் பார்ப்பதை நிறுத்து',
   'app.locale.recoveryreasonendgoal.profile.desc':
-    'Break the habit and move on',
-  'app.locale.recoveryreasonendgoal.confidence.title': 'Build confidence',
-  'app.locale.recoveryreasonendgoal.confidence.desc': 'Believe in myself again',
-  'app.locale.recoveryreasonendgoal.heal.title': 'Heal emotionally',
+    'இந்தப் பழக்கத்தை விட்டுவிட்டு முன்னேறு',
+  'app.locale.recoveryreasonendgoal.confidence.title':
+    'தன்னம்பிக்கையை வளர்த்துக்கொள்',
+  'app.locale.recoveryreasonendgoal.confidence.desc':
+    'மீண்டும் என் மீது நம்பிக்கை வைக்க வேண்டும்',
+  'app.locale.recoveryreasonendgoal.heal.title': 'உணர்வுபூர்வமாக மீண்டு வா',
   'app.locale.recoveryreasonendgoal.heal.desc':
-    'Process my emotions and let go',
-  'app.locale.recoveryreasonendgoal.moveon.title': 'Move on',
+    'என் உணர்வுகளைப் புரிந்துகொண்டு அவற்றிலிருந்து விடுபட வேண்டும்',
+  'app.locale.recoveryreasonendgoal.moveon.title': 'வாழ்க்கையில் முன்னேறு',
   'app.locale.recoveryreasonendgoal.moveon.desc':
-    'Let go of the past and look ahead',
-  'app.locale.recoveryreasonendgoal.motivation.title': 'Daily motivation',
+    'கடந்த காலத்தை விட்டுவிட்டு எதிர்காலத்தை நோக்கிப் பார்',
+  'app.locale.recoveryreasonendgoal.motivation.title': 'தினசரி ஊக்கம்',
   'app.locale.recoveryreasonendgoal.motivation.desc':
-    'Stay inspired and keep going',
+    'உற்சாகத்துடன் தொடர்ந்து முன்னேறு',
 
   // app ai feature
-  'app.locale.appaifeature.judgement.title': 'No judgement',
-  'app.locale.appaifeature.judgement.desc': 'You can be 100% real with me.',
-  'app.locale.appaifeature.always.title': 'Always here',
+  'app.locale.appaifeature.judgement.title': 'தீர்ப்பு வழங்கப்படாது',
+  'app.locale.appaifeature.judgement.desc':
+    'நீங்கள் என்னிடம் 100% உண்மையாக இருக்கலாம்.',
+  'app.locale.appaifeature.always.title': 'எப்போதும் உங்களுடன்',
   'app.locale.appaifeature.always.desc':
-    "Whenever you need to talk,\nI'm here for you.",
-  'app.locale.appaifeature.personalized.title': 'Personalized for you',
+    'நீங்கள் பேச விரும்பும் எந்த நேரத்திலும்,\nநான் உங்களுக்காக இங்கே இருக்கிறேன்.',
+  'app.locale.appaifeature.personalized.title': 'உங்களுக்கேற்ற தனிப்பட்ட ஆதரவு',
   'app.locale.appaifeature.personalized.desc':
-    'I learn and grow with you to\ngive better support.',
-  'app.locale.appaifeature.privacy.title': 'Your privacy matters',
+    'சிறந்த ஆதரவை வழங்க உங்களுடன் இணைந்து நான் கற்றுக்கொண்டு வளர்கிறேன்.',
+  'app.locale.appaifeature.privacy.title': 'உங்கள் தனியுரிமை முக்கியம்',
   'app.locale.appaifeature.privacy.desc':
-    'Everything you share stays\nprivate and secure.',
+    'நீங்கள் பகிரும் அனைத்தும்\nதனிப்பட்டதாகவும் பாதுகாப்பாகவும் இருக்கும்.',
 
   // Landing screen
-
-  'app.locale.screen.landing.aiCompanion': 'An AI Companion',
-  'app.locale.screen.landing.healGrowMoveForward': 'Heal • Grow • Move Forward',
-  'app.locale.screen.landing.beginYourJourney': 'Begin Your Journey',
-  'app.locale.screen.landing.alreadyHaveAnAccount': 'Already have an account?',
+  'app.locale.screen.landing.aiCompanion': 'AI துணைவர்',
+  'app.locale.screen.landing.healGrowMoveForward':
+    'மீளுங்கள் • வளருங்கள் • முன்னேறுங்கள்',
+  'app.locale.screen.landing.beginYourJourney': 'உங்கள் பயணத்தைத் தொடங்குங்கள்',
+  'app.locale.screen.landing.alreadyHaveAnAccount': 'ஏற்கனவே கணக்கு உள்ளதா?',
 
   // Login screen
-  'app.locale.screen.login.enterYourEmailAddress': 'Enter your email address',
-  'app.locale.screen.login.enterYourPassword': 'Enter your password',
-  'app.locale.screen.login.orContinueWith': 'or continue with',
-  'app.locale.screen.login.dontHaveAnAccount': "Don't have an account?",
-  'app.locale.screen.login.createOne': 'Create one',
+  'app.locale.screen.login.enterYourEmailAddress':
+    'உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடுங்கள்',
+  'app.locale.screen.login.enterYourPassword':
+    'உங்கள் கடவுச்சொல்லை உள்ளிடுங்கள்',
+  'app.locale.screen.login.orContinueWith': 'அல்லது இதன் மூலம் தொடரவும்',
+  'app.locale.screen.login.dontHaveAnAccount': 'கணக்கு இல்லையா?',
+  'app.locale.screen.login.createOne': 'புதிய கணக்கை உருவாக்குங்கள்',
 
   // Create Account screen
-  'app.locale.screen.createAccount.createAccount': 'Create Account',
+  'app.locale.screen.createAccount.createAccount': 'கணக்கை உருவாக்கு',
   'app.locale.screen.createAccount.beginYourHealingJourneyToday':
-    'Begin your healing journey today',
-  'app.locale.screen.createAccount.enterYourFullName': 'Enter your full name',
+    'இன்றே உங்கள் மீட்புப் பயணத்தைத் தொடங்குங்கள்',
+  'app.locale.screen.createAccount.enterYourFullName':
+    'உங்கள் முழுப் பெயரை உள்ளிடுங்கள்',
   'app.locale.screen.createAccount.enterYourEmailAddress':
-    'Enter your email address',
+    'உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடுங்கள்',
   'app.locale.screen.createAccount.weWillSendAVerificationCodeToThisEmail':
-    'We will send a verification code to this email.',
-  'app.locale.screen.createAccount.orSignUpWith': 'or sign up with',
+    'இந்த மின்னஞ்சல் முகவரிக்கு சரிபார்ப்புக் குறியீட்டை அனுப்புவோம்.',
+  'app.locale.screen.createAccount.orSignUpWith':
+    'அல்லது இதன் மூலம் பதிவு செய்யுங்கள்',
   'app.locale.screen.createAccount.alreadyHaveAnAccount':
-    'Already have an account?',
+    'ஏற்கனவே கணக்கு உள்ளதா?',
 
   // Create Forgot Password screen
-  'app.locale.screen.createForgotPassword.setPassword': 'Set New Password',
+  'app.locale.screen.createForgotPassword.setPassword':
+    'புதிய கடவுச்சொல்லை அமைக்கவும்',
   'app.locale.screen.createForgotPassword.createAStrongNewPasswordForYourAccount':
-    'Create a strong new password for your account',
-  'app.locale.screen.createForgotPassword.newPassword': 'New Password',
+    'உங்கள் கணக்கிற்கான வலுவான புதிய கடவுச்சொல்லை உருவாக்குங்கள்',
+  'app.locale.screen.createForgotPassword.newPassword': 'புதிய கடவுச்சொல்',
   'app.locale.screen.createForgotPassword.enterNewPassword':
-    'Enter new password',
+    'புதிய கடவுச்சொல்லை உள்ளிடுங்கள்',
   'app.locale.screen.createForgotPassword.confirmNewPassword':
-    'Confirm New Password',
+    'புதிய கடவுச்சொல்லை உறுதிப்படுத்துங்கள்',
   'app.locale.screen.createForgotPassword.reEnterNewPassword':
-    'Re-enter new password',
+    'புதிய கடவுச்சொல்லை மீண்டும் உள்ளிடுங்கள்',
   'app.locale.screen.createForgotPassword.pleaseWaitChangingYourPassword':
-    'Please wait changing your password ...',
+    'காத்திருக்கவும், உங்கள் கடவுச்சொல் மாற்றப்படுகிறது...',
 
   // Create Password screen
-  'app.locale.screen.createPassword.setPassword': 'Set Password',
+  'app.locale.screen.createPassword.setPassword': 'கடவுச்சொல்லை அமைக்கவும்',
   'app.locale.screen.createPassword.createAStrongNewPasswordForYourAccount':
-    'Create a strong new password for your account',
-  'app.locale.screen.createPassword.newPassword': 'New Password',
-  'app.locale.screen.createPassword.enterNewPassword': 'Enter new password',
-  'app.locale.screen.createPassword.confirmNewPassword': 'Confirm New Password',
+    'உங்கள் கணக்கிற்கான வலுவான புதிய கடவுச்சொல்லை உருவாக்குங்கள்',
+  'app.locale.screen.createPassword.newPassword': 'புதிய கடவுச்சொல்',
+  'app.locale.screen.createPassword.enterNewPassword':
+    'புதிய கடவுச்சொல்லை உள்ளிடுங்கள்',
+  'app.locale.screen.createPassword.confirmNewPassword':
+    'புதிய கடவுச்சொல்லை உறுதிப்படுத்துங்கள்',
   'app.locale.screen.createPassword.reEnterNewPassword':
-    'Re-enter new password',
+    'புதிய கடவுச்சொல்லை மீண்டும் உள்ளிடுங்கள்',
   'app.locale.screen.createPassword.pleaseWaitAttemptingToOnboardYou':
-    'Please wait attempting to onboard you ...',
+    'காத்திருக்கவும், உங்கள் கணக்கு அமைக்கப்படுகிறது...',
 
   // Forgot Password Screen
-  'app.locale.screen.forgotPassword.forgotYour': 'Forgot your',
-  'app.locale.screen.forgotPassword.password': 'password?',
+  'app.locale.screen.forgotPassword.forgotYour': 'மறந்துவிட்டீர்களா?',
+  'app.locale.screen.forgotPassword.password': 'கடவுச்சொல்?',
   'app.locale.screen.forgotPassword.noWorries':
-    'No worries! Enter your email address',
+    'கவலைப்பட வேண்டாம்! உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடுங்கள்',
   'app.locale.screen.forgotPassword.sendYouAVerificationCode':
-    "and we'll send you a verification code.",
+    'நாங்கள் உங்களுக்கு சரிபார்ப்புக் குறியீட்டை அனுப்புவோம்.',
   'app.locale.screen.forgotPassword.enterYourEmailAddress':
-    'Enter your email address',
+    'உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடுங்கள்',
   'app.locale.screen.forgotPassword.nDigitVerificationCode':
-    "We'll send a 4-digit verification code to this email address.",
+    'இந்த மின்னஞ்சல் முகவரிக்கு 4 இலக்க சரிபார்ப்புக் குறியீட்டை அனுப்புவோம்.',
   'app.locale.screen.forgotPassword.sendingOtpToYourEmail':
-    'Please wait sending otp to your email ...',
+    'காத்திருக்கவும், உங்கள் மின்னஞ்சலுக்கு OTP அனுப்பப்படுகிறது...',
 
   // How Are You Feeling Screen
-  'app.locale.screen.howAreYouFeelingScreen.howAreYou': 'How are you',
-  'app.locale.screen.howAreYouFeelingScreen.feeling': 'feeling',
-  'app.locale.screen.howAreYouFeelingScreen.today': 'today?',
+  'app.locale.screen.howAreYouFeelingScreen.howAreYou': 'நீங்கள் எப்படி',
+  'app.locale.screen.howAreYouFeelingScreen.feeling': 'உணர்கிறீர்கள்',
+  'app.locale.screen.howAreYouFeelingScreen.today': 'இன்று?',
   'app.locale.screen.howAreYouFeelingScreen.yourFeelingsMatter':
-    'Your feelings matter. Select all that apply.',
+    'உங்கள் உணர்வுகள் முக்கியம். பொருந்தக்கூடிய அனைத்தையும் தேர்ந்தெடுக்கவும்.',
 
   // How Long Has It Been Screen
   'app.locale.screen.howLongHasItBeenScreen.howLongHasItBeen':
-    'How long has it been?',
+    'எவ்வளவு காலமாகிறது?',
   'app.locale.screen.howLongHasItBeenScreen.helpsUsSupportYou':
-    'This helps us support you better and personalize your journey.',
+    'இது உங்களுக்கு சிறந்த ஆதரவை வழங்கவும், உங்கள் பயணத்தைத் தனிப்பயனாக்கவும் உதவும்.',
 
   // Meet Your AI Screen
-  'app.locale.screen.meetYourAIScreen.yourPersonal': 'Your Personal',
-  'app.locale.screen.meetYourAIScreen.aICompanion': 'AI Companion',
+  'app.locale.screen.meetYourAIScreen.yourPersonal': 'உங்களுக்கான தனிப்பட்ட',
+  'app.locale.screen.meetYourAIScreen.aICompanion': 'AI துணைவர்',
   'app.locale.screen.meetYourAIScreen.understandingPartner':
-    'A supportive, understanding partner for your wellness journey 💜',
+    'உங்கள் நலன் பயணத்தில் ஆதரவளித்து புரிந்துகொள்ளும் துணைவர் 💜',
   'app.locale.screen.meetYourAIScreen.goThroughThisAlone':
-    "You don't have to go through this alone. I'm with you.",
+    'இதை நீங்கள் தனியாக எதிர்கொள்ள வேண்டியதில்லை. நான் உங்களுடன் இருக்கிறேன்.',
   'app.locale.screen.meetYourAIScreen.oneStepAtATime':
-    "Let's take this one step at a time.",
+    'ஒவ்வொரு படியாக இதை நாம் ஒன்றாகக் கடந்து செல்வோம்.',
 
   // Recovery Starts Today Screen
   'app.locale.screen.recoveryStartsTodayScreen.yourRecoveryStarts':
-    'Your recovery starts',
-  'app.locale.screen.recoveryStartsTodayScreen.today': 'today',
+    'உங்கள் மீட்பு தொடங்குகிறது',
+  'app.locale.screen.recoveryStartsTodayScreen.today': 'இன்று',
   'app.locale.screen.recoveryStartsTodayScreen.buildsAStrongerHappierYou':
-    'Every small step you take today builds a stronger, happier you.',
-  'app.locale.screen.recoveryStartsTodayScreen.day': 'Day',
+    'இன்று நீங்கள் எடுக்கும் ஒவ்வொரு சிறிய படியும் உங்களை மேலும் வலிமையான, மகிழ்ச்சியான நபராக மாற்றும்.',
+  'app.locale.screen.recoveryStartsTodayScreen.day': 'நாள்',
   'app.locale.screen.recoveryStartsTodayScreen.firstDayOfYourNewBeginning':
-    'The first day of your new beginning',
-  'app.locale.screen.recoveryStartsTodayScreen.of': 'of',
-  'app.locale.screen.recoveryStartsTodayScreen.days': 'days',
-  'app.locale.screen.recoveryStartsTodayScreen.focus': 'Focus',
+    'உங்கள் புதிய தொடக்கத்தின் முதல் நாள்',
+  'app.locale.screen.recoveryStartsTodayScreen.of': 'இல்',
+  'app.locale.screen.recoveryStartsTodayScreen.days': 'நாட்கள்',
+  'app.locale.screen.recoveryStartsTodayScreen.focus': 'கவனம்',
   'app.locale.screen.recoveryStartsTodayScreen.oneDayOneStep':
-    'One day, one step, one better you.',
-  'app.locale.screen.recoveryStartsTodayScreen.uRNotAlone': "You're not alone",
+    'ஒரு நாள், ஒரு படி, இன்னும் சிறந்த நீங்கள்.',
+  'app.locale.screen.recoveryStartsTodayScreen.uRNotAlone':
+    'நீங்கள் தனியாக இல்லை',
   'app.locale.screen.recoveryStartsTodayScreen.weAreWithYou':
-    "We're with you, every step of the way.",
+    'ஒவ்வொரு படியிலும் நாங்கள் உங்களுடன் இருக்கிறோம்.',
   'app.locale.screen.recoveryStartsTodayScreen.healingIsNotARace':
-    'Healing is not a race.',
+    'மீட்பு என்பது ஒரு போட்டி அல்ல.',
   'app.locale.screen.recoveryStartsTodayScreen.beProudOfShowingUp':
-    'Be proud of showing up for yourself.',
+    'உங்களுக்காக நீங்கள் முயற்சி செய்வதை நினைத்து பெருமைப்படுங்கள்.',
   'app.locale.screen.recoveryStartsTodayScreen.startMyJourney':
-    'Start My Journey',
+    'எனது பயணத்தைத் தொடங்கு',
 
   // Verify Email Screen
-  'app.locale.screen.verifyEmailScreen.enterOtp': 'Enter OTP',
-  'app.locale.screen.verifyEmailScreen.weSent': 'We sent a',
+  'app.locale.screen.verifyEmailScreen.enterOtp': 'OTP உள்ளிடுங்கள்',
+  'app.locale.screen.verifyEmailScreen.weSent': 'நாங்கள் அனுப்பியுள்ளோம்',
   'app.locale.screen.verifyEmailScreen.nDigitCode':
-    'digit code to your email address',
-  'app.locale.screen.verifyEmailScreen.changeEmail': 'Change',
-  'app.locale.screen.verifyEmailScreen.verifyOtp': 'Verify OTP',
+    'இலக்கக் குறியீட்டை உங்கள் மின்னஞ்சல் முகவரிக்கு',
+  'app.locale.screen.verifyEmailScreen.changeEmail': 'மாற்று',
+  'app.locale.screen.verifyEmailScreen.verifyOtp': 'OTP சரிபார்க்கவும்',
   'app.locale.screen.verifyEmailScreen.didntReceiveTheCode':
-    "Didn't receive the code? Check your spam folder or resend the code.",
-  'app.locale.screen.verifyEmailScreen.orEnterManually': 'Or enter manually',
+    'குறியீடு கிடைக்கவில்லையா? ஸ்பேம் கோப்புறையைப் பார்க்கவும் அல்லது குறியீட்டை மீண்டும் அனுப்பவும்.',
+  'app.locale.screen.verifyEmailScreen.orEnterManually':
+    'அல்லது கைமுறையாக உள்ளிடுங்கள்',
   'app.locale.screen.verifyEmailScreen.waitVerifyingYourEmail':
-    'Please wait verifying your email otp ...',
+    'காத்திருக்கவும், உங்கள் மின்னஞ்சல் OTP சரிபார்க்கப்படுகிறது...',
 
   // Verify Identity Screen
-  'app.locale.screen.verifyIdentityScreen.verifyYour': 'Verify your',
-  'app.locale.screen.verifyIdentityScreen.identity': 'identity',
+  'app.locale.screen.verifyIdentityScreen.verifyYour': 'உங்கள்',
+  'app.locale.screen.verifyIdentityScreen.identity':
+    'அடையாளத்தைச் சரிபார்க்கவும்',
   'app.locale.screen.verifyIdentityScreen.nDigitVerificationCode':
-    "We've sent a 4 digit verification code to",
+    'நாங்கள் 4 இலக்க சரிபார்ப்புக் குறியீட்டை அனுப்பியுள்ளோம்',
   'app.locale.screen.verifyIdentityScreen.codeWillExpireIn':
-    'Code will expire in',
-  'app.locale.screen.verifyIdentityScreen.nMinute': '5:00 minute',
+    'குறியீடு காலாவதியாகும் நேரம்',
+  'app.locale.screen.verifyIdentityScreen.nMinute': '5:00 நிமிடங்கள்',
   'app.locale.screen.verifyIdentityScreen.didntReceiveTheCode':
-    "Didn't receive the code? Check your spam folder or resend the code.",
-  'app.locale.screen.verifyIdentityScreen.verifyOtp': 'Verify OTP',
+    'குறியீடு கிடைக்கவில்லையா? ஸ்பேம் கோப்புறையைப் பார்க்கவும் அல்லது குறியீட்டை மீண்டும் அனுப்பவும்.',
+  'app.locale.screen.verifyIdentityScreen.verifyOtp': 'OTP சரிபார்க்கவும்',
   'app.locale.screen.verifyIdentityScreen.rememberYourPassword':
-    'Remember your password?',
+    'உங்கள் கடவுச்சொல் நினைவிருக்கிறதா?',
   'app.locale.screen.verifyIdentityScreen.waitVerifyingYourEmail':
-    'Please wait verifying your email otp ...',
+    'காத்திருக்கவும், உங்கள் மின்னஞ்சல் OTP சரிபார்க்கப்படுகிறது...',
 
   // What Brings You Here Screen
   'app.locale.screen.whatBringsYouHereScreen.whatBringsYouHere':
-    'What brings you here?',
+    'உங்களை இங்கே அழைத்து வந்தது எது?',
   'app.locale.screen.whatBringsYouHereScreen.everyonesJourneyIsDifferent':
-    "Everyone's journey is different. Let's personalize yours.",
+    'ஒவ்வொருவரின் பயணமும் தனித்துவமானது. உங்கள் பயணத்தைத் தனிப்பயனாக்குவோம்.',
 
   // What Would You Like Help With Screen
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.whatWouldYouLike':
-    'What would you like',
-  'app.locale.screen.whatWouldYouLikeHelpWithScreen.help': 'help',
-  'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'with?',
+    'எந்த விஷயத்தில்',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.help': 'உதவி',
+  'app.locale.screen.whatWouldYouLikeHelpWithScreen.with': 'தேவை?',
   'app.locale.screen.whatWouldYouLikeHelpWithScreen.chooseWhatMatters':
-    'Choose what matters most to you. You can always change it later.',
+    'உங்களுக்கு மிகவும் முக்கியமானதைத் தேர்ந்தெடுங்கள். பின்னர் எப்போது வேண்டுமானாலும் மாற்றிக்கொள்ளலாம்.',
 
   // misc locale
-  'app.locale.screen.misc.selectDateRange': 'Selected range',
-  'app.locale.screen.misc.selectEndDate': 'Select end date',
-  'app.locale.screen.misc.SelectStartDate': 'Select start date',
-  'app.locale.screen.misc.clear': 'Clear',
-  'app.locale.screen.misc.showMore': 'show more',
-  'app.locale.screen.misc.showLess': 'show less',
-  'app.locale.screen.misc.profilePhoto': 'Profile Photo',
-  'app.locale.screen.misc.viewPhoto': 'View Photo',
-  'app.locale.screen.misc.changePhoto': 'Change Photo',
-  'app.locale.screen.misc.cancel': 'Cancel',
-  'app.locale.screen.misc.seeYourCurrentPhoto': 'See your current photo',
+  'app.locale.screen.misc.selectDateRange': 'தேர்ந்தெடுத்த காலவரம்பு',
+  'app.locale.screen.misc.selectEndDate': 'முடிவு தேதியைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.screen.misc.SelectStartDate': 'தொடக்க தேதியைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.screen.misc.clear': 'அழி',
+  'app.locale.screen.misc.showMore': 'மேலும் காட்டு',
+  'app.locale.screen.misc.showLess': 'குறைவாகக் காட்டு',
+  'app.locale.screen.misc.profilePhoto': 'சுயவிவரப் புகைப்படம்',
+  'app.locale.screen.misc.viewPhoto': 'புகைப்படத்தைப் பார்',
+  'app.locale.screen.misc.changePhoto': 'புகைப்படத்தை மாற்று',
+  'app.locale.screen.misc.cancel': 'ரத்துசெய்',
+  'app.locale.screen.misc.seeYourCurrentPhoto':
+    'உங்கள் தற்போதைய புகைப்படத்தைப் பாருங்கள்',
   'app.locale.screen.misc.pickANewPhotoFromYourLibrary':
-    'Pick a new photo from your library',
-  'app.locale.screen.misc.whatWouldYouLikeToDo': 'What would you like to do?',
-  'app.locale.screen.misc.pleaseWait': 'Please wait...',
-  'app.locale.screen.misc.pleaseWaitLabel': 'Please wait',
-  'app.locale.screen.misc.preparingYourAccount': 'Preparing your account...',
-  'app.locale.screen.misc.resendOtp': 'Resend OTP',
-  'app.locale.screen.misc.resendOtpLabel': 'Resend OTP',
-  'app.locale.screen.misc.resendOtpIn': 'Resend OTP in',
-  'app.locale.screen.misc.youreOffline': "You're offline",
+    'உங்கள் புகைப்படத் தொகுப்பிலிருந்து புதிய புகைப்படத்தைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.screen.misc.whatWouldYouLikeToDo':
+    'நீங்கள் என்ன செய்ய விரும்புகிறீர்கள்?',
+  'app.locale.screen.misc.pleaseWait': 'காத்திருக்கவும்...',
+  'app.locale.screen.misc.pleaseWaitLabel': 'காத்திருக்கவும்',
+  'app.locale.screen.misc.preparingYourAccount': 'உங்கள் கணக்கு தயாராகிறது...',
+  'app.locale.screen.misc.resendOtp': 'OTP மீண்டும் அனுப்பு',
+  'app.locale.screen.misc.resendOtpLabel': 'OTP மீண்டும் அனுப்பு',
+  'app.locale.screen.misc.resendOtpIn': 'இதற்குப் பிறகு OTP மீண்டும் அனுப்பு',
+  'app.locale.screen.misc.youreOffline': 'நீங்கள் இணையத்துடன் இணைக்கப்படவில்லை',
   'app.locale.screen.misc.youreOffline.desc':
-    "It looks like you've lost your internet connection. Check your connection and try again.",
-  'app.locale.screen.misc.tryAgain': 'Try again',
+    'உங்கள் இணைய இணைப்பு துண்டிக்கப்பட்டதாகத் தெரிகிறது. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.',
+  'app.locale.screen.misc.tryAgain': 'மீண்டும் முயற்சி செய்',
   'app.locale.screen.misc.tryAgain.desc':
-    "The journey back to you continues when you're connected.",
-  'app.locale.screen.misc.coachIsTyping': 'Coach is typing...',
+    'நீங்கள் இணையத்துடன் இணைந்ததும் உங்களை மீண்டும் உங்களிடமே அழைத்துச் செல்லும் பயணம் தொடரும்.',
+  'app.locale.screen.misc.coachIsTyping': 'பயிற்சியாளர் தட்டச்சு செய்கிறார்...',
   'app.locale.screen.misc.asCoachMessage':
-    "I'm your AI coach. You can talk to me about anything you're feeling. I'm here to listen, support, and guide you forward.",
-  'app.locale.screen.misc.hi': 'Hi',
-  'app.locale.screen.misc.online': 'Online',
-  'app.locale.screen.misc.avgResponse': 'Avg response',
+    'நான் உங்கள் AI பயிற்சியாளர். நீங்கள் உணரும் எதைப் பற்றியும் என்னிடம் பேசலாம். உங்கள் பேச்சைக் கேட்கவும், ஆதரவளிக்கவும், முன்னேற வழிகாட்டவும் நான் இங்கே இருக்கிறேன்.',
+  'app.locale.screen.misc.hi': 'வணக்கம்',
+  'app.locale.screen.misc.online': 'இணையத்தில் உள்ளார்',
+  'app.locale.screen.misc.avgResponse': 'சராசரி பதில் நேரம்',
   'app.locale.screen.misc.yourConversationsArePrivate':
-    'Your conversations are private & secure',
-  'app.locale.screen.misc.typeYourMessage': 'Type your message...',
-  'app.locale.screen.misc.quickReplies': 'QUICK REPLIES',
-  'app.locale.screen.misc.insight': 'Insight',
-  'app.locale.screen.misc.reflection': 'Reflection',
-  'app.locale.screen.misc.canYouTellMeMore': 'Can you tell me more ...',
-  'app.locale.screen.misc.yourOverallMood': 'Your overall Mood',
+    'உங்கள் உரையாடல்கள் தனிப்பட்டவை மற்றும் பாதுகாப்பானவை',
+  'app.locale.screen.misc.typeYourMessage':
+    'உங்கள் செய்தியைத் தட்டச்சு செய்யுங்கள்...',
+  'app.locale.screen.misc.quickReplies': 'விரைவான பதில்கள்',
+  'app.locale.screen.misc.insight': 'புரிதல்',
+  'app.locale.screen.misc.reflection': 'சுயசிந்தனை',
+  'app.locale.screen.misc.canYouTellMeMore':
+    'இதைப் பற்றி இன்னும் கொஞ்சம் சொல்ல முடியுமா...',
+  'app.locale.screen.misc.yourOverallMood': 'உங்கள் ஒட்டுமொத்த மனநிலை',
   'app.locale.screen.misc.howAreYouFeeling':
-    "How are you feeling after today's session?",
-  'app.locale.screen.misc.notSureWhereToStart': 'Not sure where to start?',
+    'இன்றைய அமர்வுக்குப் பிறகு நீங்கள் எப்படி உணர்கிறீர்கள்?',
+  'app.locale.screen.misc.notSureWhereToStart':
+    'எங்கிருந்து தொடங்குவது என்று தெரியவில்லையா?',
   'app.locale.screen.misc.thoughtsToHelpYouReflect':
-    'Here are some thoughts to help you reflect.',
-  'app.locale.screen.misc.aSpecificMemory': 'A specific memory',
-  'app.locale.screen.misc.aConversation': 'A conversation',
-  'app.locale.screen.misc.aPerson': 'A person',
-  'app.locale.screen.misc.aMomentInTime': 'A moment in time',
-  'app.locale.screen.misc.youreDoingGreat': "You're doing great!",
+    'நீங்கள் சிந்திக்க உதவும் சில கருத்துகள் இங்கே உள்ளன.',
+  'app.locale.screen.misc.aSpecificMemory': 'ஒரு குறிப்பிட்ட நினைவு',
+  'app.locale.screen.misc.aConversation': 'ஒரு உரையாடல்',
+  'app.locale.screen.misc.aPerson': 'ஒரு நபர்',
+  'app.locale.screen.misc.aMomentInTime': 'வாழ்க்கையின் ஒரு தருணம்',
+  'app.locale.screen.misc.youreDoingGreat': 'நீங்கள் சிறப்பாகச் செய்கிறீர்கள்!',
   'app.locale.screen.misc.keepGoingHealingTakesTime':
-    'Keep going, healing takes time.',
-  'app.locale.screen.misc.followUps': 'Follow-ups',
+    'தொடர்ந்து முன்னேறுங்கள். மீண்டு வருவதற்குக் காலம் தேவை.',
+  'app.locale.screen.misc.followUps': 'தொடர்க் கேள்விகள்',
   'app.locale.screen.misc.everyQuestionIsAStepTowardHealing':
-    'Every question is a step toward healing.',
-  'app.locale.screen.misc.missionOverview': 'Mission Overview',
-  'app.locale.screen.misc.time': 'Time',
-  'app.locale.screen.misc.difficulty': 'Difficulty',
-  'app.locale.screen.misc.impact': 'Impact',
-  'app.locale.screen.misc.category': 'Category',
-  'app.locale.screen.misc.yourProgress': 'Your Progress',
-  'app.locale.screen.misc.started': 'Started',
-  'app.locale.screen.misc.completed': 'Completed',
-  'app.locale.screen.misc.whyMission': 'Why mission?',
-  'app.locale.screen.misc.remember': 'Remember',
+    'ஒவ்வொரு கேள்வியும் மீட்சியை நோக்கிய ஒரு படியாகும்.',
+  'app.locale.screen.misc.missionOverview': 'பணியின் கண்ணோட்டம்',
+  'app.locale.screen.misc.time': 'நேரம்',
+  'app.locale.screen.misc.difficulty': 'சிரமம்',
+  'app.locale.screen.misc.impact': 'தாக்கம்',
+  'app.locale.screen.misc.category': 'வகை',
+  'app.locale.screen.misc.yourProgress': 'உங்கள் முன்னேற்றம்',
+  'app.locale.screen.misc.started': 'தொடங்கப்பட்டது',
+  'app.locale.screen.misc.completed': 'நிறைவடைந்தது',
+  'app.locale.screen.misc.whyMission': 'இந்தப் பணி ஏன்?',
+  'app.locale.screen.misc.remember': 'நினைவில் கொள்ளுங்கள்',
   'app.locale.screen.misc.everyTimeYouChooseYourself':
-    'Every time you choose yourself, you heal a little more.',
-  'app.locale.screen.misc.whatYouWillDo': 'What You Will Do',
-  'app.locale.screen.misc.aSimple': 'A simple',
-  'app.locale.screen.misc.stepPlanForToday': 'step plan for today',
+    'ஒவ்வொரு முறையும் உங்களை நீங்களே தேர்ந்தெடுக்கும்போது, நீங்கள் இன்னும் கொஞ்சம் குணமடைகிறீர்கள்.',
+  'app.locale.screen.misc.whatYouWillDo': 'நீங்கள் செய்யப்போவது',
+  'app.locale.screen.misc.aSimple': 'எளிய',
+  'app.locale.screen.misc.stepPlanForToday': 'இன்றைய படிப்படியான திட்டம்',
   'app.locale.screen.misc.yourAnswerIsPrivate':
-    'Your answer is private and encrypted',
+    'உங்கள் பதில் தனிப்பட்டது மற்றும் குறியாக்கம் செய்யப்பட்டுள்ளது',
   'app.locale.screen.misc.onlyYouAndYourAiCoach':
-    'Only you and your AI coach can see this.',
+    'நீங்களும் உங்கள் AI பயிற்சியாளரும் மட்டுமே இதைப் பார்க்க முடியும்.',
   'app.locale.screen.misc.youCanReplyOrTryOneOfThese':
-    'You can reply or try one of these',
+    'நீங்கள் பதிலளிக்கலாம் அல்லது இவற்றில் ஒன்றைத் தேர்ந்தெடுக்கலாம்',
   'app.locale.screen.misc.itHappenedAfterABigFight':
-    'It happened after a big fight',
+    'ஒரு பெரிய சண்டைக்குப் பிறகு இது நடந்தது',
   'app.locale.screen.misc.iFeltCompletelyRejected':
-    'I felt completely rejected',
-  'app.locale.screen.misc.iWishedTheyHadStayed': 'I wished they had stayed',
-  'app.locale.screen.misc.iBlamedMyself': 'I blamed myself',
-  'app.locale.screen.misc.timeToReflect': 'Time to Reflect',
+    'நான் முற்றிலும் நிராகரிக்கப்பட்டதாக உணர்ந்தேன்',
+  'app.locale.screen.misc.iWishedTheyHadStayed':
+    'அவர்கள் என்னுடன் இருந்திருக்க வேண்டும் என்று விரும்பினேன்',
+  'app.locale.screen.misc.iBlamedMyself': 'நானே என்னைக் குறை கூறிக்கொண்டேன்',
+  'app.locale.screen.misc.timeToReflect': 'சிந்திக்க வேண்டிய நேரம்',
   'app.locale.screen.misc.reflectOnTodaysSession':
-    "Let's pause and reflect on today's session.",
+    'சிறிது நேரம் நின்று இன்றைய அமர்வைப் பற்றி சிந்திப்போம்.',
   'app.locale.screen.misc.reflectionsHelpYouUnderstandYourself':
-    'Your reflections help you understand yourself better and track your growth.',
-  'app.locale.screen.misc.todaysReflection': "Today's Reflection",
-  'app.locale.screen.misc.yourReflection': 'Your reflection',
-  'app.locale.screen.misc.noReflectionYet': 'No reflection yet.',
-  'app.locale.screen.misc.save': 'Save',
+    'உங்கள் சுயசிந்தனை உங்களை மேலும் நன்றாகப் புரிந்துகொள்ளவும் உங்கள் வளர்ச்சியைக் கண்காணிக்கவும் உதவுகிறது.',
+  'app.locale.screen.misc.todaysReflection': 'இன்றைய சுயசிந்தனை',
+  'app.locale.screen.misc.yourReflection': 'உங்கள் சுயசிந்தனை',
+  'app.locale.screen.misc.noReflectionYet': 'இன்னும் சுயசிந்தனை எதுவும் இல்லை.',
+  'app.locale.screen.misc.save': 'சேமி',
   'app.locale.screen.misc.whatToExpectInThisSession':
-    'What to expect in this session',
-  'app.locale.screen.misc.thoughtfulQuestions': 'Thoughtful questions',
-  'app.locale.screen.misc.answer': 'Answer',
-  'app.locale.screen.misc.mission': 'Mission',
+    'இந்த அமர்வில் நீங்கள் எதிர்பார்க்கக்கூடியவை',
+  'app.locale.screen.misc.thoughtfulQuestions': 'சிந்திக்க வைக்கும் கேள்விகள்',
+  'app.locale.screen.misc.answer': 'பதில்',
+  'app.locale.screen.misc.mission': 'பணி',
   'app.locale.screen.misc.takeActionWithASmallStep':
-    'Take action with a small step',
-  'app.locale.screen.misc.reflect': 'Reflect',
-  'app.locale.screen.misc.goDeeperWithFollowUps': 'Go deeper with follow-ups',
-  'app.locale.screen.misc.progress': 'Progress',
-  'app.locale.screen.misc.seeHowYoureGrowing': "See how you're growing",
-  'app.locale.screen.misc.questionLabel': 'Question',
-  'app.locale.screen.misc.followUpsLabel': 'Follow-ups',
-  'app.locale.screen.misc.missionLabel': 'Mission',
-  'app.locale.screen.misc.reflectLabel': 'Reflect',
-  'app.locale.screen.misc.completeLabel': 'Complete',
-  'app.locale.screen.misc.rememberLabel': 'Remember',
+    'ஒரு சிறிய படியுடன் செயல்படத் தொடங்குங்கள்',
+  'app.locale.screen.misc.reflect': 'சிந்தியுங்கள்',
+  'app.locale.screen.misc.goDeeperWithFollowUps':
+    'தொடர்க் கேள்விகள் மூலம் இன்னும் ஆழமாகச் சிந்தியுங்கள்',
+  'app.locale.screen.misc.progress': 'முன்னேற்றம்',
+  'app.locale.screen.misc.seeHowYoureGrowing':
+    'நீங்கள் எவ்வாறு வளர்கிறீர்கள் என்பதைப் பாருங்கள்',
+  'app.locale.screen.misc.questionLabel': 'கேள்வி',
+  'app.locale.screen.misc.followUpsLabel': 'தொடர்க் கேள்விகள்',
+  'app.locale.screen.misc.missionLabel': 'பணி',
+  'app.locale.screen.misc.reflectLabel': 'சிந்தியுங்கள்',
+  'app.locale.screen.misc.completeLabel': 'நிறைவு செய்',
+  'app.locale.screen.misc.rememberLabel': 'நினைவில் கொள்',
   'app.locale.screen.misc.noRightOrWrongAnswers':
-    'There are no right or wrong answers, Be honest with yourself.',
+    'சரியான அல்லது தவறான பதில்கள் என்று எதுவும் இல்லை. உங்களிடம் நீங்களே நேர்மையாக இருங்கள்.',
   'app.locale.screen.misc.stepTowardFeelingBetter':
-    "Let's take a step toward feeling better.",
+    'நன்றாக உணர்வதை நோக்கி ஒரு படி எடுத்து வைப்போம்.',
   'app.locale.screen.misc.answerAFewMindfulQuestions':
-    'Answer a few mindful questions, reflect and grow.',
-  'app.locale.screen.misc.day': 'Day',
-  'app.locale.screen.misc.of': 'of',
-  'app.locale.screen.misc.nMin': '10-15 min',
+    'சில சிந்தனைமிக்க கேள்விகளுக்குப் பதிலளித்து, சிந்தித்து, வளருங்கள்.',
+  'app.locale.screen.misc.day': 'நாள்',
+  'app.locale.screen.misc.of': 'இல்',
+  'app.locale.screen.misc.nMin': '10-15 நிமிடங்கள்',
   'app.locale.screen.misc.questionCount': '4-5',
-  'app.locale.screen.misc.purposeLabel': 'Reflection',
-  'app.locale.screen.misc.clarity': 'Clarity',
-  'app.locale.screen.misc.todaysFocus': "Today's Focus",
-  'app.locale.screen.misc.questionsLabel': 'Questions',
-  'app.locale.screen.misc.purpose': 'Purpose',
-  'app.locale.screen.misc.outcome': 'Outcome',
-  'app.locale.screen.misc.todaysQuestion': "Today's Question",
-  'app.locale.screen.misc.letGoOfWhatHurts': 'Let go of what hurts',
-  'app.locale.screen.misc.qNaDuration': '2-3 min',
+  'app.locale.screen.misc.purposeLabel': 'சுயசிந்தனை',
+  'app.locale.screen.misc.clarity': 'தெளிவு',
+  'app.locale.screen.misc.todaysFocus': 'இன்றைய கவனம்',
+  'app.locale.screen.misc.questionsLabel': 'கேள்விகள்',
+  'app.locale.screen.misc.purpose': 'நோக்கம்',
+  'app.locale.screen.misc.outcome': 'விளைவு',
+  'app.locale.screen.misc.todaysQuestion': 'இன்றைய கேள்வி',
+  'app.locale.screen.misc.letGoOfWhatHurts': 'வலியைத் தருவதை விட்டுவிடுங்கள்',
+  'app.locale.screen.misc.qNaDuration': '2-3 நிமிடங்கள்',
   'app.locale.screen.misc.memoryThatStillHurts':
-    "What's one moment or memory that still hurts when you think about it?",
+    'நீங்கள் நினைக்கும்போதும் இன்னும் வலியைத் தரும் ஒரு தருணம் அல்லது நினைவு எது?',
   'app.locale.screen.misc.noRightOrWrongAnswersBeHonest':
-    'There are no right or wrong answers.\nBe honest with yourself.',
-  'app.locale.screen.misc.dailySessionComplete': 'Daily session complete',
+    'சரியான அல்லது தவறான பதில்கள் என்று எதுவும் இல்லை.\nஉங்களிடம் நீங்களே நேர்மையாக இருங்கள்.',
+  'app.locale.screen.misc.dailySessionComplete': 'தினசரி அமர்வு நிறைவடைந்தது',
   'app.locale.screen.misc.youShowedUpForYourselfToday':
-    'You showed up for yourself today.',
+    'இன்று உங்களுக்காக நீங்கள் நேரம் ஒதுக்கினீர்கள்.',
   'app.locale.screen.misc.recognizeTheCareAndEffort':
-    'Take a moment to recognize the care and effort you put into your healing.',
-  'app.locale.screen.misc.aMomentWorthNoticing': 'A moment worth noticing',
+    'உங்கள் மீட்புக்காக நீங்கள் செலுத்திய அக்கறையையும் முயற்சியையும் ஒரு கணம் நினைவுகூருங்கள்.',
+  'app.locale.screen.misc.aMomentWorthNoticing': 'கவனிக்க வேண்டிய ஒரு தருணம்',
   'app.locale.screen.misc.youMadeSpaceToReflect':
-    'You made space to reflect, explore what matters, and take one thoughtful step forward.',
+    'சிந்திக்கவும், முக்கியமானவற்றை ஆராயவும், கவனத்துடன் ஒரு படி முன்னேறவும் நீங்கள் நேரம் ஒதுக்கினீர்கள்.',
   'app.locale.screen.misc.progressIsNotAlwaysVisible':
-    'Progress is not always visible, but every small step still matters.',
-  'app.locale.screen.misc.next': 'Next',
-  'app.locale.screen.misc.completeNFollowup': 'Please complete 5 followup!!',
+    'முன்னேற்றம் எப்போதும் வெளிப்படையாகத் தெரியாது. ஆனால் ஒவ்வொரு சிறிய படியும் முக்கியமானது.',
+  'app.locale.screen.misc.next': 'அடுத்து',
+  'app.locale.screen.misc.completeNFollowup':
+    'தயவுசெய்து 5 தொடர்க் கேள்விகளுக்குப் பதிலளிக்கவும்!!',
   'app.locale.screen.misc.answerNFollowupQuestions':
-    'We need you to answer 5 followup questions, it will help you to let go of pain.',
-  'app.locale.screen.misc.ok': 'Ok',
-  'app.locale.screen.misc.proceed': 'Proceed',
+    'நீங்கள் 5 தொடர்க் கேள்விகளுக்குப் பதிலளிக்க வேண்டும். இது உங்கள் வலியை விட்டுவிட உதவும்.',
+  'app.locale.screen.misc.ok': 'சரி',
+  'app.locale.screen.misc.proceed': 'தொடர்க',
   'app.locale.screen.misc.pleaseWaitCreateingFollowupRecord':
-    'Please wait createing followup record ...',
+    'காத்திருக்கவும், தொடர்க் கேள்விகளின் பதிவு உருவாக்கப்படுகிறது...',
   'app.locale.screen.misc.takeAMomentToReadSummryOfFollowups':
-    'Take a moment to red summry of followups!!',
-  'app.locale.screen.misc.anythingElse': 'Anything else you want to say?',
+    'சிறிது நேரம் எடுத்துக்கொண்டு தொடர்க் கேள்விகளின் சுருக்கத்தைப் படியுங்கள்!!',
+  'app.locale.screen.misc.anythingElse': 'வேறு ஏதாவது சொல்ல விரும்புகிறீர்களா?',
   'app.locale.screen.misc.checkInWithYourEmotions':
-    'Check in with your emotions right now.',
+    'இப்போது உங்கள் உணர்வுகளை கவனியுங்கள்.',
   'app.locale.screen.misc.reflectionTurnsExperiencesIntoGrowth':
-    'Reflection turns experiences into growth.',
+    'சுயசிந்தனை அனுபவங்களை வளர்ச்சியாக மாற்றுகிறது.',
   'app.locale.screen.misc.pleaseWaitFetchingReflection':
-    'Please wait fetching your reflection ...',
+    'காத்திருக்கவும், உங்கள் சுயசிந்தனை பெறப்படுகிறது...',
   'app.locale.screen.misc.pleaseWaitUpdatingReflection':
-    'Please wait updating your reflection ...',
-  'app.locale.screen.misc.everyStepTellsAStory': 'Every step tells a story.',
+    'காத்திருக்கவும், உங்கள் சுயசிந்தனை புதுப்பிக்கப்படுகிறது...',
+  'app.locale.screen.misc.everyStepTellsAStory':
+    'ஒவ்வொரு படியும் ஒரு கதையைச் சொல்கிறது.',
   'app.locale.screen.misc.revisitYourConversations':
-    'Revisit your conversations, small wins, and moments of growth.',
-  'app.locale.screen.misc.sessionDay': 'Session day',
-  'app.locale.screen.misc.loadingYourSession': 'Loading your session...',
-  'app.locale.screen.misc.unableToLoadSession': 'Unable to load this session.',
-  'app.locale.screen.misc.noSessionSaved': 'No session saved for this day.',
+    'உங்கள் உரையாடல்கள், சிறிய வெற்றிகள் மற்றும் வளர்ச்சியின் தருணங்களை மீண்டும் பாருங்கள்.',
+  'app.locale.screen.misc.sessionDay': 'அமர்வு நாள்',
+  'app.locale.screen.misc.loadingYourSession':
+    'உங்கள் அமர்வு ஏற்றப்படுகிறது...',
+  'app.locale.screen.misc.unableToLoadSession': 'இந்த அமர்வை ஏற்ற முடியவில்லை.',
+  'app.locale.screen.misc.noSessionSaved':
+    'இந்த நாளுக்கான அமர்வு எதுவும் சேமிக்கப்படவில்லை.',
   'app.locale.screen.misc.yourSavedSessions':
-    'Your saved daily sessions will appear here. Choose another day to look back.',
-  'app.locale.screen.misc.yourSession': 'Your session',
-  'app.locale.screen.misc.howYouFeltBefore': 'How you felt before',
-  'app.locale.screen.misc.yourConversation': 'Your conversation',
-  'app.locale.screen.misc.yourMission': 'Your mission',
-  'app.locale.screen.misc.yourReflections': 'Your reflections',
-  'app.locale.screen.misc.howYouFeltAfterwards': 'How you felt afterwards',
-  'app.locale.screen.misc.howCanWeHelp': 'How can we help?',
-  'app.locale.screen.misc.whatILearned': 'What I learned',
-  'app.locale.screen.misc.whatfeltMeaningful': 'What felt meaningful',
-  'app.locale.screen.misc.whatWasChallenging': 'What was challenging',
-  'app.locale.screen.misc.whatWillCarryForward': 'What I will carry forward',
+    'நீங்கள் சேமித்த தினசரி அமர்வுகள் இங்கே தோன்றும். கடந்த நாட்களைப் பார்க்க வேறொரு நாளைத் தேர்ந்தெடுக்கவும்.',
+  'app.locale.screen.misc.yourSession': 'உங்கள் அமர்வு',
+  'app.locale.screen.misc.howYouFeltBefore':
+    'முன்பு நீங்கள் எப்படி உணர்ந்தீர்கள்',
+  'app.locale.screen.misc.yourConversation': 'உங்கள் உரையாடல்',
+  'app.locale.screen.misc.yourMission': 'உங்கள் பணி',
+  'app.locale.screen.misc.yourReflections': 'உங்கள் சுயசிந்தனைகள்',
+  'app.locale.screen.misc.howYouFeltAfterwards':
+    'அதற்குப் பிறகு நீங்கள் எப்படி உணர்ந்தீர்கள்',
+  'app.locale.screen.misc.howCanWeHelp': 'நாங்கள் எவ்வாறு உதவலாம்?',
+  'app.locale.screen.misc.whatILearned': 'நான் கற்றுக்கொண்டது',
+  'app.locale.screen.misc.whatfeltMeaningful': 'அர்த்தமுள்ளதாக உணர்ந்தது',
+  'app.locale.screen.misc.whatWasChallenging': 'சவாலாக இருந்தது',
+  'app.locale.screen.misc.whatWillCarryForward':
+    'இனி நான் கடைப்பிடிக்கப் போவது',
   'app.locale.screen.misc.findAnswersGetSupport':
-    'Find answers, get support, and make the most of',
+    'பதில்களைக் கண்டறிந்து, ஆதரவைப் பெற்று, இதனை முழுமையாகப் பயன்படுத்துங்கள்',
   'app.locale.screen.misc.searchForHelp':
-    'Search for help, topics, or questions...',
-  'app.locale.screen.misc.popularTopics': 'Popular Topics',
+    'உதவி, தலைப்புகள் அல்லது கேள்விகளைத் தேடுங்கள்...',
+  'app.locale.screen.misc.popularTopics': 'பிரபலமான தலைப்புகள்',
   'app.locale.screen.misc.frequentlyAskedQuestions':
-    'Frequently Asked Questions',
+    'அடிக்கடி கேட்கப்படும் கேள்விகள்',
   'app.locale.screen.misc.noResultsFound':
-    'No results found. Try a different search or contact support.',
-  'app.locale.screen.misc.contactSupport': 'Contact Support',
-  'app.locale.screen.misc.isKhudSeFree': 'Is KhudSe free to use?',
+    'முடிவுகள் எதுவும் கிடைக்கவில்லை. வேறு தேடலை முயற்சிக்கவும் அல்லது ஆதரவுக் குழுவைத் தொடர்புகொள்ளவும்.',
+  'app.locale.screen.misc.contactSupport':
+    'ஆதரவுக் குழுவைத் தொடர்புகொள்ளுங்கள்',
+  'app.locale.screen.misc.isKhudSeFree': 'KhudSe பயன்படுத்த இலவசமா?',
   'app.locale.screen.misc.khudSeFreeAnswer':
-    'Yes, you can get started for free. Premium unlocks all journeys and insights.',
+    'ஆம், நீங்கள் இலவசமாகத் தொடங்கலாம். பிரீமியம் திட்டம் அனைத்து பயணங்களையும் நுண்ணறிவுகளையும் திறக்கும்.',
   'app.locale.screen.misc.howDoes90DayJourneyWork':
-    'How does the 90-day journey work?',
+    '90 நாள் பயணம் எவ்வாறு செயல்படுகிறது?',
   'app.locale.screen.misc.nine0DayJourneyAnswer':
-    'You follow a guided daily plan over 90 days, with check-ins and tasks that help you heal at your own pace.',
-  'app.locale.screen.misc.privacyQuestion': 'Is my data private and secure?',
+    '90 நாட்களுக்கு வழிகாட்டப்பட்ட தினசரித் திட்டத்தைப் பின்பற்றுவீர்கள். உங்கள் சொந்த வேகத்தில் மீண்டு வர உதவும் நிலைச் சரிபார்ப்புகளும் பணிகளும் இதில் உள்ளன.',
+  'app.locale.screen.misc.privacyQuestion':
+    'எனது தரவு தனிப்பட்டதாகவும் பாதுகாப்பாகவும் உள்ளதா?',
   'app.locale.screen.misc.privacyAnswer':
-    'Your data is encrypted and never sold. You can delete your account and data at any time.',
-  'app.locale.screen.misc.help': 'Help',
-  'app.locale.screen.misc.quickOverview': 'Quick Overview',
-  'app.locale.screen.misc.stepByStepGuide': 'Step-by-Step Guide',
-  'app.locale.screen.misc.proTip': 'Pro Tip',
-  'app.locale.screen.misc.wasThisHelpful': 'Was this helpful?',
-  'app.locale.screen.misc.yes': 'Yes',
-  'app.locale.screen.misc.no': 'No',
-  'app.locale.screen.misc.relatedArticles': 'Related Articles',
-  'app.locale.screen.misc.dayTrend': 'Day Trend',
-  'app.locale.screen.misc.overTheLast': 'over the last',
-  'app.locale.screen.misc.days': 'days',
-  'app.locale.screen.misc.chooseTrendRange': 'Choose trend range',
+    'உங்கள் தரவு குறியாக்கம் செய்யப்படுகிறது; அது ஒருபோதும் விற்கப்படாது. எப்போது வேண்டுமானாலும் உங்கள் கணக்கையும் தரவையும் நீக்கலாம்.',
+  'app.locale.screen.misc.help': 'உதவி',
+  'app.locale.screen.misc.quickOverview': 'விரைவான கண்ணோட்டம்',
+  'app.locale.screen.misc.stepByStepGuide': 'படிப்படியான வழிகாட்டி',
+  'app.locale.screen.misc.proTip': 'சிறந்த குறிப்பு',
+  'app.locale.screen.misc.wasThisHelpful': 'இது உங்களுக்கு உதவியாக இருந்ததா?',
+  'app.locale.screen.misc.yes': 'ஆம்',
+  'app.locale.screen.misc.no': 'இல்லை',
+  'app.locale.screen.misc.relatedArticles': 'தொடர்புடைய கட்டுரைகள்',
+  'app.locale.screen.misc.dayTrend': 'நாள் வாரியான போக்கு',
+  'app.locale.screen.misc.overTheLast': 'கடந்த',
+  'app.locale.screen.misc.days': 'நாட்களில்',
+  'app.locale.screen.misc.chooseTrendRange':
+    'போக்கிற்கான காலவரம்பைத் தேர்ந்தெடுக்கவும்',
   'app.locale.screen.misc.yourProgressWillAppearHere':
-    'Your progress will appear here',
-  'app.locale.screen.misc.title': 'Title',
-  'app.locale.screen.misc.enterJournalTitle': 'Enter Journal title',
-  'app.locale.screen.misc.content': 'Content',
-  'app.locale.screen.misc.characters': 'characters',
-  'app.locale.screen.misc.writeReflectHeal': 'Write. Reflect. Heal.',
+    'உங்கள் முன்னேற்றம் இங்கே தோன்றும்',
+  'app.locale.screen.misc.title': 'தலைப்பு',
+  'app.locale.screen.misc.enterJournalTitle':
+    'நாள்குறிப்பின் தலைப்பை உள்ளிடுங்கள்',
+  'app.locale.screen.misc.content': 'உள்ளடக்கம்',
+  'app.locale.screen.misc.characters': 'எழுத்துகள்',
+  'app.locale.screen.misc.writeReflectHeal':
+    'எழுதுங்கள். சிந்தியுங்கள். மீளுங்கள்.',
   'app.locale.screen.misc.yourThoughtsMatter':
-    'Your thoughts matter. Let it out, one step at a time.',
-  'app.locale.screen.misc.yourJournalEntries': 'Your Journal Entries',
-  'app.locale.screen.misc.viewAll': 'View all',
-  'app.locale.screen.misc.edit': 'Edit',
-  'app.locale.screen.misc.delete': 'Delete',
-  'app.locale.screen.misc.journal': 'Journal',
-  'app.locale.screen.misc.yourSafeSpace': 'Your safe space to heal and grow',
+    'உங்கள் எண்ணங்கள் முக்கியம். ஒவ்வொரு படியாக உங்கள் உணர்வுகளை வெளிப்படுத்துங்கள்.',
+  'app.locale.screen.misc.yourJournalEntries': 'உங்கள் நாள்குறிப்புப் பதிவுகள்',
+  'app.locale.screen.misc.viewAll': 'அனைத்தையும் பார்',
+  'app.locale.screen.misc.edit': 'திருத்து',
+  'app.locale.screen.misc.delete': 'நீக்கு',
+  'app.locale.screen.misc.journal': 'நாள்குறிப்பு',
+  'app.locale.screen.misc.yourSafeSpace':
+    'மீண்டு வளர்வதற்கான உங்கள் பாதுகாப்பான இடம்',
   'app.locale.screen.misc.whatSmallWinProudOfToday':
-    'What small win are you proud of today?',
+    'இன்று நீங்கள் பெருமைப்படும் சிறிய வெற்றி எது?',
   'app.locale.screen.misc.celebrateProgress':
-    'Celebrate the progress, no matter how small.',
-  'app.locale.screen.misc.connecting': 'Connecting...',
-  'app.locale.screen.misc.continueWithGoogle': 'Continue with Google',
+    'முன்னேற்றம் எவ்வளவு சிறியதாக இருந்தாலும் அதைக் கொண்டாடுங்கள்.',
+  'app.locale.screen.misc.connecting': 'இணைக்கப்படுகிறது...',
+  'app.locale.screen.misc.continueWithGoogle': 'Google மூலம் தொடரவும்',
   'app.locale.screen.misc.yourHealingJourneyStartsHere':
-    'Your healing journey starts here',
-  'app.locale.screen.misc.stayOnTrackWith': 'Stay on track with',
-  'app.locale.screen.misc.gentleReminders': 'gentle reminders',
+    'உங்கள் மீட்புப் பயணம் இங்கே தொடங்குகிறது',
+  'app.locale.screen.misc.stayOnTrackWith': 'இதன் மூலம் தொடர்ந்து பயணியுங்கள்',
+  'app.locale.screen.misc.gentleReminders': 'மென்மையான நினைவூட்டல்கள்',
   'app.locale.screen.misc.weWillSendYouReminders':
-    "We'll send you kind, timely reminders to help you reflect, heal and grow.",
-  'app.locale.screen.misc.gentleRemindersTitle': 'Gentle reminders',
+    'சிந்திக்கவும், மீளவும், வளரவும் உதவும் வகையில் சரியான நேரத்தில் மென்மையான நினைவூட்டல்களை அனுப்புவோம்.',
+  'app.locale.screen.misc.gentleRemindersTitle': 'மென்மையான நினைவூட்டல்கள்',
   'app.locale.screen.misc.gentleRemindersDescription':
-    'Would you like to receive gentle reminders? You can turn this off anytime in settings.',
-  'app.locale.screen.misc.maybeLater': 'Maybe later',
-  'app.locale.screen.misc.dailyCheckIns': 'Daily check-ins',
+    'மென்மையான நினைவூட்டல்களைப் பெற விரும்புகிறீர்களா? அமைப்புகளில் எப்போது வேண்டுமானாலும் இதை முடக்கலாம்.',
+  'app.locale.screen.misc.maybeLater': 'பிறகு பார்க்கலாம்',
+  'app.locale.screen.misc.dailyCheckIns': 'தினசரி நிலைச் சரிபார்ப்புகள்',
   'app.locale.screen.misc.dailyCheckInsDescription':
-    'A gentle nudge to reflect and feel seen, every day.',
-  'app.locale.screen.misc.stayConsistent': 'Stay consistent',
+    'ஒவ்வொரு நாளும் சிந்திக்கவும், உங்கள் உணர்வுகள் கவனிக்கப்படுகின்றன என்பதை உணரவும் ஒரு மென்மையான நினைவூட்டல்.',
+  'app.locale.screen.misc.stayConsistent': 'தொடர்ந்து செயல்படுங்கள்',
   'app.locale.screen.misc.stayConsistentDescription':
-    'Build healthy habits with small, meaningful reminders.',
-  'app.locale.screen.misc.youReInControl': "You're in control",
+    'சிறிய, அர்த்தமுள்ள நினைவூட்டல்கள் மூலம் ஆரோக்கியமான பழக்கங்களை உருவாக்குங்கள்.',
+  'app.locale.screen.misc.youReInControl': 'கட்டுப்பாடு உங்கள் கையில்',
   'app.locale.screen.misc.youReInControlDescription':
-    'Choose what you receive and when. You can change it anytime.',
+    'எதைப் பெற வேண்டும், எப்போது பெற வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும். எப்போது வேண்டுமானாலும் மாற்றலாம்.',
   'app.locale.screen.misc.pleaseEnterCompleteVerificationCode':
-    'Please enter the complete verification code.',
+    'முழுமையான சரிபார்ப்புக் குறியீட்டை உள்ளிடுங்கள்.',
   'app.locale.screen.misc.unlockYourCompleteWellnessJourney':
-    'Unlock Your Complete Wellness Journey',
-  'app.locale.screen.misc.wellness': 'Wellness',
-  'app.locale.screen.misc.journey': 'Journey',
+    'உங்கள் முழுமையான நலவாழ்வுப் பயணத்தைத் திறக்கவும்',
+  'app.locale.screen.misc.wellness': 'நலவாழ்வு',
+  'app.locale.screen.misc.journey': 'பயணம்',
   'app.locale.screen.misc.getPowerfulTools':
-    'Get powerful tools, deeper insights, and personalized support to heal, grow, and feel your best.',
+    'மீளவும், வளரவும், சிறந்த உணர்வைப் பெறவும் சக்திவாய்ந்த கருவிகள், ஆழமான நுண்ணறிவுகள் மற்றும் தனிப்பட்ட ஆதரவைப் பெறுங்கள்.',
   'app.locale.screen.misc.unableToVerifyPlan':
-    'Unable to verify your current plan.',
-  'app.locale.screen.misc.retry': 'Retry',
-  'app.locale.screen.misc.fullAccessFor': 'Full access for',
-  'app.locale.screen.misc.off': 'Off',
-  'app.locale.screen.misc.subscribed': 'Subscribed',
-  'app.locale.screen.misc.bestValue': 'Best Value',
-  'app.locale.screen.misc.everythingInPremium': 'Everything in Premium',
-  'app.locale.screen.misc.upgradeToPremium': 'Upgrade to Premium',
-  'app.locale.screen.misc.securePayment': 'Secure payment • Cancel anytime',
+    'உங்கள் தற்போதைய திட்டத்தைச் சரிபார்க்க முடியவில்லை.',
+  'app.locale.screen.misc.retry': 'மீண்டும் முயற்சி செய்',
+  'app.locale.screen.misc.fullAccessFor': 'முழு அணுகல்',
+  'app.locale.screen.misc.off': 'முடக்கப்பட்டுள்ளது',
+  'app.locale.screen.misc.subscribed': 'சந்தா பெற்றுள்ளீர்கள்',
+  'app.locale.screen.misc.bestValue': 'சிறந்த மதிப்பு',
+  'app.locale.screen.misc.everythingInPremium': 'பிரீமியத்தில் உள்ள அனைத்தும்',
+  'app.locale.screen.misc.upgradeToPremium': 'பிரீமியத்திற்கு மேம்படுத்துங்கள்',
+  'app.locale.screen.misc.securePayment':
+    'பாதுகாப்பான கட்டணம் • எப்போது வேண்டுமானாலும் ரத்துசெய்யலாம்',
   'app.locale.screen.misc.accessToAllPremiumJourneys':
-    'Access to all premium journeys',
+    'அனைத்து பிரீமியம் பயணங்களுக்குமான அணுகல்',
   'app.locale.screen.misc.personalizedAiCoaching':
-    'Personalized AI coaching & support',
+    'தனிப்பட்ட AI வழிகாட்டுதல் மற்றும் ஆதரவு',
   'app.locale.screen.misc.advancedMoodInsights':
-    'Advanced mood & recovery insights',
-  'app.locale.screen.misc.exportJournal': 'Export your journal and progress',
-  'app.locale.screen.misc.cancelAnytime': 'Cancel anytime',
-  'app.locale.screen.misc.madeWithLove': 'Made with 💜',
-  'app.locale.screen.misc.signOut': 'Sign Out',
-  'app.locale.screen.misc.signOutDescription': 'Sign out of your account',
-  'app.locale.screen.misc.achievements': 'Achievements',
-  'app.locale.screen.misc.currentJourney': 'Current Journey',
-  'app.locale.screen.misc.moodThisWeek': 'Mood This Week',
-  'app.locale.screen.misc.all': 'All',
-  'app.locale.screen.misc.before': 'Before',
-  'app.locale.screen.misc.after': 'After',
-  'app.locale.screen.misc.tasksCompleted': 'Tasks Completed',
-  'app.locale.screen.misc.dayStreak': 'Day Streak',
-  'app.locale.screen.misc.recoveryScore': 'Recovery Score',
-  'app.locale.screen.misc.type': 'Type',
-  'app.locale.screen.misc.toConfirm': 'to confirm',
-  'app.locale.screen.misc.deletingAccount': 'Deleting Account...',
-  'app.locale.screen.misc.permanentlyDeleteAccount':
-    'Permanently Delete Account',
-  'app.locale.screen.misc.keepMyAccount': 'Keep My Account',
-  'app.locale.screen.misc.areYouSure': 'Are you sure?',
+    'மேம்பட்ட மனநிலை மற்றும் மீட்பு நுண்ணறிவுகள்',
+  'app.locale.screen.misc.exportJournal':
+    'உங்கள் நாள்குறிப்பையும் முன்னேற்றத்தையும் ஏற்றுமதி செய்யுங்கள்',
+  'app.locale.screen.misc.cancelAnytime':
+    'எப்போது வேண்டுமானாலும் ரத்துசெய்யலாம்',
+  'app.locale.screen.misc.madeWithLove': '💜 அன்புடன் உருவாக்கப்பட்டது',
+  'app.locale.screen.misc.signOut': 'வெளியேறு',
+  'app.locale.screen.misc.signOutDescription':
+    'உங்கள் கணக்கிலிருந்து வெளியேறுங்கள்',
+  'app.locale.screen.misc.achievements': 'சாதனைகள்',
+  'app.locale.screen.misc.currentJourney': 'தற்போதைய பயணம்',
+  'app.locale.screen.misc.moodThisWeek': 'இந்த வார மனநிலை',
+  'app.locale.screen.misc.all': 'அனைத்தும்',
+  'app.locale.screen.misc.before': 'முன்பு',
+  'app.locale.screen.misc.after': 'பிறகு',
+  'app.locale.screen.misc.tasksCompleted': 'நிறைவு செய்த பணிகள்',
+  'app.locale.screen.misc.dayStreak': 'தொடர்ச்சியான நாட்கள்',
+  'app.locale.screen.misc.recoveryScore': 'மீட்பு மதிப்பெண்',
+  'app.locale.screen.misc.type': 'வகை',
+  'app.locale.screen.misc.toConfirm': 'உறுதிப்படுத்த',
+  'app.locale.screen.misc.deletingAccount': 'கணக்கு நீக்கப்படுகிறது...',
+  'app.locale.screen.misc.permanentlyDeleteAccount': 'கணக்கை நிரந்தரமாக நீக்கு',
+  'app.locale.screen.misc.keepMyAccount': 'எனது கணக்கை வைத்திருக்கவும்',
+  'app.locale.screen.misc.areYouSure': 'நிச்சயமாக விரும்புகிறீர்களா?',
   'app.locale.screen.misc.deletionWarning':
-    'Deleting your account is permanent and cannot be undone. All your data will be lost.',
-  'app.locale.screen.misc.memberSince': 'Member since',
-  'app.locale.screen.misc.whatWillBeDeleted': 'What Will Be Deleted',
+    'உங்கள் கணக்கை நீக்குவது நிரந்தரமானது; இதை மீண்டும் மாற்ற முடியாது. உங்கள் தரவு அனைத்தும் இழக்கப்படும்.',
+  'app.locale.screen.misc.memberSince': 'உறுப்பினரான தேதி',
+  'app.locale.screen.misc.whatWillBeDeleted': 'எவை நீக்கப்படும்',
   'app.locale.screen.misc.allJournalEntries':
-    'All journal entries & reflections',
+    'அனைத்து நாள்குறிப்புப் பதிவுகளும் சுயசிந்தனைகளும்',
   'app.locale.screen.misc.yourRecoveryProgress':
-    'Your recovery progress & stats',
-  'app.locale.screen.misc.achievementsAndStreaks': 'Achievements & streaks',
-  'app.locale.screen.misc.sessionHistory': 'Session history & AI conversations',
-  'app.locale.screen.misc.profileInformation': 'Profile information & settings',
-  'app.locale.screen.misc.basicInfo': 'Basic Info',
-  'app.locale.screen.misc.fullName': 'Full Name',
-  'app.locale.screen.misc.enterFullName': 'Enter your full name',
-  'app.locale.screen.misc.bio': 'Bio',
-  'app.locale.screen.misc.enterBio': 'Enter your bio',
-  'app.locale.screen.misc.contact': 'Contact',
-  'app.locale.screen.misc.mobileNumber': 'Mobile Number',
-  'app.locale.screen.misc.enterMobileNumber': 'Enter your mobile number',
-  'app.locale.screen.misc.emailAddress': 'Email Address',
-  'app.locale.screen.misc.personalDetails': 'Personal Details',
-  'app.locale.screen.misc.gender': 'Gender',
-  'app.locale.screen.misc.dateOfBirth': 'Date of Birth',
-  'app.locale.screen.misc.enterDateOfBirth': 'Enter your date of birth',
-  'app.locale.screen.misc.female': 'Female',
-  'app.locale.screen.misc.male': 'Male',
-  'app.locale.screen.misc.other': 'Other',
-  'app.locale.screen.misc.supportedFormats': 'JPG, PNG or GIF · Max 5MB',
-  'app.locale.screen.misc.saving': 'Saving...',
-  'app.locale.screen.misc.saveChanges': 'Save Changes',
-  'app.locale.screen.misc.dangerZone': 'Danger Zone',
-  'app.locale.screen.misc.deleteMyAccount': 'Delete my account',
-  'app.locale.screen.misc.goToProfileNow': 'Go to Profile Now',
-  'app.locale.screen.misc.editProfileAgain': 'Edit Profile Again',
-  'app.locale.screen.misc.whatWasUpdated': 'What Was Updated',
+    'உங்கள் மீட்பு முன்னேற்றமும் புள்ளிவிவரங்களும்',
+  'app.locale.screen.misc.achievementsAndStreaks': 'சாதனைகளும் தொடர்ச்சிகளும்',
+  'app.locale.screen.misc.sessionHistory': 'அமர்வு வரலாறும் AI உரையாடல்களும்',
+  'app.locale.screen.misc.profileInformation':
+    'சுயவிவரத் தகவல்களும் அமைப்புகளும்',
+  'app.locale.screen.misc.basicInfo': 'அடிப்படைத் தகவல்',
+  'app.locale.screen.misc.fullName': 'முழுப் பெயர்',
+  'app.locale.screen.misc.enterFullName': 'உங்கள் முழுப் பெயரை உள்ளிடுங்கள்',
+  'app.locale.screen.misc.bio': 'சுய அறிமுகம்',
+  'app.locale.screen.misc.enterBio': 'உங்கள் சுய அறிமுகத்தை உள்ளிடுங்கள்',
+  'app.locale.screen.misc.contact': 'தொடர்பு',
+  'app.locale.screen.misc.mobileNumber': 'கைபேசி எண்',
+  'app.locale.screen.misc.enterMobileNumber':
+    'உங்கள் கைபேசி எண்ணை உள்ளிடுங்கள்',
+  'app.locale.screen.misc.emailAddress': 'மின்னஞ்சல் முகவரி',
+  'app.locale.screen.misc.personalDetails': 'தனிப்பட்ட விவரங்கள்',
+  'app.locale.screen.misc.gender': 'பாலினம்',
+  'app.locale.screen.misc.dateOfBirth': 'பிறந்த தேதி',
+  'app.locale.screen.misc.enterDateOfBirth':
+    'உங்கள் பிறந்த தேதியை உள்ளிடுங்கள்',
+  'app.locale.screen.misc.female': 'பெண்',
+  'app.locale.screen.misc.male': 'ஆண்',
+  'app.locale.screen.misc.other': 'மற்றவை',
+  'app.locale.screen.misc.supportedFormats':
+    'JPG, PNG அல்லது GIF · அதிகபட்சம் 5MB',
+  'app.locale.screen.misc.saving': 'சேமிக்கப்படுகிறது...',
+  'app.locale.screen.misc.saveChanges': 'மாற்றங்களைச் சேமி',
+  'app.locale.screen.misc.dangerZone': 'ஆபத்துப் பகுதி',
+  'app.locale.screen.misc.deleteMyAccount': 'எனது கணக்கை நீக்கு',
+  'app.locale.screen.misc.goToProfileNow':
+    'இப்போது சுயவிவரத்திற்குச் செல்லுங்கள்',
+  'app.locale.screen.misc.editProfileAgain':
+    'மீண்டும் சுயவிவரத்தைத் திருத்துங்கள்',
+  'app.locale.screen.misc.whatWasUpdated': 'என்ன புதுப்பிக்கப்பட்டது',
   'app.locale.screen.misc.profileUpdatedSuccessfully':
-    'Profile Updated Successfully!',
+    'சுயவிவரம் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது!',
   'app.locale.screen.misc.profileUpdateDescription':
-    "Your profile is all set. Everything looks great — you're ready to dive in.",
-  'app.locale.screen.misc.seconds': 'seconds',
-  'app.locale.screen.misc.redirectingToProfile': 'Redirecting to Profile...',
-  'app.locale.screen.misc.profile': 'Profile',
-  'app.locale.screen.misc.your': 'Your',
+    'உங்கள் சுயவிவரம் தயாராக உள்ளது. அனைத்தும் சரியாக உள்ளன — நீங்கள் தொடங்கத் தயாராக இருக்கிறீர்கள்.',
+  'app.locale.screen.misc.seconds': 'விநாடிகள்',
+  'app.locale.screen.misc.redirectingToProfile':
+    'சுயவிவரத்திற்கு மாற்றப்படுகிறது...',
+  'app.locale.screen.misc.profile': 'சுயவிவரம்',
+  'app.locale.screen.misc.your': 'உங்கள்',
   'app.locale.screen.misc.trackYourProgress':
-    'Track your progress, celebrate milestones, and stay motivated on your journey.',
-  'app.locale.screen.misc.unlocked': 'Unlocked',
+    'உங்கள் முன்னேற்றத்தைக் கண்காணித்து, சாதனைகளைக் கொண்டாடி, உங்கள் பயணத்தில் ஊக்கத்துடன் இருங்கள்.',
+  'app.locale.screen.misc.unlocked': 'திறக்கப்பட்டது',
   'app.locale.screen.misc.unlockedEverything':
-    'You unlocked everything. Amazing!',
-  'app.locale.screen.misc.youre': "You're",
-  'app.locale.screen.misc.ofTheWayThere': 'of the way there! Keep going!',
-  'app.locale.screen.misc.enjoying': 'Enjoying',
+    'நீங்கள் அனைத்தையும் திறந்துவிட்டீர்கள். அருமை!',
+  'app.locale.screen.misc.youre': 'நீங்கள்',
+  'app.locale.screen.misc.ofTheWayThere':
+    'பாதையை அடைந்துவிட்டீர்கள்! தொடர்ந்து செல்லுங்கள்!',
+  'app.locale.screen.misc.enjoying': 'பயன்படுத்தி மகிழ்கிறீர்களா',
   'app.locale.screen.misc.feedbackDescription':
-    'Your feedback helps us make the app better for you.',
-  'app.locale.screen.misc.tapAStarToRate': 'Tap a star to rate',
+    'உங்கள் கருத்துகள் இந்தச் செயலியை உங்களுக்கு மேலும் சிறப்பாக மாற்ற உதவுகின்றன.',
+  'app.locale.screen.misc.tapAStarToRate':
+    'மதிப்பிட ஒரு நட்சத்திரத்தைத் தட்டவும்',
   'app.locale.screen.misc.feedbackPlaceholder':
-    'Tell us what you like or how we can improve (optional)',
-  'app.locale.screen.misc.submitRating': 'Submit Rating',
-  'app.locale.screen.misc.yourJourneySummary': 'Your Journey Summary',
-  'app.locale.screen.misc.daysActive': 'Days Active',
-  'app.locale.screen.misc.journalEntries': 'Journal Entries',
-  'app.locale.screen.misc.reflections': 'Reflections',
-  'app.locale.screen.misc.overall': 'Overall',
-  'app.locale.screen.misc.youreDoingIncredible': "You're doing incredible",
-  'app.locale.screen.misc.keepShowingUp': 'Keep showing up for yourself.',
+    'உங்களுக்கு எது பிடித்திருக்கிறது அல்லது எதை மேம்படுத்தலாம் என்பதைச் சொல்லுங்கள் (விருப்பத்தேர்வு)',
+  'app.locale.screen.misc.submitRating': 'மதிப்பீட்டைச் சமர்ப்பி',
+  'app.locale.screen.misc.yourJourneySummary': 'உங்கள் பயணத்தின் சுருக்கம்',
+  'app.locale.screen.misc.daysActive': 'செயல்பட்ட நாட்கள்',
+  'app.locale.screen.misc.journalEntries': 'நாள்குறிப்புப் பதிவுகள்',
+  'app.locale.screen.misc.reflections': 'சுயசிந்தனைகள்',
+  'app.locale.screen.misc.overall': 'ஒட்டுமொத்தம்',
+  'app.locale.screen.misc.youreDoingIncredible':
+    'நீங்கள் அற்புதமாகச் செயல்படுகிறீர்கள்',
+  'app.locale.screen.misc.keepShowingUp':
+    'உங்களுக்காகத் தொடர்ந்து முயற்சி செய்யுங்கள்.',
   'app.locale.screen.misc.healingIsntLinear':
-    "Healing isn't linear, but every step forward matters. Keep going!",
-  'app.locale.screen.misc.recoveryProgress': 'Recovery Progress',
+    'மீட்பு என்பது நேர்கோட்டுப் பயணம் அல்ல. ஆனால் முன்னோக்கி எடுத்து வைக்கும் ஒவ்வொரு அடியும் முக்கியமானது. தொடர்ந்து செல்லுங்கள்!',
+  'app.locale.screen.misc.recoveryProgress': 'மீட்பு முன்னேற்றம்',
   'app.locale.screen.misc.trackYourHealingJourney':
-    'Track your healing journey',
-  'app.locale.screen.misc.recoveryScoreOverTime': 'Recovery Score Over Time',
+    'உங்கள் மீட்புப் பயணத்தைக் கண்காணியுங்கள்',
+  'app.locale.screen.misc.recoveryScoreOverTime':
+    'காலப்போக்கில் மீட்பு மதிப்பெண்',
   'app.locale.screen.misc.recoveryScoreDescription':
-    'Your healing and resilience progress.',
-  'app.locale.screen.misc.inThisPeriod': 'in this period',
-  'app.locale.screen.misc.loadingRecoveryScores': 'Loading recovery scores...',
+    'உங்கள் மனநல மீட்பும் மன உறுதியும் அடையும் முன்னேற்றம்.',
+  'app.locale.screen.misc.inThisPeriod': 'இந்தக் காலகட்டத்தில்',
+  'app.locale.screen.misc.loadingRecoveryScores':
+    'மீட்பு மதிப்பெண்கள் ஏற்றப்படுகின்றன...',
   'app.locale.screen.misc.unableToLoadRecoveryScores':
-    'Unable to load recovery scores. Select a range to retry.',
+    'மீட்பு மதிப்பெண்களை ஏற்ற முடியவில்லை. மீண்டும் முயற்சிக்க ஒரு காலவரம்பைத் தேர்ந்தெடுக்கவும்.',
   'app.locale.screen.misc.recoveryProgressPlaceholder':
-    'Your recovery progress will appear here.',
-  'app.locale.screen.misc.timeRange': 'Time range',
-  'app.locale.screen.misc.customRange': 'Custom Range',
+    'உங்கள் மீட்பு முன்னேற்றம் இங்கே தோன்றும்.',
+  'app.locale.screen.misc.timeRange': 'காலவரம்பு',
+  'app.locale.screen.misc.customRange': 'விருப்பக் காலவரம்பு',
   'app.locale.screen.misc.enterDateRange':
-    'Enter the date range you want to view.',
-  'app.locale.screen.misc.startDate': 'Start Date',
-  'app.locale.screen.misc.endDate': 'End Date',
-  'app.locale.screen.misc.applyRange': 'Apply Range',
-  'app.locale.screen.misc.earnRewards': 'Earn Rewards',
-  'app.locale.screen.misc.together': 'Together 🎁',
-  'app.locale.screen.misc.inviteFriendsToJoin': 'Invite friends to join',
+    'நீங்கள் பார்க்க விரும்பும் தேதிகளின் வரம்பை உள்ளிடுங்கள்.',
+  'app.locale.screen.misc.startDate': 'தொடக்க தேதி',
+  'app.locale.screen.misc.endDate': 'முடிவு தேதி',
+  'app.locale.screen.misc.applyRange': 'காலவரம்பைப் பயன்படுத்து',
+  'app.locale.screen.misc.earnRewards': 'வெகுமதிகளைப் பெறுங்கள்',
+  'app.locale.screen.misc.together': 'ஒன்றாக 🎁',
+  'app.locale.screen.misc.inviteFriendsToJoin': 'சேர நண்பர்களை அழைக்கவும்',
   'app.locale.screen.misc.andEarnFreeDailySessions':
-    'and earn free daily sessions for both of you.',
-  'app.locale.screen.misc.howItWorks': 'How It Works',
-  'app.locale.screen.misc.yourRewards': 'Your Rewards',
-  'app.locale.screen.misc.referralProgress': 'Referral Progress',
-  'app.locale.screen.misc.referralsRewarded': 'referrals rewarded',
-  'app.locale.screen.misc.inviteFriends': 'Invite Friends',
-  'app.locale.screen.misc.share': 'Share',
+    'மேலும் இருவருக்கும் இலவச தினசரி அமர்வுகளைப் பெறுங்கள்.',
+  'app.locale.screen.misc.howItWorks': 'இது எவ்வாறு செயல்படுகிறது',
+  'app.locale.screen.misc.yourRewards': 'உங்கள் வெகுமதிகள்',
+  'app.locale.screen.misc.referralProgress': 'பரிந்துரை முன்னேற்றம்',
+  'app.locale.screen.misc.referralsRewarded': 'வெகுமதி பெற்ற பரிந்துரைகள்',
+  'app.locale.screen.misc.inviteFriends': 'நண்பர்களை அழைக்கவும்',
+  'app.locale.screen.misc.share': 'பகிர்',
   'app.locale.screen.misc.sendYourReferralLinkOrCode':
-    'Send your referral link or code',
-  'app.locale.screen.misc.theyJoin': 'They Join',
+    'உங்கள் பரிந்துரை இணைப்பு அல்லது குறியீட்டை அனுப்புங்கள்',
+  'app.locale.screen.misc.theyJoin': 'அவர்கள் இணைகிறார்கள்',
   'app.locale.screen.misc.theyJoinSubtitle':
-    'Your friend signs up with your code',
-  'app.locale.screen.misc.youBothEarn': 'You Both Earn',
+    'உங்கள் நண்பர் உங்கள் குறியீட்டைப் பயன்படுத்திப் பதிவு செய்கிறார்',
+  'app.locale.screen.misc.youBothEarn': 'இருவரும் வெகுமதி பெறுவீர்கள்',
   'app.locale.screen.misc.theyFinishFirstDailySession':
-    'They finish their first daily session and you both get rewarded',
-  'app.locale.screen.misc.forYou': 'For You',
-  'app.locale.screen.misc.freeDailySession': 'Free Daily Session',
-  'app.locale.screen.misc.forThem': 'For Them',
-  'app.locale.screen.misc.friendHas': 'friend has',
-  'app.locale.screen.misc.friendsHave': 'friends have',
+    'அவர்கள் முதல் தினசரி அமர்வை நிறைவு செய்ததும் இருவருக்கும் வெகுமதி கிடைக்கும்',
+  'app.locale.screen.misc.forYou': 'உங்களுக்கு',
+  'app.locale.screen.misc.freeDailySession': 'இலவச தினசரி அமர்வு',
+  'app.locale.screen.misc.forThem': 'அவர்களுக்கு',
+  'app.locale.screen.misc.friendHas': 'நண்பருக்கு உள்ளது',
+  'app.locale.screen.misc.friendsHave': 'நண்பர்களுக்கு உள்ளது',
   'app.locale.screen.misc.joinedOnceTheyCompleteTheirFirstDailySessionYouBothEarn':
-    'joined — once they complete their first daily session, you both earn',
-  'app.locale.screen.misc.youveEarned': "You've earned",
-  'app.locale.screen.misc.for': 'for',
-  'app.locale.screen.misc.yourRewardedReferral': 'your rewarded referral',
-  'app.locale.screen.misc.eachOfYour': 'each of your',
-  'app.locale.screen.misc.rewardedReferrals': 'rewarded referrals',
+    'இணைந்துள்ளனர் — அவர்கள் முதல் தினசரி அமர்வை நிறைவு செய்ததும் இருவரும் வெகுமதி பெறுவீர்கள்',
+  'app.locale.screen.misc.youveEarned': 'நீங்கள் பெற்றுள்ளீர்கள்',
+  'app.locale.screen.misc.for': 'இதற்காக',
+  'app.locale.screen.misc.yourRewardedReferral':
+    'உங்கள் வெகுமதி பெற்ற பரிந்துரை',
+  'app.locale.screen.misc.eachOfYour': 'உங்களின் ஒவ்வொரு',
+  'app.locale.screen.misc.rewardedReferrals': 'வெகுமதி பெற்ற பரிந்துரைகள்',
   'app.locale.screen.misc.inviteFriendsEarnTogether':
-    'Invite friends — each one who joins and completes their first daily session earns you both',
-  'app.locale.screen.misc.referAFriend': 'Refer a Friend',
+    'நண்பர்களை அழையுங்கள் — இணைந்து முதல் தினசரி அமர்வை நிறைவு செய்யும் ஒவ்வொரு நண்பரும் உங்கள் இருவருக்கும் வெகுமதியைப் பெற்றுத் தருவார்',
+  'app.locale.screen.misc.referAFriend': 'நண்பரைப் பரிந்துரைக்கவும்',
   'app.locale.screen.misc.inviteYourFriendsTo':
-    'Invite your friends to {APP_DISPLAY_NAME}',
+    'உங்கள் நண்பர்களை {APP_DISPLAY_NAME} செயலிக்கு அழைக்கவும்',
   'app.locale.screen.misc.andSupportEachOthersWellnessJourney':
-    "and support each other's wellness journey.",
-  'app.locale.screen.misc.yourReferralLink': 'Your Referral Link',
+    'மேலும் ஒருவருக்கொருவர் நலவாழ்வுப் பயணத்தில் ஆதரவளிக்கவும்.',
+  'app.locale.screen.misc.yourReferralLink': 'உங்கள் பரிந்துரை இணைப்பு',
   'app.locale.screen.misc.shareThisLinkOrCodeWithYourFriends':
-    'Share this link or code with your friends.',
-  'app.locale.screen.misc.copyReferralLink': 'Copy referral link',
-  'app.locale.screen.misc.or': 'or',
-  'app.locale.screen.misc.referralCode': 'Referral Code',
-  'app.locale.screen.misc.copyReferralCode': 'Copy referral code',
-  'app.locale.screen.misc.referralRewards': 'Referral Rewards',
+    'இந்த இணைப்பு அல்லது குறியீட்டை உங்கள் நண்பர்களுடன் பகிருங்கள்.',
+  'app.locale.screen.misc.copyReferralLink': 'பரிந்துரை இணைப்பை நகலெடு',
+  'app.locale.screen.misc.or': 'அல்லது',
+  'app.locale.screen.misc.referralCode': 'பரிந்துரைக் குறியீடு',
+  'app.locale.screen.misc.copyReferralCode': 'பரிந்துரைக் குறியீட்டை நகலெடு',
+  'app.locale.screen.misc.referralRewards': 'பரிந்துரை வெகுமதிகள்',
   'app.locale.screen.misc.referralRewardsSubtitle':
-    'You both earn a free daily session when your friend completes their first session.',
+    'உங்கள் நண்பர் முதல் அமர்வை நிறைவு செய்யும்போது இருவருக்கும் ஒரு இலவச தினசரி அமர்வு கிடைக்கும்.',
   'app.locale.screen.misc.pleaseWaitLoadingYourReferralCode':
-    'Please wait loading your referral code...',
-  'app.locale.screen.misc.language': 'Language',
-  'app.locale.screen.misc.theme': 'Theme',
-  'app.locale.screen.misc.makeIt': 'Make it',
-  'app.locale.screen.misc.yours': 'yours',
+    'காத்திருக்கவும், உங்கள் பரிந்துரைக் குறியீடு ஏற்றப்படுகிறது...',
+  'app.locale.screen.misc.language': 'மொழி',
+  'app.locale.screen.misc.theme': 'தோற்றம்',
+  'app.locale.screen.misc.makeIt': 'உங்களுக்கேற்றதாக',
+  'app.locale.screen.misc.yours': 'மாற்றிக்கொள்ளுங்கள்',
   'app.locale.screen.misc.customizeYourKhudSeExperience':
-    'Customize your KhudSe experience',
-  'app.locale.screen.misc.preferences': 'Preferences',
-  'app.locale.screen.misc.yourJourneyYourWay': 'Your journey, your way',
+    'உங்கள் KhudSe அனுபவத்தைத் தனிப்பயனாக்குங்கள்',
+  'app.locale.screen.misc.preferences': 'விருப்பத்தேர்வுகள்',
+  'app.locale.screen.misc.yourJourneyYourWay': 'உங்கள் பயணம், உங்கள் வழியில்',
   'app.locale.screen.misc.pickLanguageAndLook':
-    'Pick the language and look that feel most comfortable as you move forward.',
-  'app.locale.screen.misc.unlockAllJourneys': 'Unlock all journeys.',
-  'app.locale.screen.misc.recovery': 'Recovery',
-  'app.locale.screen.recoveryStartsTodayScreen.daysCaps': 'Days',
+    'முன்னேறிச் செல்லும்போது உங்களுக்கு மிகவும் வசதியாக இருக்கும் மொழியையும் தோற்றத்தையும் தேர்ந்தெடுக்கவும்.',
+  'app.locale.screen.misc.unlockAllJourneys':
+    'அனைத்து பயணங்களையும் திறக்கவும்.',
+  'app.locale.screen.misc.recovery': 'மீட்பு',
+  'app.locale.screen.recoveryStartsTodayScreen.daysCaps': 'நாட்கள்',
 
   // form error messages
-  'app.locale.formError.messageRequired': 'Message is required',
-  'app.locale.formError.messageTooShort': 'Message too short',
-  'app.locale.formError.invalidEmail': 'Invalid email',
-  'app.locale.formError.nameRequired': 'Name is required',
-  'app.locale.formError.nameTooShort': 'Name too short',
-  'app.locale.formError.passwordRequired': 'Password is required',
+  'app.locale.formError.messageRequired': 'செய்தி அவசியம்',
+  'app.locale.formError.messageTooShort': 'செய்தி மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.invalidEmail': 'தவறான மின்னஞ்சல் முகவரி',
+  'app.locale.formError.nameRequired': 'பெயர் அவசியம்',
+  'app.locale.formError.nameTooShort': 'பெயர் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.passwordRequired': 'கடவுச்சொல் அவசியம்',
   'app.locale.formError.passwordTooShort':
-    'Password must be at least 8 characters long',
+    'கடவுச்சொல் குறைந்தது 8 எழுத்துகளைக் கொண்டிருக்க வேண்டும்',
   'app.locale.formError.passwordTooLong':
-    'Password must not exceed 20 characters',
+    'கடவுச்சொல் 20 எழுத்துகளுக்கு மேல் இருக்கக்கூடாது',
   'app.locale.formError.passwordUppercase':
-    'Password must contain at least one uppercase letter',
+    'கடவுச்சொல்லில் குறைந்தது ஒரு பெரிய எழுத்து இருக்க வேண்டும்',
   'app.locale.formError.passwordLowercase':
-    'Password must contain at least one lowercase letter',
+    'கடவுச்சொல்லில் குறைந்தது ஒரு சிறிய எழுத்து இருக்க வேண்டும்',
   'app.locale.formError.passwordNumber':
-    'Password must contain at least one number',
+    'கடவுச்சொல்லில் குறைந்தது ஒரு எண் இருக்க வேண்டும்',
   'app.locale.formError.passwordSpecialChar':
-    'Password must contain at least one special character',
-  'app.locale.formError.passwordsMustMatch': 'Passwords must match',
-  'app.locale.formError.titleRequired': 'Title is required',
-  'app.locale.formError.titleTooShort': 'Title too short',
-  'app.locale.formError.contentRequired': 'Content is required',
-  'app.locale.formError.contentTooShort': 'Content too short',
-  'app.locale.formError.realizationRequired': 'Realization is required',
-  'app.locale.formError.realizationTooShort': 'Realization too short',
-  'app.locale.formError.feelingRequired': 'Feeling is required',
-  'app.locale.formError.feelingTooShort': 'Feeling too short',
-  'app.locale.formError.needRequired': 'Need is required',
-  'app.locale.formError.needTooShort': 'Need too short',
-  'app.locale.formError.actionRequired': 'Action is required',
-  'app.locale.formError.actionTooShort': 'Action too short',
-  'app.locale.formError.userMessageRequired': 'User Message is required',
-  'app.locale.formError.userMessageTooShort': 'User Message too short',
-  'app.locale.formError.answerRequired': 'Answer is required',
-  'app.locale.formError.answerTooShort': 'Answer too short',
-  'app.locale.formError.displayNameRequired': 'Display name is required',
-  'app.locale.formError.displayNameTooShort': 'Display name too short',
-  'app.locale.formError.displayNameTooLong': 'Display name too long',
-  'app.locale.formError.phoneTooLong': 'Phone number too long',
-  'app.locale.formError.otpRequired': 'OTP field is required',
+    'கடவுச்சொல்லில் குறைந்தது ஒரு சிறப்பு எழுத்து இருக்க வேண்டும்',
+  'app.locale.formError.passwordsMustMatch':
+    'கடவுச்சொற்கள் ஒன்றாக இருக்க வேண்டும்',
+  'app.locale.formError.titleRequired': 'தலைப்பு அவசியம்',
+  'app.locale.formError.titleTooShort': 'தலைப்பு மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.contentRequired': 'உள்ளடக்கம் அவசியம்',
+  'app.locale.formError.contentTooShort': 'உள்ளடக்கம் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.realizationRequired': 'உணர்தல் அவசியம்',
+  'app.locale.formError.realizationTooShort': 'உணர்தல் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.feelingRequired': 'உணர்வு அவசியம்',
+  'app.locale.formError.feelingTooShort': 'உணர்வு மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.needRequired': 'தேவை அவசியம்',
+  'app.locale.formError.needTooShort': 'தேவை மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.actionRequired': 'செயல் அவசியம்',
+  'app.locale.formError.actionTooShort': 'செயல் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.userMessageRequired': 'பயனர் செய்தி அவசியம்',
+  'app.locale.formError.userMessageTooShort':
+    'பயனர் செய்தி மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.answerRequired': 'பதில் அவசியம்',
+  'app.locale.formError.answerTooShort': 'பதில் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.displayNameRequired': 'காட்சிப் பெயர் அவசியம்',
+  'app.locale.formError.displayNameTooShort':
+    'காட்சிப் பெயர் மிகவும் சிறியதாக உள்ளது',
+  'app.locale.formError.displayNameTooLong':
+    'காட்சிப் பெயர் மிகவும் நீளமாக உள்ளது',
+  'app.locale.formError.phoneTooLong': 'தொலைபேசி எண் மிகவும் நீளமாக உள்ளது',
+  'app.locale.formError.otpRequired': 'OTP புலம் அவசியம்',
+
+  // setting menu
+  'app.locale.settingMenu.profile': 'சுயவிவரம்',
+  'app.locale.settingMenu.settings': 'அமைப்புகள்',
+  'app.locale.settingMenu.rateUs': 'எங்களுக்கு மதிப்பீடு வழங்குங்கள்',
+  'app.locale.settingMenu.referToFriend': 'உங்கள் நண்பரிடம் பரிந்துரைக்கவும்',
+  'app.locale.settingMenu.help': 'உதவி',
+  'app.locale.settingMenu.signOut': 'வெளியேறவும்',
+
+  // route and navigation locale
+  'app.locale.route.home': 'ஹோம்',
 };
 
 export default taLanguage;
