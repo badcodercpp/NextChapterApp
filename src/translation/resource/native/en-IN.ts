@@ -914,6 +914,97 @@ export const enLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'Home',
+  'app.locale.route.aiCoachChat': 'AI Coach Chat',
+  'app.locale.route.aiCoachChat.subtitle':
+    'Your 24/7 support, always here for you',
+  'app.locale.route.dailySession': 'Daily Session',
+  'app.locale.route.dailySession.followUpConversation':
+    'Follow-up Conversation',
+  'app.locale.route.dailySession.missionDetail': 'Mission Detail',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'Unable to refresh journey progress',
+  'app.locale.route.dailySession.sessionHistory': 'Session History',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'Look back on your healing journey',
+  'app.locale.route.help': 'Help',
+  'app.locale.route.journal': 'Journal',
+  'app.locale.route.journal.subtitle': 'Your safe space to heal and grow',
+  'app.locale.route.journal.history': 'Journals',
+  'app.locale.route.journal.history.subtitle': 'Your journal histories',
+  'app.locale.route.landing': 'Landing',
+  'app.locale.route.whatBringsYouHere': 'What brings you here?',
+  'app.locale.route.howLongHasItBeen': 'How long has it been?',
+  'app.locale.route.howAreYouFeeling': 'How are you feeling today?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'What would you like help with?',
+  'app.locale.route.meetYourAI': 'Meet Your AI Companion',
+  'app.locale.route.createAccount': 'Create account',
+  'app.locale.route.reminder': 'Reminder',
+  'app.locale.route.recoveryStartsToday': 'Recovery starts today',
+  'app.locale.route.login': 'Login',
+  'app.locale.route.createPassword': 'Create password',
+  'app.locale.route.verifyEmail': 'Verify email',
+  'app.locale.route.forgotPassword': 'Forgot password',
+  'app.locale.route.verifyIdentity': 'Verify identity',
+  'app.locale.route.createForgotPassword': 'Create New Password',
+  'app.locale.route.goPremium': 'Go Premium',
+  'app.locale.route.profile': 'Profile',
+  'app.locale.route.editProfile': 'Edit Profile',
+  'app.locale.route.deleteProfile': 'Delete Profile',
+  'app.locale.route.editProfileSuccess': 'Edit Profile Success',
+  'app.locale.route.achievements': 'Achievements',
+  'app.locale.route.shareRecoveryProgress': 'Share recovery progress',
+  'app.locale.route.recoveryProgress': 'Recovery Progress',
+  'app.locale.route.recoveryProgress.subtitle': 'Track your healing journey',
+  'app.locale.route.referToFriend': 'Refer a Friend',
+  'app.locale.route.referralRewards': 'Referral Rewards',
+  'app.locale.route.settings': 'Settings',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'Please wait while AI replies to your message ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'Please wait starting your mission ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'Please wait completing your mission ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'Please wait creating answer record ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'Please wait while we generate report for your recovery progress...',
+  'app.locale.modal.shareRecoveryProgressPdf': 'Share Recovery Progress PDF',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    "Please provide follow-up for today's question",
+  'app.locale.toast.pleaseProvideAllFollowup':
+    "Please provide all follow-up for today's question",
+  'app.locale.toast.somethingWentWrong': 'Something went wrong',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'Something went wrong, Please try again later',
+  'app.locale.toast.pleaseProvideAnswer':
+    "Please provide answer for today's question",
+  'app.locale.toast.thanksForYourFeedback': 'Thanks for your feedback!',
+  'app.locale.toast.sorryAboutThat':
+    'Sorry about that. Contact support for help.',
+  'app.locale.toast.pleaseSelectYourMood': 'Please select your mood',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'Please provide required field value',
+  'app.locale.toast.pleaseLoginToContinue': 'Please login to continue',
+  'app.locale.toast.failedToUpdateProfile': 'Failed to update profile',
+  'app.locale.toast.targetViewNotReady': 'Target view is not ready.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'Could not generate or share the PDF.',
+  'app.locale.toast.unableToOpenShareSheet': 'Unable to open the share sheet',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'Copied to clipboard successfully',
+  'app.locale.toast.referralRewarded':
+    'A referral is rewarded when your friend signs up with your link or code and completes their first daily session. You both earn {rewardText} for each rewarded referral.',
+  'app.locale.toast.languageUpdateFailed': 'Language update failed',
+  'app.locale.toast.themeUpdateFailed': 'Theme update failed',
+  'app.locale.toast.startingGoogleSignIn': 'Starting google sign-in...',
+  'app.locale.toast.premiumPlanExpired':
+    'Your premium plan expired please subscribe to premium plan to continue',
+  'app.locale.toast.freeTrialExpired':
+    'Your free trial expired please subscribe to premium plan to continue',
 };
 
 export default enLanguage;

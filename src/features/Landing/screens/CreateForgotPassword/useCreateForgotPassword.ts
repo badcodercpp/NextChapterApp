@@ -13,6 +13,7 @@ import { MasterFormData } from '@/form/types';
 import { createForgotPasswordSchema } from '@/form';
 import { showToast } from '@/components';
 import { useResetForgottenPasswordMutation } from '@/__generated__/graphql';
+import { useTranslation } from 'react-i18next';
 
 type RecoveryStartsTodayProp = RouteProp<
   LandingStackParamList,
@@ -52,6 +53,7 @@ export function getPasswordStrength(password: string): PasswordStrengthResult {
 export const useCreateForgotPassword = () => {
   const [isPending, setIsPending] = useState<boolean>(false);
   const [showPassword, setShowPassword] = useState<boolean>(false);
+  const { t } = useTranslation();
 
   const [showConfirmPassword, setShowConfirmPassword] =
     useState<boolean>(false);
@@ -82,7 +84,7 @@ export const useCreateForgotPassword = () => {
 
   const submitCreateForgotPassword = useCallback(async () => {
     if (!resetToken) {
-      showToast('Something went wrong', 'error');
+      showToast(t('app.locale.toast.somethingWentWrong'), 'error');
       return;
     }
     setIsPending(true);
@@ -120,6 +122,7 @@ export const useCreateForgotPassword = () => {
     resetToken,
     password,
     confirmPassword,
+    t,
     setError,
     clearErrors,
     triggerResetForgottenPasswordMutation,

@@ -36,11 +36,10 @@ export function RateUsScreen() {
   const onPrimary = useCSSVariable('--color-on-primary-v2');
   const placeholderColor = useCSSVariable('--color-text-muted-v2');
   const starColor = useCSSVariable('--color-link-v2');
-
   const { t } = useTranslation();
 
   const handleSubmit = () => {
-    showToast('Thanks for your feedback!', 'success');
+    showToast(t('app.locale.screen.misc.thanksForYourFeedback'), 'success');
     setRating(0);
     setFeedback('');
     if (navigation.canGoBack()) {

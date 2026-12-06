@@ -9,12 +9,14 @@ import React from 'react';
 import { View } from 'react-native';
 import { useAIChatBootstrap } from '@/features/AIChat/hooks/useAIChatBootstrap';
 import { useAIChatSendMessageBootstrap } from '@/features/AIChat/hooks/useAIChatSendMessageBootstrap';
+import { useTranslation } from 'react-i18next';
 
 export function AIChatScreen() {
   useAIChatBootstrap();
 
   const { sendAiChatMessage, isBootstrapPending } =
     useAIChatSendMessageBootstrap();
+  const { t } = useTranslation();
 
   return (
     <AppAuthenticatedLayout noBottomPadding withoutScrollView>
@@ -38,7 +40,7 @@ export function AIChatScreen() {
       </View>
       <AppLoadingModal
         visible={isBootstrapPending}
-        message="Please wait while ai reply your message ..."
+        message={t('app.locale.modal.pleaseWaitWhileAIReplies')}
       />
     </AppAuthenticatedLayout>
   );

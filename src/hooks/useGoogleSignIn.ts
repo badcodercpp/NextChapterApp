@@ -20,6 +20,7 @@ import { useDeviceInfoSessionPayload } from './useDeviceInfoSessionPayload';
 import { useDispatch } from 'react-redux';
 import { useFormContext } from 'react-hook-form';
 import { useNavigation } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 
 const useGoogleSignIn = () => {
   const [isAuthCallStarted, setIsAuthCallStarted] = useState<boolean>(false);
@@ -28,6 +29,7 @@ const useGoogleSignIn = () => {
   const navigation = useNavigation<LandingNavigationProp>();
   const dispatch = useDispatch<AppDispatch>();
   const { getValues } = useFormContext<MasterFormData>();
+  const { t } = useTranslation();
 
   const [
     googleLogin,
@@ -49,7 +51,7 @@ const useGoogleSignIn = () => {
 
   const doGoogleSignIn = useCallback(async () => {
     setIsAuthCallStarted(true);
-    showToast('Starting google sign-in...', 'info');
+    showToast(t('app.locale.toast.startingGoogleSignIn'), 'info');
 
     try {
       await GoogleSignin.hasPlayServices();
@@ -107,7 +109,7 @@ const useGoogleSignIn = () => {
     } finally {
       setIsAuthCallStarted(false);
     }
-  }, [dispatch, getDeviceInfoSessionPayload, googleLogin]);
+  }, [dispatch, getDeviceInfoSessionPayload, googleLogin, t]);
 
   const doGoogleOnboard = useCallback(async () => {
     try {

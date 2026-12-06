@@ -985,6 +985,104 @@ export const taLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'ஹோம்',
+  'app.locale.route.aiCoachChat': 'AI பயிற்சியாளர் உரையாடல்',
+  'app.locale.route.aiCoachChat.subtitle':
+    'உங்களுக்காக எப்போதும், 24/7 துணையாக இருக்கிறோம்',
+  'app.locale.route.dailySession': 'தினசரி அமர்வு',
+  'app.locale.route.dailySession.followUpConversation': 'தொடர் உரையாடல்',
+  'app.locale.route.dailySession.missionDetail': 'பணி விவரங்கள்',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'உங்கள் பயண முன்னேற்றத்தைப் புதுப்பிக்க முடியவில்லை',
+  'app.locale.route.dailySession.sessionHistory': 'அமர்வு வரலாறு',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'உங்கள் குணமடைதல் பயணத்தைத் திரும்பிப் பாருங்கள்',
+  'app.locale.route.help': 'உதவி',
+  'app.locale.route.journal': 'நாள்குறிப்பு',
+  'app.locale.route.journal.subtitle':
+    'குணமடைந்து வளர்வதற்கான உங்களுக்கான பாதுகாப்பான இடம்',
+  'app.locale.route.journal.history': 'நாள்குறிப்புகள்',
+  'app.locale.route.journal.history.subtitle':
+    'உங்கள் நாள்குறிப்புகளின் வரலாறு',
+  'app.locale.route.landing': 'தொடக்கப் பக்கம்',
+  'app.locale.route.whatBringsYouHere': 'நீங்கள் இங்கு வரக் காரணம் என்ன?',
+  'app.locale.route.howLongHasItBeen': 'எவ்வளவு காலமாக இது நடந்து வருகிறது?',
+  'app.locale.route.howAreYouFeeling': 'இன்று நீங்கள் எப்படி உணர்கிறீர்கள்?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'எதில் உங்களுக்கு உதவி தேவை?',
+  'app.locale.route.meetYourAI': 'உங்கள் AI துணையைச் சந்தியுங்கள்',
+  'app.locale.route.createAccount': 'கணக்கை உருவாக்கு',
+  'app.locale.route.reminder': 'நினைவூட்டல்',
+  'app.locale.route.recoveryStartsToday': 'குணமடைதல் இன்று தொடங்குகிறது',
+  'app.locale.route.login': 'உள்நுழை',
+  'app.locale.route.createPassword': 'கடவுச்சொல்லை உருவாக்கு',
+  'app.locale.route.verifyEmail': 'மின்னஞ்சலைச் சரிபார்',
+  'app.locale.route.forgotPassword': 'கடவுச்சொல்லை மறந்துவிட்டீர்களா?',
+  'app.locale.route.verifyIdentity': 'அடையாளத்தைச் சரிபார்',
+  'app.locale.route.createForgotPassword': 'புதிய கடவுச்சொல்லை உருவாக்கு',
+  'app.locale.route.goPremium': 'பிரீமியத்திற்கு மாறுங்கள்',
+  'app.locale.route.profile': 'சுயவிவரம்',
+  'app.locale.route.editProfile': 'சுயவிவரத்தைத் திருத்து',
+  'app.locale.route.deleteProfile': 'சுயவிவரத்தை நீக்கு',
+  'app.locale.route.editProfileSuccess':
+    'சுயவிவரம் வெற்றிகரமாகத் திருத்தப்பட்டது',
+  'app.locale.route.achievements': 'சாதனைகள்',
+  'app.locale.route.shareRecoveryProgress':
+    'குணமடைதல் முன்னேற்றத்தைப் பகிரவும்',
+  'app.locale.route.recoveryProgress': 'குணமடைதல் முன்னேற்றம்',
+  'app.locale.route.recoveryProgress.subtitle':
+    'உங்கள் குணமடைதல் பயணத்தைக் கண்காணிக்கவும்',
+  'app.locale.route.referToFriend': 'நண்பரைப் பரிந்துரைக்கவும்',
+  'app.locale.route.referralRewards': 'பரிந்துரை வெகுமதிகள்',
+  'app.locale.route.settings': 'அமைப்புகள்',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI உங்கள் செய்திக்குப் பதிலளிக்கும் வரை காத்திருக்கவும் ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'உங்கள் பணி தொடங்கும் வரை காத்திருக்கவும் ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'உங்கள் பணி நிறைவடையும் வரை காத்திருக்கவும் ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'பதில் பதிவை உருவாக்கும் வரை காத்திருக்கவும் ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'உங்கள் குணமடைதல் முன்னேற்ற அறிக்கையை உருவாக்குகிறோம். காத்திருக்கவும்...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'குணமடைதல் முன்னேற்ற PDF-ஐப் பகிரவும்',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'இன்றைய கேள்விக்கான தொடர்ச்சிப் பதிலை வழங்கவும்',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'இன்றைய கேள்விக்கான அனைத்து தொடர்ச்சிப் பதில்களையும் வழங்கவும்',
+  'app.locale.toast.somethingWentWrong': 'ஏதோ தவறு ஏற்பட்டுவிட்டது',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'ஏதோ தவறு ஏற்பட்டுவிட்டது. தயவுசெய்து சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்',
+  'app.locale.toast.pleaseProvideAnswer': 'இன்றைய கேள்விக்கான பதிலை வழங்கவும்',
+  'app.locale.toast.thanksForYourFeedback': 'உங்கள் கருத்துக்கு நன்றி!',
+  'app.locale.toast.sorryAboutThat':
+    'இதற்காக வருந்துகிறோம். உதவிக்கு ஆதரவு குழுவைத் தொடர்புகொள்ளவும்.',
+  'app.locale.toast.pleaseSelectYourMood':
+    'உங்கள் மனநிலையைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'தேவையான புலத்திற்கான மதிப்பை வழங்கவும்',
+  'app.locale.toast.pleaseLoginToContinue': 'தொடர உள்நுழையவும்',
+  'app.locale.toast.failedToUpdateProfile':
+    'சுயவிவரத்தைப் புதுப்பிக்க முடியவில்லை',
+  'app.locale.toast.targetViewNotReady': 'இலக்கு காட்சி இன்னும் தயாராகவில்லை.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF-ஐ உருவாக்கவோ பகிரவோ முடியவில்லை.',
+  'app.locale.toast.unableToOpenShareSheet':
+    'பகிர்வு விருப்பத்தைத் திறக்க முடியவில்லை',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'கிளிப்போர்டுக்கு வெற்றிகரமாக நகலெடுக்கப்பட்டது',
+  'app.locale.toast.referralRewarded':
+    'உங்கள் நண்பர் உங்கள் இணைப்பு அல்லது குறியீட்டைப் பயன்படுத்திப் பதிவுசெய்து, தனது முதல் தினசரி அமர்வை முடித்தால் பரிந்துரைக்கான வெகுமதி வழங்கப்படும். வெகுமதி பெறும் ஒவ்வொரு பரிந்துரைக்கும் உங்கள் இருவருக்கும் {rewardText} கிடைக்கும்.',
+  'app.locale.toast.languageUpdateFailed': 'மொழியைப் புதுப்பிக்க முடியவில்லை',
+  'app.locale.toast.themeUpdateFailed': 'தீமையைப் புதுப்பிக்க முடியவில்லை',
+  'app.locale.toast.startingGoogleSignIn': 'Google உள்நுழைவு தொடங்குகிறது...',
+  'app.locale.toast.premiumPlanExpired':
+    'உங்கள் பிரீமியம் திட்டம் காலாவதியாகிவிட்டது. தொடர பிரீமியம் திட்டத்திற்கு சந்தா செலுத்தவும்',
+  'app.locale.toast.freeTrialExpired':
+    'உங்கள் இலவச சோதனைக் காலம் முடிந்துவிட்டது. தொடர பிரீமியம் திட்டத்திற்கு சந்தா செலுத்தவும்',
 };
 
 export default taLanguage;

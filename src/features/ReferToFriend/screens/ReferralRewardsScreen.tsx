@@ -271,7 +271,10 @@ export function ReferralRewardsScreen() {
             hitSlop={12}
             onPress={() =>
               showToast(
-                `A referral is rewarded when your friend signs up with your link or code and completes their first daily session. You both earn ${rewardText} for each rewarded referral.`,
+                t('app.locale.toast.referralRewarded').replace(
+                  '{rewardText}',
+                  rewardText,
+                ),
                 'info',
               )
             }

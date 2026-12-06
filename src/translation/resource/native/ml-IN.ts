@@ -971,6 +971,104 @@ export const mlLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'ഹോം',
+  'app.locale.route.aiCoachChat': 'AI കോച്ച് ചാറ്റ്',
+  'app.locale.route.aiCoachChat.subtitle':
+    'നിങ്ങൾക്കായി എപ്പോഴും, 24/7 ലഭ്യമായ പിന്തുണ',
+  'app.locale.route.dailySession': 'ദൈനംദിന സെഷൻ',
+  'app.locale.route.dailySession.followUpConversation': 'തുടർസംഭാഷണം',
+  'app.locale.route.dailySession.missionDetail': 'മിഷൻ വിശദാംശങ്ങൾ',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'യാത്രയുടെ പുരോഗതി പുതുക്കാൻ കഴിഞ്ഞില്ല',
+  'app.locale.route.dailySession.sessionHistory': 'സെഷൻ ചരിത്രം',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'നിങ്ങളുടെ സുഖം പ്രാപിക്കുന്ന യാത്രയിലേക്ക് തിരിഞ്ഞുനോക്കൂ',
+  'app.locale.route.help': 'സഹായം',
+  'app.locale.route.journal': 'ജേണൽ',
+  'app.locale.route.journal.subtitle':
+    'സുഖം പ്രാപിക്കാനും വളരാനുമുള്ള നിങ്ങളുടെ സുരക്ഷിത ഇടം',
+  'app.locale.route.journal.history': 'ജേണലുകൾ',
+  'app.locale.route.journal.history.subtitle': 'നിങ്ങളുടെ ജേണൽ ചരിത്രം',
+  'app.locale.route.landing': 'ലാൻഡിംഗ്',
+  'app.locale.route.whatBringsYouHere': 'നിങ്ങളെ ഇവിടെ എത്തിച്ചത് എന്താണ്?',
+  'app.locale.route.howLongHasItBeen': 'എത്ര കാലമായി?',
+  'app.locale.route.howAreYouFeeling': 'ഇന്ന് നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നു?',
+  'app.locale.route.whatWouldYouLikeHelpWith':
+    'എന്തിനാണ് നിങ്ങൾക്ക് സഹായം വേണ്ടത്?',
+  'app.locale.route.meetYourAI': 'നിങ്ങളുടെ AI കൂട്ടുകാരനെ പരിചയപ്പെടൂ',
+  'app.locale.route.createAccount': 'അക്കൗണ്ട് സൃഷ്ടിക്കുക',
+  'app.locale.route.reminder': 'ഓർമ്മപ്പെടുത്തൽ',
+  'app.locale.route.recoveryStartsToday':
+    'നിങ്ങളുടെ സുഖം പ്രാപിക്കൽ ഇന്ന് ആരംഭിക്കുന്നു',
+  'app.locale.route.login': 'ലോഗിൻ ചെയ്യുക',
+  'app.locale.route.createPassword': 'പാസ്‌വേഡ് സൃഷ്ടിക്കുക',
+  'app.locale.route.verifyEmail': 'ഇമെയിൽ സ്ഥിരീകരിക്കുക',
+  'app.locale.route.forgotPassword': 'പാസ്‌വേഡ് മറന്നോ?',
+  'app.locale.route.verifyIdentity': 'തിരിച്ചറിയൽ സ്ഥിരീകരിക്കുക',
+  'app.locale.route.createForgotPassword': 'പുതിയ പാസ്‌വേഡ് സൃഷ്ടിക്കുക',
+  'app.locale.route.goPremium': 'പ്രീമിയം ആകൂ',
+  'app.locale.route.profile': 'പ്രൊഫൈൽ',
+  'app.locale.route.editProfile': 'പ്രൊഫൈൽ എഡിറ്റ് ചെയ്യുക',
+  'app.locale.route.deleteProfile': 'പ്രൊഫൈൽ ഇല്ലാതാക്കുക',
+  'app.locale.route.editProfileSuccess': 'പ്രൊഫൈൽ വിജയകരമായി എഡിറ്റ് ചെയ്തു',
+  'app.locale.route.achievements': 'നേട്ടങ്ങൾ',
+  'app.locale.route.shareRecoveryProgress':
+    'സുഖം പ്രാപിക്കുന്നതിലെ പുരോഗതി പങ്കിടുക',
+  'app.locale.route.recoveryProgress': 'സുഖം പ്രാപിക്കുന്നതിലെ പുരോഗതി',
+  'app.locale.route.recoveryProgress.subtitle':
+    'നിങ്ങളുടെ സുഖം പ്രാപിക്കുന്ന യാത്രയുടെ പുരോഗതി നിരീക്ഷിക്കുക',
+  'app.locale.route.referToFriend': 'സുഹൃത്തിനെ ക്ഷണിക്കുക',
+  'app.locale.route.referralRewards': 'ക്ഷണത്തിനുള്ള പ്രതിഫലങ്ങൾ',
+  'app.locale.route.settings': 'ക്രമീകരണങ്ങൾ',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI നിങ്ങളുടെ സന്ദേശത്തിന് മറുപടി നൽകുന്നതുവരെ കാത്തിരിക്കുക ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'നിങ്ങളുടെ മിഷൻ ആരംഭിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'നിങ്ങളുടെ മിഷൻ പൂർത്തിയാക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'ഉത്തരത്തിന്റെ രേഖ സൃഷ്ടിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'നിങ്ങളുടെ സുഖം പ്രാപിക്കുന്നതിലെ പുരോഗതി റിപ്പോർട്ട് തയ്യാറാക്കുകയാണ്, ദയവായി കാത്തിരിക്കുക...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'സുഖം പ്രാപിക്കുന്നതിലെ പുരോഗതി PDF പങ്കിടുക',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'ഇന്നത്തെ ചോദ്യത്തിനുള്ള തുടർചോദ്യം നൽകുക',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'ഇന്നത്തെ ചോദ്യത്തിനുള്ള എല്ലാ തുടർചോദ്യങ്ങൾക്കും മറുപടി നൽകുക',
+  'app.locale.toast.somethingWentWrong': 'എന്തോ പിശക് സംഭവിച്ചു',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'എന്തോ പിശക് സംഭവിച്ചു, ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക',
+  'app.locale.toast.pleaseProvideAnswer': 'ഇന്നത്തെ ചോദ്യത്തിന് ഉത്തരം നൽകുക',
+  'app.locale.toast.thanksForYourFeedback': 'നിങ്ങളുടെ അഭിപ്രായത്തിന് നന്ദി!',
+  'app.locale.toast.sorryAboutThat':
+    'അതിൽ ഖേദിക്കുന്നു. സഹായത്തിനായി പിന്തുണാ വിഭാഗവുമായി ബന്ധപ്പെടുക.',
+  'app.locale.toast.pleaseSelectYourMood':
+    'ദയവായി നിങ്ങളുടെ മാനസികാവസ്ഥ തിരഞ്ഞെടുക്കുക',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'ദയവായി ആവശ്യമായ വിവരങ്ങൾ നൽകുക',
+  'app.locale.toast.pleaseLoginToContinue': 'തുടരാൻ ദയവായി ലോഗിൻ ചെയ്യുക',
+  'app.locale.toast.failedToUpdateProfile':
+    'പ്രൊഫൈൽ അപ്ഡേറ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല',
+  'app.locale.toast.targetViewNotReady': 'ലക്ഷ്യ വ്യൂ തയ്യാറായിട്ടില്ല.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF സൃഷ്ടിക്കാനോ പങ്കിടാനോ കഴിഞ്ഞില്ല.',
+  'app.locale.toast.unableToOpenShareSheet':
+    'പങ്കിടൽ ഓപ്ഷൻ തുറക്കാൻ കഴിഞ്ഞില്ല',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'ക്ലിപ്പ്ബോർഡിലേക്ക് വിജയകരമായി പകർത്തി',
+  'app.locale.toast.referralRewarded':
+    'നിങ്ങളുടെ സുഹൃത്ത് നിങ്ങളുടെ ലിങ്ക് അല്ലെങ്കിൽ കോഡ് ഉപയോഗിച്ച് സൈൻ അപ്പ് ചെയ്ത് ആദ്യത്തെ ദൈനംദിന സെഷൻ പൂർത്തിയാക്കുമ്പോൾ ഒരു റഫറലിന് പ്രതിഫലം ലഭിക്കും. പ്രതിഫലം ലഭിക്കുന്ന ഓരോ റഫറലിനും നിങ്ങൾക്കും നിങ്ങളുടെ സുഹൃത്തിനും {rewardText} ലഭിക്കും.',
+  'app.locale.toast.languageUpdateFailed': 'ഭാഷ അപ്ഡേറ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല',
+  'app.locale.toast.themeUpdateFailed': 'തീം അപ്ഡേറ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല',
+  'app.locale.toast.startingGoogleSignIn': 'Google സൈൻ-ഇൻ ആരംഭിക്കുന്നു...',
+  'app.locale.toast.premiumPlanExpired':
+    'നിങ്ങളുടെ പ്രീമിയം പ്ലാൻ കാലഹരണപ്പെട്ടു. തുടരാൻ ദയവായി പ്രീമിയം പ്ലാൻ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക',
+  'app.locale.toast.freeTrialExpired':
+    'നിങ്ങളുടെ സൗജന്യ ട്രയൽ കാലഹരണപ്പെട്ടു. തുടരാൻ ദയവായി പ്രീമിയം പ്ലാൻ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക',
 };
 
 export default mlLanguage;

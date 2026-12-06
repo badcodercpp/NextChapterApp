@@ -1,9 +1,11 @@
+import { NavigatorAppHeader, appHeaderOptions } from '@/components';
+
 import { AIChatRoutes } from './AIChatRoutes';
 import { AIChatScreen } from '../screens';
 import { AIChatStackParamList } from './AIChatStackParamList';
-import { NavigatorAppHeader, appHeaderOptions } from '@/components';
 import { View } from 'react-native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<AIChatStackParamList>();
 
@@ -15,6 +17,7 @@ const OnlineDot = () => (
 );
 
 export function AIChatNavigator() {
+  const { t } = useTranslation();
   return (
     <Stack.Navigator>
       <Stack.Screen
@@ -22,8 +25,8 @@ export function AIChatNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'AI Coach Chat',
-            subtitle: 'Your 24/7 support, always here for you',
+            title: t('app.locale.route.aiCoachChat'),
+            subtitle: t('app.locale.route.aiCoachChat.subtitle'),
             headerTitleAccessory: OnlineDot,
           }),
         }}

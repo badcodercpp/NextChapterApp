@@ -12,6 +12,7 @@ import { DailySessionStackParamList } from '@/features/DailySession/navigation';
 import { getApiErrorMessage } from '@/utils';
 import { showToast } from '@/components';
 import { useOptimisticSessionStepUpdate } from './useOptimisticSessionStepUpdate';
+import { useTranslation } from 'react-i18next';
 
 export const useDailySessionMissionStep = () => {
   const [isStartTodaysMissionPending, setIsStartTodaysMissionPending] =
@@ -27,6 +28,8 @@ export const useDailySessionMissionStep = () => {
   const [triggerCompleteMissionMutation] = useCompleteMissionMutation();
   const [triggerLazyTodayMissionQuery] = useLazyTodayMissionQuery();
   const [triggerLazyActiveDailySessionQuery] = useLazyActiveDailySessionQuery();
+
+  const { t } = useTranslation();
 
   const openProceedModal = useCallback(() => {
     setShowProceedModal(true);
@@ -44,7 +47,10 @@ export const useDailySessionMissionStep = () => {
       triggerLazyActiveDailySessionQuery().unwrap();
     } catch (error) {
       console.log('error', error);
-      showToast('Something went wrong, Please try again later', 'error');
+      showToast(
+        t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+        'error',
+      );
     } finally {
       setIsStartTodaysMissionPending(false);
     }
@@ -52,6 +58,7 @@ export const useDailySessionMissionStep = () => {
     triggerStartMissionMutation,
     triggerLazyTodayMissionQuery,
     triggerLazyActiveDailySessionQuery,
+    t,
   ]);
 
   const completeTodaysMission = useCallback(async () => {
@@ -80,9 +87,12 @@ export const useDailySessionMissionStep = () => {
       navigation.navigate('DailySessionFollowUpStep');
     } catch (error) {
       console.log('error', error);
-      showToast('Something went wrong, Please try again later', 'error');
+      showToast(
+        t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+        'error',
+      );
     }
-  }, [navigation, updateDailySessionStep]);
+  }, [navigation, t, updateDailySessionStep]);
 
   return {
     isStartTodaysMissionPending,

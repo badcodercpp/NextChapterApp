@@ -16,11 +16,14 @@ import { showToast } from '@/components';
 import { todaysQuestionFollowupSchema } from '@/form/schema';
 import { useOptimisticSessionStepUpdate } from './useOptimisticSessionStepUpdate';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export const useDailySessionFollowUpStep = () => {
   const [isPending, setIsPending] = useState<boolean>(false);
   const [showProceedModal, setShowProceedModal] = useState<boolean>(false);
   const [showSummaryModal, setShowSummaryModal] = useState<boolean>(false);
+
+  const { t } = useTranslation();
 
   const navigation =
     useNavigation<NavigationProp<DailySessionStackParamList>>();
@@ -64,13 +67,13 @@ export const useDailySessionFollowUpStep = () => {
           clearErrors,
           parentKey: 'todaysQuestionFollowup',
         });
-        showToast("Please provide folowup for today's question", 'error');
+        showToast(t('app.locale.toast.pleaseProvideFollowup'), 'error');
 
         return;
       }
     } catch (error) {
       console.log("folowup for today's question is not valid", error);
-      showToast("Please provide folowup for today's question", 'error');
+      showToast(t('app.locale.toast.pleaseProvideFollowup'), 'error');
     }
     try {
       setIsPending(true);
@@ -89,7 +92,7 @@ export const useDailySessionFollowUpStep = () => {
         });
       }
     } catch (error) {
-      showToast('Something went wrong', 'error');
+      showToast(t('app.locale.toast.somethingWentWrong'), 'error');
       console.log('error', error);
     } finally {
       setIsPending(false);
@@ -100,6 +103,7 @@ export const useDailySessionFollowUpStep = () => {
     hasValidAnswer,
     reset,
     setError,
+    t,
     todayQuestion?.id,
     triggerFollowUpMutation,
     triggerLazyTodayQuestionQuery,
@@ -120,12 +124,17 @@ export const useDailySessionFollowUpStep = () => {
         }
       } catch (error) {
         console.log('error', error);
-        showToast('Something went wrong', 'error');
+        showToast(t('app.locale.toast.somethingWentWrong'), 'error');
       } finally {
         setIsPending(false);
       }
     },
-    [todayQuestion?.id, triggerFollowUpMutation, triggerLazyTodayQuestionQuery],
+    [
+      t,
+      todayQuestion?.id,
+      triggerFollowUpMutation,
+      triggerLazyTodayQuestionQuery,
+    ],
   );
 
   const goToNextStep = useCallback(() => {
@@ -133,9 +142,9 @@ export const useDailySessionFollowUpStep = () => {
       updateDailySessionStep(DailySessionStep.Mission);
       navigation.navigate('DailySessionMissionStep');
     } else {
-      showToast("Please provide all followup for today's question", 'error');
+      showToast(t('app.locale.toast.pleaseProvideAllFollowup'), 'error');
     }
-  }, [lastAssistantConversation, navigation, updateDailySessionStep]);
+  }, [lastAssistantConversation, navigation, t, updateDailySessionStep]);
 
   const openProceedModal = useCallback(() => {
     if (lastAssistantConversation && lastAssistantConversation.summary) {

@@ -9,20 +9,26 @@ import { RecoveryProgressScreen } from '../screens';
 import { RecoveryProgressStackParamList } from './RecoveryProgressStackParamList';
 import { Share2 } from 'lucide-react-native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<RecoveryProgressStackParamList>();
 
 const handleSharePress = () => {};
 
-const ShareButton = () => (
-  <AppHeaderIconButton
-    icon={Share2}
-    accessibilityLabel="Share recovery progress"
-    onPress={handleSharePress}
-  />
-);
+const ShareButton = () => {
+  const { t } = useTranslation();
+  return (
+    <AppHeaderIconButton
+      icon={Share2}
+      accessibilityLabel={t('app.locale.route.shareRecoveryProgress')}
+      onPress={handleSharePress}
+    />
+  );
+};
 
 export function RecoveryProgressNavigator() {
+  const { t } = useTranslation();
+
   return (
     <Stack.Navigator>
       <Stack.Screen
@@ -30,8 +36,8 @@ export function RecoveryProgressNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Recovery Progress',
-            subtitle: 'Track your healing journey',
+            title: t('app.locale.route.recoveryProgress'),
+            subtitle: t('app.locale.route.recoveryProgress.subtitle'),
             headerRight: ShareButton,
           }),
         }}

@@ -12,10 +12,12 @@ import { mapZodErrorsToForm } from '@/utils';
 import { showToast } from '@/components';
 import { useFormContext } from 'react-hook-form';
 import { useIsFocused } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 
 export const useJournalBootstrap = () => {
   const { clearErrors, getValues, setError, reset } =
     useFormContext<MasterFormData>();
+  const { t } = useTranslation();
 
   const [value, setValue] = useState<
     Array<RecoveryReasonCurrentFeeling | undefined>
@@ -31,7 +33,7 @@ export const useJournalBootstrap = () => {
 
   const createJournal = useCallback(async () => {
     if (!value || !value?.length) {
-      showToast('Please select your mood', 'error');
+      showToast(t('app.locale.toast.pleaseSelectYourMood'), 'error');
       return;
     }
     const title = getValues('createOrUpdateJournal.title');
@@ -49,7 +51,7 @@ export const useJournalBootstrap = () => {
         clearErrors,
         parentKey: 'login',
       });
-      showToast('Please provide required field value', 'error');
+      showToast(t('app.locale.toast.pleaseProvideRequiredFieldValue'), 'error');
       return;
     }
 
@@ -86,12 +88,13 @@ export const useJournalBootstrap = () => {
   }, [
     value,
     getValues,
+    t,
     setError,
     clearErrors,
     triggerCreateJournalEntryMutation,
+    reset,
     triggerRecentJournalEntriesQuery,
     triggerLazyMyJournalEntriesQuery,
-    reset,
   ]);
 
   useEffect(() => {

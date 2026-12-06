@@ -934,6 +934,101 @@ export const paLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'ਹੋਮ',
+  'app.locale.route.aiCoachChat': 'AI ਕੋਚ ਚੈਟ',
+  'app.locale.route.aiCoachChat.subtitle':
+    'ਤੁਹਾਡੀ ਮਦਦ ਲਈ 24/7, ਹਮੇਸ਼ਾ ਤੁਹਾਡੇ ਨਾਲ',
+  'app.locale.route.dailySession': 'ਰੋਜ਼ਾਨਾ ਸੈਸ਼ਨ',
+  'app.locale.route.dailySession.followUpConversation': 'ਅਗਲੀ ਗੱਲਬਾਤ',
+  'app.locale.route.dailySession.missionDetail': 'ਮਿਸ਼ਨ ਦਾ ਵੇਰਵਾ',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'ਤੁਹਾਡੀ ਯਾਤਰਾ ਦੀ ਤਰੱਕੀ ਰਿਫ੍ਰੈਸ਼ ਨਹੀਂ ਹੋ ਸਕੀ',
+  'app.locale.route.dailySession.sessionHistory': 'ਸੈਸ਼ਨ ਦਾ ਇਤਿਹਾਸ',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'ਆਪਣੇ ਠੀਕ ਹੋਣ ਦੇ ਸਫ਼ਰ ਨੂੰ ਮੁੜ ਯਾਦ ਕਰੋ',
+  'app.locale.route.help': 'ਮਦਦ',
+  'app.locale.route.journal': 'ਡਾਇਰੀ',
+  'app.locale.route.journal.subtitle':
+    'ਠੀਕ ਹੋਣ ਅਤੇ ਅੱਗੇ ਵਧਣ ਲਈ ਤੁਹਾਡੀ ਸੁਰੱਖਿਅਤ ਥਾਂ',
+  'app.locale.route.journal.history': 'ਡਾਇਰੀਆਂ',
+  'app.locale.route.journal.history.subtitle': 'ਤੁਹਾਡੀਆਂ ਡਾਇਰੀਆਂ ਦਾ ਇਤਿਹਾਸ',
+  'app.locale.route.landing': 'ਹੋਮ',
+  'app.locale.route.whatBringsYouHere': 'ਤੁਹਾਨੂੰ ਇੱਥੇ ਕੀ ਲੈ ਕੇ ਆਇਆ ਹੈ?',
+  'app.locale.route.howLongHasItBeen': 'ਇਸ ਗੱਲ ਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਹੋ ਗਿਆ ਹੈ?',
+  'app.locale.route.howAreYouFeeling': 'ਅੱਜ ਤੁਸੀਂ ਕਿਵੇਂ ਮਹਿਸੂਸ ਕਰ ਰਹੇ ਹੋ?',
+  'app.locale.route.whatWouldYouLikeHelpWith':
+    'ਤੁਸੀਂ ਕਿਸ ਚੀਜ਼ ਲਈ ਮਦਦ ਚਾਹੁੰਦੇ ਹੋ?',
+  'app.locale.route.meetYourAI': 'ਆਪਣੇ AI ਸਾਥੀ ਨੂੰ ਮਿਲੋ',
+  'app.locale.route.createAccount': 'ਖਾਤਾ ਬਣਾਓ',
+  'app.locale.route.reminder': 'ਯਾਦ ਦਿਵਾਉਣ ਵਾਲਾ ਸੁਨੇਹਾ',
+  'app.locale.route.recoveryStartsToday':
+    'ਠੀਕ ਹੋਣ ਦਾ ਸਫ਼ਰ ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ',
+  'app.locale.route.login': 'ਲੌਗ ਇਨ ਕਰੋ',
+  'app.locale.route.createPassword': 'ਪਾਸਵਰਡ ਬਣਾਓ',
+  'app.locale.route.verifyEmail': 'ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ',
+  'app.locale.route.forgotPassword': 'ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?',
+  'app.locale.route.verifyIdentity': 'ਪਛਾਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ',
+  'app.locale.route.createForgotPassword': 'ਨਵਾਂ ਪਾਸਵਰਡ ਬਣਾਓ',
+  'app.locale.route.goPremium': 'ਪ੍ਰੀਮੀਅਮ ਲਵੋ',
+  'app.locale.route.profile': 'ਪ੍ਰੋਫ਼ਾਈਲ',
+  'app.locale.route.editProfile': 'ਪ੍ਰੋਫ਼ਾਈਲ ਸੋਧੋ',
+  'app.locale.route.deleteProfile': 'ਪ੍ਰੋਫ਼ਾਈਲ ਮਿਟਾਓ',
+  'app.locale.route.editProfileSuccess': 'ਪ੍ਰੋਫ਼ਾਈਲ ਸਫਲਤਾਪੂਰਵਕ ਸੋਧੀ ਗਈ',
+  'app.locale.route.achievements': 'ਪ੍ਰਾਪਤੀਆਂ',
+  'app.locale.route.shareRecoveryProgress': 'ਠੀਕ ਹੋਣ ਦੀ ਤਰੱਕੀ ਸਾਂਝੀ ਕਰੋ',
+  'app.locale.route.recoveryProgress': 'ਠੀਕ ਹੋਣ ਦੀ ਤਰੱਕੀ',
+  'app.locale.route.recoveryProgress.subtitle':
+    'ਆਪਣੇ ਠੀਕ ਹੋਣ ਦੇ ਸਫ਼ਰ ਦੀ ਤਰੱਕੀ ’ਤੇ ਨਜ਼ਰ ਰੱਖੋ',
+  'app.locale.route.referToFriend': 'ਦੋਸਤ ਨੂੰ ਸੱਦਾ ਦਿਓ',
+  'app.locale.route.referralRewards': 'ਰੈਫ਼ਰਲ ਇਨਾਮ',
+  'app.locale.route.settings': 'ਸੈਟਿੰਗਾਂ',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਦੇ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'ਤੁਹਾਡਾ ਮਿਸ਼ਨ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'ਤੁਹਾਡਾ ਮਿਸ਼ਨ ਪੂਰਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'ਜਵਾਬ ਦਾ ਰਿਕਾਰਡ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'ਤੁਹਾਡੀ ਠੀਕ ਹੋਣ ਦੀ ਤਰੱਕੀ ਦੀ ਰਿਪੋਰਟ ਤਿਆਰ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'ਠੀਕ ਹੋਣ ਦੀ ਤਰੱਕੀ ਦੀ PDF ਸਾਂਝੀ ਕਰੋ',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'ਕਿਰਪਾ ਕਰਕੇ ਅੱਜ ਦੇ ਸਵਾਲ ਦਾ ਅਗਲਾ ਜਵਾਬ ਦਿਓ',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'ਕਿਰਪਾ ਕਰਕੇ ਅੱਜ ਦੇ ਸਵਾਲ ਦੇ ਸਾਰੇ ਅਗਲੇ ਜਵਾਬ ਦਿਓ',
+  'app.locale.toast.somethingWentWrong': 'ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
+  'app.locale.toast.pleaseProvideAnswer': 'ਕਿਰਪਾ ਕਰਕੇ ਅੱਜ ਦੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿਓ',
+  'app.locale.toast.thanksForYourFeedback': 'ਤੁਹਾਡੇ ਸੁਝਾਅ ਲਈ ਧੰਨਵਾਦ!',
+  'app.locale.toast.sorryAboutThat':
+    'ਇਸ ਲਈ ਮਾਫ਼ ਕਰਨਾ। ਮਦਦ ਲਈ ਸਪੋਰਟ ਟੀਮ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।',
+  'app.locale.toast.pleaseSelectYourMood': 'ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਮੂਡ ਚੁਣੋ',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'ਕਿਰਪਾ ਕਰਕੇ ਲੋੜੀਂਦੀ ਜਾਣਕਾਰੀ ਭਰੋ',
+  'app.locale.toast.pleaseLoginToContinue':
+    'ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਲੌਗ ਇਨ ਕਰੋ',
+  'app.locale.toast.failedToUpdateProfile': 'ਪ੍ਰੋਫ਼ਾਈਲ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ',
+  'app.locale.toast.targetViewNotReady': 'ਚੁਣਿਆ ਹੋਇਆ ਵਿਊ ਹਾਲੇ ਤਿਆਰ ਨਹੀਂ ਹੈ।',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF ਤਿਆਰ ਜਾਂ ਸਾਂਝੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।',
+  'app.locale.toast.unableToOpenShareSheet': 'ਸ਼ੇਅਰ ਸ਼ੀਟ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'ਕਲਿੱਪਬੋਰਡ ’ਤੇ ਸਫਲਤਾਪੂਰਵਕ ਕਾਪੀ ਕੀਤਾ ਗਿਆ',
+  'app.locale.toast.referralRewarded':
+    'ਜਦੋਂ ਤੁਹਾਡਾ ਦੋਸਤ ਤੁਹਾਡੇ ਲਿੰਕ ਜਾਂ ਕੋਡ ਰਾਹੀਂ ਸਾਈਨ ਅੱਪ ਕਰਦਾ ਹੈ ਅਤੇ ਆਪਣਾ ਪਹਿਲਾ ਰੋਜ਼ਾਨਾ ਸੈਸ਼ਨ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਤਾਂ ਤੁਹਾਨੂੰ ਰੈਫ਼ਰਲ ਇਨਾਮ ਮਿਲਦਾ ਹੈ। ਹਰ ਸਫਲ ਰੈਫ਼ਰਲ ਲਈ ਤੁਹਾਨੂੰ ਦੋਵਾਂ ਨੂੰ {rewardText} ਮਿਲਣਗੇ।',
+  'app.locale.toast.languageUpdateFailed': 'ਭਾਸ਼ਾ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ',
+  'app.locale.toast.themeUpdateFailed': 'ਥੀਮ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੀ',
+  'app.locale.toast.startingGoogleSignIn': 'Google ਸਾਈਨ-ਇਨ ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ...',
+  'app.locale.toast.premiumPlanExpired':
+    'ਤੁਹਾਡੇ ਪ੍ਰੀਮੀਅਮ ਪਲਾਨ ਦੀ ਮਿਆਦ ਖਤਮ ਹੋ ਗਈ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਪ੍ਰੀਮੀਅਮ ਪਲਾਨ ਦੀ ਗਾਹਕੀ ਲਵੋ',
+  'app.locale.toast.freeTrialExpired':
+    'ਤੁਹਾਡੀ ਮੁਫ਼ਤ ਟ੍ਰਾਇਲ ਦੀ ਮਿਆਦ ਖਤਮ ਹੋ ਗਈ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਪ੍ਰੀਮੀਅਮ ਪਲਾਨ ਦੀ ਗਾਹਕੀ ਲਵੋ',
 };
 
 export default paLanguage;

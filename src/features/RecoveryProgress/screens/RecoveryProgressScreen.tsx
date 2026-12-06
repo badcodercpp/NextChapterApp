@@ -11,12 +11,14 @@ import { View } from 'react-native';
 import ViewShot from 'react-native-view-shot';
 import { useScreenHeader } from '@/navigation/hooks';
 import { useShareViewAsPdf } from '../hooks/useShareViewAsPdf';
+import { useTranslation } from 'react-i18next';
 
 export function RecoveryProgressScreen() {
+  const { t } = useTranslation();
   const { viewShotRef, isGenerating, handleSharePress } = useShareViewAsPdf({
-    fileName: 'Invoice_1024',
+    fileName: 'Recovery_Progress_1024',
     paperSize: 'A4',
-    shareTitle: 'Share Invoice PDF',
+    shareTitle: t('app.locale.modal.shareRecoveryProgressPdf'),
   });
 
   useScreenHeader({
@@ -43,7 +45,9 @@ export function RecoveryProgressScreen() {
       </ViewShot>
       <AppLoadingModal
         visible={isGenerating}
-        message="Please wait while we generate report for your recovery progress..."
+        message={t(
+          'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport',
+        )}
       />
     </AppAuthenticatedLayout>
   );

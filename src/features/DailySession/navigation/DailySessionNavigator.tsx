@@ -1,3 +1,4 @@
+import { AppIcon, NavigatorAppHeader, appHeaderOptions } from '@/components';
 import {
   DailySessionCompleteStepScreen,
   DailySessionFollowUpStepScreen,
@@ -6,27 +7,27 @@ import {
   DailySessionQuestionStepScreen,
   DailySessionReflectStepScreen,
 } from '../screens';
-
-import { DailySessionRoutes } from './DailySessionRoutes';
-import { DailySessionStackParamList } from './DailySessionStackParamList';
-import { AppIcon, NavigatorAppHeader, appHeaderOptions } from '@/components';
-import { Check } from 'lucide-react-native';
 import {
   DailySessionStatus,
   JourneyStatus,
-  useActiveJourneyQuery,
   useActiveDailySessionQuery,
+  useActiveJourneyQuery,
 } from '@/__generated__/graphql';
-import { useCallback } from 'react';
-import { useFocusEffect } from '@react-navigation/native';
-import { AppState } from 'react-native';
 import {
   selectActiveDailySession,
   selectActiveJourney,
   selectApplicationConfig,
 } from '@/state/selectors';
+
+import { AppState } from 'react-native';
+import { Check } from 'lucide-react-native';
+import { DailySessionRoutes } from './DailySessionRoutes';
+import { DailySessionStackParamList } from './DailySessionStackParamList';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useCallback } from 'react';
+import { useFocusEffect } from '@react-navigation/native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<DailySessionStackParamList>();
 
@@ -51,6 +52,9 @@ export function DailySessionNavigator() {
   const { data: session } = useSelector(selectActiveDailySession);
   const { data: journey } = useSelector(selectActiveJourney);
   const { data: config } = useSelector(selectApplicationConfig);
+
+  const { t } = useTranslation();
+
   const totalDays = config?.totalProgramDays;
   const programCompleted =
     journey?.status === JourneyStatus.Completed ||
@@ -68,7 +72,7 @@ export function DailySessionNavigator() {
       : Math.min(savedDay, totalDays);
   const daySubtitle =
     journeyError || sessionError
-      ? 'Unable to refresh journey progress'
+      ? t('app.locale.route.dailySession.unableToRefreshJourneyProgress')
       : day == null
       ? undefined
       : totalDays == null
@@ -89,7 +93,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Daily Session',
+            title: t('app.locale.route.dailySession'),
             ...progressHeader,
           }),
         }}
@@ -101,7 +105,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Daily Session',
+            title: t('app.locale.route.dailySession'),
             ...progressHeader,
           }),
         }}
@@ -113,7 +117,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Follow-up Conversation',
+            title: t('app.locale.route.dailySession.followUpConversation'),
             ...progressHeader,
           }),
         }}
@@ -125,7 +129,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Mission Detail',
+            title: t('app.locale.route.dailySession.missionDetail'),
             ...progressHeader,
           }),
         }}
@@ -137,7 +141,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Daily Session',
+            title: t('app.locale.route.dailySession'),
             ...progressHeader,
           }),
         }}
@@ -149,7 +153,7 @@ export function DailySessionNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Daily Session',
+            title: t('app.locale.route.dailySession'),
             ...progressHeader,
           }),
         }}

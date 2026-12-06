@@ -20,10 +20,13 @@ import { LandingRoutes } from './LandingRoutes';
 import { LandingStackParamList } from './LandingStackParamList';
 import { NavigatorAppHeader } from '@/components/foundation/AppHeader';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<LandingStackParamList>();
 
 export function LandingNavigator() {
+  const { t } = useTranslation();
+
   return (
     <Stack.Navigator
       screenOptions={{
@@ -35,14 +38,14 @@ export function LandingNavigator() {
         name={LandingRoutes.Landing}
         component={LandingScreen}
         options={{
-          title: 'Landing',
+          title: t('app.locale.route.landing'),
         }}
       />
       <Stack.Screen
         name={LandingRoutes.WhatBringsYouHere}
         component={WhatBringsYouHereScreen}
         options={{
-          title: 'What brings you here?',
+          title: t('app.locale.route.whatBringsYouHere'),
         }}
       />
 
@@ -50,7 +53,7 @@ export function LandingNavigator() {
         name={LandingRoutes.HowLongHasItBeen}
         component={HowLongHasItBeenScreen}
         options={{
-          title: 'How long has it been?',
+          title: t('app.locale.route.howLongHasItBeen'),
         }}
       />
 
@@ -58,7 +61,7 @@ export function LandingNavigator() {
         name={LandingRoutes.HowAreYouFeeling}
         component={HowAreYouFeelingScreen}
         options={{
-          title: 'How are you feeling today?',
+          title: t('app.locale.route.howAreYouFeeling'),
         }}
       />
 
@@ -66,7 +69,7 @@ export function LandingNavigator() {
         name={LandingRoutes.WhatWouldYouLikeHelpWith}
         component={WhatWouldYouLikeHelpWithScreen}
         options={{
-          title: 'What would you like help with?',
+          title: t('app.locale.route.whatWouldYouLikeHelpWith'),
         }}
       />
 
@@ -74,7 +77,7 @@ export function LandingNavigator() {
         name={LandingRoutes.MeetYourAI}
         component={MeetYourAIScreen}
         options={{
-          title: 'Meet Your AI Companion',
+          title: t('app.locale.route.meetYourAI'),
         }}
       />
 
@@ -82,7 +85,7 @@ export function LandingNavigator() {
         name={LandingRoutes.CreateAccount}
         component={CreateAccountScreen}
         options={{
-          title: 'Create account',
+          title: t('app.locale.route.createAccount'),
         }}
       />
 
@@ -90,7 +93,7 @@ export function LandingNavigator() {
         name={LandingRoutes.Reminder}
         component={ReminderScreen}
         options={{
-          title: 'Reminder',
+          title: t('app.locale.route.reminder'),
         }}
       />
 
@@ -98,7 +101,7 @@ export function LandingNavigator() {
         name={LandingRoutes.RecoveryStartsToday}
         component={RecoveryStartsTodayScreen}
         options={{
-          title: 'Reminder',
+          title: t('app.locale.route.recoveryStartsToday'),
         }}
       />
 
@@ -106,7 +109,7 @@ export function LandingNavigator() {
         name={LandingRoutes.Login}
         component={LoginScreen}
         options={{
-          title: 'Login',
+          title: t('app.locale.route.login'),
         }}
       />
 
@@ -114,7 +117,7 @@ export function LandingNavigator() {
         name={LandingRoutes.CreatePassword}
         component={CreatePasswordScreen}
         options={{
-          title: 'Create password',
+          title: t('app.locale.route.createPassword'),
         }}
       />
 
@@ -122,7 +125,7 @@ export function LandingNavigator() {
         name={LandingRoutes.VerifyEmail}
         component={VerifyEmailScreen}
         options={{
-          title: 'Verify email',
+          title: t('app.locale.route.verifyEmail'),
         }}
       />
 
@@ -130,7 +133,7 @@ export function LandingNavigator() {
         name={LandingRoutes.ForgotPassword}
         component={ForgotPasswordScreen}
         options={{
-          title: 'Forgot password',
+          title: t('app.locale.route.forgotPassword'),
         }}
       />
 
@@ -138,7 +141,7 @@ export function LandingNavigator() {
         name={LandingRoutes.VerifyIdentity}
         component={VerifyIdentityScreen}
         options={{
-          title: 'Verify identity',
+          title: t('app.locale.route.verifyIdentity'),
         }}
       />
 
@@ -146,7 +149,7 @@ export function LandingNavigator() {
         name={LandingRoutes.CreateForgotPassword}
         component={CreateForgotPasswordScreen}
         options={{
-          title: 'Create New Password',
+          title: t('app.locale.route.createForgotPassword'),
         }}
       />
     </Stack.Navigator>

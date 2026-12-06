@@ -7,6 +7,7 @@ import { getThemeMetadata } from '@/utils';
 import { selectCurrentTheme } from '@/state/selectors/local/preferences';
 import { setThemePreference } from '@/state/slices/local/preferences';
 import { showToast } from '@/components';
+import { useTranslation } from 'react-i18next';
 import { useUpdateApplicationMetadataMutation } from '@/__generated__/graphql';
 
 export const useOptimisticTheme = () => {
@@ -14,6 +15,7 @@ export const useOptimisticTheme = () => {
 
   const dispatch = useDispatch<AppDispatch>();
   const theme = useSelector(selectCurrentTheme);
+  const { t } = useTranslation();
 
   const [optimisticTheme, addOptimisticTheme] = useOptimistic(
     theme,
@@ -40,11 +42,11 @@ export const useOptimisticTheme = () => {
           }).unwrap();
         } catch (error) {
           console.log('error', error);
-          showToast('Theme update failed', 'error');
+          showToast(t('app.locale.toast.themeUpdateFailed'), 'error');
         }
       });
     },
-    [addOptimisticTheme, dispatch, triggerUpdateApplicationMetadataMutation],
+    [addOptimisticTheme, dispatch, t, triggerUpdateApplicationMetadataMutation],
   );
 
   return { optimisticTheme, changeAppTheme, isPending, selectedTheme };

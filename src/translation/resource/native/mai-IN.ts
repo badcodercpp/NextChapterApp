@@ -913,6 +913,96 @@ export const maiLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'होम',
+  'app.locale.route.aiCoachChat': 'AI कोच चैट',
+  'app.locale.route.aiCoachChat.subtitle': 'अहाँक 24/7 सहायता, हमेसा अहाँक संग',
+  'app.locale.route.dailySession': 'दैनिक सत्र',
+  'app.locale.route.dailySession.followUpConversation': 'आगाँक बातचीत',
+  'app.locale.route.dailySession.missionDetail': 'मिशनक विवरण',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'अहाँक यात्राक प्रगति रिफ्रेश नहि भ सकल',
+  'app.locale.route.dailySession.sessionHistory': 'सत्रक इतिहास',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'अपन स्वस्थ होयबाक यात्राकेँ पाछू मुड़ि देखू',
+  'app.locale.route.help': 'मदद',
+  'app.locale.route.journal': 'जर्नल',
+  'app.locale.route.journal.subtitle':
+    'स्वस्थ होयबाक आ आगाँ बढ़बाक अहाँक सुरक्षित स्थान',
+  'app.locale.route.journal.history': 'जर्नल सभ',
+  'app.locale.route.journal.history.subtitle': 'अहाँक जर्नल सभक इतिहास',
+  'app.locale.route.landing': 'लैंडिंग',
+  'app.locale.route.whatBringsYouHere': 'अहाँकेँ एतय की अनलक?',
+  'app.locale.route.howLongHasItBeen': 'कतेक समय भ गेल?',
+  'app.locale.route.howAreYouFeeling': 'आइ अहाँ कोना महसूस क रहल छी?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'अहाँ कोन विषयमे मदद चाहैत छी?',
+  'app.locale.route.meetYourAI': 'अपन AI साथी सँ परिचित होउ',
+  'app.locale.route.createAccount': 'खाता बनाउ',
+  'app.locale.route.reminder': 'स्मरण',
+  'app.locale.route.recoveryStartsToday': 'स्वस्थ होयबाक शुरुआत आइ सँ',
+  'app.locale.route.login': 'लॉगिन',
+  'app.locale.route.createPassword': 'पासवर्ड बनाउ',
+  'app.locale.route.verifyEmail': 'ईमेल सत्यापित करू',
+  'app.locale.route.forgotPassword': 'पासवर्ड बिसरि गेलहुँ?',
+  'app.locale.route.verifyIdentity': 'पहिचान सत्यापित करू',
+  'app.locale.route.createForgotPassword': 'नव पासवर्ड बनाउ',
+  'app.locale.route.goPremium': 'प्रीमियम लिअ',
+  'app.locale.route.profile': 'प्रोफाइल',
+  'app.locale.route.editProfile': 'प्रोफाइल संपादित करू',
+  'app.locale.route.deleteProfile': 'प्रोफाइल हटाउ',
+  'app.locale.route.editProfileSuccess': 'प्रोफाइल सफलतापूर्वक संपादित भेल',
+  'app.locale.route.achievements': 'उपलब्धि सभ',
+  'app.locale.route.shareRecoveryProgress': 'स्वस्थ होयबाक प्रगति साझा करू',
+  'app.locale.route.recoveryProgress': 'स्वस्थ होयबाक प्रगति',
+  'app.locale.route.recoveryProgress.subtitle':
+    'अपन स्वस्थ होयबाक यात्राक प्रगति पर नजरि राखू',
+  'app.locale.route.referToFriend': 'मित्रकेँ आमंत्रित करू',
+  'app.locale.route.referralRewards': 'रेफरल पुरस्कार',
+  'app.locale.route.settings': 'सेटिंग्स',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI अहाँक संदेशक जवाब दैत अछि, कृपया प्रतीक्षा करू ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'अहाँक मिशन शुरू भ रहल अछि, कृपया प्रतीक्षा करू ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'अहाँक मिशन पूरा भ रहल अछि, कृपया प्रतीक्षा करू ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'जवाबक रिकॉर्ड बनाओल जा रहल अछि, कृपया प्रतीक्षा करू ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'अहाँक स्वस्थ होयबाक प्रगतिक रिपोर्ट तैयार कएल जा रहल अछि, कृपया प्रतीक्षा करू...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'स्वस्थ होयबाक प्रगतिक PDF साझा करू',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'कृपया आइक प्रश्नक फॉलो-अप जवाब दिअ',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'कृपया आइक प्रश्नक सभ फॉलो-अप सवालक जवाब दिअ',
+  'app.locale.toast.somethingWentWrong': 'किछु गड़बड़ भ गेल',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'किछु गड़बड़ भ गेल। कृपया किछु समय बाद फेर कोशिश करू',
+  'app.locale.toast.pleaseProvideAnswer': 'कृपया आइक प्रश्नक जवाब दिअ',
+  'app.locale.toast.thanksForYourFeedback': 'अहाँक प्रतिक्रियाक लेल धन्यवाद!',
+  'app.locale.toast.sorryAboutThat':
+    'एहि लेल क्षमा चाहैत छी। मददक लेल सपोर्ट टीम सँ संपर्क करू।',
+  'app.locale.toast.pleaseSelectYourMood': 'कृपया अपन मनोदशा चुनू',
+  'app.locale.toast.pleaseProvideRequiredFieldValue': 'कृपया जरूरी जानकारी भरू',
+  'app.locale.toast.pleaseLoginToContinue': 'आगाँ बढ़बाक लेल कृपया लॉगिन करू',
+  'app.locale.toast.failedToUpdateProfile': 'प्रोफाइल अपडेट नहि भ सकल',
+  'app.locale.toast.targetViewNotReady': 'लक्षित व्यू एखन तैयार नहि अछि।',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF बनाओल वा साझा नहि कएल जा सकल।',
+  'app.locale.toast.unableToOpenShareSheet': 'शेयर शीट खोलल नहि जा सकल',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'क्लिपबोर्ड पर सफलतापूर्वक कॉपी कएल गेल',
+  'app.locale.toast.referralRewarded':
+    'जखन अहाँक मित्र अहाँक लिंक वा कोडसँ साइन अप करैत छथि आ अपन पहिल दैनिक सत्र पूरा करैत छथि, तखन रेफरल पुरस्कार भेटैत अछि। प्रत्येक सफल रेफरल पर अहाँ दुनू गोटेकेँ {rewardText} भेटत।',
+  'app.locale.toast.languageUpdateFailed': 'भाषा अपडेट नहि भ सकल',
+  'app.locale.toast.themeUpdateFailed': 'थीम अपडेट नहि भ सकल',
+  'app.locale.toast.startingGoogleSignIn': 'Google साइन-इन शुरू भ रहल अछि...',
+  'app.locale.toast.premiumPlanExpired':
+    'अहाँक प्रीमियम प्लानक अवधि समाप्त भ गेल अछि। आगाँ बढ़बाक लेल कृपया प्रीमियम प्लान सब्सक्राइब करू',
+  'app.locale.toast.freeTrialExpired':
+    'अहाँक निःशुल्क ट्रायल समाप्त भ गेल अछि। आगाँ बढ़बाक लेल कृपया प्रीमियम प्लान सब्सक्राइब करू',
 };
 
 export default maiLanguage;

@@ -951,6 +951,105 @@ export const knLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'ಹೋಮ್',
+  'app.locale.route.aiCoachChat': 'AI ಕೋಚ್ ಚಾಟ್',
+  'app.locale.route.aiCoachChat.subtitle':
+    'ನಿಮಗೆ 24/7 ಬೆಂಬಲ, ಯಾವಾಗಲೂ ನಿಮ್ಮೊಂದಿಗಿದೆ',
+  'app.locale.route.dailySession': 'ದೈನಂದಿನ ಸೆಷನ್',
+  'app.locale.route.dailySession.followUpConversation': 'ಮುಂದಿನ ಸಂಭಾಷಣೆ',
+  'app.locale.route.dailySession.missionDetail': 'ಮಿಷನ್ ವಿವರಗಳು',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'ನಿಮ್ಮ ಪ್ರಯಾಣದ ಪ್ರಗತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+  'app.locale.route.dailySession.sessionHistory': 'ಸೆಷನ್ ಇತಿಹಾಸ',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'ನಿಮ್ಮ ಚೇತರಿಕೆಯ ಪ್ರಯಾಣವನ್ನು ಹಿಂದಿರುಗಿ ನೋಡಿ',
+  'app.locale.route.help': 'ಸಹಾಯ',
+  'app.locale.route.journal': 'ಜರ್ನಲ್',
+  'app.locale.route.journal.subtitle':
+    'ಚೇತರಿಸಿಕೊಳ್ಳಲು ಮತ್ತು ಬೆಳೆಯಲು ನಿಮ್ಮ ಸುರಕ್ಷಿತ ಸ್ಥಳ',
+  'app.locale.route.journal.history': 'ಜರ್ನಲ್‌ಗಳು',
+  'app.locale.route.journal.history.subtitle': 'ನಿಮ್ಮ ಜರ್ನಲ್‌ಗಳ ಇತಿಹಾಸ',
+  'app.locale.route.landing': 'ಲ್ಯಾಂಡಿಂಗ್',
+  'app.locale.route.whatBringsYouHere': 'ನಿಮ್ಮನ್ನು ಇಲ್ಲಿಗೆ ಕರೆತಂದದ್ದು ಏನು?',
+  'app.locale.route.howLongHasItBeen': 'ಎಷ್ಟು ಸಮಯವಾಗಿದೆ?',
+  'app.locale.route.howAreYouFeeling': 'ಇಂದು ನಿಮಗೆ ಹೇಗನಿಸುತ್ತಿದೆ?',
+  'app.locale.route.whatWouldYouLikeHelpWith':
+    'ನೀವು ಯಾವುದರ ಬಗ್ಗೆ ಸಹಾಯ ಬಯಸುತ್ತೀರಿ?',
+  'app.locale.route.meetYourAI': 'ನಿಮ್ಮ AI ಸಂಗಾತಿಯನ್ನು ಪರಿಚಯ ಮಾಡಿಕೊಳ್ಳಿ',
+  'app.locale.route.createAccount': 'ಖಾತೆ ರಚಿಸಿ',
+  'app.locale.route.reminder': 'ಜ್ಞಾಪನೆ',
+  'app.locale.route.recoveryStartsToday': 'ಚೇತರಿಕೆ ಇಂದೇ ಆರಂಭವಾಗುತ್ತದೆ',
+  'app.locale.route.login': 'ಲಾಗಿನ್',
+  'app.locale.route.createPassword': 'ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ',
+  'app.locale.route.verifyEmail': 'ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ',
+  'app.locale.route.forgotPassword': 'ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?',
+  'app.locale.route.verifyIdentity': 'ಗುರುತನ್ನು ಪರಿಶೀಲಿಸಿ',
+  'app.locale.route.createForgotPassword': 'ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ',
+  'app.locale.route.goPremium': 'ಪ್ರೀಮಿಯಂ ಪಡೆಯಿರಿ',
+  'app.locale.route.profile': 'ಪ್ರೊಫೈಲ್',
+  'app.locale.route.editProfile': 'ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ',
+  'app.locale.route.deleteProfile': 'ಪ್ರೊಫೈಲ್ ಅಳಿಸಿ',
+  'app.locale.route.editProfileSuccess': 'ಪ್ರೊಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ಸಂಪಾದಿಸಲಾಗಿದೆ',
+  'app.locale.route.achievements': 'ಸಾಧನೆಗಳು',
+  'app.locale.route.shareRecoveryProgress': 'ಚೇತರಿಕೆಯ ಪ್ರಗತಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ',
+  'app.locale.route.recoveryProgress': 'ಚೇತರಿಕೆಯ ಪ್ರಗತಿ',
+  'app.locale.route.recoveryProgress.subtitle':
+    'ನಿಮ್ಮ ಚೇತರಿಕೆಯ ಪ್ರಯಾಣದ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಿ',
+  'app.locale.route.referToFriend': 'ಸ್ನೇಹಿತರಿಗೆ ಶಿಫಾರಸು ಮಾಡಿ',
+  'app.locale.route.referralRewards': 'ರೆಫರಲ್ ಬಹುಮಾನಗಳು',
+  'app.locale.route.settings': 'ಸೆಟ್ಟಿಂಗ್‌ಗಳು',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಉತ್ತರಿಸುವವರೆಗೆ ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'ನಿಮ್ಮ ಮಿಷನ್ ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'ನಿಮ್ಮ ಮಿಷನ್ ಪೂರ್ಣಗೊಳ್ಳುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'ಉತ್ತರದ ದಾಖಲೆಯನ್ನು ರಚಿಸಲಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'ನಿಮ್ಮ ಚೇತರಿಕೆಯ ಪ್ರಗತಿಯ ವರದಿಯನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'ಚೇತರಿಕೆಯ ಪ್ರಗತಿಯ PDF ಹಂಚಿಕೊಳ್ಳಿ',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'ದಯವಿಟ್ಟು ಇಂದಿನ ಪ್ರಶ್ನೆಗೆ ಮುಂದಿನ ಉತ್ತರವನ್ನು ನೀಡಿ',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'ದಯವಿಟ್ಟು ಇಂದಿನ ಪ್ರಶ್ನೆಯ ಎಲ್ಲಾ ಮುಂದಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ',
+  'app.locale.toast.somethingWentWrong': 'ಏನೋ ತಪ್ಪಾಗಿದೆ',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'ಏನೋ ತಪ್ಪಾಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
+  'app.locale.toast.pleaseProvideAnswer': 'ದಯವಿಟ್ಟು ಇಂದಿನ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ನೀಡಿ',
+  'app.locale.toast.thanksForYourFeedback': 'ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆಗೆ ಧನ್ಯವಾದಗಳು!',
+  'app.locale.toast.sorryAboutThat':
+    'ಅದಕ್ಕಾಗಿ ಕ್ಷಮಿಸಿ. ಸಹಾಯಕ್ಕಾಗಿ ಬೆಂಬಲ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ.',
+  'app.locale.toast.pleaseSelectYourMood':
+    'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮನಸ್ಥಿತಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'ದಯವಿಟ್ಟು ಅಗತ್ಯವಿರುವ ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸಿ',
+  'app.locale.toast.pleaseLoginToContinue': 'ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಲಾಗಿನ್ ಮಾಡಿ',
+  'app.locale.toast.failedToUpdateProfile':
+    'ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+  'app.locale.toast.targetViewNotReady': 'ಗುರಿ ವ್ಯೂ ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF ರಚಿಸಲು ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.',
+  'app.locale.toast.unableToOpenShareSheet':
+    'ಹಂಚಿಕೆ ಆಯ್ಕೆಯನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ಯಶಸ್ವಿಯಾಗಿ ನಕಲಿಸಲಾಗಿದೆ',
+  'app.locale.toast.referralRewarded':
+    'ನಿಮ್ಮ ಸ್ನೇಹಿತರು ನಿಮ್ಮ ಲಿಂಕ್ ಅಥವಾ ಕೋಡ್ ಬಳಸಿ ಸೈನ್ ಅಪ್ ಮಾಡಿ ತಮ್ಮ ಮೊದಲ ದೈನಂದಿನ ಸೆಷನ್ ಪೂರ್ಣಗೊಳಿಸಿದಾಗ ರೆಫರಲ್ ಬಹುಮಾನ ದೊರೆಯುತ್ತದೆ. ಪ್ರತಿ ಯಶಸ್ವಿ ರೆಫರಲ್‌ಗೆ ನಿಮ್ಮಿಬ್ಬರಿಗೂ {rewardText} ದೊರೆಯುತ್ತದೆ.',
+  'app.locale.toast.languageUpdateFailed':
+    'ಭಾಷೆಯನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+  'app.locale.toast.themeUpdateFailed':
+    'ಥೀಮ್ ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+  'app.locale.toast.startingGoogleSignIn':
+    'Google ಸೈನ್-ಇನ್ ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ...',
+  'app.locale.toast.premiumPlanExpired':
+    'ನಿಮ್ಮ ಪ್ರೀಮಿಯಂ ಯೋಜನೆಯ ಅವಧಿ ಮುಗಿದಿದೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಪ್ರೀಮಿಯಂ ಯೋಜನೆಗೆ ಚಂದಾದಾರರಾಗಿ',
+  'app.locale.toast.freeTrialExpired':
+    'ನಿಮ್ಮ ಉಚಿತ ಪ್ರಯೋಗದ ಅವಧಿ ಮುಗಿದಿದೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಪ್ರೀಮಿಯಂ ಯೋಜನೆಗೆ ಚಂದಾದಾರರಾಗಿ',
 };
 
 export default knLanguage;

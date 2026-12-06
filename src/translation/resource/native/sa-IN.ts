@@ -931,6 +931,103 @@ export const saLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'होम',
+  'app.locale.route.aiCoachChat': 'AI मार्गदर्शकस्य सम्भाषणम्',
+  'app.locale.route.aiCoachChat.subtitle':
+    'भवतः सहाय्यार्थं २४/७ सर्वदा अत्र उपलब्धम्',
+  'app.locale.route.dailySession': 'दैनिकं सत्रम्',
+  'app.locale.route.dailySession.followUpConversation': 'अनुवर्ती सम्भाषणम्',
+  'app.locale.route.dailySession.missionDetail': 'कार्यस्य विवरणम्',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'यात्रायाः प्रगतिं नवीकर्तुं न शक्यते',
+  'app.locale.route.dailySession.sessionHistory': 'सत्रस्य इतिहासः',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'स्वस्य स्वस्थतायात्रां पुनरवलोकयतु',
+  'app.locale.route.help': 'सहायता',
+  'app.locale.route.journal': 'दैनन्दिनी',
+  'app.locale.route.journal.subtitle':
+    'स्वस्थतायै विकासाय च भवतः सुरक्षितं स्थानम्',
+  'app.locale.route.journal.history': 'दैनन्दिन्यः',
+  'app.locale.route.journal.history.subtitle': 'भवतः दैनन्दिनीनाम् इतिहासः',
+  'app.locale.route.landing': 'होम',
+  'app.locale.route.whatBringsYouHere': 'भवन्तम् अत्र किम् आनयति?',
+  'app.locale.route.howLongHasItBeen': 'कियत्कालः व्यतीतः?',
+  'app.locale.route.howAreYouFeeling': 'अद्य भवन्तः कथम् अनुभवन्ति?',
+  'app.locale.route.whatWouldYouLikeHelpWith':
+    'कस्मिन् विषये भवन्तः सहायताम् इच्छन्ति?',
+  'app.locale.route.meetYourAI': 'स्वस्य AI सहचरं परिचिनुत',
+  'app.locale.route.createAccount': 'खातं निर्मातु',
+  'app.locale.route.reminder': 'स्मारणम्',
+  'app.locale.route.recoveryStartsToday': 'स्वस्थतायात्रा अद्य आरभ्यते',
+  'app.locale.route.login': 'प्रवेशं करोतु',
+  'app.locale.route.createPassword': 'गुप्तशब्दं निर्मातु',
+  'app.locale.route.verifyEmail': 'ईमेल-पत्रं सत्यापयतु',
+  'app.locale.route.forgotPassword': 'गुप्तशब्दं विस्मृतवन्तः?',
+  'app.locale.route.verifyIdentity': 'परिचयं सत्यापयतु',
+  'app.locale.route.createForgotPassword': 'नूतनं गुप्तशब्दं निर्मातु',
+  'app.locale.route.goPremium': 'प्रीमियम् सदस्यतां गृह्णातु',
+  'app.locale.route.profile': 'परिचयविवरणम्',
+  'app.locale.route.editProfile': 'परिचयविवरणं सम्पादयतु',
+  'app.locale.route.deleteProfile': 'परिचयविवरणं विलोपयतु',
+  'app.locale.route.editProfileSuccess': 'परिचयविवरणं सफलतया सम्पादितम्',
+  'app.locale.route.achievements': 'उपलब्धयः',
+  'app.locale.route.shareRecoveryProgress':
+    'स्वस्थतायात्रायाः प्रगतिं संविभजतु',
+  'app.locale.route.recoveryProgress': 'स्वस्थतायात्रायाः प्रगतिः',
+  'app.locale.route.recoveryProgress.subtitle':
+    'स्वस्य स्वस्थतायात्रायाः प्रगतिं निरीक्षताम्',
+  'app.locale.route.referToFriend': 'मित्रं आमन्त्रयतु',
+  'app.locale.route.referralRewards': 'आमन्त्रणस्य पुरस्काराः',
+  'app.locale.route.settings': 'व्यवस्थाः',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI भवतः सन्देशस्य उत्तरं यावत् ददाति तावत् कृपया प्रतीक्षताम् ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'भवतः कार्यम् आरभ्यते, कृपया प्रतीक्षताम् ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'भवतः कार्यं पूर्णं क्रियते, कृपया प्रतीक्षताम् ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'उत्तरस्य अभिलेखः निर्मीयते, कृपया प्रतीक्षताम् ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'भवतः स्वस्थतायात्रायाः प्रगतेः प्रतिवेदनं निर्मीयते, कृपया प्रतीक्षताम्...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'स्वस्थतायात्रायाः प्रगतेः PDF संविभजतु',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'कृपया अद्यतनस्य प्रश्नस्य अनुवर्ती उत्तरं ददातु',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'कृपया अद्यतनस्य प्रश्नस्य सर्वाणि अनुवर्ती उत्तराणि ददातु',
+  'app.locale.toast.somethingWentWrong': 'किञ्चित् दोषः अभवत्',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'किञ्चित् दोषः अभवत्। कृपया पश्चात् पुनः प्रयतताम्',
+  'app.locale.toast.pleaseProvideAnswer':
+    'कृपया अद्यतनस्य प्रश्नस्य उत्तरं ददातु',
+  'app.locale.toast.thanksForYourFeedback': 'भवतः प्रतिक्रियायै धन्यवादाः!',
+  'app.locale.toast.sorryAboutThat':
+    'तदर्थं क्षम्यताम्। सहायतायै समर्थनदलम् सम्पर्कयतु।',
+  'app.locale.toast.pleaseSelectYourMood': 'कृपया स्वस्य मनोदशां चिनोतु',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'कृपया आवश्यकं विवरणं ददातु',
+  'app.locale.toast.pleaseLoginToContinue': 'अग्रे गन्तुं कृपया प्रवेशं करोतु',
+  'app.locale.toast.failedToUpdateProfile':
+    'परिचयविवरणम् अद्यतनीकर्तुं न शक्यते',
+  'app.locale.toast.targetViewNotReady': 'लक्षितं दृश्यं सज्जं नास्ति।',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF निर्मातुं वा संविभक्तुं वा न शक्यते।',
+  'app.locale.toast.unableToOpenShareSheet':
+    'संविभाजनपट्टिकां उद्घाटयितुं न शक्यते',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'क्लिपबोर्डमध्ये सफलतया प्रतिलिपितम्',
+  'app.locale.toast.referralRewarded':
+    'यदा भवतः मित्रं भवतः लिङ्क् अथवा सङ्केतस्य उपयोगेन पञ्जीकरणं कृत्वा प्रथमं दैनिकसत्रं सम्पूर्णं करोति, तदा सन्दर्भपुरस्कारः प्राप्यते। एवं पुरस्कृतस्य प्रत्येकस्य सन्दर्भस्य कृते युवाभ्यां {rewardText} प्राप्यते।',
+  'app.locale.toast.languageUpdateFailed': 'भाषां अद्यतनीकर्तुं न शक्यते',
+  'app.locale.toast.themeUpdateFailed': 'रूपविन्यासम् अद्यतनीकर्तुं न शक्यते',
+  'app.locale.toast.startingGoogleSignIn': 'Google प्रवेशः आरभ्यते...',
+  'app.locale.toast.premiumPlanExpired':
+    'भवतः प्रीमियम् सदस्यतायाः अवधिः समाप्तः। अग्रे गन्तुं कृपया प्रीमियम् सदस्यतां गृह्णातु',
+  'app.locale.toast.freeTrialExpired':
+    'भवतः निःशुल्कपरीक्षणस्य अवधिः समाप्तः। अग्रे गन्तुं कृपया प्रीमियम् सदस्यतां गृह्णातु',
 };
 
 export default saLanguage;

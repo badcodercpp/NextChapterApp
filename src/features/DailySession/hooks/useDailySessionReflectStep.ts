@@ -14,6 +14,7 @@ import { MasterFormData } from '@/form/types';
 import { showToast } from '@/components';
 import { useFormContext } from 'react-hook-form';
 import { useOptimisticSessionStepUpdate } from '../hooks/useOptimisticSessionStepUpdate';
+import { useTranslation } from 'react-i18next';
 
 export const useDailySessionReflectStep = () => {
   const [
@@ -41,6 +42,7 @@ export const useDailySessionReflectStep = () => {
     useCompleteDailySessionMutation();
   const [triggerLazyActiveDailySessionQuery] = useLazyActiveDailySessionQuery();
   const [refreshAccess] = useLazyMyAccessQuery();
+  const { t } = useTranslation();
 
   const getCurrntSessionReflection = useCallback(async () => {
     try {
@@ -80,7 +82,10 @@ export const useDailySessionReflectStep = () => {
       navigation.navigate('DailySessionCompleteStep');
     } catch (error) {
       console.log('error', error);
-      showToast('Something went wrong, Please try again later', 'error');
+      showToast(
+        t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+        'error',
+      );
     } finally {
       setIsPendingUpdateSessionReflectionQuery(false);
     }
@@ -88,6 +93,7 @@ export const useDailySessionReflectStep = () => {
     getValues,
     navigation,
     refreshAccess,
+    t,
     triggerCompleteDailySessionMutation,
     triggerLazyActiveDailySessionQuery,
     triggerLazyCurrentSessionReflectionQuery,

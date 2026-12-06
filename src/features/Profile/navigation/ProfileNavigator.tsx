@@ -14,10 +14,13 @@ import { DeleteProfileScreen } from '@/features/Profile/screens';
 import { ProfileRoutes } from './ProfileRoutes';
 import { ProfileStackParamList } from './ProfileStackParamList';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<ProfileStackParamList>();
 
 export function ProfileNavigator() {
+  const { t } = useTranslation();
+
   return (
     <Stack.Navigator>
       <Stack.Screen
@@ -25,7 +28,7 @@ export function ProfileNavigator() {
           headerShown: true,
           header: NavigatorAppDrawerScreenHeader,
           ...appHeaderOptions({
-            title: 'Profile',
+            title: t('app.locale.route.profile'),
           }),
         }}
         name={ProfileRoutes.ProfileScreen}
@@ -37,7 +40,7 @@ export function ProfileNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Edit Profile',
+            title: t('app.locale.route.editProfile'),
           }),
         }}
         name={ProfileRoutes.EditProfileScreen}
@@ -49,7 +52,7 @@ export function ProfileNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Delete Profile',
+            title: t('app.locale.route.deleteProfile'),
           }),
         }}
         name={ProfileRoutes.DeleteProfileScreen}
@@ -61,7 +64,7 @@ export function ProfileNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Edit Profile Success',
+            title: t('app.locale.route.editProfileSuccess'),
           }),
         }}
         name={ProfileRoutes.EditProfileSuccessScreen}
@@ -73,7 +76,7 @@ export function ProfileNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Achievements',
+            title: t('app.locale.route.achievements'),
           }),
         }}
         name={ProfileRoutes.AchievementsScreen}

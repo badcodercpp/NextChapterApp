@@ -928,6 +928,101 @@ export const kokLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'होम',
+  'app.locale.route.aiCoachChat': 'AI कोच चॅट',
+  'app.locale.route.aiCoachChat.subtitle':
+    'तुमकां 24/7 मदत, सदांच तुमच्या वांगडा',
+  'app.locale.route.dailySession': 'दिसपट्टें सत्र',
+  'app.locale.route.dailySession.followUpConversation': 'फुडली संवाद',
+  'app.locale.route.dailySession.missionDetail': 'मिशनाचो तपशील',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'तुमच्या प्रवासाची प्रगती रिफ्रेश करपाक शक्य जालें ना',
+  'app.locale.route.dailySession.sessionHistory': 'सत्राचो इतिहास',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'तुमच्या बऱ्या जावपाच्या प्रवासाक परत पळयात',
+  'app.locale.route.help': 'मदत',
+  'app.locale.route.journal': 'जर्नल',
+  'app.locale.route.journal.subtitle':
+    'बऱें जावपाक आनी वाडपाक तुमची सुरक्षित जागा',
+  'app.locale.route.journal.history': 'जर्नलां',
+  'app.locale.route.journal.history.subtitle': 'तुमच्या जर्नलांचो इतिहास',
+  'app.locale.route.landing': 'लँडिंग',
+  'app.locale.route.whatBringsYouHere': 'तुमकां हांगा कितें हाडटा?',
+  'app.locale.route.howLongHasItBeen': 'कितलो काळ जालो?',
+  'app.locale.route.howAreYouFeeling': 'आयज तुमकां कसें दिसता?',
+  'app.locale.route.whatWouldYouLikeHelpWith':
+    'तुमकां खंयच्या विशयांत मदत जाय?',
+  'app.locale.route.meetYourAI': 'तुमच्या AI सोबत्याची वळख करून घेवची',
+  'app.locale.route.createAccount': 'खातें तयार करात',
+  'app.locale.route.reminder': 'याद',
+  'app.locale.route.recoveryStartsToday': 'बऱें जावप आज सुरू जाता',
+  'app.locale.route.login': 'लॉगिन',
+  'app.locale.route.createPassword': 'पासवर्ड तयार करात',
+  'app.locale.route.verifyEmail': 'ईमेल तपासात',
+  'app.locale.route.forgotPassword': 'पासवर्ड विसरलात?',
+  'app.locale.route.verifyIdentity': 'वळख तपासात',
+  'app.locale.route.createForgotPassword': 'नवो पासवर्ड तयार करात',
+  'app.locale.route.goPremium': 'प्रीमियम घेवचें',
+  'app.locale.route.profile': 'प्रोफायल',
+  'app.locale.route.editProfile': 'प्रोफायल संपादित करात',
+  'app.locale.route.deleteProfile': 'प्रोफायल काडून उडयात',
+  'app.locale.route.editProfileSuccess': 'प्रोफायल यशस्वीपणान संपादित जालें',
+  'app.locale.route.achievements': 'यशां',
+  'app.locale.route.shareRecoveryProgress': 'बऱें जावपाची प्रगती वांटात',
+  'app.locale.route.recoveryProgress': 'बऱें जावपाची प्रगती',
+  'app.locale.route.recoveryProgress.subtitle':
+    'तुमच्या बऱ्या जावपाच्या प्रवासाची प्रगती पळयात',
+  'app.locale.route.referToFriend': 'इश्टाक आमंत्रण दिवचें',
+  'app.locale.route.referralRewards': 'रेफरल बक्षिसां',
+  'app.locale.route.settings': 'सेटिंग्स',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI तुमच्या संदेशाक जाप दिवंक मेरेन वाट पळयात ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'तुमचें मिशन सुरू जाता, उपकार करून वाट पळयात ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'तुमचें मिशन पुराय जाता, उपकार करून वाट पळयात ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'जापेची नोंद तयार जाता, उपकार करून वाट पळयात ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'तुमच्या बऱें जावपाच्या प्रगतीचो अहवाल तयार करतात, उपकार करून वाट पळयात...',
+  'app.locale.modal.shareRecoveryProgressPdf': 'बऱें जावपाची प्रगती PDF वांटात',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'उपकार करून आयजच्या प्रस्नाचें फुडले जाप दिवची',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'उपकार करून आयजच्या प्रस्नाच्या सगळ्या फुडल्या जापो दिवच्यो',
+  'app.locale.toast.somethingWentWrong': 'कांय तरी चुकलें',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'कांय तरी चुकलें. उपकार करून मागीर परत यत्न करात',
+  'app.locale.toast.pleaseProvideAnswer':
+    'उपकार करून आयजच्या प्रस्नाचें जाप दिवची',
+  'app.locale.toast.thanksForYourFeedback':
+    'तुमच्या अभिप्रायाबद्दल देव बरें करूं!',
+  'app.locale.toast.sorryAboutThat':
+    'त्या खातीर माफ करात. मदती खातीर सपोर्ट टीमाक संपर्क करात.',
+  'app.locale.toast.pleaseSelectYourMood': 'उपकार करून तुमची मनस्थिती निवडात',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'उपकार करून गरजेची म्हायती दिवची',
+  'app.locale.toast.pleaseLoginToContinue': 'फुडें वचपाक उपकार करून लॉगिन करात',
+  'app.locale.toast.failedToUpdateProfile':
+    'प्रोफायल अपडेट करपाक शक्य जालें ना',
+  'app.locale.toast.targetViewNotReady': 'लक्षीत व्ह्यू अजून तयार ना.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF तयार करपाक वा वांटपाक शक्य जालें ना.',
+  'app.locale.toast.unableToOpenShareSheet': 'शेअर शीट उगडपाक शक्य जालें ना',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'क्लिपबोर्डांत यशस्वीपणान कॉपी केलें',
+  'app.locale.toast.referralRewarded':
+    'तुमचो इश्ट तुमच्या लिंक वा कोडान साइन अप करून आपलें पयलें दिसपट्टें सत्र पुराय करता तेन्ना रेफरल बक्षीस मेळटा. दर एका यशस्वी रेफरलाख तुमका दोगांकय {rewardText} मेळटले.',
+  'app.locale.toast.languageUpdateFailed': 'भास अपडेट करपाक शक्य जालें ना',
+  'app.locale.toast.themeUpdateFailed': 'थीम अपडेट करपाक शक्य जालें ना',
+  'app.locale.toast.startingGoogleSignIn': 'Google साइन-इन सुरू जाता...',
+  'app.locale.toast.premiumPlanExpired':
+    'तुमच्या प्रीमियम प्लॅनाची मुदत सोंपल्या. फुडें वचपाक उपकार करून प्रीमियम प्लॅनाचें सबस्क्रिप्शन घेवचें',
+  'app.locale.toast.freeTrialExpired':
+    'तुमच्या फुकट ट्रायलाची मुदत सोंपल्या. फुडें वचपाक उपकार करून प्रीमियम प्लॅनाचें सबस्क्रिप्शन घेवचें',
 };
 
 export default kokLanguage;

@@ -12,12 +12,13 @@ import {
   AppLoadingModal,
 } from '@/components';
 
-import { ChevronRight } from 'lucide-react-native';
 import { CardAccessBoundary } from '@/components/foundation/AppCard/CardAccess';
+import { ChevronRight } from 'lucide-react-native';
 import React from 'react';
 import { TodaysQuestionAnswerInputCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useDailySessionQuestionStep } from '../hooks/useDailySessionQuestionStep';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionQuestionStepScreen() {
   const {
@@ -27,6 +28,7 @@ export function DailySessionQuestionStepScreen() {
     closeProceedModal,
     isPending,
   } = useDailySessionQuestionStep();
+  const { t } = useTranslation();
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -83,7 +85,7 @@ export function DailySessionQuestionStepScreen() {
 
       <AppLoadingModal
         visible={isPending}
-        message="Please wait createing answer record ..."
+        message={t('app.locale.modal.pleaseWaitCreatingAnswerRecord')}
       />
     </AppAuthenticatedLayout>
   );

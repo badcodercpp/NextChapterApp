@@ -7,12 +7,20 @@ import { createPdf } from 'react-native-pdf-from-image';
 import { selectMe } from '@/state/selectors';
 import { showToast } from '@/components';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export const useShareViewAsPdf = ({
   fileName = 'recovery_progress',
   paperSize = 'A4',
-  shareTitle = 'Share Recovery Progress PDF',
+  shareTitle,
+}: {
+  fileName?: string;
+  paperSize?: 'A4' | 'Letter' | 'Legal';
+  shareTitle?: string;
 } = {}) => {
+  const { t } = useTranslation();
+  const shareTitleLabel =
+    shareTitle || t('app.locale.modal.shareRecoveryProgressPdf');
   const { data: me } = useSelector(selectMe);
   const viewShotRef = useRef<ViewShotRef | null>(null);
   const [isGenerating, setIsGenerating] = useState(false);
@@ -21,7 +29,7 @@ export const useShareViewAsPdf = ({
 
   const captureAndSharePdf = useCallback(async () => {
     if (!viewShotRef.current) {
-      showToast('Target view is not ready.', 'error');
+      showToast(t('app.locale.toast.targetViewNotReady'), 'error');
       return;
     }
 
@@ -58,14 +66,14 @@ export const useShareViewAsPdf = ({
 
       // 4. Open native share sheet
       await Share.open({
-        title: shareTitle,
+        title: shareTitleLabel,
         url: formattedPdfUri,
         type: 'application/pdf',
         failOnCancel: false, // Prevents throwing an error if user dismisses share sheet
       });
     } catch (error) {
       console.error('Capture & Share PDF Error:', error);
-      showToast('Could not generate or share the PDF.', 'error');
+      showToast(t('app.locale.toast.couldNotGenerateOrSharePdf'), 'error');
     } finally {
       setIsGenerating(false);
       if (generatedPDFFilePath) {
@@ -81,7 +89,7 @@ export const useShareViewAsPdf = ({
         }
       }
     }
-  }, [shareFileName, paperSize, shareTitle]);
+  }, [t, shareFileName, paperSize, shareTitleLabel]);
 
   const handleSharePress = useCallback(() => {
     return captureAndSharePdf();

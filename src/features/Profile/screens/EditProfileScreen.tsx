@@ -13,12 +13,14 @@ import { ProfileRoutes } from '@/features/Profile/navigation';
 import React from 'react';
 import { View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
+import { useTranslation } from 'react-i18next';
 import { useUpdateProfileBootstrap } from '@/features/Profile/hooks/useUpdateProfileBootstrap';
 
 export function EditProfileScreen() {
   const navigation = useNavigation<ProfileNavigationProp>();
   const { handleStartProfileUpdate, isBootstrapPending } =
     useUpdateProfileBootstrap();
+  const { t } = useTranslation();
 
   useScreenHeader({
     backDisabled: isBootstrapPending,
@@ -49,7 +51,7 @@ export function EditProfileScreen() {
           onSave={async () => {
             const didUpdate = await handleStartProfileUpdate();
             if (!didUpdate) {
-              showToast('Failed to update profile', 'error');
+              showToast(t('app.locale.toast.failedToUpdateProfile'), 'error');
               return;
             }
             navigation.replace(ProfileRoutes.EditProfileSuccessScreen);

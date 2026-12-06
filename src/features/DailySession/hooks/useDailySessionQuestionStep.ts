@@ -15,6 +15,7 @@ import { showToast } from '@/components';
 import { todaysQuestionAnswerSchema } from '@/form';
 import { useOptimisticSessionStepUpdate } from './useOptimisticSessionStepUpdate';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export const useDailySessionQuestionStep = () => {
   const [isPending, setIsPending] = useState<boolean>(false);
@@ -27,6 +28,7 @@ export const useDailySessionQuestionStep = () => {
   const { updateDailySessionStep } = useOptimisticSessionStepUpdate();
   const [triggerFollowUpMutation] = useFollowUpMutation();
   const [triggerLazyTodayQuestionQuery] = useLazyTodayQuestionQuery();
+  const { t } = useTranslation();
 
   const {
     control,
@@ -61,13 +63,13 @@ export const useDailySessionQuestionStep = () => {
           clearErrors,
           parentKey: 'todaysQuestionAnswer',
         });
-        showToast("Please provide answer for today's question", 'error');
+        showToast(t('app.locale.toast.pleaseProvideAnswer'), 'error');
 
         return;
       }
     } catch (error) {
       console.log("answer for today's question is not valid", error);
-      showToast("Please provide answer for today's question", 'error');
+      showToast(t('app.locale.toast.pleaseProvideAnswer'), 'error');
     }
     try {
       setIsPending(true);
@@ -88,15 +90,24 @@ export const useDailySessionQuestionStep = () => {
           });
         } catch (error) {
           console.log('error', error);
-          showToast('Something went wrong, Please try again later', 'error');
+          showToast(
+            t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+            'error',
+          );
         }
       } else {
-        showToast('Something went wrong, Please try again later', 'error');
+        showToast(
+          t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+          'error',
+        );
       }
       updateDailySessionStep(DailySessionStep.FollowUp);
     } catch (error) {
       console.log('error', error);
-      showToast('Something went wrong, Please try again later', 'error');
+      showToast(
+        t('app.locale.toast.somethingWentWrongPleaseTryAgain'),
+        'error',
+      );
     } finally {
       setIsPending(false);
     }
@@ -109,6 +120,7 @@ export const useDailySessionQuestionStep = () => {
     navigation,
     reset,
     setError,
+    t,
     todayQuestion?.id,
     triggerFollowUpMutation,
     triggerLazyTodayQuestionQuery,

@@ -11,11 +11,13 @@ import { useCSSVariable } from 'uniwind';
 import { useLazyMyReferralQuery } from '@/__generated__/graphql';
 import { useNavigation } from '@react-navigation/native';
 import { useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 
 export const useReferToFriend = () => {
   const [isPending, setIsPending] = useState<boolean>(false);
 
   const [triggerLazyMyReferralQuery] = useLazyMyReferralQuery();
+  const { t } = useTranslation();
 
   const navigation =
     useNavigation<NativeStackNavigationProp<ReferToFriendStackParamList>>();
@@ -41,7 +43,7 @@ export const useReferToFriend = () => {
         message: `Join me on KhudSe and let's support each other's wellness journey. Sign up with my code ${referralCode} — once you complete your first daily session, we both earn ${rewardText}: ${referralLink}`,
       });
     } catch {
-      showToast('Unable to open the share sheet', 'error');
+      showToast(t('app.locale.toast.unableToOpenShareSheet'), 'error');
     }
   };
 
@@ -57,14 +59,20 @@ export const useReferToFriend = () => {
     }
   }, [triggerLazyMyReferralQuery]);
 
-  const copyToClipboard = useCallback((message: string) => {
-    try {
-      Clipboard.setString(message);
-      showToast(`copied to clipboard successfully - ${message}`, 'success');
-    } catch (error) {
-      console.log('error', error);
-    }
-  }, []);
+  const copyToClipboard = useCallback(
+    (message: string) => {
+      try {
+        Clipboard.setString(message);
+        showToast(
+          `${t('app.locale.toast.copiedToClipboardSuccessfully')} - ${message}`,
+          'success',
+        );
+      } catch (error) {
+        console.log('error', error);
+      }
+    },
+    [t],
+  );
 
   useEffect(() => {
     fetchMyReferral();

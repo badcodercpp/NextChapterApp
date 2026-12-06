@@ -1,18 +1,19 @@
 import {
-  EditJournalScreen,
-  JournalHistoryScreen,
-  JournalScreen,
-} from '../screens';
-import {
   AppHeaderIconButton,
   NavigatorAppHeader,
   appHeaderOptions,
 } from '@/components';
+import {
+  EditJournalScreen,
+  JournalHistoryScreen,
+  JournalScreen,
+} from '../screens';
 
 import { JournalRoutes } from './JournalRoutes';
 import { JournalStackParamList } from './JournalStackParamList';
 import { Search } from 'lucide-react-native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { useTranslation } from 'react-i18next';
 
 const Stack = createNativeStackNavigator<JournalStackParamList>();
 
@@ -21,6 +22,8 @@ const JournalSearchButton = () => (
 );
 
 export function JournalNavigator() {
+  const { t } = useTranslation();
+
   return (
     <Stack.Navigator>
       <Stack.Screen
@@ -28,8 +31,8 @@ export function JournalNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Journal',
-            subtitle: 'Your safe space to heal and grow',
+            title: t('app.locale.route.journal'),
+            subtitle: t('app.locale.route.journal.subtitle'),
           }),
         }}
         name={JournalRoutes.CreateJournal}
@@ -41,8 +44,8 @@ export function JournalNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Journals',
-            subtitle: 'Your journal histories',
+            title: t('app.locale.route.journal.history'),
+            subtitle: t('app.locale.route.journal.history.subtitle'),
             headerRight: JournalSearchButton,
           }),
         }}
@@ -55,8 +58,8 @@ export function JournalNavigator() {
           headerShown: true,
           header: NavigatorAppHeader,
           ...appHeaderOptions({
-            title: 'Journal',
-            subtitle: 'Your safe space to heal and grow',
+            title: t('app.locale.route.journal'),
+            subtitle: t('app.locale.route.journal.subtitle'),
           }),
         }}
         name={JournalRoutes.EditJournal}

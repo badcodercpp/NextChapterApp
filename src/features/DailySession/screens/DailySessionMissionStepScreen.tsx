@@ -17,6 +17,7 @@ import { TodaysMissionCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useDailySessionMissionStep } from '../hooks/useDailySessionMissionStep';
 import { useMissionMetadata } from '@/features/CommonFeature/hooks/useMissionMetadata';
+import { useTranslation } from 'react-i18next';
 
 export function DailySessionMissionStepScreen() {
   const {
@@ -29,6 +30,7 @@ export function DailySessionMissionStepScreen() {
     completeTodaysMission,
     goToNextStep,
   } = useDailySessionMissionStep();
+  const { t } = useTranslation();
 
   const { isMissionStarted, isMissionCompleted } = useMissionMetadata();
 
@@ -100,12 +102,14 @@ export function DailySessionMissionStepScreen() {
       />
       <AppLoadingModal
         visible={isStartTodaysMissionPending}
-        message="Please wait starting your mission ..."
+        message={t('app.locale.modal.pleaseWaitStartingYourMission')}
       />
-      <AppLoadingModal
-        visible={isCompleteTodaysMissionPending}
-        message="Please wait completing your mission ..."
-      />
+      {isCompleteTodaysMissionPending && (
+        <AppLoadingModal
+          visible={isCompleteTodaysMissionPending}
+          message={t('app.locale.modal.pleaseWaitCompletingYourMission')}
+        />
+      )}
     </AppAuthenticatedLayout>
   );
 }

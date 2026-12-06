@@ -21,10 +21,12 @@ import { resetEditJournalTarget } from '@/state/slices/local/editJournalTarget';
 import { selectEditJournalTargetData } from '@/state/selectors';
 import { showToast } from '@/components';
 import { useFormContext } from 'react-hook-form';
+import { useTranslation } from 'react-i18next';
 
 export const useEditJournalBootstrap = () => {
   const { clearErrors, getValues, setError, reset, setValues } =
     useFormContext<MasterFormData>();
+  const { t } = useTranslation();
 
   const navigation = useNavigation<NavigationProp<JournalStackParamList>>();
 
@@ -49,7 +51,7 @@ export const useEditJournalBootstrap = () => {
       return;
     }
     if (!value || !value?.length) {
-      showToast('Please select your mood', 'error');
+      showToast(t('app.locale.toast.pleaseSelectYourMood'), 'error');
       return;
     }
     const title = getValues('createOrUpdateJournal.title');
@@ -67,7 +69,7 @@ export const useEditJournalBootstrap = () => {
         clearErrors,
         parentKey: 'login',
       });
-      showToast('Please provide required field value', 'error');
+      showToast(t('app.locale.toast.pleaseProvideRequiredFieldValue'), 'error');
       return;
     }
 
@@ -107,6 +109,7 @@ export const useEditJournalBootstrap = () => {
     entry,
     value,
     getValues,
+    t,
     setError,
     clearErrors,
     triggerUpdateJournalEntryMutation,

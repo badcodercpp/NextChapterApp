@@ -13,9 +13,11 @@ import i18n from '@/translation/i18n';
 import { selectCurrentLanguage } from '@/state/selectors/local/preferences';
 import { setLanguagePreference } from '@/state/slices/local/preferences';
 import { showToast } from '@/components';
+import { useTranslation } from 'react-i18next';
 
 export const useOptimisticLanguage = () => {
   const [isPending, startTransition] = useTransition();
+  const { t } = useTranslation();
 
   const dispatch = useDispatch<AppDispatch>();
   const language = useSelector(selectCurrentLanguage);
@@ -49,11 +51,16 @@ export const useOptimisticLanguage = () => {
           }).unwrap();
         } catch (error) {
           console.log('error', error);
-          showToast('Language update failed', 'error');
+          showToast(t('app.locale.toast.languageUpdateFailed'), 'error');
         }
       });
     },
-    [addOptimisticLanguage, dispatch, triggerUpdateApplicationMetadataMutation],
+    [
+      addOptimisticLanguage,
+      dispatch,
+      t,
+      triggerUpdateApplicationMetadataMutation,
+    ],
   );
 
   return { optimisticLanguage, changeAppLanguage, isPending, selectedLanguage };

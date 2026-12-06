@@ -189,7 +189,9 @@ export function HelpTopicScreen() {
             accessibilityRole="button"
             accessibilityLabel="Yes"
             className="h-10 flex-row items-center rounded-full border border-primary-v2 px-4"
-            onPress={() => showToast('Thanks for your feedback!', 'success')}
+            onPress={() =>
+              showToast(t('app.locale.toast.thanksForYourFeedback'), 'success')
+            }
           >
             <AppIcon icon={ThumbsUp} size={18} className="text-primary-v2" />
             <AppText variant="sm" className="ml-2 text-text-v2">
@@ -201,7 +203,7 @@ export function HelpTopicScreen() {
             accessibilityLabel="No"
             className="h-10 flex-row items-center rounded-full border border-primary-v2 px-4"
             onPress={() =>
-              showToast('Sorry about that. Contact support for help.', 'info')
+              showToast(t('app.locale.toast.sorryAboutThat'), 'info')
             }
           >
             <AppIcon icon={ThumbsDown} size={18} className="text-primary-v2" />

@@ -941,6 +941,100 @@ export const asLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'হোম',
+  'app.locale.route.aiCoachChat': 'AI ক’চ চেট',
+  'app.locale.route.aiCoachChat.subtitle':
+    'আপোনাৰ ২৪/৭ সহায়, সদায় আপোনাৰ কাষত',
+  'app.locale.route.dailySession': 'দৈনিক অধিৱেশন',
+  'app.locale.route.dailySession.followUpConversation': 'পৰৱৰ্তী কথোপকথন',
+  'app.locale.route.dailySession.missionDetail': 'মিছনৰ বিৱৰণ',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'যাত্ৰাৰ অগ্ৰগতি সতেজ কৰিব পৰা নগ’ল',
+  'app.locale.route.dailySession.sessionHistory': 'অধিৱেশনৰ ইতিহাস',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'আপোনাৰ আৰোগ্যৰ যাত্ৰালৈ উভতি চাওক',
+  'app.locale.route.help': 'সহায়',
+  'app.locale.route.journal': 'জাৰ্নেল',
+  'app.locale.route.journal.subtitle':
+    'আৰোগ্য আৰু বিকাশৰ বাবে আপোনাৰ নিৰাপদ স্থান',
+  'app.locale.route.journal.history': 'জাৰ্নেলসমূহ',
+  'app.locale.route.journal.history.subtitle': 'আপোনাৰ জাৰ্নেলৰ ইতিহাস',
+  'app.locale.route.landing': 'লেণ্ডিং',
+  'app.locale.route.whatBringsYouHere': 'আপোনাক ইয়ালৈ কিহে লৈ আহিছে?',
+  'app.locale.route.howLongHasItBeen': 'কিমান দিন হ’ল?',
+  'app.locale.route.howAreYouFeeling': 'আজি আপোনাৰ কেনে অনুভৱ হৈছে?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'আপুনি কিহৰ বাবে সহায় বিচাৰে?',
+  'app.locale.route.meetYourAI': 'আপোনাৰ AI সংগীৰ সৈতে পৰিচিত হওক',
+  'app.locale.route.createAccount': 'একাউণ্ট সৃষ্টি কৰক',
+  'app.locale.route.reminder': 'সোঁৱৰাই দিয়া',
+  'app.locale.route.recoveryStartsToday': 'আৰোগ্যৰ আৰম্ভণি আজি',
+  'app.locale.route.login': 'লগ ইন',
+  'app.locale.route.createPassword': 'পাছৱৰ্ড সৃষ্টি কৰক',
+  'app.locale.route.verifyEmail': 'ইমেইল পৰীক্ষা কৰক',
+  'app.locale.route.forgotPassword': 'পাছৱৰ্ড পাহৰিলে',
+  'app.locale.route.verifyIdentity': 'পৰিচয় পৰীক্ষা কৰক',
+  'app.locale.route.createForgotPassword': 'নতুন পাছৱৰ্ড সৃষ্টি কৰক',
+  'app.locale.route.goPremium': 'প্ৰিমিয়ামলৈ যাওক',
+  'app.locale.route.profile': 'প্ৰফাইল',
+  'app.locale.route.editProfile': 'প্ৰফাইল সম্পাদনা কৰক',
+  'app.locale.route.deleteProfile': 'প্ৰফাইল মচি পেলাওক',
+  'app.locale.route.editProfileSuccess': 'প্ৰফাইল সফলতাৰে সম্পাদনা কৰা হ’ল',
+  'app.locale.route.achievements': 'সাফল্যসমূহ',
+  'app.locale.route.shareRecoveryProgress': 'আৰোগ্যৰ অগ্ৰগতি শ্বেয়াৰ কৰক',
+  'app.locale.route.recoveryProgress': 'আৰোগ্যৰ অগ্ৰগতি',
+  'app.locale.route.recoveryProgress.subtitle':
+    'আপোনাৰ আৰোগ্যৰ যাত্ৰাৰ অগ্ৰগতি অনুসৰণ কৰক',
+  'app.locale.route.referToFriend': 'বন্ধুক পৰামৰ্শ দিয়ক',
+  'app.locale.route.referralRewards': 'ৰেফাৰেল পুৰস্কাৰ',
+  'app.locale.route.settings': 'ছেটিংছ',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI-য়ে আপোনাৰ বাৰ্তাৰ উত্তৰ দিয়ালৈকে অপেক্ষা কৰক ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'আপোনাৰ মিছন আৰম্ভ কৰা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'আপোনাৰ মিছন সম্পূৰ্ণ কৰা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'উত্তৰৰ ৰেকৰ্ড সৃষ্টি কৰা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'আপোনাৰ আৰোগ্যৰ অগ্ৰগতিৰ প্ৰতিবেদন প্ৰস্তুত কৰা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'আৰোগ্যৰ অগ্ৰগতিৰ PDF শ্বেয়াৰ কৰক',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'আজিৰ প্ৰশ্নটোৰ বাবে অনুগ্ৰহ কৰি পৰৱৰ্তী উত্তৰ দিয়ক',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'আজিৰ প্ৰশ্নটোৰ বাবে অনুগ্ৰহ কৰি সকলো পৰৱৰ্তী উত্তৰ দিয়ক',
+  'app.locale.toast.somethingWentWrong': 'কিবা এটা ভুল হৈছে',
+  'app.locale.toast.somethingWentWrongPleaseTryAgainLater':
+    'কিবা এটা ভুল হৈছে, অনুগ্ৰহ কৰি পিছত আকৌ চেষ্টা কৰক',
+  'app.locale.toast.pleaseProvideAnswer':
+    'আজিৰ প্ৰশ্নটোৰ উত্তৰ অনুগ্ৰহ কৰি দিয়ক',
+  'app.locale.toast.thanksForYourFeedback': 'আপোনাৰ মতামতৰ বাবে ধন্যবাদ!',
+  'app.locale.toast.sorryAboutThat':
+    'ইয়াৰ বাবে আমি দুঃখিত। সহায়ৰ বাবে ছাপৰ্টৰ সৈতে যোগাযোগ কৰক।',
+  'app.locale.toast.pleaseSelectYourMood':
+    'অনুগ্ৰহ কৰি আপোনাৰ মনৰ অৱস্থা বাছনি কৰক',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'অনুগ্ৰহ কৰি প্ৰয়োজনীয় ক্ষেত্ৰৰ মান দিয়ক',
+  'app.locale.toast.pleaseLoginToContinue': 'আগবাঢ়িবলৈ অনুগ্ৰহ কৰি লগ ইন কৰক',
+  'app.locale.toast.failedToUpdateProfile': 'প্ৰফাইল আপডেট কৰিব পৰা নগ’ল',
+  'app.locale.toast.targetViewNotReady': 'নিৰ্ধাৰিত ভিউ এতিয়াও সাজু হোৱা নাই।',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF সৃষ্টি বা শ্বেয়াৰ কৰিব পৰা নগ’ল।',
+  'app.locale.toast.unableToOpenShareSheet': 'শ্বেয়াৰ শ্বীট খুলিব পৰা নগ’ল',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'সফলতাৰে ক্লিপব’ৰ্ডত কপি কৰা হ’ল',
+  'app.locale.toast.referralRewarded':
+    'আপোনাৰ বন্ধুৱে আপোনাৰ লিংক বা ক’ড ব্যৱহাৰ কৰি ছাইন আপ কৰি প্ৰথম দৈনিক অধিৱেশন সম্পূৰ্ণ কৰিলে ৰেফাৰেল পুৰস্কাৰ দিয়া হয়। প্ৰতিটো পুৰস্কাৰপ্ৰাপ্ত ৰেফাৰেলৰ বাবে আপোনালোক দুয়োজনে {rewardText} লাভ কৰিব।',
+  'app.locale.toast.languageUpdateFailed': 'ভাষা আপডেট কৰিব পৰা নগ’ল',
+  'app.locale.toast.themeUpdateFailed': 'থিম আপডেট কৰিব পৰা নগ’ল',
+  'app.locale.toast.startingGoogleSignIn': 'Google ছাইন-ইন আৰম্ভ হৈছে...',
+  'app.locale.toast.premiumPlanExpired':
+    'আপোনাৰ প্ৰিমিয়াম প্লেনৰ ম্যাদ উকলি গৈছে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি প্ৰিমিয়াম প্লেন চাবস্ক্ৰাইব কৰক',
+  'app.locale.toast.freeTrialExpired':
+    'আপোনাৰ বিনামূলীয়া ট্ৰায়েলৰ ম্যাদ উকলি গৈছে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি প্ৰিমিয়াম প্লেন চাবস্ক্ৰাইব কৰক',
 };
 
 export default asLanguage;

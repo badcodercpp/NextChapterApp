@@ -937,6 +937,101 @@ export const teLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'హోమ్',
+  'app.locale.route.aiCoachChat': 'AI కోచ్ చాట్',
+  'app.locale.route.aiCoachChat.subtitle':
+    'మీకు ఎల్లప్పుడూ అందుబాటులో ఉండే 24/7 మద్దతు',
+  'app.locale.route.dailySession': 'రోజువారీ సెషన్',
+  'app.locale.route.dailySession.followUpConversation': 'తదుపరి సంభాషణ',
+  'app.locale.route.dailySession.missionDetail': 'మిషన్ వివరాలు',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'మీ ప్రయాణ పురోగతిని రిఫ్రెష్ చేయడం సాధ్యం కాలేదు',
+  'app.locale.route.dailySession.sessionHistory': 'సెషన్ చరిత్ర',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'మీ కోలుకునే ప్రయాణాన్ని తిరిగి చూడండి',
+  'app.locale.route.help': 'సహాయం',
+  'app.locale.route.journal': 'డైరీ',
+  'app.locale.route.journal.subtitle':
+    'కోలుకోవడానికి, ఎదగడానికి మీకోసం ఒక సురక్షితమైన స్థలం',
+  'app.locale.route.journal.history': 'డైరీలు',
+  'app.locale.route.journal.history.subtitle': 'మీ డైరీల చరిత్ర',
+  'app.locale.route.landing': 'ప్రారంభ పేజీ',
+  'app.locale.route.whatBringsYouHere': 'మీరు ఇక్కడికి రావడానికి కారణం ఏమిటి?',
+  'app.locale.route.howLongHasItBeen': 'ఇది జరిగి ఎంతకాలమైంది?',
+  'app.locale.route.howAreYouFeeling': 'ఈ రోజు మీరు ఎలా అనుభూతి చెందుతున్నారు?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'మీకు దేనిలో సహాయం కావాలి?',
+  'app.locale.route.meetYourAI': 'మీ AI సహచరుడిని కలవండి',
+  'app.locale.route.createAccount': 'ఖాతాను సృష్టించండి',
+  'app.locale.route.reminder': 'రిమైండర్',
+  'app.locale.route.recoveryStartsToday': 'కోలుకోవడం ఈ రోజే ప్రారంభమవుతుంది',
+  'app.locale.route.login': 'లాగిన్',
+  'app.locale.route.createPassword': 'పాస్‌వర్డ్‌ను సృష్టించండి',
+  'app.locale.route.verifyEmail': 'ఇమెయిల్‌ను ధృవీకరించండి',
+  'app.locale.route.forgotPassword': 'పాస్‌వర్డ్ మర్చిపోయారా?',
+  'app.locale.route.verifyIdentity': 'గుర్తింపును ధృవీకరించండి',
+  'app.locale.route.createForgotPassword': 'కొత్త పాస్‌వర్డ్‌ను సృష్టించండి',
+  'app.locale.route.goPremium': 'ప్రీమియంకు మారండి',
+  'app.locale.route.profile': 'ప్రొఫైల్',
+  'app.locale.route.editProfile': 'ప్రొఫైల్‌ను సవరించండి',
+  'app.locale.route.deleteProfile': 'ప్రొఫైల్‌ను తొలగించండి',
+  'app.locale.route.editProfileSuccess': 'ప్రొఫైల్ విజయవంతంగా సవరించబడింది',
+  'app.locale.route.achievements': 'విజయాలు',
+  'app.locale.route.shareRecoveryProgress': 'కోలుకునే పురోగతిని పంచుకోండి',
+  'app.locale.route.recoveryProgress': 'కోలుకునే పురోగతి',
+  'app.locale.route.recoveryProgress.subtitle':
+    'మీ కోలుకునే ప్రయాణాన్ని ట్రాక్ చేయండి',
+  'app.locale.route.referToFriend': 'స్నేహితుడికి సిఫార్సు చేయండి',
+  'app.locale.route.referralRewards': 'సిఫార్సు బహుమతులు',
+  'app.locale.route.settings': 'సెట్టింగ్‌లు',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI మీ సందేశానికి సమాధానం ఇచ్చే వరకు వేచి ఉండండి ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'మీ మిషన్ ప్రారంభమవుతోంది. దయచేసి వేచి ఉండండి ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'మీ మిషన్ పూర్తవుతోంది. దయచేసి వేచి ఉండండి ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'సమాధాన రికార్డును సృష్టిస్తున్నాము. దయచేసి వేచి ఉండండి ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'మీ కోలుకునే పురోగతి నివేదికను రూపొందిస్తున్నాము. దయచేసి వేచి ఉండండి...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'కోలుకునే పురోగతి PDFను పంచుకోండి',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'నేటి ప్రశ్నకు తదుపరి సమాధానాన్ని అందించండి',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'నేటి ప్రశ్నకు సంబంధించిన అన్ని తదుపరి సమాధానాలను అందించండి',
+  'app.locale.toast.somethingWentWrong': 'ఏదో తప్పు జరిగింది',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'ఏదో తప్పు జరిగింది. దయచేసి కొంత సమయం తర్వాత మళ్లీ ప్రయత్నించండి',
+  'app.locale.toast.pleaseProvideAnswer': 'నేటి ప్రశ్నకు సమాధానాన్ని అందించండి',
+  'app.locale.toast.thanksForYourFeedback': 'మీ అభిప్రాయానికి ధన్యవాదాలు!',
+  'app.locale.toast.sorryAboutThat':
+    'అందుకు చింతిస్తున్నాము. సహాయం కోసం సపోర్ట్‌ను సంప్రదించండి.',
+  'app.locale.toast.pleaseSelectYourMood':
+    'దయచేసి మీ మానసిక స్థితిని ఎంచుకోండి',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'దయచేసి అవసరమైన ఫీల్డ్ విలువను అందించండి',
+  'app.locale.toast.pleaseLoginToContinue': 'కొనసాగించడానికి లాగిన్ అవ్వండి',
+  'app.locale.toast.failedToUpdateProfile':
+    'ప్రొఫైల్‌ను అప్‌డేట్ చేయడం విఫలమైంది',
+  'app.locale.toast.targetViewNotReady': 'లక్ష్య వీక్షణ ఇంకా సిద్ధంగా లేదు.',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDFను రూపొందించడం లేదా పంచుకోవడం సాధ్యం కాలేదు.',
+  'app.locale.toast.unableToOpenShareSheet':
+    'షేర్ షీట్‌ను తెరవడం సాధ్యం కాలేదు',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'క్లిప్‌బోర్డ్‌కు విజయవంతంగా కాపీ చేయబడింది',
+  'app.locale.toast.referralRewarded':
+    'మీ స్నేహితుడు మీ లింక్ లేదా కోడ్‌ను ఉపయోగించి సైన్ అప్ చేసి, తన మొదటి రోజువారీ సెషన్‌ను పూర్తి చేసినప్పుడు మీకు సిఫార్సు బహుమతి లభిస్తుంది. బహుమతి పొందిన ప్రతి సిఫార్సుకు మీ ఇద్దరికీ {rewardText} లభిస్తుంది.',
+  'app.locale.toast.languageUpdateFailed': 'భాషను అప్‌డేట్ చేయడం విఫలమైంది',
+  'app.locale.toast.themeUpdateFailed': 'థీమ్‌ను అప్‌డేట్ చేయడం విఫలమైంది',
+  'app.locale.toast.startingGoogleSignIn': 'Google సైన్-ఇన్ ప్రారంభమవుతోంది...',
+  'app.locale.toast.premiumPlanExpired':
+    'మీ ప్రీమియం ప్లాన్ గడువు ముగిసింది. కొనసాగించడానికి దయచేసి ప్రీమియం ప్లాన్‌కు సబ్‌స్క్రైబ్ చేయండి',
+  'app.locale.toast.freeTrialExpired':
+    'మీ ఉచిత ట్రయల్ గడువు ముగిసింది. కొనసాగించడానికి దయచేసి ప్రీమియం ప్లాన్‌కు సబ్‌స్క్రైబ్ చేయండి',
 };
 
 export default teLanguage;

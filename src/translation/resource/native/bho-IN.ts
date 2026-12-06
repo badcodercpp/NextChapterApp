@@ -916,6 +916,98 @@ export const bhoLanguage = {
 
   // route and navigation locale
   'app.locale.route.home': 'होम',
+  'app.locale.route.aiCoachChat': 'AI कोच चैट',
+  'app.locale.route.aiCoachChat.subtitle':
+    'रउरा खातिर 24/7 मदद, हरदम रउरा साथे',
+  'app.locale.route.dailySession': 'रोज के सेशन',
+  'app.locale.route.dailySession.followUpConversation': 'आगे के बातचीत',
+  'app.locale.route.dailySession.missionDetail': 'मिशन के जानकारी',
+  'app.locale.route.dailySession.unableToRefreshJourneyProgress':
+    'रिकवरी के प्रगति अपडेट ना हो पावल',
+  'app.locale.route.dailySession.sessionHistory': 'सेशन के इतिहास',
+  'app.locale.route.dailySession.sessionHistory.subtitle':
+    'आपन ठीक होखे के सफर पर फेर से नजर डालीं',
+  'app.locale.route.help': 'मदद',
+  'app.locale.route.journal': 'जर्नल',
+  'app.locale.route.journal.subtitle':
+    'ठीक होखे आ आगे बढ़े खातिर रउरा के सुरक्षित जगह',
+  'app.locale.route.journal.history': 'जर्नल',
+  'app.locale.route.journal.history.subtitle': 'रउरा जर्नल के इतिहास',
+  'app.locale.route.landing': 'लैंडिंग',
+  'app.locale.route.whatBringsYouHere': 'रउरा इहाँ काहे आइल बानी?',
+  'app.locale.route.howLongHasItBeen': 'केतना दिन हो गइल?',
+  'app.locale.route.howAreYouFeeling': 'आज रउरा कइसन महसूस करत बानी?',
+  'app.locale.route.whatWouldYouLikeHelpWith': 'रउरा के कवन बात में मदद चाहीं?',
+  'app.locale.route.meetYourAI': 'आपन AI साथी से मिलीं',
+  'app.locale.route.createAccount': 'अकाउंट बनाईं',
+  'app.locale.route.reminder': 'याद दिलावे वाला संदेश',
+  'app.locale.route.recoveryStartsToday': 'ठीक होखे के शुरुआत आज से',
+  'app.locale.route.login': 'लॉग इन',
+  'app.locale.route.createPassword': 'पासवर्ड बनाईं',
+  'app.locale.route.verifyEmail': 'ईमेल के पुष्टि करीं',
+  'app.locale.route.forgotPassword': 'पासवर्ड भुला गइल बानी',
+  'app.locale.route.verifyIdentity': 'पहचान के पुष्टि करीं',
+  'app.locale.route.createForgotPassword': 'नया पासवर्ड बनाईं',
+  'app.locale.route.goPremium': 'प्रीमियम लीं',
+  'app.locale.route.profile': 'प्रोफाइल',
+  'app.locale.route.editProfile': 'प्रोफाइल बदलीं',
+  'app.locale.route.deleteProfile': 'प्रोफाइल हटाईं',
+  'app.locale.route.editProfileSuccess': 'प्रोफाइल सफलतापूर्वक बदल गइल',
+  'app.locale.route.achievements': 'उपलब्धि',
+  'app.locale.route.shareRecoveryProgress': 'रिकवरी के प्रगति शेयर करीं',
+  'app.locale.route.recoveryProgress': 'रिकवरी के प्रगति',
+  'app.locale.route.recoveryProgress.subtitle':
+    'अपना ठीक होखे के सफर पर नजर राखीं',
+  'app.locale.route.referToFriend': 'दोस्त के बताईं',
+  'app.locale.route.referralRewards': 'रेफरल के इनाम',
+  'app.locale.route.settings': 'सेटिंग्स',
+
+  // App Modal strings
+  'app.locale.modal.pleaseWaitWhileAIReplies':
+    'AI रउरा संदेश के जवाब दे रहल बा, कृपया इंतजार करीं ...',
+  'app.locale.modal.pleaseWaitStartingYourMission':
+    'रउरा मिशन शुरू हो रहल बा, कृपया इंतजार करीं ...',
+  'app.locale.modal.pleaseWaitCompletingYourMission':
+    'रउरा मिशन पूरा हो रहल बा, कृपया इंतजार करीं ...',
+  'app.locale.modal.pleaseWaitCreatingAnswerRecord':
+    'जवाब के रिकॉर्ड बन रहल बा, कृपया इंतजार करीं ...',
+  'app.locale.modal.pleaseWaitGeneratingRecoveryProgressReport':
+    'रउरा रिकवरी के प्रगति के रिपोर्ट तैयार हो रहल बा, कृपया इंतजार करीं...',
+  'app.locale.modal.shareRecoveryProgressPdf':
+    'रिकवरी के प्रगति के PDF शेयर करीं',
+
+  // App Toast strings
+  'app.locale.toast.pleaseProvideFollowup':
+    'आज के सवाल के आगे के जवाब जरूर दीं',
+  'app.locale.toast.pleaseProvideAllFollowup':
+    'आज के सवाल के सभ आगे के जवाब जरूर दीं',
+  'app.locale.toast.somethingWentWrong': 'कुछ गड़बड़ हो गइल',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'कुछ गड़बड़ हो गइल, कृपया बाद में फेर कोशिश करीं',
+  'app.locale.toast.pleaseProvideAnswer': 'आज के सवाल के जवाब जरूर दीं',
+  'app.locale.toast.thanksForYourFeedback': 'रउरा सुझाव खातिर धन्यवाद!',
+  'app.locale.toast.sorryAboutThat':
+    'एह बात खातिर माफ करीं। मदद खातिर सपोर्ट से संपर्क करीं।',
+  'app.locale.toast.pleaseSelectYourMood': 'कृपया आपन मन के हाल चुनीं',
+  'app.locale.toast.pleaseProvideRequiredFieldValue':
+    'कृपया जरूरी जानकारी भरीं',
+  'app.locale.toast.pleaseLoginToContinue': 'आगे बढ़े खातिर कृपया लॉग इन करीं',
+  'app.locale.toast.failedToUpdateProfile': 'प्रोफाइल अपडेट ना हो पावल',
+  'app.locale.toast.targetViewNotReady': 'चुनल गइल व्यू अभी तैयार नइखे।',
+  'app.locale.toast.couldNotGenerateOrSharePdf':
+    'PDF बनावल या शेयर कइल ना जा सकल।',
+  'app.locale.toast.unableToOpenShareSheet': 'शेयर शीट खोलल ना जा सकल',
+  'app.locale.toast.copiedToClipboardSuccessfully':
+    'सफलतापूर्वक क्लिपबोर्ड पर कॉपी हो गइल',
+  'app.locale.toast.referralRewarded':
+    'जब रउरा दोस्त रउरा लिंक या कोड से साइन अप करके आपन पहिलका रोज के सेशन पूरा कर लीहें, तब रेफरल के इनाम मिली। हर सफल रेफरल पर रउरा दुनो के {rewardText} मिली।',
+  'app.locale.toast.languageUpdateFailed': 'भाषा अपडेट ना हो पावल',
+  'app.locale.toast.themeUpdateFailed': 'थीम अपडेट ना हो पावल',
+  'app.locale.toast.startingGoogleSignIn': 'Google साइन-इन शुरू हो रहल बा...',
+  'app.locale.toast.premiumPlanExpired':
+    'रउरा प्रीमियम प्लान के मियाद खतम हो गइल बा। जारी रखे खातिर कृपया प्रीमियम प्लान सब्सक्राइब करीं',
+  'app.locale.toast.freeTrialExpired':
+    'रउरा फ्री ट्रायल के मियाद खतम हो गइल बा। जारी रखे खातिर कृपया प्रीमियम प्लान सब्सक्राइब करीं',
 };
 
 export default bhoLanguage;
