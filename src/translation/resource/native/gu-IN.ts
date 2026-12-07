@@ -1024,6 +1024,101 @@ export const guLanguage = {
     'તમારા પ્રીમિયમ પ્લાનની મુદત પૂરી થઈ ગઈ છે. આગળ વધવા માટે કૃપા કરીને પ્રીમિયમ પ્લાનનું સબ્સ્ક્રિપ્શન લો',
   'app.locale.toast.freeTrialExpired':
     'તમારી મફત ટ્રાયલની મુદત પૂરી થઈ ગઈ છે. આગળ વધવા માટે કૃપા કરીને પ્રીમિયમ પ્લાનનું સબ્સ્ક્રિપ્શન લો',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'શરૂઆત કરો',
+  'app.locale.help.gettingStarted.subtitle':
+    'તમારું એકાઉન્ટ બનાવો અને તમારી સફરની શરૂઆત કરો',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} સાથે માત્ર થોડાં સરળ પગલાંમાં શરૂઆત કરો. તમારું એકાઉન્ટ બનાવો, તમારી પ્રોફાઇલ સેટ કરો, એક સફર પસંદ કરો અને તમારી સુખાકારીની પ્રગતિ શરૂ કરો.',
+  'app.locale.help.gettingStarted.step.createAccount': 'એકાઉન્ટ બનાવો',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'શરૂઆત કરવા માટે તમારા ઈમેઇલ અથવા Google એકાઉન્ટથી સાઇન અપ કરો.',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'તમારી પ્રોફાઇલ સેટ કરો',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'તમારા અનુભવને વ્યક્તિગત બનાવવા માટે થોડી વિગતો ઉમેરો.',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'એક સફર પસંદ કરો',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'તમારી વર્તમાન જરૂરિયાતને અનુરૂપ માર્ગદર્શિત સફર (દા.ત., બ્રેકઅપ, તણાવ, આત્મવિશ્વાસ) પસંદ કરો.',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'તમારું પહેલું કાર્ય શરૂ કરો',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'એક સરળ દૈનિક કાર્યથી શરૂઆત કરો અને વધુ સારું અનુભવવા તરફ પહેલું પગલું भरो.',
+  'app.locale.help.gettingStarted.tip':
+    'નિયમિત રહો! દરરોજ થોડી મિનિટો આપવાથી પણ તમારી પ્રગતિમાં મોટો ફેર પડી શકે છે.',
+  'app.locale.help.features': 'એપની સુવિધાઓ',
+  'app.locale.help.features.subtitle': 'સફર, ટ્રેકિંગ અને બીજી સુવિધાઓ જાણો',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} માર્ગદર્શિત સફર, દૈનિક કાર્યો, મૂડ ચેક-ઇન અને AI સાથીને એક જ જગ્યાએ લાવે છે, જેથી તમારી રિકવરીમાં મદદ મળી શકે.',
+  'app.locale.help.features.step.guidedJourneys': 'માર્ગદર્શિત સફર',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'તમારી પરિસ્થિતિને ધ્યાનમાં રાખીને તૈયાર કરેલી 90 દિવસની સુવ્યવસ્થિત યોજનાને અનુસરો.',
+  'app.locale.help.features.step.dailyTasks': 'દૈનિક કાર્યો',
+  'app.locale.help.features.step.dailyTasks.description':
+    'દરરોજની નાની અને સરળતાથી પૂર્ણ કરી શકાય તેવી પ્રવૃત્તિઓ, જે સારી આદતો બનાવવામાં મદદ કરે છે.',
+  'app.locale.help.features.step.moodCheckins': 'મૂડ ચેક-ઇન',
+  'app.locale.help.features.step.moodCheckins.description':
+    'તમે કેવું અનુભવો છો તે નોંધો અને સમય સાથે તમારી પ્રગતિ જુઓ.',
+  'app.locale.help.features.step.aiCompanion': 'AI સાથી',
+  'app.locale.help.features.step.aiCompanion.description':
+    'સહાય, આત્મચિંતન અને સરળ માર્ગદર્શન માટે ગમે ત્યારે ચેટ કરો.',
+  'app.locale.help.features.tip':
+    'તમારા મૂડની દરરોજ નોંધ લો, જેથી તેની પેટર્ન સમજી શકો અને તમારી પ્રગતિની ઉજવણી કરી શકો.',
+  'app.locale.help.account': 'એકાઉન્ટ અને પ્રોફાઇલ',
+  'app.locale.help.account.subtitle': 'તમારી વિગતો અને પસંદગીઓ અપડેટ કરો',
+  'app.locale.help.account.overview':
+    'તમારી વ્યક્તિગત વિગતો, પસંદગીઓ અને એકાઉન્ટ સેટિંગ્સનું સંચાલન કરો, જેથી એપ હંમેશાં તમારી પોતાની લાગે.',
+  'app.locale.help.account.step.editProfile': 'તમારી પ્રોફાઇલ સંપાદિત કરો',
+  'app.locale.help.account.step.editProfile.description':
+    'તમારું નામ અને વિગતો બદલવા માટે મેનૂમાંથી Profile ખોલો.',
+  'app.locale.help.account.step.updatePreferences': 'પસંદગીઓ અપડેટ કરો',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings માંથી નોટિફિકેશન અને દેખાવની પસંદગીઓ બદલો.',
+  'app.locale.help.account.step.signOut': 'સાઇન આઉટ કરો',
+  'app.locale.help.account.step.signOut.description':
+    'Settings માંથી ગમે ત્યારે સાઇન આઉટ કરો. તમારી પ્રગતિ સાચવેલી રહેશે.',
+  'app.locale.help.account.step.deleteAccount': 'તમારું એકાઉન્ટ ડિલીટ કરો',
+  'app.locale.help.account.step.deleteAccount.description':
+    'એપ છોડવા માંગો છો? સપોર્ટનો સંપર્ક કરો અને અમે તમારો ડેટા દૂર કરીશું.',
+  'app.locale.help.account.tip':
+    'તમારી પ્રોફાઇલ અપડેટ રાખો, જેથી ભલામણો તમારા માટે ઉપયોગી રહે.',
+  'app.locale.help.privacy': 'ગોપનીયતા અને ડેટા',
+  'app.locale.help.privacy.subtitle':
+    'અમે તમારો ડેટા કેવી રીતે સુરક્ષિત રાખીએ છીએ',
+  'app.locale.help.privacy.overview':
+    'તમારી વાતચીત અને ચેક-ઇન વ્યક્તિગત છે. અમે તમારો ડેટા એન્ક્રિપ્ટ કરીએ છીએ, તેને ક્યારેય વેચતા નથી અને તેના પર તમને નિયંત્રણ આપીએ છીએ.',
+  'app.locale.help.privacy.step.encryptedStorage': 'એન્ક્રિપ્ટેડ સ્ટોરેજ',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'તમારો ડેટા ટ્રાન્સફર દરમિયાન અને સ્ટોરેજમાં એન્ક્રિપ્ટેડ રહે છે.',
+  'app.locale.help.privacy.step.youAreInControl': 'નિયંત્રણ તમારા હાથમાં',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'તમે શું શેર કરો છો તે પસંદ કરો અને ગમે ત્યારે તમારી પસંદગીઓ બદલો.',
+  'app.locale.help.privacy.step.noSellingOfData': 'ડેટાનું વેચાણ નહીં',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'અમે તમારી વ્યક્તિગત માહિતી ક્યારેય તૃતીય પક્ષોને વેચતા નથી.',
+  'app.locale.help.privacy.step.deleteAnytime': 'ગમે ત્યારે ડિલીટ કરો',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'તમને ગમે ત્યારે તમારા એકાઉન્ટ અને ડેટા ડિલીટ કરવાની વિનંતી કરી શકો છો.',
+  'app.locale.help.privacy.tip':
+    'મજબૂત અને અનન્ય પાસવર્ડનો ઉપયોગ કરો અને તમારા ડિવાઇસને લોક રાખો.',
+  'app.locale.help.billing': 'સબ્સ્ક્રિપ્શન અને બિલિંગ',
+  'app.locale.help.billing.subtitle': 'પ્લાન, ચુકવણી અને રદ કરવાની માહિતી',
+  'app.locale.help.billing.overview':
+    'મફતમાં શરૂઆત કરો અને તૈયાર હો ત્યારે અપગ્રેડ કરો. Premium માં બધી સફર અને વધુ ઊંડી સમજણ આપતી માહિતી મળે છે.',
+  'app.locale.help.billing.step.choosePlan': 'પ્લાન પસંદ કરો',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium કાર્ડમાંથી Free અને Premium પ્લાનની સરખામણી કરો.',
+  'app.locale.help.billing.step.managePayment': 'ચુકવણીનું સંચાલન કરો',
+  'app.locale.help.billing.step.managePayment.description':
+    'ચુકવણીઓ App Store અથવા Google Play દ્વારા સુરક્ષિત રીતે સંભાળવામાં આવે છે.',
+  'app.locale.help.billing.step.cancelAnytime': 'ગમે ત્યારે રદ કરો',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'તમારા સ્ટોરની સબ્સ્ક્રિપ્શન સેટિંગ્સમાંથી રદ કરો. વર્તમાન સમયગાળો પૂરો થાય ત્યાં સુધી ઍક્સેસ ચાલુ રહેશે.',
+  'app.locale.help.billing.step.needARefund': 'રિફંડ જોઈએ છે?',
+  'app.locale.help.billing.step.needARefund.description':
+    'સપોર્ટનો સંપર્ક કરો અને અમે તમારી વિનંતીમાં મદદ કરીશું.',
+  'app.locale.help.billing.tip':
+    'ચાર્જ લાગવાથી બચવા માટે રિન્યુઅલના ઓછામાં ઓછા 24 કલાક પહેલાં રદ કરો.',
 };
 
 export default guLanguage;

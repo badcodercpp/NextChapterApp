@@ -1083,6 +1083,112 @@ export const taLanguage = {
     'உங்கள் பிரீமியம் திட்டம் காலாவதியாகிவிட்டது. தொடர பிரீமியம் திட்டத்திற்கு சந்தா செலுத்தவும்',
   'app.locale.toast.freeTrialExpired':
     'உங்கள் இலவச சோதனைக் காலம் முடிந்துவிட்டது. தொடர பிரீமியம் திட்டத்திற்கு சந்தா செலுத்தவும்',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'தொடங்குதல்',
+  'app.locale.help.gettingStarted.subtitle':
+    'உங்கள் கணக்கை உருவாக்கி, உங்கள் பயணத்தை அமைக்கவும்',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} உடன் சில எளிய படிகளில் தொடங்குங்கள். உங்கள் கணக்கை உருவாக்கி, சுயவிவரத்தை அமைத்து, ஒரு பயணத்தைத் தேர்ந்தெடுத்து, உங்கள் நலன் மேம்பாட்டைத் தொடங்குங்கள்.',
+  'app.locale.help.gettingStarted.step.createAccount': 'கணக்கை உருவாக்குங்கள்',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'தொடங்குவதற்கு உங்கள் மின்னஞ்சல் அல்லது Google கணக்கைப் பயன்படுத்திப் பதிவு செய்யுங்கள்.',
+  'app.locale.help.gettingStarted.step.setUpProfile':
+    'உங்கள் சுயவிவரத்தை அமைக்கவும்',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'உங்கள் அனுபவத்தைத் தனிப்பயனாக்க சில விவரங்களைச் சேர்க்கவும்.',
+  'app.locale.help.gettingStarted.step.chooseJourney':
+    'ஒரு பயணத்தைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'உங்கள் தற்போதைய தேவைக்குப் பொருத்தமான வழிகாட்டப்பட்ட பயணத்தைத் தேர்ந்தெடுக்கவும் (எ.கா., பிரிவு, மன அழுத்தம், தன்னம்பிக்கை).',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'உங்கள் முதல் பணியைத் தொடங்குங்கள்',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'எளிய தினசரிப் பணியுடன் தொடங்கி, சிறப்பாக உணர்வதற்கான முதல் படியை எடுங்கள்.',
+  'app.locale.help.gettingStarted.tip':
+    'தொடர்ந்து செயல்படுங்கள்! தினமும் சில நிமிடங்கள் செலவிட்டால்கூட உங்கள் முன்னேற்றத்தில் பெரிய மாற்றத்தை ஏற்படுத்தலாம்.',
+  'app.locale.help.features': 'செயலி அம்சங்கள்',
+  'app.locale.help.features.subtitle':
+    'பயணங்கள், கண்காணிப்பு மற்றும் பலவற்றை ஆராயுங்கள்',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} உங்கள் மீட்சிப் பயணத்திற்கு ஆதரவளிக்க, வழிகாட்டப்பட்ட பயணங்கள், தினசரிப் பணிகள், மனநிலைப் பதிவுகள் மற்றும் AI துணையை ஒரே இடத்தில் வழங்குகிறது.',
+  'app.locale.help.features.step.guidedJourneys': 'வழிகாட்டப்பட்ட பயணங்கள்',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'உங்கள் சூழ்நிலைக்கு ஏற்றவாறு வடிவமைக்கப்பட்ட 90 நாள் திட்டத்தைப் பின்பற்றுங்கள்.',
+  'app.locale.help.features.step.dailyTasks': 'தினசரிப் பணிகள்',
+  'app.locale.help.features.step.dailyTasks.description':
+    'ஆரோக்கியமான பழக்கங்களை உருவாக்க உதவும் சிறிய, எளிதில் செய்யக்கூடிய தினசரிச் செயல்கள்.',
+  'app.locale.help.features.step.moodCheckins': 'மனநிலைப் பதிவுகள்',
+  'app.locale.help.features.step.moodCheckins.description':
+    'நீங்கள் எப்படி உணர்கிறீர்கள் என்பதைப் பதிவு செய்து, காலப்போக்கில் உங்கள் முன்னேற்றத்தைக் கவனியுங்கள்.',
+  'app.locale.help.features.step.aiCompanion': 'AI துணை',
+  'app.locale.help.features.step.aiCompanion.description':
+    'ஆதரவு, சுயபரிசீலனை மற்றும் மென்மையான வழிகாட்டுதலுக்காக எப்போது வேண்டுமானாலும் உரையாடுங்கள்.',
+  'app.locale.help.features.tip':
+    'மனநிலை மாற்றங்களைக் கண்டறிந்து, உங்கள் முன்னேற்றத்தைக் கொண்டாட தினமும் உங்கள் மனநிலையைப் பதிவு செய்யுங்கள்.',
+  'app.locale.help.account': 'கணக்கு மற்றும் சுயவிவரம்',
+  'app.locale.help.account.subtitle':
+    'உங்கள் விவரங்களையும் விருப்பங்களையும் புதுப்பிக்கவும்',
+  'app.locale.help.account.overview':
+    'செயலி எப்போதும் உங்களுக்கேற்றதாக இருக்க, உங்கள் தனிப்பட்ட விவரங்கள், விருப்பங்கள் மற்றும் கணக்கு அமைப்புகளை நிர்வகிக்கவும்.',
+  'app.locale.help.account.step.editProfile':
+    'உங்கள் சுயவிவரத்தைத் திருத்தவும்',
+  'app.locale.help.account.step.editProfile.description':
+    'உங்கள் பெயர் மற்றும் விவரங்களை மாற்ற, மெனுவிலிருந்து Profile என்பதைத் திறக்கவும்.',
+  'app.locale.help.account.step.updatePreferences':
+    'விருப்பங்களைப் புதுப்பிக்கவும்',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings பகுதியில் அறிவிப்புகள் மற்றும் தோற்றத்தை உங்கள் விருப்பப்படி மாற்றவும்.',
+  'app.locale.help.account.step.signOut': 'வெளியேறுங்கள்',
+  'app.locale.help.account.step.signOut.description':
+    'Settings பகுதியில் இருந்து எப்போது வேண்டுமானாலும் வெளியேறலாம். உங்கள் முன்னேற்றம் தொடர்ந்து சேமிக்கப்பட்டிருக்கும்.',
+  'app.locale.help.account.step.deleteAccount': 'உங்கள் கணக்கை நீக்கவும்',
+  'app.locale.help.account.step.deleteAccount.description':
+    'செயலியை விட்டு வெளியேற விரும்புகிறீர்களா? ஆதரவுக் குழுவைத் தொடர்புகொள்ளுங்கள்; உங்கள் தரவை நாங்கள் நீக்கிவிடுவோம்.',
+  'app.locale.help.account.tip':
+    'பரிந்துரைகள் உங்களுக்குப் பொருத்தமாக இருக்க, உங்கள் சுயவிவரத்தைப் புதுப்பித்த நிலையில் வைத்திருங்கள்.',
+  'app.locale.help.privacy': 'தனியுரிமை மற்றும் தரவு',
+  'app.locale.help.privacy.subtitle':
+    'உங்கள் தரவை நாங்கள் எவ்வாறு பாதுகாக்கிறோம்',
+  'app.locale.help.privacy.overview':
+    'உங்கள் உரையாடல்களும் மனநிலைப் பதிவுகளும் தனிப்பட்டவை. உங்கள் தரவை நாங்கள் குறியாக்கம் செய்கிறோம், ஒருபோதும் விற்பனை செய்வதில்லை, மேலும் அதன் மீதான கட்டுப்பாட்டை உங்களுக்கு வழங்குகிறோம்.',
+  'app.locale.help.privacy.step.encryptedStorage': 'குறியாக்கப்பட்ட சேமிப்பு',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'தரவு பரிமாற்றத்தின்போதும் சேமிக்கப்பட்டிருக்கும்போதும் உங்கள் தரவு குறியாக்கம் செய்யப்படுகிறது.',
+  'app.locale.help.privacy.step.youAreInControl': 'கட்டுப்பாடு உங்கள் கையில்',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'நீங்கள் எதைப் பகிர வேண்டும் என்பதைத் தேர்ந்தெடுத்து, உங்கள் விருப்பங்களை எப்போது வேண்டுமானாலும் மாற்றலாம்.',
+  'app.locale.help.privacy.step.noSellingOfData': 'தரவு விற்பனை இல்லை',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'உங்கள் தனிப்பட்ட தகவல்களை மூன்றாம் தரப்பினருக்கு நாங்கள் ஒருபோதும் விற்பனை செய்வதில்லை.',
+  'app.locale.help.privacy.step.deleteAnytime':
+    'எப்போது வேண்டுமானாலும் நீக்கலாம்',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'நீங்கள் விரும்பும் எந்த நேரத்திலும் உங்கள் கணக்கையும் தரவையும் நீக்கக் கோரலாம்.',
+  'app.locale.help.privacy.tip':
+    'வலுவான, தனித்துவமான கடவுச்சொல்லைப் பயன்படுத்தி, உங்கள் சாதனத்தைப் பூட்டி வைத்திருங்கள்.',
+  'app.locale.help.billing': 'சந்தா மற்றும் கட்டணம்',
+  'app.locale.help.billing.subtitle':
+    'திட்டங்கள், கட்டணங்கள் மற்றும் ரத்துசெய்தல்',
+  'app.locale.help.billing.overview':
+    'இலவசமாகத் தொடங்கி, நீங்கள் தயாரானதும் மேம்படுத்திக்கொள்ளுங்கள். Premium அனைத்து பயணங்களையும் ஆழமான நுண்ணறிவுகளையும் வழங்குகிறது.',
+  'app.locale.help.billing.step.choosePlan':
+    'ஒரு திட்டத்தைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium அட்டையிலிருந்து Free மற்றும் Premium திட்டங்களை ஒப்பிட்டுப் பாருங்கள்.',
+  'app.locale.help.billing.step.managePayment': 'கட்டணத்தை நிர்வகிக்கவும்',
+  'app.locale.help.billing.step.managePayment.description':
+    'App Store அல்லது Google Play மூலம் கட்டணங்கள் பாதுகாப்பாகச் செயல்படுத்தப்படுகின்றன.',
+  'app.locale.help.billing.step.cancelAnytime':
+    'எப்போது வேண்டுமானாலும் ரத்துசெய்யலாம்',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'உங்கள் செயலி அங்காடியின் சந்தா அமைப்புகளில் ரத்துசெய்யுங்கள். தற்போதைய காலம் முடியும் வரை அணுகல் தொடரும்.',
+  'app.locale.help.billing.step.needARefund':
+    'பணத்தைத் திரும்பப் பெற வேண்டுமா?',
+  'app.locale.help.billing.step.needARefund.description':
+    'ஆதரவுக் குழுவைத் தொடர்புகொள்ளுங்கள்; உங்கள் கோரிக்கைக்கு நாங்கள் உதவுவோம்.',
+  'app.locale.help.billing.tip':
+    'அடுத்த கட்டணம் வசூலிக்கப்படுவதைத் தவிர்க்க, புதுப்பிக்கும் தேதிக்கு குறைந்தது 24 மணி நேரத்திற்கு முன்பே ரத்துசெய்யுங்கள்.',
 };
 
 export default taLanguage;

@@ -1032,6 +1032,105 @@ export const teLanguage = {
     'మీ ప్రీమియం ప్లాన్ గడువు ముగిసింది. కొనసాగించడానికి దయచేసి ప్రీమియం ప్లాన్‌కు సబ్‌స్క్రైబ్ చేయండి',
   'app.locale.toast.freeTrialExpired':
     'మీ ఉచిత ట్రయల్ గడువు ముగిసింది. కొనసాగించడానికి దయచేసి ప్రీమియం ప్లాన్‌కు సబ్‌స్క్రైబ్ చేయండి',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'ప్రారంభించండి',
+  'app.locale.help.gettingStarted.subtitle':
+    'మీ ఖాతాను సృష్టించి, మీ ప్రయాణాన్ని ప్రారంభించండి',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME}తో కొన్ని సులభమైన దశల్లో ప్రారంభించండి. మీ ఖాతాను సృష్టించండి, మీ ప్రొఫైల్‌ను సెటప్ చేయండి, ఒక ప్రయాణాన్ని ఎంచుకోండి మరియు మీ శ్రేయస్సు దిశగా పురోగతిని ప్రారంభించండి.',
+  'app.locale.help.gettingStarted.step.createAccount': 'ఖాతాను సృష్టించండి',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'ప్రారంభించడానికి మీ ఇమెయిల్ లేదా Google ఖాతాతో సైన్ అప్ చేయండి.',
+  'app.locale.help.gettingStarted.step.setUpProfile':
+    'మీ ప్రొఫైల్‌ను సెటప్ చేయండి',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'మీ అనుభవాన్ని వ్యక్తిగతీకరించడానికి కొన్ని వివరాలను జోడించండి.',
+  'app.locale.help.gettingStarted.step.chooseJourney':
+    'ఒక ప్రయాణాన్ని ఎంచుకోండి',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'మీ ప్రస్తుత అవసరానికి సరిపోయే మార్గదర్శక ప్రయాణాన్ని ఎంచుకోండి (ఉదా., బ్రేకప్, ఒత్తిడి, ఆత్మవిశ్వాసం).',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'మీ మొదటి పనిని ప్రారంభించండి',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'ఒక సరళమైన రోజువారీ పనితో ప్రారంభించి, మెరుగ్గా అనుభూతి చెందడానికి తొలి అడుగు వేయండి.',
+  'app.locale.help.gettingStarted.tip':
+    'క్రమం తప్పకుండా కొనసాగించండి! ప్రతిరోజూ కొన్ని నిమిషాలు కేటాయించినా మీ పురోగతిలో పెద్ద మార్పు రావచ్చు.',
+  'app.locale.help.features': 'యాప్ ఫీచర్లు',
+  'app.locale.help.features.subtitle':
+    'ప్రయాణాలు, ట్రాకింగ్ మరియు మరిన్నింటిని అన్వేషించండి',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} మీ కోలుకునే ప్రయాణానికి మద్దతుగా మార్గదర్శక ప్రయాణాలు, రోజువారీ పనులు, మూడ్ చెక్-ఇన్‌లు మరియు AI సహచరుడిని ఒకే చోట అందిస్తుంది.',
+  'app.locale.help.features.step.guidedJourneys': 'మార్గదర్శక ప్రయాణాలు',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'మీ పరిస్థితికి అనుగుణంగా రూపొందించిన 90 రోజుల ప్రణాళికను అనుసరించండి.',
+  'app.locale.help.features.step.dailyTasks': 'రోజువారీ పనులు',
+  'app.locale.help.features.step.dailyTasks.description':
+    'ఆరోగ్యకరమైన అలవాట్లను పెంపొందించుకునేందుకు ప్రతిరోజూ చేయగలిగే చిన్న, సులభమైన పనులు.',
+  'app.locale.help.features.step.moodCheckins': 'మూడ్ చెక్-ఇన్‌లు',
+  'app.locale.help.features.step.moodCheckins.description':
+    'మీరు ఎలా అనుభూతి చెందుతున్నారో నమోదు చేసి, కాలక్రమేణా మీ పురోగతిని గమనించండి.',
+  'app.locale.help.features.step.aiCompanion': 'AI సహచరుడు',
+  'app.locale.help.features.step.aiCompanion.description':
+    'మద్దతు, ఆత్మపరిశీలన మరియు సున్నితమైన మార్గదర్శకత్వం కోసం ఎప్పుడైనా సంభాషించండి.',
+  'app.locale.help.features.tip':
+    'మూడ్‌లోని మార్పులను గుర్తించడానికి మరియు మీ పురోగతిని అభినందించడానికి ప్రతిరోజూ మీ మూడ్‌ను నమోదు చేయండి.',
+  'app.locale.help.account': 'ఖాతా & ప్రొఫైల్',
+  'app.locale.help.account.subtitle':
+    'మీ వివరాలు మరియు ప్రాధాన్యతలను అప్‌డేట్ చేయండి',
+  'app.locale.help.account.overview':
+    'యాప్ ఎల్లప్పుడూ మీకు అనుగుణంగా ఉండేలా మీ వ్యక్తిగత వివరాలు, ప్రాధాన్యతలు మరియు ఖాతా సెట్టింగ్‌లను నిర్వహించండి.',
+  'app.locale.help.account.step.editProfile': 'మీ ప్రొఫైల్‌ను సవరించండి',
+  'app.locale.help.account.step.editProfile.description':
+    'మీ పేరు మరియు వివరాలను మార్చడానికి మెనూలోని Profileను తెరవండి.',
+  'app.locale.help.account.step.updatePreferences':
+    'ప్రాధాన్యతలను అప్‌డేట్ చేయండి',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settingsలో నోటిఫికేషన్‌లు మరియు రూపాన్ని మీ అభిరుచికి అనుగుణంగా మార్చుకోండి.',
+  'app.locale.help.account.step.signOut': 'సైన్ అవుట్ చేయండి',
+  'app.locale.help.account.step.signOut.description':
+    'Settings నుంచి ఎప్పుడైనా సైన్ అవుట్ చేయవచ్చు. మీ పురోగతి అలాగే సేవ్ చేయబడి ఉంటుంది.',
+  'app.locale.help.account.step.deleteAccount': 'మీ ఖాతాను తొలగించండి',
+  'app.locale.help.account.step.deleteAccount.description':
+    'యాప్‌ను వదిలివేయాలనుకుంటున్నారా? సపోర్ట్‌ను సంప్రదించండి. మేము మీ డేటాను తొలగిస్తాము.',
+  'app.locale.help.account.tip':
+    'సిఫార్సులు మీకు సంబంధితంగా ఉండేలా మీ ప్రొఫైల్‌ను ఎప్పటికప్పుడు అప్‌డేట్ చేయండి.',
+  'app.locale.help.privacy': 'గోప్యత & డేటా',
+  'app.locale.help.privacy.subtitle': 'మీ డేటాను మేము ఎలా సురక్షితంగా ఉంచుతాము',
+  'app.locale.help.privacy.overview':
+    'మీ సంభాషణలు మరియు చెక్-ఇన్‌లు వ్యక్తిగతమైనవి. మేము మీ డేటాను ఎన్‌క్రిప్ట్ చేస్తాము, ఎప్పుడూ విక్రయించము మరియు దానిపై మీకు నియంత్రణను అందిస్తాము.',
+  'app.locale.help.privacy.step.encryptedStorage': 'ఎన్‌క్రిప్ట్ చేసిన నిల్వ',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'డేటా బదిలీ సమయంలోనూ, నిల్వలో ఉన్నప్పుడూ మీ డేటా ఎన్‌క్రిప్ట్ చేయబడుతుంది.',
+  'app.locale.help.privacy.step.youAreInControl': 'నియంత్రణ మీ చేతుల్లోనే',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'మీరు ఏమి పంచుకోవాలో ఎంచుకోవచ్చు మరియు మీ ప్రాధాన్యతలను ఎప్పుడైనా మార్చుకోవచ్చు.',
+  'app.locale.help.privacy.step.noSellingOfData': 'డేటా విక్రయం లేదు',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'మీ వ్యక్తిగత సమాచారాన్ని మేము ఎప్పుడూ మూడవ పక్షాలకు విక్రయించము.',
+  'app.locale.help.privacy.step.deleteAnytime': 'ఎప్పుడైనా తొలగించండి',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'మీకు నచ్చినప్పుడు మీ ఖాతా మరియు డేటాను తొలగించమని అభ్యర్థించవచ్చు.',
+  'app.locale.help.privacy.tip':
+    'బలమైన, ప్రత్యేకమైన పాస్‌వర్డ్‌ను ఉపయోగించండి మరియు మీ పరికరాన్ని లాక్ చేసి ఉంచండి.',
+  'app.locale.help.billing': 'సబ్‌స్క్రిప్షన్ & బిల్లింగ్',
+  'app.locale.help.billing.subtitle': 'ప్లాన్‌లు, చెల్లింపులు మరియు రద్దులు',
+  'app.locale.help.billing.overview':
+    'ఉచితంగా ప్రారంభించి, సిద్ధమైనప్పుడు అప్‌గ్రేడ్ చేయండి. Premiumతో అన్ని ప్రయాణాలు మరియు మరింత లోతైన అంతర్దృష్టులు అందుబాటులోకి వస్తాయి.',
+  'app.locale.help.billing.step.choosePlan': 'ఒక ప్లాన్‌ను ఎంచుకోండి',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium కార్డ్‌లో Free మరియు Premium ప్లాన్‌లను పోల్చి చూడండి.',
+  'app.locale.help.billing.step.managePayment': 'చెల్లింపును నిర్వహించండి',
+  'app.locale.help.billing.step.managePayment.description':
+    'App Store లేదా Google Play ద్వారా చెల్లింపులు సురక్షితంగా నిర్వహించబడతాయి.',
+  'app.locale.help.billing.step.cancelAnytime': 'ఎప్పుడైనా రద్దు చేయండి',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'మీ స్టోర్ సబ్‌స్క్రిప్షన్ సెట్టింగ్‌లలో రద్దు చేయండి. ప్రస్తుత కాలపరిమితి ముగిసే వరకు యాక్సెస్ కొనసాగుతుంది.',
+  'app.locale.help.billing.step.needARefund': 'డబ్బు తిరిగి కావాలా?',
+  'app.locale.help.billing.step.needARefund.description':
+    'సపోర్ట్‌ను సంప్రదించండి. మీ అభ్యర్థనలో మేము సహాయం చేస్తాము.',
+  'app.locale.help.billing.tip':
+    'తదుపరి ఛార్జీ పడకుండా ఉండేందుకు రెన్యూవల్‌కు కనీసం 24 గంటల ముందే రద్దు చేయండి.',
 };
 
 export default teLanguage;

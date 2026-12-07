@@ -1005,6 +1005,100 @@ export const enLanguage = {
     'Your premium plan expired please subscribe to premium plan to continue',
   'app.locale.toast.freeTrialExpired':
     'Your free trial expired please subscribe to premium plan to continue',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'Getting Started',
+  'app.locale.help.gettingStarted.subtitle':
+    'Create your account and set up your journey',
+  'app.locale.help.gettingStarted.overview':
+    'Get started with {APP_DISPLAY_NAME} in just a few simple steps. Create your account, set up your profile, choose a journey, and begin your wellness progress.',
+  'app.locale.help.gettingStarted.step.createAccount': 'Create an Account',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'Sign up with your email or Google account to get started.',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'Set Up Your Profile',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'Add a few details so we can personalize your experience.',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'Choose a Journey',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'Pick a guided journey (e.g., Breakup, Stress, Confidence) that fits your current need.',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'Start Your First Task',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'Begin with a simple, daily task and take the first step toward feeling better.',
+  'app.locale.help.gettingStarted.tip':
+    'Be consistent! Even a few minutes daily can make a big difference in your progress.',
+  'app.locale.help.features': 'App Features',
+  'app.locale.help.features.subtitle': 'Explore journeys, tracking, and more',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} brings guided journeys, daily tasks, mood check-ins and an AI companion together in one place to support your recovery.',
+  'app.locale.help.features.step.guidedJourneys': 'Guided Journeys',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'Follow a structured 90-day plan designed around your situation.',
+  'app.locale.help.features.step.dailyTasks': 'Daily Tasks',
+  'app.locale.help.features.step.dailyTasks.description':
+    'Small, achievable actions each day that build healthy habits.',
+  'app.locale.help.features.step.moodCheckins': 'Mood Check-ins',
+  'app.locale.help.features.step.moodCheckins.description':
+    'Log how you feel and watch your progress over time.',
+  'app.locale.help.features.step.aiCompanion': 'AI Companion',
+  'app.locale.help.features.step.aiCompanion.description':
+    'Chat any time for support, reflection and gentle guidance.',
+  'app.locale.help.features.tip':
+    'Check in with your mood daily to spot patterns and celebrate progress.',
+  'app.locale.help.account': 'Account & Profile',
+  'app.locale.help.account.subtitle': 'Update your details and preferences',
+  'app.locale.help.account.overview':
+    'Manage your personal details, preferences and account settings so the app always feels like yours.',
+  'app.locale.help.account.step.editProfile': 'Edit Your Profile',
+  'app.locale.help.account.step.editProfile.description':
+    'Open Profile from the menu to change your name and details.',
+  'app.locale.help.account.step.updatePreferences': 'Update Preferences',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Adjust notifications and appearance from Settings.',
+  'app.locale.help.account.step.signOut': 'Sign Out',
+  'app.locale.help.account.step.signOut.description':
+    'Sign out any time from Settings. Your progress stays saved.',
+  'app.locale.help.account.step.deleteAccount': 'Delete Your Account',
+  'app.locale.help.account.step.deleteAccount.description':
+    'Want to leave? Contact support and we will remove your data.',
+  'app.locale.help.account.tip':
+    'Keep your profile up to date so recommendations stay relevant.',
+  'app.locale.help.privacy': 'Privacy & Data',
+  'app.locale.help.privacy.subtitle': 'How we keep your data safe',
+  'app.locale.help.privacy.overview':
+    'Your conversations and check-ins are personal. We encrypt your data, never sell it, and give you control over it.',
+  'app.locale.help.privacy.step.encryptedStorage': 'Encrypted Storage',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'Your data is encrypted in transit and at rest.',
+  'app.locale.help.privacy.step.youAreInControl': 'You Are in Control',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'Choose what you share and change your preferences at any time.',
+  'app.locale.help.privacy.step.noSellingOfData': 'No Selling of Data',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'We never sell your personal information to third parties.',
+  'app.locale.help.privacy.step.deleteAnytime': 'Delete Anytime',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'Request deletion of your account and data whenever you like.',
+  'app.locale.help.privacy.tip':
+    'Use a strong, unique password and keep your device locked.',
+  'app.locale.help.billing': 'Subscription & Billing',
+  'app.locale.help.billing.subtitle': 'Plans, payments, and cancellations',
+  'app.locale.help.billing.overview':
+    'Start free and upgrade when you are ready. Premium unlocks every journey and deeper insights.',
+  'app.locale.help.billing.step.choosePlan': 'Choose a Plan',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Compare Free and Premium from the Go Premium card.',
+  'app.locale.help.billing.step.managePayment': 'Manage Payment',
+  'app.locale.help.billing.step.managePayment.description':
+    'Payments are handled securely by the App Store or Google Play.',
+  'app.locale.help.billing.step.cancelAnytime': 'Cancel Anytime',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'Cancel in your store subscription settings. Access continues until the period ends.',
+  'app.locale.help.billing.step.needARefund': 'Need a Refund?',
+  'app.locale.help.billing.step.needARefund.description':
+    'Contact support and we will help you with your request.',
+  'app.locale.help.billing.tip':
+    'Cancel at least 24 hours before renewal to avoid being charged.',
 };
 
 export default enLanguage;

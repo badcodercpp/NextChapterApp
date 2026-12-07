@@ -1069,6 +1069,109 @@ export const mlLanguage = {
     'നിങ്ങളുടെ പ്രീമിയം പ്ലാൻ കാലഹരണപ്പെട്ടു. തുടരാൻ ദയവായി പ്രീമിയം പ്ലാൻ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക',
   'app.locale.toast.freeTrialExpired':
     'നിങ്ങളുടെ സൗജന്യ ട്രയൽ കാലഹരണപ്പെട്ടു. തുടരാൻ ദയവായി പ്രീമിയം പ്ലാൻ സബ്‌സ്‌ക്രൈബ് ചെയ്യുക',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'ആരംഭിക്കാം',
+  'app.locale.help.gettingStarted.subtitle':
+    'നിങ്ങളുടെ അക്കൗണ്ട് സൃഷ്ടിച്ച് നിങ്ങളുടെ യാത്ര ആരംഭിക്കുക',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} ഉപയോഗിച്ച് ഏതാനും ലളിതമായ ഘട്ടങ്ങളിലൂടെ ആരംഭിക്കാം. നിങ്ങളുടെ അക്കൗണ്ട് സൃഷ്ടിക്കുക, പ്രൊഫൈൽ സജ്ജീകരിക്കുക, ഒരു യാത്ര തിരഞ്ഞെടുക്കുക, നിങ്ങളുടെ ക്ഷേമത്തിലേക്കുള്ള പുരോഗതി ആരംഭിക്കുക.',
+  'app.locale.help.gettingStarted.step.createAccount': 'അക്കൗണ്ട് സൃഷ്ടിക്കുക',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'ആരംഭിക്കുന്നതിന് നിങ്ങളുടെ ഇമെയിൽ അല്ലെങ്കിൽ Google അക്കൗണ്ട് ഉപയോഗിച്ച് സൈൻ അപ്പ് ചെയ്യുക.',
+  'app.locale.help.gettingStarted.step.setUpProfile':
+    'നിങ്ങളുടെ പ്രൊഫൈൽ സജ്ജീകരിക്കുക',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'നിങ്ങളുടെ അനുഭവം വ്യക്തിഗതമാക്കാൻ കുറച്ച് വിവരങ്ങൾ ചേർക്കുക.',
+  'app.locale.help.gettingStarted.step.chooseJourney':
+    'ഒരു യാത്ര തിരഞ്ഞെടുക്കുക',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'നിങ്ങളുടെ നിലവിലെ ആവശ്യത്തിന് അനുയോജ്യമായ ഒരു മാർഗനിർദേശിത യാത്ര തിരഞ്ഞെടുക്കുക (ഉദാ., ബ്രേക്കപ്പ്, സമ്മർദ്ദം, ആത്മവിശ്വാസം).',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'നിങ്ങളുടെ ആദ്യത്തെ പ്രവർത്തനം ആരംഭിക്കുക',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'ലളിതമായ ഒരു ദൈനംദിന പ്രവർത്തനത്തിലൂടെ ആരംഭിച്ച് കൂടുതൽ മെച്ചപ്പെട്ടതായി അനുഭവപ്പെടാനുള്ള ആദ്യ ചുവടുവെപ്പ് നടത്തുക.',
+  'app.locale.help.gettingStarted.tip':
+    'തുടർച്ചയായി മുന്നോട്ട് പോകുക! ദിവസവും ഏതാനും മിനിറ്റുകൾ ചെലവഴിക്കുന്നത് പോലും നിങ്ങളുടെ പുരോഗതിയിൽ വലിയ മാറ്റമുണ്ടാക്കും.',
+  'app.locale.help.features': 'ആപ്പിന്റെ സവിശേഷതകൾ',
+  'app.locale.help.features.subtitle':
+    'യാത്രകൾ, ട്രാക്കിംഗ്, മറ്റ് സവിശേഷതകൾ എന്നിവ പരിചയപ്പെടുക',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} മാർഗനിർദേശിത യാത്രകൾ, ദൈനംദിന പ്രവർത്തനങ്ങൾ, മൂഡ് ചെക്ക്-ഇന്നുകൾ, AI സഹായി എന്നിവയെല്ലാം ഒരിടത്ത് ലഭ്യമാക്കി നിങ്ങളുടെ വീണ്ടെടുക്കലിന് പിന്തുണ നൽകുന്നു.',
+  'app.locale.help.features.step.guidedJourneys': 'മാർഗനിർദേശിത യാത്രകൾ',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'നിങ്ങളുടെ സാഹചര്യത്തിന് അനുയോജ്യമായി രൂപകൽപ്പന ചെയ്ത 90 ദിവസത്തെ ക്രമബദ്ധമായ പദ്ധതി പിന്തുടരുക.',
+  'app.locale.help.features.step.dailyTasks': 'ദൈനംദിന പ്രവർത്തനങ്ങൾ',
+  'app.locale.help.features.step.dailyTasks.description':
+    'ആരോഗ്യകരമായ ശീലങ്ങൾ വളർത്തിയെടുക്കാൻ സഹായിക്കുന്ന ചെറുതും എളുപ്പത്തിൽ പൂർത്തിയാക്കാവുന്നതുമായ ദൈനംദിന പ്രവർത്തനങ്ങൾ.',
+  'app.locale.help.features.step.moodCheckins': 'മൂഡ് ചെക്ക്-ഇന്നുകൾ',
+  'app.locale.help.features.step.moodCheckins.description':
+    'നിങ്ങൾക്ക് എങ്ങനെ തോന്നുന്നു എന്ന് രേഖപ്പെടുത്തി കാലക്രമേണ നിങ്ങളുടെ പുരോഗതി നിരീക്ഷിക്കുക.',
+  'app.locale.help.features.step.aiCompanion': 'AI സഹായി',
+  'app.locale.help.features.step.aiCompanion.description':
+    'പിന്തുണയ്ക്കും ആത്മപരിശോധനയ്ക്കും സൗമ്യമായ മാർഗനിർദേശത്തിനുമായി എപ്പോൾ വേണമെങ്കിലും ചാറ്റ് ചെയ്യുക.',
+  'app.locale.help.features.tip':
+    'നിങ്ങളുടെ മൂഡ് ദിവസവും രേഖപ്പെടുത്തുക. അതിലൂടെ ആവർത്തിക്കുന്ന രീതികൾ തിരിച്ചറിയാനും നിങ്ങളുടെ പുരോഗതി ആഘോഷിക്കാനും കഴിയും.',
+  'app.locale.help.account': 'അക്കൗണ്ടും പ്രൊഫൈലും',
+  'app.locale.help.account.subtitle':
+    'നിങ്ങളുടെ വിവരങ്ങളും മുൻഗണനകളും പുതുക്കുക',
+  'app.locale.help.account.overview':
+    'നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ, മുൻഗണനകൾ, അക്കൗണ്ട് ക്രമീകരണങ്ങൾ എന്നിവ നിയന്ത്രിച്ച് ആപ്പ് എപ്പോഴും നിങ്ങളുടേതായ അനുഭവമാക്കുക.',
+  'app.locale.help.account.step.editProfile': 'നിങ്ങളുടെ പ്രൊഫൈൽ തിരുത്തുക',
+  'app.locale.help.account.step.editProfile.description':
+    'നിങ്ങളുടെ പേരും മറ്റ് വിവരങ്ങളും മാറ്റാൻ മെനുവിൽ നിന്ന് Profile തുറക്കുക.',
+  'app.locale.help.account.step.updatePreferences': 'മുൻഗണനകൾ പുതുക്കുക',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings-ൽ നിന്ന് അറിയിപ്പുകളും ആപ്പിന്റെ രൂപഭാവവും ക്രമീകരിക്കുക.',
+  'app.locale.help.account.step.signOut': 'സൈൻ ഔട്ട് ചെയ്യുക',
+  'app.locale.help.account.step.signOut.description':
+    'Settings-ൽ നിന്ന് എപ്പോൾ വേണമെങ്കിലും സൈൻ ഔട്ട് ചെയ്യാം. നിങ്ങളുടെ പുരോഗതി സംരക്ഷിക്കപ്പെടും.',
+  'app.locale.help.account.step.deleteAccount':
+    'നിങ്ങളുടെ അക്കൗണ്ട് ഇല്ലാതാക്കുക',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ആപ്പ് ഉപയോഗിക്കുന്നത് അവസാനിപ്പിക്കണോ? പിന്തുണാ വിഭാഗവുമായി ബന്ധപ്പെടുക. ഞങ്ങൾ നിങ്ങളുടെ ഡാറ്റ നീക്കം ചെയ്യും.',
+  'app.locale.help.account.tip':
+    'നിങ്ങളുടെ പ്രൊഫൈൽ പുതുക്കി സൂക്ഷിക്കുക. അതുവഴി നിങ്ങൾക്ക് പ്രസക്തമായ നിർദേശങ്ങൾ ലഭിക്കും.',
+  'app.locale.help.privacy': 'സ്വകാര്യതയും ഡാറ്റയും',
+  'app.locale.help.privacy.subtitle':
+    'നിങ്ങളുടെ ഡാറ്റ ഞങ്ങൾ എങ്ങനെ സുരക്ഷിതമാക്കുന്നു',
+  'app.locale.help.privacy.overview':
+    'നിങ്ങളുടെ സംഭാഷണങ്ങളും ചെക്ക്-ഇന്നുകളും സ്വകാര്യമാണ്. ഞങ്ങൾ നിങ്ങളുടെ ഡാറ്റ എൻക്രിപ്റ്റ് ചെയ്യുകയും ഒരിക്കലും വിൽക്കാതിരിക്കുകയും അതിന്മേലുള്ള നിയന്ത്രണം നിങ്ങൾക്ക് നൽകുകയും ചെയ്യുന്നു.',
+  'app.locale.help.privacy.step.encryptedStorage': 'എൻക്രിപ്റ്റ് ചെയ്ത സംഭരണം',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'ഡാറ്റ കൈമാറുമ്പോഴും സംഭരിച്ചിരിക്കുമ്പോഴും നിങ്ങളുടെ ഡാറ്റ എൻക്രിപ്റ്റ് ചെയ്തിരിക്കും.',
+  'app.locale.help.privacy.step.youAreInControl': 'നിയന്ത്രണം നിങ്ങളുടെ കൈകളിൽ',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'നിങ്ങൾ എന്താണ് പങ്കിടുന്നതെന്ന് തിരഞ്ഞെടുക്കുകയും നിങ്ങളുടെ മുൻഗണനകൾ എപ്പോൾ വേണമെങ്കിലും മാറ്റുകയും ചെയ്യാം.',
+  'app.locale.help.privacy.step.noSellingOfData': 'ഡാറ്റ വിൽക്കുന്നില്ല',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങൾ ഞങ്ങൾ ഒരിക്കലും മൂന്നാം കക്ഷികൾക്ക് വിൽക്കില്ല.',
+  'app.locale.help.privacy.step.deleteAnytime':
+    'എപ്പോൾ വേണമെങ്കിലും ഇല്ലാതാക്കാം',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'നിങ്ങൾക്ക് ഇഷ്ടമുള്ളപ്പോൾ നിങ്ങളുടെ അക്കൗണ്ടും ഡാറ്റയും ഇല്ലാതാക്കാൻ അഭ്യർത്ഥിക്കാം.',
+  'app.locale.help.privacy.tip':
+    'ശക്തവും മറ്റൊരിടത്തും ഉപയോഗിക്കാത്തതുമായ പാസ്‌വേഡ് ഉപയോഗിക്കുക. നിങ്ങളുടെ ഉപകരണം ലോക്ക് ചെയ്ത് സൂക്ഷിക്കുക.',
+  'app.locale.help.billing': 'സബ്‌സ്‌ക്രിപ്‌ഷനും ബില്ലിംഗും',
+  'app.locale.help.billing.subtitle':
+    'പ്ലാനുകൾ, പേയ്‌മെന്റുകൾ, റദ്ദാക്കൽ എന്നിവ',
+  'app.locale.help.billing.overview':
+    'സൗജന്യമായി ആരംഭിച്ച് തയ്യാറാകുമ്പോൾ അപ്‌ഗ്രേഡ് ചെയ്യുക. Premium എല്ലാ യാത്രകളും കൂടുതൽ ആഴത്തിലുള്ള ഉൾക്കാഴ്ചകളും ലഭ്യമാക്കുന്നു.',
+  'app.locale.help.billing.step.choosePlan': 'ഒരു പ്ലാൻ തിരഞ്ഞെടുക്കുക',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium കാർഡിൽ നിന്ന് Free, Premium പ്ലാനുകൾ താരതമ്യം ചെയ്യുക.',
+  'app.locale.help.billing.step.managePayment': 'പേയ്‌മെന്റ് നിയന്ത്രിക്കുക',
+  'app.locale.help.billing.step.managePayment.description':
+    'App Store അല്ലെങ്കിൽ Google Play വഴിയാണ് പേയ്‌മെന്റുകൾ സുരക്ഷിതമായി കൈകാര്യം ചെയ്യുന്നത്.',
+  'app.locale.help.billing.step.cancelAnytime':
+    'എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'നിങ്ങളുടെ സ്റ്റോറിലെ സബ്‌സ്‌ക്രിപ്‌ഷൻ ക്രമീകരണങ്ങളിൽ നിന്ന് റദ്ദാക്കുക. നിലവിലെ കാലയളവ് അവസാനിക്കുന്നതുവരെ നിങ്ങൾക്ക് ആക്‌സസ് തുടരും.',
+  'app.locale.help.billing.step.needARefund': 'റീഫണ്ട് ആവശ്യമുണ്ടോ?',
+  'app.locale.help.billing.step.needARefund.description':
+    'പിന്തുണാ വിഭാഗവുമായി ബന്ധപ്പെടുക. നിങ്ങളുടെ അഭ്യർത്ഥനയിൽ ഞങ്ങൾ സഹായിക്കും.',
+  'app.locale.help.billing.tip':
+    'അടുത്ത തവണ പണം ഈടാക്കുന്നത് ഒഴിവാക്കാൻ പുതുക്കൽ തീയതിക്ക് കുറഞ്ഞത് 24 മണിക്കൂർ മുമ്പെങ്കിലും റദ്ദാക്കുക.',
 };
 
 export default mlLanguage;

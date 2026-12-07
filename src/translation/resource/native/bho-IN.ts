@@ -1008,6 +1008,101 @@ export const bhoLanguage = {
     'रउरा प्रीमियम प्लान के मियाद खतम हो गइल बा। जारी रखे खातिर कृपया प्रीमियम प्लान सब्सक्राइब करीं',
   'app.locale.toast.freeTrialExpired':
     'रउरा फ्री ट्रायल के मियाद खतम हो गइल बा। जारी रखे खातिर कृपया प्रीमियम प्लान सब्सक्राइब करीं',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'शुरुआत करीं',
+  'app.locale.help.gettingStarted.subtitle':
+    'आपन खाता बनाईं आ आपन सफर शुरू करीं',
+  'app.locale.help.gettingStarted.overview':
+    'बस कुछ आसान कदम में {APP_DISPLAY_NAME} के इस्तेमाल शुरू करीं। आपन खाता बनाईं, प्रोफाइल तैयार करीं, एगो सफर चुनीं आ अपना भलाई के दिशा में आगे बढ़ीं।',
+  'app.locale.help.gettingStarted.step.createAccount': 'खाता बनाईं',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'शुरुआत करे खातिर अपना ईमेल भा Google खाता से साइन अप करीं।',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'आपन प्रोफाइल तैयार करीं',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'आपन अनुभव के हिसाब से बनावे खातिर कुछ जरूरी जानकारी जोड़ीं।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'एगो सफर चुनीं',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'अपना अभी के जरूरत के हिसाब से एगो गाइडेड सफर चुनीं (जइसे, ब्रेकअप, तनाव, आत्मविश्वास)।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'आपन पहिला काम शुरू करीं',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'एगो आसान रोजाना के काम से शुरुआत करीं आ बेहतर महसूस करे के दिशा में पहिला कदम उठाईं।',
+  'app.locale.help.gettingStarted.tip':
+    'नियमित रूप से जुड़ल रहीं! रोज कुछ मिनट भी देब त आपके प्रगति में बहुत बड़ बदलाव आ सकेला।',
+  'app.locale.help.features': 'ऐप के सुविधाएँ',
+  'app.locale.help.features.subtitle':
+    'सफर, प्रगति ट्रैक करे आ अउरी सुविधाएँ देखीं',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} आपके रिकवरी में मदद करे खातिर गाइडेड सफर, रोजाना के काम, मूड चेक-इन आ AI साथी के एकही जगह ले आवेला।',
+  'app.locale.help.features.step.guidedJourneys': 'गाइडेड सफर',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'अपना स्थिति के हिसाब से बनावल 90 दिन के योजना पर चलीं।',
+  'app.locale.help.features.step.dailyTasks': 'रोजाना के काम',
+  'app.locale.help.features.step.dailyTasks.description':
+    'हर दिन के छोट-छोट आ आसानी से पूरा होखे वाला काम, जे बढ़िया आदत बनावेला।',
+  'app.locale.help.features.step.moodCheckins': 'मूड चेक-इन',
+  'app.locale.help.features.step.moodCheckins.description':
+    'आप कैसन महसूस करत बानी, ओकरा दर्ज करीं आ समय के साथ आपन प्रगति देखीं।',
+  'app.locale.help.features.step.aiCompanion': 'AI साथी',
+  'app.locale.help.features.step.aiCompanion.description':
+    'सहारा, आत्मचिंतन आ सहज मार्गदर्शन खातिर कबो भी बातचीत करीं।',
+  'app.locale.help.features.tip':
+    'रोज आपन मूड दर्ज करीं, ताकि अपना भावनात्मक पैटर्न समझ सकीं आ आपन प्रगति के खुशी मना सकीं।',
+  'app.locale.help.account': 'खाता आ प्रोफाइल',
+  'app.locale.help.account.subtitle': 'आपन जानकारी आ पसंद अपडेट करीं',
+  'app.locale.help.account.overview':
+    'आपन निजी जानकारी, पसंद आ खाता के सेटिंग संभालीं, ताकि ऐप हमेशा आपन लागे।',
+  'app.locale.help.account.step.editProfile': 'आपन प्रोफाइल बदलीं',
+  'app.locale.help.account.step.editProfile.description':
+    'आपन नाम आ बाकी जानकारी बदले खातिर मेन्यू से Profile खोलीं।',
+  'app.locale.help.account.step.updatePreferences': 'आपन पसंद अपडेट करीं',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings से नोटिफिकेशन आ ऐप के रूप-रंग बदलीं।',
+  'app.locale.help.account.step.signOut': 'साइन आउट करीं',
+  'app.locale.help.account.step.signOut.description':
+    'Settings से कबो भी साइन आउट कर सकत बानी। आपके प्रगति सेव रही।',
+  'app.locale.help.account.step.deleteAccount': 'आपन खाता मिटाईं',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ऐप छोड़ल चाहत बानी? सपोर्ट से संपर्क करीं, हम राउर डेटा हटा देब।',
+  'app.locale.help.account.tip':
+    'आपन प्रोफाइल के जानकारी अपडेट रखीं, ताकि सुझाव आपके जरूरत के हिसाब से मिलत रहे।',
+  'app.locale.help.privacy': 'गोपनीयता आ डेटा',
+  'app.locale.help.privacy.subtitle': 'हम राउर डेटा के सुरक्षित कइसे रखिले',
+  'app.locale.help.privacy.overview':
+    'राउर बातचीत आ मूड चेक-इन निजी बा। हम राउर डेटा एन्क्रिप्ट करिले, कबो बेचिले ना आ एकरा पर राउर नियंत्रण देले बानी।',
+  'app.locale.help.privacy.step.encryptedStorage': 'एन्क्रिप्टेड स्टोरेज',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'राउर डेटा भेजे के समय आ स्टोर रहे के समय दुनो में एन्क्रिप्टेड रहेला।',
+  'app.locale.help.privacy.step.youAreInControl': 'नियंत्रण राउरे हाथ में बा',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'का शेयर करे के बा, ई खुद चुनीं आ अपना पसंद कबो भी बदलीं।',
+  'app.locale.help.privacy.step.noSellingOfData': 'डेटा के बिक्री ना होला',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'हम राउर निजी जानकारी कबो कवनो तीसरा पक्ष के ना बेचिले।',
+  'app.locale.help.privacy.step.deleteAnytime': 'कबो भी मिटवा सकत बानी',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'जब चाहीं, अपना खाता आ डेटा मिटावे के अनुरोध कर सकत बानी।',
+  'app.locale.help.privacy.tip':
+    'मजबूत आ अलग पासवर्ड रखीं आ अपना डिवाइस के लॉक करके रखीं।',
+  'app.locale.help.billing': 'सब्सक्रिप्शन आ बिलिंग',
+  'app.locale.help.billing.subtitle': 'प्लान, पेमेंट आ कैंसिल करे के जानकारी',
+  'app.locale.help.billing.overview':
+    'मुफ्त में शुरुआत करीं आ जब तैयार होखीं त अपग्रेड करीं। Premium से हर सफर आ अउरी गहरी जानकारी अनलॉक हो जाला।',
+  'app.locale.help.billing.step.choosePlan': 'एगो प्लान चुनीं',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium कार्ड से Free आ Premium प्लान के तुलना करीं।',
+  'app.locale.help.billing.step.managePayment': 'पेमेंट संभालीं',
+  'app.locale.help.billing.step.managePayment.description':
+    'पेमेंट App Store भा Google Play के जरिए सुरक्षित तरीका से होला।',
+  'app.locale.help.billing.step.cancelAnytime': 'कबो भी कैंसिल करीं',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'आपन स्टोर के सब्सक्रिप्शन सेटिंग से कैंसिल करीं। मौजूदा अवधि पूरा होखे तक सुविधा मिलत रही।',
+  'app.locale.help.billing.step.needARefund': 'पइसा वापस चाहीं?',
+  'app.locale.help.billing.step.needARefund.description':
+    'सपोर्ट से संपर्क करीं, हम राउर अनुरोध में मदद करब।',
+  'app.locale.help.billing.tip':
+    'अगिला पेमेंट कटे से बचे खातिर रिन्यूअल से कम से कम 24 घंटा पहिले कैंसिल करीं।',
 };
 
 export default bhoLanguage;

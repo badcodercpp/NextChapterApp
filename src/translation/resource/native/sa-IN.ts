@@ -1028,6 +1028,103 @@ export const saLanguage = {
     'भवतः प्रीमियम् सदस्यतायाः अवधिः समाप्तः। अग्रे गन्तुं कृपया प्रीमियम् सदस्यतां गृह्णातु',
   'app.locale.toast.freeTrialExpired':
     'भवतः निःशुल्कपरीक्षणस्य अवधिः समाप्तः। अग्रे गन्तुं कृपया प्रीमियम् सदस्यतां गृह्णातु',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'आरम्भः',
+  'app.locale.help.gettingStarted.subtitle':
+    'स्वखातं निर्माय स्वयात्रां प्रारभताम्',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} इत्यनेन सह कतिपयैः सरलैः चरणैः आरभताम्। स्वखातं निर्मातु, स्वपरिचयं विन्यस्य, यात्रां चित्वा स्वकल्याणस्य प्रगतिं प्रारभताम्।',
+  'app.locale.help.gettingStarted.step.createAccount': 'खातं निर्मातु',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'आरम्भार्थं स्वकीयेन ईमेल-पत्त्रेण अथवा Google-खातेन पञ्जीकरणं करोतु।',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'स्वपरिचयं विन्यस्यतु',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'भवतः अनुभवस्य वैयक्तिकीकरणाय कतिपयान् विवरणान् योजयतु।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'यात्रां चिनोतु',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'वर्तमानावश्यकतानुसारं मार्गदर्शितां यात्रां (यथा सम्बन्धविच्छेदः, तनावः, आत्मविश्वासः) चिनोतु।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'प्रथमं कार्यं प्रारभताम्',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'सरलेन दैनिककार्येण आरभताम् तथा च उत्तमभावनायाः दिशि प्रथमं पदं स्थापयतु।',
+  'app.locale.help.gettingStarted.tip':
+    'निरन्तरं प्रयत्नं करोतु! प्रतिदिनं कतिपयाः निमेषाः अपि भवतः प्रगतौ महत् परिवर्तनं कर्तुं शक्नुवन्ति।',
+  'app.locale.help.features': 'अनुप्रयोगस्य विशेषताः',
+  'app.locale.help.features.subtitle':
+    'यात्राः, प्रगति-अनुसरणं तथा अन्याः सुविधाः अन्वेषयतु',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} भवतः पुनःस्वस्थतायै मार्गदर्शितयात्राः, दैनिककार्याणि, मनोदशा-परीक्षणानि तथा AI-सहचरं एकस्मिन् स्थाने संयोजयति।',
+  'app.locale.help.features.step.guidedJourneys': 'मार्गदर्शितयात्राः',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'भवतः परिस्थितिम् अनुसृत्य निर्मितां ९०-दिवसीयां योजनां अनुसरतु।',
+  'app.locale.help.features.step.dailyTasks': 'दैनिककार्याणि',
+  'app.locale.help.features.step.dailyTasks.description':
+    'प्रतिदिनं कर्तुं शक्यानि लघूनि साध्यानि च कार्याणि, ये स्वस्थाः आदतयः निर्मातुं साहाय्यं कुर्वन्ति।',
+  'app.locale.help.features.step.moodCheckins': 'मनोदशा-परीक्षणानि',
+  'app.locale.help.features.step.moodCheckins.description':
+    'स्वभावनाः अभिलिखतु तथा च कालान्तरे स्वप्रगतिं पश्यतु।',
+  'app.locale.help.features.step.aiCompanion': 'AI-सहचरः',
+  'app.locale.help.features.step.aiCompanion.description':
+    'सहायतायै, आत्मचिन्तनाय तथा सौम्यमार्गदर्शनाय कदापि संवादं करोतु।',
+  'app.locale.help.features.tip':
+    'प्रतिदिनं स्वमनोदशां परीक्षताम्, येन प्रवृत्तयः ज्ञातुं तथा प्रगतिं उत्सवितुं शक्नुयात्।',
+  'app.locale.help.account': 'खातं तथा परिचयः',
+  'app.locale.help.account.subtitle':
+    'स्वविवरणानि तथा प्राथमिकताः अद्यतनं करोतु',
+  'app.locale.help.account.overview':
+    'स्ववैयक्तिकविवरणानि, प्राथमिकताः तथा खातस्य विन्यासान् प्रबन्धयतु, येन अनुप्रयोगः सर्वदा भवतः रुच्यनुसारं भवेत्।',
+  'app.locale.help.account.step.editProfile': 'स्वपरिचयं सम्पादयतु',
+  'app.locale.help.account.step.editProfile.description':
+    'नाम तथा विवरणानि परिवर्तयितुं मेन्यूतः Profile उद्घाटयतु।',
+  'app.locale.help.account.step.updatePreferences': 'प्राथमिकताः अद्यतनं करोतु',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings मध्ये सूचनाः तथा दृश्यरूपं स्वेच्छानुसारं परिवर्तयतु।',
+  'app.locale.help.account.step.signOut': 'निर्गमनं करोतु',
+  'app.locale.help.account.step.signOut.description':
+    'Settings तः कदापि निर्गन्तुं शक्नोति। भवतः प्रगतिः सुरक्षितैव तिष्ठति।',
+  'app.locale.help.account.step.deleteAccount': 'स्वखातं विलोपयतु',
+  'app.locale.help.account.step.deleteAccount.description':
+    'अनुप्रयोगात् निर्गन्तुम् इच्छति किम्? सहायता-सम्पर्ककेन सह सम्पर्कं करोतु, वयं च भवतः दत्तांशं विलोपयिष्यामः।',
+  'app.locale.help.account.tip':
+    'स्वपरिचयं अद्यतनं स्थापयतु, येन अनुशंसाः भवतः कृते उपयुक्ताः तिष्ठेयुः।',
+  'app.locale.help.privacy': 'गोपनीयता तथा दत्तांशः',
+  'app.locale.help.privacy.subtitle': 'वयं भवतः दत्तांशं कथं सुरक्षितं रक्षामः',
+  'app.locale.help.privacy.overview':
+    'भवतः संवादाः तथा परीक्षणानि वैयक्तिकानि सन्ति। वयं भवतः दत्तांशं गुप्तलिप्या सुरक्षितं कुर्मः, कदापि न विक्रीणिमः, तथा तस्य नियन्त्रणं भवते दद्मः।',
+  'app.locale.help.privacy.step.encryptedStorage':
+    'गुप्तलिप्या सुरक्षितं भण्डारणम्',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'भवतः दत्तांशः प्रेषणकाले तथा भण्डारणकाले गुप्तलिप्या सुरक्षितः भवति।',
+  'app.locale.help.privacy.step.youAreInControl': 'नियन्त्रणं भवतः हस्ते',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'किं साझा कर्तव्यमिति स्वयं चिनोतु तथा स्वप्राथमिकताः यदा इच्छति तदा परिवर्तयतु।',
+  'app.locale.help.privacy.step.noSellingOfData': 'दत्तांशस्य विक्रयः न भवति',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'वयं भवतः वैयक्तिकसूचनाः कदापि तृतीयपक्षेभ्यः न विक्रीणिमः।',
+  'app.locale.help.privacy.step.deleteAnytime': 'यदा इच्छति तदा विलोपयतु',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'यदा इच्छति तदा स्वखातस्य तथा दत्तांशस्य विलोपनाय निवेदनं कर्तुं शक्नोति।',
+  'app.locale.help.privacy.tip':
+    'दृढं विशिष्टं च गुप्तशब्दं प्रयुङ्क्ताम् तथा स्वयन्त्रं तालकबद्धं स्थापयतु।',
+  'app.locale.help.billing': 'सदस्यता तथा भुगतानम्',
+  'app.locale.help.billing.subtitle': 'योजनाः, भुगतानानि तथा निरस्तीकरणम्',
+  'app.locale.help.billing.overview':
+    'निःशुल्कं प्रारभताम् तथा सज्जः सन् उन्नयनं करोतु। Premium सर्वाः यात्राः तथा अधिकगहनानि अन्तर्दृष्टीनि उद्घाटयति।',
+  'app.locale.help.billing.step.choosePlan': 'योजनां चिनोतु',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium कार्ड् मध्ये Free तथा Premium योजनयोः तुलना करोतु।',
+  'app.locale.help.billing.step.managePayment': 'भुगतानं प्रबन्धयतु',
+  'app.locale.help.billing.step.managePayment.description':
+    'भुगतानानि App Store अथवा Google Play द्वारा सुरक्षितरूपेण क्रियन्ते।',
+  'app.locale.help.billing.step.cancelAnytime': 'कदापि निरस्तं करोतु',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'स्वस्य स्टोर्-सदस्यता-विन्यासेषु सदस्यतां निरस्तं करोतु। वर्तमानावधिः समाप्ता यावत् प्रवेशः निरन्तरं भविष्यति।',
+  'app.locale.help.billing.step.needARefund': 'धनवापसी आवश्यकी अस्ति किम्?',
+  'app.locale.help.billing.step.needARefund.description':
+    'सहायता-सम्पर्ककेन सह सम्पर्कं करोतु, वयं च भवतः निवेदने साहाय्यं करिष्यामः।',
+  'app.locale.help.billing.tip':
+    'नवीकरणशुल्कात् रक्षितुं नवीकरणात् न्यूनातिन्यूनं २४ होराः पूर्वं सदस्यतां निरस्तं करोतु।',
 };
 
 export default saLanguage;

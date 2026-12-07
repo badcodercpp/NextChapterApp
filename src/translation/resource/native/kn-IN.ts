@@ -1050,6 +1050,105 @@ export const knLanguage = {
     'ನಿಮ್ಮ ಪ್ರೀಮಿಯಂ ಯೋಜನೆಯ ಅವಧಿ ಮುಗಿದಿದೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಪ್ರೀಮಿಯಂ ಯೋಜನೆಗೆ ಚಂದಾದಾರರಾಗಿ',
   'app.locale.toast.freeTrialExpired':
     'ನಿಮ್ಮ ಉಚಿತ ಪ್ರಯೋಗದ ಅವಧಿ ಮುಗಿದಿದೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಪ್ರೀಮಿಯಂ ಯೋಜನೆಗೆ ಚಂದಾದಾರರಾಗಿ',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'ಪ್ರಾರಂಭಿಸಿ',
+  'app.locale.help.gettingStarted.subtitle':
+    'ನಿಮ್ಮ ಖಾತೆಯನ್ನು ರಚಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಪಯಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} ಜೊತೆಗೆ ಕೆಲವೇ ಸರಳ ಹಂತಗಳಲ್ಲಿ ಪ್ರಾರಂಭಿಸಿ. ನಿಮ್ಮ ಖಾತೆಯನ್ನು ರಚಿಸಿ, ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಹೊಂದಿಸಿ, ಒಂದು ಪಯಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಕ್ಷೇಮದ ಪ್ರಗತಿಯನ್ನು ಆರಂಭಿಸಿ.',
+  'app.locale.help.gettingStarted.step.createAccount': 'ಖಾತೆಯನ್ನು ರಚಿಸಿ',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ ಇಮೇಲ್ ಅಥವಾ Google ಖಾತೆಯ ಮೂಲಕ ಸೈನ್ ಅಪ್ ಮಾಡಿ.',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಹೊಂದಿಸಿ',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'ನಿಮ್ಮ ಅನುಭವವನ್ನು ವೈಯಕ್ತಿಕಗೊಳಿಸಲು ಕೆಲವು ವಿವರಗಳನ್ನು ಸೇರಿಸಿ.',
+  'app.locale.help.gettingStarted.step.chooseJourney':
+    'ಒಂದು ಪಯಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಅಗತ್ಯಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವ ಮಾರ್ಗದರ್ಶಿತ ಪಯಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ (ಉದಾ., ಬ್ರೇಕಪ್, ಒತ್ತಡ, ಆತ್ಮವಿಶ್ವಾಸ).',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'ನಿಮ್ಮ ಮೊದಲ ಕಾರ್ಯವನ್ನು ಪ್ರಾರಂಭಿಸಿ',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'ಸರಳವಾದ ದೈನಂದಿನ ಕಾರ್ಯದೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ಉತ್ತಮ ಭಾವನೆ ಹೊಂದುವತ್ತ ಮೊದಲ ಹೆಜ್ಜೆ ಇಡಿ.',
+  'app.locale.help.gettingStarted.tip':
+    'ನಿಯಮಿತವಾಗಿರಿ! ಪ್ರತಿದಿನ ಕೆಲವೇ ನಿಮಿಷಗಳನ್ನು ಮೀಸಲಿಟ್ಟರೂ ನಿಮ್ಮ ಪ್ರಗತಿಯಲ್ಲಿ ದೊಡ್ಡ ಬದಲಾವಣೆ ತರಬಹುದು.',
+  'app.locale.help.features': 'ಆ್ಯಪ್ ವೈಶಿಷ್ಟ್ಯಗಳು',
+  'app.locale.help.features.subtitle':
+    'ಪಯಣಗಳು, ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} ಮಾರ್ಗದರ್ಶಿತ ಪಯಣಗಳು, ದೈನಂದಿನ ಕಾರ್ಯಗಳು, ಮೂಡ್ ಚೆಕ್-ಇನ್‌ಗಳು ಮತ್ತು AI ಸಹಚರರನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಒದಗಿಸಿ ನಿಮ್ಮ ಚೇತರಿಕೆಗೆ ಬೆಂಬಲ ನೀಡುತ್ತದೆ.',
+  'app.locale.help.features.step.guidedJourneys': 'ಮಾರ್ಗದರ್ಶಿತ ಪಯಣಗಳು',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ರೂಪಿಸಲಾದ 90 ದಿನಗಳ ಯೋಜನೆಯನ್ನು ಅನುಸರಿಸಿ.',
+  'app.locale.help.features.step.dailyTasks': 'ದೈನಂದಿನ ಕಾರ್ಯಗಳು',
+  'app.locale.help.features.step.dailyTasks.description':
+    'ಉತ್ತಮ ಅಭ್ಯಾಸಗಳನ್ನು ಬೆಳೆಸಲು ಸಹಾಯ ಮಾಡುವ ಪ್ರತಿದಿನದ ಸಣ್ಣ ಮತ್ತು ಸುಲಭವಾಗಿ ಸಾಧಿಸಬಹುದಾದ ಕಾರ್ಯಗಳು.',
+  'app.locale.help.features.step.moodCheckins': 'ಮೂಡ್ ಚೆಕ್-ಇನ್‌ಗಳು',
+  'app.locale.help.features.step.moodCheckins.description':
+    'ನಿಮಗೆ ಹೇಗನಿಸುತ್ತಿದೆ ಎಂಬುದನ್ನು ದಾಖಲಿಸಿ ಮತ್ತು ಕಾಲಕ್ರಮೇಣ ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಿ.',
+  'app.locale.help.features.step.aiCompanion': 'AI ಸಹಚರ',
+  'app.locale.help.features.step.aiCompanion.description':
+    'ಬೆಂಬಲ, ಆತ್ಮಾವಲೋಕನ ಮತ್ತು ಸೌಮ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಚಾಟ್ ಮಾಡಿ.',
+  'app.locale.help.features.tip':
+    'ನಿಮ್ಮ ಮೂಡ್ ಅನ್ನು ಪ್ರತಿದಿನ ದಾಖಲಿಸಿ. ಇದರಿಂದ ಅದರ ಮಾದರಿಗಳನ್ನು ಗುರುತಿಸಲು ಮತ್ತು ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಸಂಭ್ರಮಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ.',
+  'app.locale.help.account': 'ಖಾತೆ ಮತ್ತು ಪ್ರೊಫೈಲ್',
+  'app.locale.help.account.subtitle':
+    'ನಿಮ್ಮ ವಿವರಗಳು ಮತ್ತು ಆದ್ಯತೆಗಳನ್ನು ನವೀಕರಿಸಿ',
+  'app.locale.help.account.overview':
+    'ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ವಿವರಗಳು, ಆದ್ಯತೆಗಳು ಮತ್ತು ಖಾತೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ. ಇದರಿಂದ ಆ್ಯಪ್ ಯಾವಾಗಲೂ ನಿಮ್ಮದೇ ಆದ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ.',
+  'app.locale.help.account.step.editProfile': 'ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ',
+  'app.locale.help.account.step.editProfile.description':
+    'ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ವಿವರಗಳನ್ನು ಬದಲಾಯಿಸಲು ಮೆನುವಿನಿಂದ Profile ತೆರೆಯಿರಿ.',
+  'app.locale.help.account.step.updatePreferences': 'ಆದ್ಯತೆಗಳನ್ನು ನವೀಕರಿಸಿ',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings ನಿಂದ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ಆ್ಯಪ್‌ನ ನೋಟವನ್ನು ಬದಲಾಯಿಸಿ.',
+  'app.locale.help.account.step.signOut': 'ಸೈನ್ ಔಟ್ ಮಾಡಿ',
+  'app.locale.help.account.step.signOut.description':
+    'Settings ನಿಂದ ಯಾವಾಗ ಬೇಕಾದರೂ ಸೈನ್ ಔಟ್ ಮಾಡಿ. ನಿಮ್ಮ ಪ್ರಗತಿ ಉಳಿದಿರುತ್ತದೆ.',
+  'app.locale.help.account.step.deleteAccount': 'ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಳಿಸಿ',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ಆ್ಯಪ್ ಬಳಸುವುದನ್ನು ನಿಲ್ಲಿಸಲು ಬಯಸುವಿರಾ? ಬೆಂಬಲ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ. ನಾವು ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಅಳಿಸುತ್ತೇವೆ.',
+  'app.locale.help.account.tip':
+    'ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಅನ್ನು ನವೀಕೃತವಾಗಿರಿಸಿ. ಇದರಿಂದ ನಿಮಗೆ ಸೂಕ್ತವಾದ ಶಿಫಾರಸುಗಳು ದೊರೆಯುತ್ತವೆ.',
+  'app.locale.help.privacy': 'ಗೌಪ್ಯತೆ ಮತ್ತು ಡೇಟಾ',
+  'app.locale.help.privacy.subtitle':
+    'ನಿಮ್ಮ ಡೇಟಾವನ್ನು ನಾವು ಹೇಗೆ ಸುರಕ್ಷಿತವಾಗಿರಿಸುತ್ತೇವೆ',
+  'app.locale.help.privacy.overview':
+    'ನಿಮ್ಮ ಸಂಭಾಷಣೆಗಳು ಮತ್ತು ಚೆಕ್-ಇನ್‌ಗಳು ವೈಯಕ್ತಿಕವಾಗಿವೆ. ನಾವು ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತೇವೆ, ಎಂದಿಗೂ ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ ಮತ್ತು ಅದರ ಮೇಲಿನ ನಿಯಂತ್ರಣವನ್ನು ನಿಮಗೆ ನೀಡುತ್ತೇವೆ.',
+  'app.locale.help.privacy.step.encryptedStorage':
+    'ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಸಂಗ್ರಹಣೆ',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'ಡೇಟಾ ವರ್ಗಾವಣೆಯ ಸಮಯದಲ್ಲಿಯೂ ಮತ್ತು ಸಂಗ್ರಹಣೆಯಲ್ಲಿರುವಾಗಲೂ ನಿಮ್ಮ ಡೇಟಾ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಆಗಿರುತ್ತದೆ.',
+  'app.locale.help.privacy.step.youAreInControl': 'ನಿಯಂತ್ರಣ ನಿಮ್ಮ ಕೈಯಲ್ಲಿದೆ',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'ನೀವು ಏನನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಕು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಆದ್ಯತೆಗಳನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಿ.',
+  'app.locale.help.privacy.step.noSellingOfData': 'ಡೇಟಾ ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ನಾವು ಎಂದಿಗೂ ಮೂರನೇ ವ್ಯಕ್ತಿಗಳಿಗೆ ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ.',
+  'app.locale.help.privacy.step.deleteAnytime': 'ಯಾವಾಗ ಬೇಕಾದರೂ ಅಳಿಸಿ',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'ನಿಮಗೆ ಬೇಕಾದಾಗ ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಡೇಟಾವನ್ನು ಅಳಿಸಲು ವಿನಂತಿಸಬಹುದು.',
+  'app.locale.help.privacy.tip':
+    'ಬಲವಾದ ಮತ್ತು ವಿಶಿಷ್ಟವಾದ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನವನ್ನು ಲಾಕ್ ಮಾಡಿ.',
+  'app.locale.help.billing': 'ಚಂದಾದಾರಿಕೆ ಮತ್ತು ಬಿಲ್ಲಿಂಗ್',
+  'app.locale.help.billing.subtitle': 'ಯೋಜನೆಗಳು, ಪಾವತಿಗಳು ಮತ್ತು ರದ್ದತಿ',
+  'app.locale.help.billing.overview':
+    'ಉಚಿತವಾಗಿ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ನೀವು ಸಿದ್ಧರಾದಾಗ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ. Premium ಎಲ್ಲಾ ಪಯಣಗಳು ಮತ್ತು ಹೆಚ್ಚು ಆಳವಾದ ಒಳನೋಟಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.',
+  'app.locale.help.billing.step.choosePlan': 'ಒಂದು ಯೋಜನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium ಕಾರ್ಡ್‌ನಿಂದ Free ಮತ್ತು Premium ಯೋಜನೆಗಳನ್ನು ಹೋಲಿಕೆ ಮಾಡಿ.',
+  'app.locale.help.billing.step.managePayment': 'ಪಾವತಿಯನ್ನು ನಿರ್ವಹಿಸಿ',
+  'app.locale.help.billing.step.managePayment.description':
+    'ಪಾವತಿಗಳನ್ನು App Store ಅಥವಾ Google Play ಮೂಲಕ ಸುರಕ್ಷಿತವಾಗಿ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ.',
+  'app.locale.help.billing.step.cancelAnytime': 'ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದುಗೊಳಿಸಿ',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'ನಿಮ್ಮ ಸ್ಟೋರ್‌ನ ಚಂದಾದಾರಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ರದ್ದುಗೊಳಿಸಿ. ಪ್ರಸ್ತುತ ಅವಧಿ ಮುಗಿಯುವವರೆಗೆ ಪ್ರವೇಶ ಮುಂದುವರಿಯುತ್ತದೆ.',
+  'app.locale.help.billing.step.needARefund': 'ಹಣ ಮರುಪಾವತಿ ಬೇಕೇ?',
+  'app.locale.help.billing.step.needARefund.description':
+    'ಬೆಂಬಲ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ. ನಿಮ್ಮ ವಿನಂತಿಗೆ ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.',
+  'app.locale.help.billing.tip':
+    'ಮುಂದಿನ ಶುಲ್ಕ ವಿಧಿಸುವುದನ್ನು ತಪ್ಪಿಸಲು ನವೀಕರಣದ ಕನಿಷ್ಠ 24 ಗಂಟೆಗಳ ಮೊದಲು ರದ್ದುಗೊಳಿಸಿ.',
 };
 
 export default knLanguage;

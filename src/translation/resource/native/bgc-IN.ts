@@ -995,6 +995,102 @@ export const bgcLanguage = {
     'थारा प्रीमियम प्लान खत्म हो गया सै। जारी राखण खातर प्रीमियम प्लान सब्सक्राइब करो',
   'app.locale.toast.freeTrialExpired':
     'थारा फ्री ट्रायल खत्म हो गया सै। जारी राखण खातर प्रीमियम प्लान सब्सक्राइब करो',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'शुरुआत करो',
+  'app.locale.help.gettingStarted.subtitle':
+    'अपना खाता बनाओ अर अपनी यात्रा शुरू करो',
+  'app.locale.help.gettingStarted.overview':
+    'बस कुछ आसान कदमां में {APP_DISPLAY_NAME} का इस्तेमाल शुरू करो। अपना खाता बनाओ, प्रोफाइल तैयार करो, एक यात्रा चुनो अर अपनी सेहत अर भलाई की दिशा में आगे बढ़ो।',
+  'app.locale.help.gettingStarted.step.createAccount': 'खाता बनाओ',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'शुरुआत करन खातर अपने ईमेल या Google खाते तै साइन अप करो।',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'अपनी प्रोफाइल तैयार करो',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'अपना अनुभव तुम्हारे हिसाब तै बनाण खातर कुछ जरूरी जानकारी जोड़ो।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'एक यात्रा चुनो',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'अपनी मौजूदा जरूरत के हिसाब तै एक गाइडेड यात्रा चुनो (जैसे, ब्रेकअप, तनाव, आत्मविश्वास)।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'अपना पहला काम शुरू करो',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'एक आसान रोजाना के काम तै शुरुआत करो अर बेहतर महसूस करन की दिशा में पहला कदम उठाओ।',
+  'app.locale.help.gettingStarted.tip':
+    'लगातार जुड़े रहो! रोजाना बस कुछ मिनट भी तुम्हारी तरक्की में बड़ा फर्क ला सकैं सैं।',
+  'app.locale.help.features': 'ऐप की सुविधाएं',
+  'app.locale.help.features.subtitle':
+    'यात्राओं, प्रगति ट्रैक करन अर दूसरी सुविधाएं देखो',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} तुम्हारी रिकवरी में मदद करन खातर गाइडेड यात्राएं, रोजाना के काम, मूड चेक-इन अर AI साथी नै एक जगह लेकै आवै सै।',
+  'app.locale.help.features.step.guidedJourneys': 'गाइडेड यात्राएं',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'अपनी स्थिति के हिसाब तै तैयार की गई 90 दिन की योजना पर चलो।',
+  'app.locale.help.features.step.dailyTasks': 'रोजाना के काम',
+  'app.locale.help.features.step.dailyTasks.description':
+    'हर दिन के छोटे-छोटे अर आसान काम, जो अच्छी आदतें बनावैं सैं।',
+  'app.locale.help.features.step.moodCheckins': 'मूड चेक-इन',
+  'app.locale.help.features.step.moodCheckins.description':
+    'तुम कैसा महसूस कर रहे हो, उसे दर्ज करो अर समय के साथ अपनी तरक्की देखो।',
+  'app.locale.help.features.step.aiCompanion': 'AI साथी',
+  'app.locale.help.features.step.aiCompanion.description':
+    'मदद, आत्मचिंतन अर सही राह दिखावण खातर किसी भी समय बात करो।',
+  'app.locale.help.features.tip':
+    'रोजाना अपना मूड दर्ज करो, ताकि अपने पैटर्न समझ सको अर अपनी तरक्की की खुशी मना सको।',
+  'app.locale.help.account': 'खाता अर प्रोफाइल',
+  'app.locale.help.account.subtitle': 'अपनी जानकारी अर पसंद अपडेट करो',
+  'app.locale.help.account.overview':
+    'अपनी निजी जानकारी, पसंद अर खाते की सेटिंग संभालो, ताकि ऐप हमेशा अपना-सा लागै।',
+  'app.locale.help.account.step.editProfile': 'अपनी प्रोफाइल बदलो',
+  'app.locale.help.account.step.editProfile.description':
+    'अपना नाम अर दूसरी जानकारी बदलण खातर मेन्यू में तै Profile खोलो।',
+  'app.locale.help.account.step.updatePreferences': 'अपनी पसंद अपडेट करो',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings में जाकै नोटिफिकेशन अर ऐप का रूप बदलो।',
+  'app.locale.help.account.step.signOut': 'साइन आउट करो',
+  'app.locale.help.account.step.signOut.description':
+    'Settings में तै किसी भी समय साइन आउट कर सको हो। तुम्हारी तरक्की सेव रहैगी।',
+  'app.locale.help.account.step.deleteAccount': 'अपना खाता मिटाओ',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ऐप छोड़ना चाहो हो? सपोर्ट तै संपर्क करो, हम तुम्हारा डेटा हटा देंगे।',
+  'app.locale.help.account.tip':
+    'अपनी प्रोफाइल की जानकारी अपडेट राखो, ताकि सुझाव तुम्हारे काम के रहैं।',
+  'app.locale.help.privacy': 'प्राइवेसी अर डेटा',
+  'app.locale.help.privacy.subtitle':
+    'हम तुम्हारा डेटा सुरक्षित कैसे राखैं सैं',
+  'app.locale.help.privacy.overview':
+    'तुम्हारी बातचीत अर मूड चेक-इन निजी सैं। हम तुम्हारा डेटा एन्क्रिप्ट करैं सैं, इसे कदे बेचैं ना अर इस पर तुम्हारा कंट्रोल राखैं सैं।',
+  'app.locale.help.privacy.step.encryptedStorage': 'एन्क्रिप्टेड स्टोरेज',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'तुम्हारा डेटा भेजते समय अर सेव रहण के दौरान एन्क्रिप्टेड रहै सै।',
+  'app.locale.help.privacy.step.youAreInControl': 'कंट्रोल तुम्हारे हाथ में सै',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'के शेयर करना सै, यो खुद चुनो अर अपनी पसंद कभी भी बदल सको हो।',
+  'app.locale.help.privacy.step.noSellingOfData': 'डेटा बेचया ना जावै',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'हम तुम्हारी निजी जानकारी किसी तीसरे पक्ष नै कदे ना बेचैं।',
+  'app.locale.help.privacy.step.deleteAnytime': 'कदे भी मिटवा सको हो',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'जब चाहो अपने खाते अर डेटा नै मिटवाण की रिक्वेस्ट कर सको हो।',
+  'app.locale.help.privacy.tip':
+    'मजबूत अर अलग पासवर्ड रखो अर अपने डिवाइस नै लॉक राखो।',
+  'app.locale.help.billing': 'सब्सक्रिप्शन अर बिलिंग',
+  'app.locale.help.billing.subtitle': 'प्लान, पेमेंट अर कैंसिल करना',
+  'app.locale.help.billing.overview':
+    'फ्री में शुरुआत करो अर तैयार होण पर अपग्रेड कर लो। Premium में सारी यात्राएं अर ज्यादा गहरी जानकारी मिलै सै।',
+  'app.locale.help.billing.step.choosePlan': 'एक प्लान चुनो',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium कार्ड में Free अर Premium प्लान की तुलना करो।',
+  'app.locale.help.billing.step.managePayment': 'पेमेंट संभालो',
+  'app.locale.help.billing.step.managePayment.description':
+    'पेमेंट App Store या Google Play के जरिए सुरक्षित तरीके तै होवै सैं।',
+  'app.locale.help.billing.step.cancelAnytime': 'कदे भी कैंसिल करो',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'अपने स्टोर की सब्सक्रिप्शन सेटिंग में जाकै कैंसिल करो। मौजूदा अवधि पूरी होण तक तुम्हें सुविधा मिलती रहैगी।',
+  'app.locale.help.billing.step.needARefund': 'पैसे वापस चाहिएं?',
+  'app.locale.help.billing.step.needARefund.description':
+    'सपोर्ट तै संपर्क करो, हम तुम्हारी रिक्वेस्ट में मदद करांगे।',
+  'app.locale.help.billing.tip':
+    'अगला पेमेंट कटण तै बचण खातर रिन्यूअल तै कम से कम 24 घंटे पहले कैंसिल कर दो।',
 };
 
 export default bgcLanguage;

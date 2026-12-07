@@ -1023,6 +1023,102 @@ export const kokLanguage = {
     'तुमच्या प्रीमियम प्लॅनाची मुदत सोंपल्या. फुडें वचपाक उपकार करून प्रीमियम प्लॅनाचें सबस्क्रिप्शन घेवचें',
   'app.locale.toast.freeTrialExpired':
     'तुमच्या फुकट ट्रायलाची मुदत सोंपल्या. फुडें वचपाक उपकार करून प्रीमियम प्लॅनाचें सबस्क्रिप्शन घेवचें',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'सुरवात करात',
+  'app.locale.help.gettingStarted.subtitle':
+    'तुमचें खाते तयार करात आनी तुमच्या प्रवासाची सुरवात करात',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} वांगडा फकत कांय सोप्या पावलांनी सुरवात करात. तुमचें खाते तयार करात, तुमची प्रोफायल तयार करात, एक प्रवास निवडात आनी तुमच्या आरोग्यदायी जीवनाच्या प्रगतीची सुरवात करात.',
+  'app.locale.help.gettingStarted.step.createAccount': 'खातें तयार करात',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'सुरवात करपाक तुमच्या ईमेल वा Google खात्यान साइन अप करात.',
+  'app.locale.help.gettingStarted.step.setUpProfile':
+    'तुमची प्रोफायल तयार करात',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'तुमचो अनुभव तुमच्या गरजेप्रमाणें करपाक कांय तपशील जोडात.',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'एक प्रवास निवडात',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'तुमच्या आताच्या गरजेक जुळपी मार्गदर्शित प्रवास निवडात (देखीक, ब्रेकअप, ताण, आत्मविश्वास).',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'तुमचें पयलें काम सुरू करात',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'एका सोप्या रोजच्या कामान सुरवात करात आनी बरे दिसपाच्या दिशेन पयलें पावल घालात.',
+  'app.locale.help.gettingStarted.tip':
+    'नियमित रावात! दर दिसा फकत कांय मिनिटां दिल्यार लेगीत तुमच्या प्रगतींत मोठो फरक पडूं शकता.',
+  'app.locale.help.features': 'ॲपाची वैशिष्ट्यां',
+  'app.locale.help.features.subtitle':
+    'प्रवास, ट्रॅकिंग आनी हेर वैशिष्ट्यां पळयात',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} मार्गदर्शित प्रवास, रोजचीं कामां, मूड चेक-इन आनी AI साथीदार हें सगळें एका सुवातेर एकठांय करता, जाका लागून तुमच्या सावरपाक मदत जाता.',
+  'app.locale.help.features.step.guidedJourneys': 'मार्गदर्शित प्रवास',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'तुमच्या परिस्थितीप्रमाणें तयार केल्ल्या 90 दिसांच्या नियोजनाचें पालन करात.',
+  'app.locale.help.features.step.dailyTasks': 'रोजचीं कामां',
+  'app.locale.help.features.step.dailyTasks.description':
+    'बऱ्यो संवयी तयार करपाक मदत करपी दर दिसाचीं ल्हान आनी सहज करपाक शक्य अशीं कामां.',
+  'app.locale.help.features.step.moodCheckins': 'मूड चेक-इन',
+  'app.locale.help.features.step.moodCheckins.description':
+    'तुमकां कसें दिसता तें नोंद करात आनी वेळा वांगडा तुमची प्रगती पळयात.',
+  'app.locale.help.features.step.aiCompanion': 'AI साथीदार',
+  'app.locale.help.features.step.aiCompanion.description':
+    'आधार, आत्मचिंतन आनी सौम्य मार्गदर्शनाखातीर केन्नाय चॅट करात.',
+  'app.locale.help.features.tip':
+    'दर दिसा तुमचो मूड नोंद करात, म्हणजे तुमकां त्याचे नमुने वळखपाक आनी तुमच्या प्रगतीचो आनंद मनोवपाक मेळटलो.',
+  'app.locale.help.account': 'खातें आनी प्रोफायल',
+  'app.locale.help.account.subtitle': 'तुमचे तपशील आनी पसंती अपडेट करात',
+  'app.locale.help.account.overview':
+    'तुमचे वैयक्तिक तपशील, पसंती आनी खाते सेटिंग्स सांबाळात, जाका लागून ॲप सदांच तुमचें स्वताचें वाटटलें.',
+  'app.locale.help.account.step.editProfile': 'तुमची प्रोफायल संपादित करात',
+  'app.locale.help.account.step.editProfile.description':
+    'तुमचें नांव आनी तपशील बदलपाक मेन्यूंतल्यान Profile उगडात.',
+  'app.locale.help.account.step.updatePreferences': 'पसंती अपडेट करात',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings त सावन नोटिफिकेशन्स आनी ॲपाचें दिसप बदलात.',
+  'app.locale.help.account.step.signOut': 'साइन आउट करात',
+  'app.locale.help.account.step.signOut.description':
+    'Settings त सावन केन्नाय साइन आउट करात. तुमची प्रगती जतन करून दवरली वतली.',
+  'app.locale.help.account.step.deleteAccount': 'तुमचें खातें डिलीट करात',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ॲप सोडपाक सोदता? सपोर्टाक संपर्क करात आनी आमी तुमचो डेटा काडून उडयतले.',
+  'app.locale.help.account.tip':
+    'तुमची प्रोफायल अपडेट दवरात, म्हणजे तुमकां योग्य शिफारशी मेळटल्यो.',
+  'app.locale.help.privacy': 'गुप्तताय आनी डेटा',
+  'app.locale.help.privacy.subtitle': 'आमी तुमचो डेटा कितें सुरक्षित दवरतात',
+  'app.locale.help.privacy.overview':
+    'तुमच्यो गजाली आनी चेक-इन वैयक्तिक आसतात. आमी तुमचो डेटा एन्क्रिप्ट करतात, तो केन्नाच विकनात आनी ताचेर तुमकां नियंत्रण दितात.',
+  'app.locale.help.privacy.step.encryptedStorage': 'एन्क्रिप्टेड स्टोरेज',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'डेटा पाठयतना आनी साठोवन दवरतना तुमचो डेटा एन्क्रिप्टेड आसता.',
+  'app.locale.help.privacy.step.youAreInControl': 'नियंत्रण तुमच्या हातांत',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'तुमी कितें शेअर करतात तें निवडात आनी तुमची पसंती केन्नाय बदलात.',
+  'app.locale.help.privacy.step.noSellingOfData': 'डेटाची विक्री ना',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'आमी तुमची वैयक्तिक म्हायती केन्नाच दुसऱ्या पक्षांक विकनात.',
+  'app.locale.help.privacy.step.deleteAnytime': 'केन्नाय डिलीट करात',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'तुमकां जाय तेन्ना तुमचें खातें आनी डेटा डिलीट करपाची विनंती करूं येता.',
+  'app.locale.help.privacy.tip':
+    'मजबूत आनी वेगळो पासवर्ड वापरात आनी तुमचें डिव्हाइस लॉक दवरात.',
+  'app.locale.help.billing': 'सबस्क्रिप्शन आनी बिलिंग',
+  'app.locale.help.billing.subtitle': 'प्लॅन्स, पेमेंट्स आनी रद्द करप',
+  'app.locale.help.billing.overview':
+    'फुकट सुरवात करात आनी तुमी तयार जाल्यार अपग्रेड करात. Premium सगळे प्रवास आनी सखोल माहिती उपलब्ध करून दिता.',
+  'app.locale.help.billing.step.choosePlan': 'एक प्लॅन निवडात',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium कार्डांतल्यान Free आनी Premium प्लॅन्सची तुलना करात.',
+  'app.locale.help.billing.step.managePayment': 'पेमेंट सांबाळात',
+  'app.locale.help.billing.step.managePayment.description':
+    'पेमेंट्स App Store वा Google Play वरवीं सुरक्षितपणान हाताळतात.',
+  'app.locale.help.billing.step.cancelAnytime': 'केन्नाय रद्द करात',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'तुमच्या स्टोराच्या सबस्क्रिप्शन सेटिंग्सांतल्यान रद्द करात. सद्याचो कालावधी सोंपमेरेन तुमचो प्रवेश सुरू उरतलो.',
+  'app.locale.help.billing.step.needARefund': 'रिफंड जाय?',
+  'app.locale.help.billing.step.needARefund.description':
+    'सपोर्टाक संपर्क करात आनी आमी तुमच्या विनंतींत मदत करतले.',
+  'app.locale.help.billing.tip':
+    'पुन्हा शुल्क लागू जावचें टाळपाक नूतनीकरणाच्या किमान 24 वरां पयलीं रद्द करात.',
 };
 
 export default kokLanguage;

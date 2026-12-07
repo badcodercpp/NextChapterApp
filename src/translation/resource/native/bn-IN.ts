@@ -1039,6 +1039,103 @@ export const bnLanguage = {
     'আপনার প্রিমিয়াম প্ল্যানের মেয়াদ শেষ হয়েছে। চালিয়ে যেতে অনুগ্রহ করে প্রিমিয়াম প্ল্যানে সাবস্ক্রাইব করুন',
   'app.locale.toast.freeTrialExpired':
     'আপনার বিনামূল্যের ট্রায়ালের মেয়াদ শেষ হয়েছে। চালিয়ে যেতে অনুগ্রহ করে প্রিমিয়াম প্ল্যানে সাবস্ক্রাইব করুন',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'শুরু করুন',
+  'app.locale.help.gettingStarted.subtitle':
+    'আপনার অ্যাকাউন্ট তৈরি করুন এবং আপনার যাত্রা শুরু করুন',
+  'app.locale.help.gettingStarted.overview':
+    'মাত্র কয়েকটি সহজ ধাপে {APP_DISPLAY_NAME} ব্যবহার শুরু করুন। আপনার অ্যাকাউন্ট তৈরি করুন, প্রোফাইল সেট আপ করুন, একটি যাত্রা বেছে নিন এবং আপনার সুস্থতার পথে এগিয়ে চলুন।',
+  'app.locale.help.gettingStarted.step.createAccount':
+    'একটি অ্যাকাউন্ট তৈরি করুন',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'শুরু করতে আপনার ইমেল অথবা Google অ্যাকাউন্ট দিয়ে সাইন আপ করুন।',
+  'app.locale.help.gettingStarted.step.setUpProfile':
+    'আপনার প্রোফাইল সেট আপ করুন',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'আপনার অভিজ্ঞতাকে ব্যক্তিগতভাবে সাজাতে কয়েকটি তথ্য যোগ করুন।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'একটি যাত্রা বেছে নিন',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'আপনার বর্তমান প্রয়োজনের সঙ্গে মানানসই একটি নির্দেশিত যাত্রা বেছে নিন (যেমন, বিচ্ছেদ, মানসিক চাপ, আত্মবিশ্বাস)।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'আপনার প্রথম কাজ শুরু করুন',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'একটি সহজ দৈনন্দিন কাজ দিয়ে শুরু করুন এবং ভালো অনুভব করার পথে প্রথম পদক্ষেপ নিন।',
+  'app.locale.help.gettingStarted.tip':
+    'নিয়মিত থাকুন! প্রতিদিন মাত্র কয়েক মিনিট সময় দিলেও আপনার অগ্রগতিতে বড় পরিবর্তন আসতে পারে।',
+  'app.locale.help.features': 'অ্যাপের বৈশিষ্ট্য',
+  'app.locale.help.features.subtitle':
+    'যাত্রা, অগ্রগতি ট্র্যাকিং এবং আরও অনেক কিছু দেখুন',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} আপনার সুস্থ হয়ে ওঠার যাত্রায় সহায়তা করতে নির্দেশিত যাত্রা, দৈনন্দিন কাজ, মুড চেক-ইন এবং AI সঙ্গীকে এক জায়গায় নিয়ে এসেছে।',
+  'app.locale.help.features.step.guidedJourneys': 'নির্দেশিত যাত্রা',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'আপনার পরিস্থিতি অনুযায়ী তৈরি ৯০ দিনের পরিকল্পনা অনুসরণ করুন।',
+  'app.locale.help.features.step.dailyTasks': 'দৈনন্দিন কাজ',
+  'app.locale.help.features.step.dailyTasks.description':
+    'প্রতিদিনের ছোট ছোট, সহজে সম্পন্ন করা যায় এমন কাজ স্বাস্থ্যকর অভ্যাস গড়ে তোলে।',
+  'app.locale.help.features.step.moodCheckins': 'মুড চেক-ইন',
+  'app.locale.help.features.step.moodCheckins.description':
+    'আপনি কেমন অনুভব করছেন তা লিখে রাখুন এবং সময়ের সঙ্গে আপনার অগ্রগতি দেখুন।',
+  'app.locale.help.features.step.aiCompanion': 'AI সঙ্গী',
+  'app.locale.help.features.step.aiCompanion.description':
+    'সহায়তা, আত্মবিশ্লেষণ এবং কোমল দিকনির্দেশনার জন্য যেকোনো সময় কথা বলুন।',
+  'app.locale.help.features.tip':
+    'প্রতিদিন আপনার মুড লিখে রাখুন, যাতে নিজের অনুভূতির ধরন বুঝতে পারেন এবং অগ্রগতি উদযাপন করতে পারেন।',
+  'app.locale.help.account': 'অ্যাকাউন্ট ও প্রোফাইল',
+  'app.locale.help.account.subtitle': 'আপনার তথ্য এবং পছন্দ আপডেট করুন',
+  'app.locale.help.account.overview':
+    'আপনার ব্যক্তিগত তথ্য, পছন্দ এবং অ্যাকাউন্টের সেটিংস পরিচালনা করুন, যাতে অ্যাপটি সবসময় আপনার নিজের মতো মনে হয়।',
+  'app.locale.help.account.step.editProfile': 'আপনার প্রোফাইল সম্পাদনা করুন',
+  'app.locale.help.account.step.editProfile.description':
+    'আপনার নাম এবং অন্যান্য তথ্য পরিবর্তন করতে মেনু থেকে Profile খুলুন।',
+  'app.locale.help.account.step.updatePreferences': 'পছন্দ আপডেট করুন',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings থেকে নোটিফিকেশন এবং অ্যাপের চেহারা পরিবর্তন করুন।',
+  'app.locale.help.account.step.signOut': 'সাইন আউট করুন',
+  'app.locale.help.account.step.signOut.description':
+    'Settings থেকে যেকোনো সময় সাইন আউট করতে পারেন। আপনার অগ্রগতি সংরক্ষিত থাকবে।',
+  'app.locale.help.account.step.deleteAccount': 'আপনার অ্যাকাউন্ট মুছে ফেলুন',
+  'app.locale.help.account.step.deleteAccount.description':
+    'অ্যাপটি ছেড়ে যেতে চান? সাপোর্টের সঙ্গে যোগাযোগ করুন, আমরা আপনার তথ্য মুছে দেব।',
+  'app.locale.help.account.tip':
+    'আপনার প্রোফাইলের তথ্য আপডেট রাখুন, যাতে সুপারিশগুলি আপনার জন্য প্রাসঙ্গিক থাকে।',
+  'app.locale.help.privacy': 'গোপনীয়তা ও ডেটা',
+  'app.locale.help.privacy.subtitle': 'আমরা কীভাবে আপনার ডেটা সুরক্ষিত রাখি',
+  'app.locale.help.privacy.overview':
+    'আপনার কথোপকথন এবং মুড চেক-ইন ব্যক্তিগত। আমরা আপনার ডেটা এনক্রিপ্ট করি, কখনো বিক্রি করি না এবং এর ওপর আপনাকে নিয়ন্ত্রণ দিই।',
+  'app.locale.help.privacy.step.encryptedStorage': 'এনক্রিপ্ট করা সংরক্ষণ',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'আপনার ডেটা আদান-প্রদানের সময় এবং সংরক্ষিত অবস্থায় এনক্রিপ্ট করা থাকে।',
+  'app.locale.help.privacy.step.youAreInControl': 'নিয়ন্ত্রণ আপনার হাতেই',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'আপনি কী শেয়ার করবেন তা বেছে নিন এবং যেকোনো সময় আপনার পছন্দ পরিবর্তন করুন।',
+  'app.locale.help.privacy.step.noSellingOfData': 'ডেটা বিক্রি করা হয় না',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'আমরা আপনার ব্যক্তিগত তথ্য কখনো তৃতীয় পক্ষের কাছে বিক্রি করি না।',
+  'app.locale.help.privacy.step.deleteAnytime': 'যেকোনো সময় মুছে ফেলুন',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'আপনি চাইলে যেকোনো সময় আপনার অ্যাকাউন্ট এবং ডেটা মুছে ফেলার অনুরোধ করতে পারেন।',
+  'app.locale.help.privacy.tip':
+    'শক্তিশালী এবং অনন্য পাসওয়ার্ড ব্যবহার করুন এবং আপনার ডিভাইস লক করে রাখুন।',
+  'app.locale.help.billing': 'সাবস্ক্রিপশন ও বিলিং',
+  'app.locale.help.billing.subtitle': 'প্ল্যান, পেমেন্ট এবং বাতিলকরণ',
+  'app.locale.help.billing.overview':
+    'বিনামূল্যে শুরু করুন এবং প্রস্তুত হলে আপগ্রেড করুন। Premium সব যাত্রা এবং আরও গভীর অন্তর্দৃষ্টি ব্যবহারের সুযোগ দেয়।',
+  'app.locale.help.billing.step.choosePlan': 'একটি প্ল্যান বেছে নিন',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium কার্ড থেকে Free এবং Premium প্ল্যানের তুলনা করুন।',
+  'app.locale.help.billing.step.managePayment': 'পেমেন্ট পরিচালনা করুন',
+  'app.locale.help.billing.step.managePayment.description':
+    'App Store অথবা Google Play-এর মাধ্যমে নিরাপদে পেমেন্ট সম্পন্ন হয়।',
+  'app.locale.help.billing.step.cancelAnytime': 'যেকোনো সময় বাতিল করুন',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'আপনার স্টোরের সাবস্ক্রিপশন সেটিংস থেকে বাতিল করুন। বর্তমান মেয়াদ শেষ না হওয়া পর্যন্ত সুবিধাগুলি পাবেন।',
+  'app.locale.help.billing.step.needARefund': 'টাকা ফেরত চান?',
+  'app.locale.help.billing.step.needARefund.description':
+    'সাপোর্টের সঙ্গে যোগাযোগ করুন, আমরা আপনার অনুরোধে সাহায্য করব।',
+  'app.locale.help.billing.tip':
+    'পরবর্তী চার্জ এড়াতে নবীকরণের অন্তত ২৪ ঘণ্টা আগে বাতিল করুন।',
 };
 
 export default bnLanguage;

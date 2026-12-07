@@ -1003,6 +1003,100 @@ export const maiLanguage = {
     'अहाँक प्रीमियम प्लानक अवधि समाप्त भ गेल अछि। आगाँ बढ़बाक लेल कृपया प्रीमियम प्लान सब्सक्राइब करू',
   'app.locale.toast.freeTrialExpired':
     'अहाँक निःशुल्क ट्रायल समाप्त भ गेल अछि। आगाँ बढ़बाक लेल कृपया प्रीमियम प्लान सब्सक्राइब करू',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'शुरुआत करू',
+  'app.locale.help.gettingStarted.subtitle':
+    'अपन खाता बनाउ आ अपन यात्रा शुरू करू',
+  'app.locale.help.gettingStarted.overview':
+    '{APP_DISPLAY_NAME} संग किछु आसान चरणमे शुरुआत करू। अपन खाता बनाउ, अपन प्रोफाइल सेट करू, एकटा यात्रा चुनू आ अपन बेहतर जीवनक दिशामे प्रगति शुरू करू।',
+  'app.locale.help.gettingStarted.step.createAccount': 'खाता बनाउ',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'शुरुआत करबाक लेल अपन ईमेल वा Google खातासँ साइन अप करू।',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'अपन प्रोफाइल सेट करू',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'अपन अनुभवकेँ व्यक्तिगत बनेबाक लेल किछु जानकारी जोड़ू।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'एकटा यात्रा चुनू',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'अपन वर्तमान जरूरतक अनुसार एकटा मार्गदर्शित यात्रा चुनू (जेना, ब्रेकअप, तनाव, आत्मविश्वास)।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'अपन पहिल काज शुरू करू',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'एकटा सरल दैनिक काजसँ शुरुआत करू आ बेहतर महसूस करबाक दिशामे पहिल कदम बढ़ाउ।',
+  'app.locale.help.gettingStarted.tip':
+    'नियमित रहू! हर दिन किछु मिनट देलासँ सेहो अहाँक प्रगतिमे पैघ बदलाव आबि सकैत अछि।',
+  'app.locale.help.features': 'ऐपक सुविधासभ',
+  'app.locale.help.features.subtitle': 'यात्रा, ट्रैकिंग आ आन सुविधासभ देखू',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME} मार्गदर्शित यात्रा, दैनिक काज, मूड चेक-इन आ AI साथीकेँ एक्के ठाम आनैत अछि, जाहिसँ अहाँक रिकवरीमे मदद भेटैत अछि।',
+  'app.locale.help.features.step.guidedJourneys': 'मार्गदर्शित यात्रा',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'अपन परिस्थिति अनुसार बनाओल गेल 90 दिनक व्यवस्थित योजनाक पालन करू।',
+  'app.locale.help.features.step.dailyTasks': 'दैनिक काज',
+  'app.locale.help.features.step.dailyTasks.description':
+    'हर दिनक छोट आ आसानीसँ पूरा कयल जा सकय वाला काज, जे नीक आदत बनबैत अछि।',
+  'app.locale.help.features.step.moodCheckins': 'मूड चेक-इन',
+  'app.locale.help.features.step.moodCheckins.description':
+    'अहाँ केहन महसूस कऽ रहल छी, से दर्ज करू आ समयक संग अपन प्रगति देखू।',
+  'app.locale.help.features.step.aiCompanion': 'AI साथी',
+  'app.locale.help.features.step.aiCompanion.description':
+    'सहयोग, आत्मचिंतन आ सहज मार्गदर्शन लेल कहियो भी चैट करू।',
+  'app.locale.help.features.tip':
+    'अपन मूड हर दिन दर्ज करू, जाहिसँ ओकर पैटर्न बुझि सकब आ अपन प्रगतिक खुशी मना सकब।',
+  'app.locale.help.account': 'खाता आ प्रोफाइल',
+  'app.locale.help.account.subtitle': 'अपन जानकारी आ पसंद अपडेट करू',
+  'app.locale.help.account.overview':
+    'अपन व्यक्तिगत जानकारी, पसंद आ खाता सेटिंग्सकेँ मैनेज करू, जाहिसँ ऐप हमेशा अपन जेकाँ महसूस हो।',
+  'app.locale.help.account.step.editProfile': 'अपन प्रोफाइल एडिट करू',
+  'app.locale.help.account.step.editProfile.description':
+    'अपन नाम आ जानकारी बदलबाक लेल मेन्यू सँ Profile खोलू।',
+  'app.locale.help.account.step.updatePreferences': 'अपन पसंद अपडेट करू',
+  'app.locale.help.account.step.updatePreferences.description':
+    'Settings मे नोटिफिकेशन आ ऐपक रूप-रंग बदलू।',
+  'app.locale.help.account.step.signOut': 'साइन आउट करू',
+  'app.locale.help.account.step.signOut.description':
+    'Settings सँ कहियो भी साइन आउट करू। अहाँक प्रगति सुरक्षित रहत।',
+  'app.locale.help.account.step.deleteAccount': 'अपन खाता डिलीट करू',
+  'app.locale.help.account.step.deleteAccount.description':
+    'ऐप छोड़य चाहैत छी? सपोर्टसँ संपर्क करू आ हम अहाँक डेटा हटा देब।',
+  'app.locale.help.account.tip':
+    'अपन प्रोफाइल अपडेट राखू, जाहिसँ सुझाव अहाँक लेल उपयोगी बनल रहय।',
+  'app.locale.help.privacy': 'गोपनीयता आ डेटा',
+  'app.locale.help.privacy.subtitle': 'हम अहाँक डेटा कोना सुरक्षित रखैत छी',
+  'app.locale.help.privacy.overview':
+    'अहाँक बातचीत आ चेक-इन निजी अछि। हम अहाँक डेटा एन्क्रिप्ट करैत छी, ओकरा कहियो बेचैत नहि छी आ ओकरा पर अहाँकेँ नियंत्रण दैत छी।',
+  'app.locale.help.privacy.step.encryptedStorage': 'एन्क्रिप्टेड स्टोरेज',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'डेटा ट्रांसफर होइत काल आ स्टोरेजमे रहबाक समय अहाँक डेटा एन्क्रिप्टेड रहैत अछि।',
+  'app.locale.help.privacy.step.youAreInControl': 'नियंत्रण अहाँक हाथमे',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'अहाँ की साझा करय चाहैत छी, से चुनू आ अपन पसंद कहियो भी बदलू।',
+  'app.locale.help.privacy.step.noSellingOfData': 'डेटा बेचबाक काज नहि',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'हम अहाँक व्यक्तिगत जानकारी कहियो तेसर पक्षकेँ नहि बेचैत छी।',
+  'app.locale.help.privacy.step.deleteAnytime': 'कहियो भी डिलीट करू',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'जखन चाही, अपन खाता आ डेटा डिलीट करबाक अनुरोध कऽ सकैत छी।',
+  'app.locale.help.privacy.tip':
+    'मजबूत आ अलग पासवर्ड राखू आ अपन डिवाइस लॉक राखू।',
+  'app.locale.help.billing': 'सब्सक्रिप्शन आ बिलिंग',
+  'app.locale.help.billing.subtitle': 'प्लान, भुगतान आ कैंसिलेशन',
+  'app.locale.help.billing.overview':
+    'मुफ्तमे शुरुआत करू आ जखन तैयार होइ, तखन अपग्रेड करू। Premium सभटा यात्रा आ बेसी गहींर जानकारी उपलब्ध करबैत अछि।',
+  'app.locale.help.billing.step.choosePlan': 'एकटा प्लान चुनू',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium कार्डसँ Free आ Premium प्लानक तुलना करू।',
+  'app.locale.help.billing.step.managePayment': 'भुगतान मैनेज करू',
+  'app.locale.help.billing.step.managePayment.description':
+    'भुगतान App Store वा Google Play द्वारा सुरक्षित रूपसँ कयल जाइत अछि।',
+  'app.locale.help.billing.step.cancelAnytime': 'कहियो भी कैंसल करू',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'अपन स्टोरक सब्सक्रिप्शन सेटिंग्ससँ कैंसल करू। वर्तमान अवधि समाप्त होय तक पहुँच जारी रहत।',
+  'app.locale.help.billing.step.needARefund': 'रिफंड चाही?',
+  'app.locale.help.billing.step.needARefund.description':
+    'सपोर्टसँ संपर्क करू आ हम अहाँक अनुरोधमे मदद करब।',
+  'app.locale.help.billing.tip':
+    'अगिला भुगतान कटबाक रोकबाक लेल रिन्यूअलसँ कमसँ कम 24 घंटा पहिने कैंसल करू।',
 };
 
 export default maiLanguage;

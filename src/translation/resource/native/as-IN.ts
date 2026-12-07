@@ -1035,6 +1035,101 @@ export const asLanguage = {
     'আপোনাৰ প্ৰিমিয়াম প্লেনৰ ম্যাদ উকলি গৈছে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি প্ৰিমিয়াম প্লেন চাবস্ক্ৰাইব কৰক',
   'app.locale.toast.freeTrialExpired':
     'আপোনাৰ বিনামূলীয়া ট্ৰায়েলৰ ম্যাদ উকলি গৈছে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি প্ৰিমিয়াম প্লেন চাবস্ক্ৰাইব কৰক',
+
+  // help topic strings
+  'app.locale.help.gettingStarted': 'আৰম্ভণি',
+  'app.locale.help.gettingStarted.subtitle':
+    'আপোনাৰ একাউণ্ট সৃষ্টি কৰক আৰু আপোনাৰ যাত্ৰা আৰম্ভ কৰক',
+  'app.locale.help.gettingStarted.overview':
+    'মাত্ৰ কেইটামান সহজ পদক্ষেপতে {APP_DISPLAY_NAME} ব্যৱহাৰ কৰিবলৈ আৰম্ভ কৰক। আপোনাৰ একাউণ্ট সৃষ্টি কৰক, প্ৰফাইল সাজু কৰক, এটা যাত্ৰা বাছনি কৰক আৰু আপোনাৰ সুস্থতাৰ দিশে আগবাঢ়ক।',
+  'app.locale.help.gettingStarted.step.createAccount': 'একাউণ্ট সৃষ্টি কৰক',
+  'app.locale.help.gettingStarted.step.createAccount.description':
+    'আৰম্ভ কৰিবলৈ আপোনাৰ ইমেইল বা Google একাউণ্টৰ সহায়ত ছাইন আপ কৰক।',
+  'app.locale.help.gettingStarted.step.setUpProfile': 'আপোনাৰ প্ৰফাইল সাজু কৰক',
+  'app.locale.help.gettingStarted.step.setUpProfile.description':
+    'আপোনাৰ অভিজ্ঞতা ব্যক্তিগতকৃত কৰিবলৈ কেইটামান তথ্য যোগ কৰক।',
+  'app.locale.help.gettingStarted.step.chooseJourney': 'এটা যাত্ৰা বাছনি কৰক',
+  'app.locale.help.gettingStarted.step.chooseJourney.description':
+    'আপোনাৰ বৰ্তমানৰ প্ৰয়োজনৰ সৈতে খাপ খোৱা এটা নিৰ্দেশিত যাত্ৰা (যেনে, বিচ্ছেদ, মানসিক চাপ, আত্মবিশ্বাস) বাছনি কৰক।',
+  'app.locale.help.gettingStarted.step.startYourFirstTask':
+    'আপোনাৰ প্ৰথম কামটো আৰম্ভ কৰক',
+  'app.locale.help.gettingStarted.step.startYourFirstTask.description':
+    'এটা সহজ দৈনন্দিন কামেৰে আৰম্ভ কৰক আৰু নিজকে ভাল অনুভৱ কৰোৱাৰ দিশে প্ৰথম খোজ দিয়ক।',
+  'app.locale.help.gettingStarted.tip':
+    'নিয়মীয়াকৈ কৰি যাওক! প্ৰতিদিনে মাত্ৰ কেইমিনিটমান সময় দিলেও আপোনাৰ অগ্ৰগতিত ডাঙৰ পৰিৱৰ্তন আহিব পাৰে।',
+  'app.locale.help.features': 'এপৰ সুবিধাসমূহ',
+  'app.locale.help.features.subtitle':
+    'যাত্ৰা, অগ্ৰগতি অনুসৰণ আৰু অন্যান্য সুবিধাসমূহ জানি লওক',
+  'app.locale.help.features.overview':
+    '{APP_DISPLAY_NAME}-এ আপোনাৰ সুস্থতা আৰু পুনৰুদ্ধাৰত সহায় কৰিবলৈ নিৰ্দেশিত যাত্ৰা, দৈনন্দিন কাম, মনোভাৱৰ খবৰ আৰু AI সহচৰক একেটা স্থানতে একত্ৰিত কৰিছে।',
+  'app.locale.help.features.step.guidedJourneys': 'নিৰ্দেশিত যাত্ৰা',
+  'app.locale.help.features.step.guidedJourneys.description':
+    'আপোনাৰ পৰিস্থিতিৰ ওপৰত ভিত্তি কৰি প্ৰস্তুত কৰা ৯০ দিনীয়া পৰিকল্পনা অনুসৰণ কৰক।',
+  'app.locale.help.features.step.dailyTasks': 'দৈনন্দিন কাম',
+  'app.locale.help.features.step.dailyTasks.description':
+    'প্ৰতিদিনে কৰিব পৰা সৰু সৰু কামে স্বাস্থ্যকৰ অভ্যাস গঢ়ি তোলে।',
+  'app.locale.help.features.step.moodCheckins': 'মনোভাৱৰ খবৰ',
+  'app.locale.help.features.step.moodCheckins.description':
+    'আপুনি কেনে অনুভৱ কৰিছে সেয়া লিখি ৰাখক আৰু সময়ৰ লগে লগে আপোনাৰ অগ্ৰগতি লক্ষ্য কৰক।',
+  'app.locale.help.features.step.aiCompanion': 'AI সহচৰ',
+  'app.locale.help.features.step.aiCompanion.description':
+    'সহায়, আত্মচিন্তা আৰু কোমল নিৰ্দেশনাৰ বাবে যিকোনো সময়তে কথা পাতক।',
+  'app.locale.help.features.tip':
+    'আপোনাৰ মনোভাৱৰ খবৰ প্ৰতিদিনে লওক, যাতে ধাৰাসমূহ চিনাক্ত কৰিব পাৰে আৰু নিজৰ অগ্ৰগতিৰ আনন্দ উদযাপন কৰিব পাৰে।',
+  'app.locale.help.account': 'একাউণ্ট আৰু প্ৰফাইল',
+  'app.locale.help.account.subtitle': 'আপোনাৰ তথ্য আৰু পছন্দসমূহ আপডেট কৰক',
+  'app.locale.help.account.overview':
+    'আপোনাৰ ব্যক্তিগত তথ্য, পছন্দ আৰু একাউণ্টৰ ছেটিংছ পৰিচালনা কৰক, যাতে এপটো সদায় আপোনাৰ নিজৰ যেন অনুভৱ হয়।',
+  'app.locale.help.account.step.editProfile': 'আপোনাৰ প্ৰফাইল সম্পাদনা কৰক',
+  'app.locale.help.account.step.editProfile.description':
+    'আপোনাৰ নাম আৰু অন্যান্য তথ্য সলনি কৰিবলৈ মেনুৰ পৰা প্ৰফাইল খোলক।',
+  'app.locale.help.account.step.updatePreferences': 'পছন্দসমূহ আপডেট কৰক',
+  'app.locale.help.account.step.updatePreferences.description':
+    'ছেটিংছৰ পৰা জাননী আৰু ৰূপ-সজ্জা সলনি কৰক।',
+  'app.locale.help.account.step.signOut': 'ছাইন আউট কৰক',
+  'app.locale.help.account.step.signOut.description':
+    'ছেটিংছৰ পৰা যিকোনো সময়তে ছাইন আউট কৰিব পাৰে। আপোনাৰ অগ্ৰগতি সংৰক্ষিত হৈ থাকিব।',
+  'app.locale.help.account.step.deleteAccount': 'আপোনাৰ একাউণ্ট মচি পেলাওক',
+  'app.locale.help.account.step.deleteAccount.description':
+    'এপটো ব্যৱহাৰ কৰা বন্ধ কৰিব বিচাৰে নেকি? সহায়তা দলৰ সৈতে যোগাযোগ কৰক, আমি আপোনাৰ তথ্য মচি পেলাম।',
+  'app.locale.help.account.tip':
+    'আপোনাৰ পৰামৰ্শসমূহ প্ৰাসংগিক হৈ থাকিবলৈ প্ৰফাইলৰ তথ্য সদায় আপডেট কৰি ৰাখক।',
+  'app.locale.help.privacy': 'গোপনীয়তা আৰু তথ্য',
+  'app.locale.help.privacy.subtitle': 'আমি আপোনাৰ তথ্য কেনেকৈ সুৰক্ষিত ৰাখোঁ',
+  'app.locale.help.privacy.overview':
+    'আপোনাৰ কথোপকথন আৰু মনোভাৱৰ খবৰ ব্যক্তিগত। আমি আপোনাৰ তথ্য এনক্ৰিপ্ট কৰোঁ, কেতিয়াও বিক্ৰী নকৰোঁ আৰু ইয়াৰ ওপৰত আপোনাক নিয়ন্ত্ৰণ দিওঁ।',
+  'app.locale.help.privacy.step.encryptedStorage': 'এনক্ৰিপ্ট কৰা সংৰক্ষণ',
+  'app.locale.help.privacy.step.encryptedStorage.description':
+    'আপোনাৰ তথ্য আদান-প্ৰদানৰ সময়তো আৰু সংৰক্ষিত অৱস্থাতো এনক্ৰিপ্ট কৰা হয়।',
+  'app.locale.help.privacy.step.youAreInControl': 'নিয়ন্ত্ৰণ আপোনাৰ হাতত',
+  'app.locale.help.privacy.step.youAreInControl.description':
+    'আপুনি কি শ্বেয়াৰ কৰিব সেয়া বাছনি কৰক আৰু যিকোনো সময়তে আপোনাৰ পছন্দ সলনি কৰক।',
+  'app.locale.help.privacy.step.noSellingOfData': 'তথ্য বিক্ৰী কৰা নহয়',
+  'app.locale.help.privacy.step.noSellingOfData.description':
+    'আমি আপোনাৰ ব্যক্তিগত তথ্য কেতিয়াও তৃতীয় পক্ষক বিক্ৰী নকৰোঁ।',
+  'app.locale.help.privacy.step.deleteAnytime': 'যিকোনো সময়তে মচি পেলাব পাৰে',
+  'app.locale.help.privacy.step.deleteAnytime.description':
+    'আপুনি বিচৰা যিকোনো সময়তে আপোনাৰ একাউণ্ট আৰু তথ্য মচি পেলোৱাৰ অনুৰোধ জনাব পাৰে।',
+  'app.locale.help.privacy.tip':
+    'শক্তিশালী আৰু অনন্য পাছৱৰ্ড ব্যৱহাৰ কৰক আৰু আপোনাৰ ডিভাইচটো লক কৰি ৰাখক।',
+  'app.locale.help.billing': 'ছাবস্ক্ৰিপচন আৰু বিলিং',
+  'app.locale.help.billing.subtitle': 'প্লেন, পেমেণ্ট আৰু বাতিলকৰণ',
+  'app.locale.help.billing.overview':
+    'বিনামূলীয়াকৈ আৰম্ভ কৰক আৰু সাজু হ’লে আপগ্ৰেড কৰক। প্ৰিমিয়ামে সকলো যাত্ৰা আৰু অধিক গভীৰ অন্তৰ্দৃষ্টি মুকলি কৰে।',
+  'app.locale.help.billing.step.choosePlan': 'এটা প্লেন বাছনি কৰক',
+  'app.locale.help.billing.step.choosePlan.description':
+    'Go Premium কাৰ্ডৰ পৰা Free আৰু Premium প্লেনৰ তুলনা কৰক।',
+  'app.locale.help.billing.step.managePayment': 'পেমেণ্ট পৰিচালনা কৰক',
+  'app.locale.help.billing.step.managePayment.description':
+    'App Store বা Google Play-ৰ জৰিয়তে পেমেণ্টসমূহ সুৰক্ষিতভাৱে সম্পন্ন কৰা হয়।',
+  'app.locale.help.billing.step.cancelAnytime': 'যিকোনো সময়তে বাতিল কৰক',
+  'app.locale.help.billing.step.cancelAnytime.description':
+    'আপোনাৰ ষ্ট’ৰৰ ছাবস্ক্ৰিপচন ছেটিংছৰ পৰা বাতিল কৰক। বৰ্তমানৰ সময়সীমা শেষ নোহোৱালৈকে সুবিধাসমূহ লাভ কৰি থাকিব।',
+  'app.locale.help.billing.step.needARefund': 'টকা ঘূৰাই লাগে নেকি?',
+  'app.locale.help.billing.step.needARefund.description':
+    'সহায়তাৰ বাবে আমাৰ সৈতে যোগাযোগ কৰক, আমি আপোনাৰ অনুৰোধত সহায় কৰিম।',
+  'app.locale.help.billing.tip':
+    'পুনৰ নবীকৰণৰ ধন কটা এৰাবলৈ কমেও ২৪ ঘণ্টা আগতে বাতিল কৰক।',
 };
 
 export default asLanguage;
