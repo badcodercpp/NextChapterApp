@@ -8225,6 +8225,11 @@ react-native-swipe-gestures@^1.0.5:
   resolved "https://registry.yarnpkg.com/react-native-swipe-gestures/-/react-native-swipe-gestures-1.0.5.tgz#a172cb0f3e7478ccd681fd36b8bfbcdd098bde7c"
   integrity sha512-Ns7Bn9H/Tyw278+5SQx9oAblDZ7JixyzeOczcBK8dipQk2pD7Djkcfnf1nB/8RErAmMLL9iXgW0QHqiII8AhKw==
 
+react-native-system-navigation-bar@^3.1.0:
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/react-native-system-navigation-bar/-/react-native-system-navigation-bar-3.1.0.tgz#020650ac13a1291038728ee5b41f93e8e9d54f26"
+  integrity sha512-hrCBEtrKvG06KpCdUQAKvAxF2p7L0VDV8zLurtlM7G0RQ3YkCRoaAbVOXMQDcS0wn+wEWtterEaoNhBDy0H1qA==
+
 react-native-uuid@^3.0.0:
   version "3.0.0"
   resolved "https://registry.yarnpkg.com/react-native-uuid/-/react-native-uuid-3.0.0.tgz#d48153989a5ac39704b4b24cdea1b58fcc5b22f1"

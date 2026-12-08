@@ -1,14 +1,14 @@
-import { NavigationProp, useNavigation } from '@react-navigation/native';
-
 import { DailySessionStackParamList } from '@/features/DailySession/navigation';
 import { DailySessionStep } from '@/__generated__/graphql';
+import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { selectDailySessionCurrentStep } from '@/state/selectors';
 import { useCallback } from 'react';
+import { useNavigation } from '@react-navigation/native';
 import { useSelector } from 'react-redux';
 
 export const useActiveSessionStepNavigation = () => {
   const navigation =
-    useNavigation<NavigationProp<DailySessionStackParamList>>();
+    useNavigation<NativeStackNavigationProp<DailySessionStackParamList>>();
   const dailySessionCurrentStep = useSelector(selectDailySessionCurrentStep);
 
   const getNextStepScreenName =
@@ -30,7 +30,7 @@ export const useActiveSessionStepNavigation = () => {
     }, [dailySessionCurrentStep]);
 
   const navigateToNextStep = useCallback(() => {
-    navigation.navigate(getNextStepScreenName());
+    navigation.replace(getNextStepScreenName());
   }, [getNextStepScreenName, navigation]);
 
   return {

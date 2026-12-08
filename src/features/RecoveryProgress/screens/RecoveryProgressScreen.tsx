@@ -4,8 +4,8 @@ import {
   RecoveryProgressCard,
   RecoveryScoreChart,
 } from '../components';
+import React, { useCallback } from 'react';
 
-import React from 'react';
 import { RecoveryProgressShareButton } from '@/features/RecoveryProgress/components/RecoveryProgressShareButton';
 import { View } from 'react-native';
 import ViewShot from 'react-native-view-shot';
@@ -21,12 +21,12 @@ export function RecoveryProgressScreen() {
     shareTitle: t('app.locale.modal.shareRecoveryProgressPdf'),
   });
 
-  useScreenHeader({
-    // eslint-disable-next-line react/no-unstable-nested-components
-    headerRight: () => (
-      <RecoveryProgressShareButton handleSharePress={handleSharePress} />
-    ),
-  });
+  const headerRight = useCallback(
+    () => <RecoveryProgressShareButton handleSharePress={handleSharePress} />,
+    [handleSharePress],
+  );
+
+  useScreenHeader({ headerRight });
 
   return (
     <AppAuthenticatedLayout noBottomPadding>

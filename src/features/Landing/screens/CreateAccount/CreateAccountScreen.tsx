@@ -106,8 +106,8 @@ export function CreateAccountScreen() {
                 onChangeText={onChange}
                 value={value}
                 className="mb-4"
-                containerClassName="min-h-14 rounded-2xl bg-input-v2"
-                inputClassName="text-text-v2"
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
                 error={errors?.createAccount?.fullName?.message}
                 onFocus={() => clearErrors('createAccount.fullName')}
               />
@@ -140,8 +140,8 @@ export function CreateAccountScreen() {
                 onBlur={onBlur}
                 onChangeText={onChange}
                 value={value}
-                containerClassName="min-h-14 rounded-2xl bg-input-v2"
-                inputClassName="text-text-v2"
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
                 error={errors?.createAccount?.email?.message}
                 onFocus={() => clearErrors('createAccount.email')}
               />

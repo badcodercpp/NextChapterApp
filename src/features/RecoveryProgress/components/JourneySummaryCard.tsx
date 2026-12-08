@@ -39,7 +39,6 @@ export function JourneySummaryCard({
   onPress,
   className,
 }: JourneySummaryCardProps) {
-  const access = useCardAccess();
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const { data: activeJourney } = useSelector(selectActiveJourney);
   const { backgroundColor: background } =
@@ -47,6 +46,8 @@ export function JourneySummaryCard({
   const { backgroundColor: accent } = useResolveClassNames('bg-primary-v2');
 
   const { t } = useTranslation();
+
+  const access = useCardAccess();
 
   const JOURNEY_STATS = (
     daysActive: number,

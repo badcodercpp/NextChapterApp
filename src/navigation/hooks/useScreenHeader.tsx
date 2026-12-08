@@ -26,7 +26,6 @@ export const useScreenHeader = ({
       headerShown,
 
       gestureEnabled: !backDisabled,
-      backDisabled: backDisabled,
       headerRight,
     });
   }, [navigation, backDisabled, headerShown, headerRight]);
