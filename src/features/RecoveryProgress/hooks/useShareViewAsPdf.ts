@@ -21,8 +21,10 @@ export const useShareViewAsPdf = ({
   const { t } = useTranslation();
   const shareTitleLabel =
     shareTitle || t('app.locale.modal.shareRecoveryProgressPdf');
+
   const { data: me } = useSelector(selectMe);
   const viewShotRef = useRef<ViewShotRef | null>(null);
+
   const [isGenerating, setIsGenerating] = useState(false);
 
   const shareFileName = `${me?.displayName?.split(' ')?.[0] ?? ''}_${fileName}`;
@@ -34,58 +36,90 @@ export const useShareViewAsPdf = ({
     }
 
     setIsGenerating(true);
+
     let generatedPDFFilePath: string | undefined;
+    let internalPdfPath: string | undefined;
 
     try {
       // 1. Capture the target view as a high-quality PNG
       const imageUri = await viewShotRef.current.capture();
 
+      if (!imageUri) {
+        throw new Error('View capture returned an empty image URI');
+      }
+
       // 2. Convert the image into a PDF
-      const { filePath } = await createPdf({
+      const result = await createPdf({
         imagePaths: [imageUri],
         name: shareFileName,
-        //@ts-ignore
-        paperSize, // 'A4' | 'Letter' | 'Legal'
+        // @ts-ignore
+        paperSize,
       });
+
+      const filePath = result?.filePath;
+
+      if (!filePath) {
+        throw new Error(
+          `PDF generation returned an invalid file path: ${JSON.stringify(
+            result,
+          )}`,
+        );
+      }
 
       generatedPDFFilePath = filePath;
 
-      // 3. Ensure consistent file:// prefix across iOS and Android
-      const formattedPdfUri = generatedPDFFilePath.startsWith('file://')
-        ? filePath
-        : `file://${filePath}`;
+      // 3. Prepare the PDF in the app's internal cache directory
+      internalPdfPath = `${RNFS.CachesDirectoryPath}/${shareFileName}.pdf`;
 
+      // Remove an existing file before copying
+      if (await RNFS.exists(internalPdfPath)) {
+        await RNFS.unlink(internalPdfPath);
+      }
+
+      const sourcePdfPath = filePath.replace(/^file:\/\//, '');
+
+      await RNFS.copyFile(sourcePdfPath, internalPdfPath);
+
+      // Verify copied PDF
+      if (!(await RNFS.exists(internalPdfPath))) {
+        throw new Error('PDF copy failed');
+      }
+
+      // 4. Hide loader before opening native share sheet
       setIsGenerating(false);
 
-      // Give React time to render the loader disappearing
       await new Promise<void>(resolve => {
-        requestAnimationFrame(() => {
-          resolve();
-        });
+        requestAnimationFrame(() => resolve());
       });
 
-      // 4. Open native share sheet
+      // 5. Open native share sheet
       await Share.open({
         title: shareTitleLabel,
-        url: formattedPdfUri,
+        url: `file://${internalPdfPath}`,
         type: 'application/pdf',
-        failOnCancel: false, // Prevents throwing an error if user dismisses share sheet
+        failOnCancel: false,
       });
     } catch (error) {
       console.error('Capture & Share PDF Error:', error);
+
       showToast(t('app.locale.toast.couldNotGenerateOrSharePdf'), 'error');
     } finally {
       setIsGenerating(false);
-      if (generatedPDFFilePath) {
-        // Remove generated PDF after share sheet is dismissed/cancelled
-        const path = generatedPDFFilePath.replace('file://', '');
+
+      // 6. Clean up generated and copied PDFs
+      const filesToCleanup = [generatedPDFFilePath, internalPdfPath].filter(
+        (path): path is string => Boolean(path),
+      );
+
+      for (const filePath of new Set(filesToCleanup)) {
+        const path = filePath.replace(/^file:\/\//, '');
 
         try {
           if (await RNFS.exists(path)) {
             await RNFS.unlink(path);
           }
         } catch (cleanupError) {
-          console.warn('Failed to clean up generated PDF:', cleanupError);
+          console.warn(`Failed to clean up PDF: ${path}`, cleanupError);
         }
       }
     }

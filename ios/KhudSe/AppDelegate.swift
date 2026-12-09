@@ -2,6 +2,7 @@ import GoogleSignIn
 import React
 import React_RCTAppDelegate
 import ReactAppDependencyProvider
+import RNBootSplash
 import UIKit
 
 @main
@@ -68,6 +69,15 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 }
 
 class ReactNativeDelegate: RCTDefaultReactNativeFactoryDelegate {
+  override func customize(_ rootView: RCTRootView) {
+    super.customize(rootView)
+
+    RNBootSplash.initWithStoryboard(
+      "BootSplash",
+      rootView: rootView
+    )
+  }
+
   override func sourceURL(for _: RCTBridge) -> URL? {
     bundleURL()
   }

@@ -11,8 +11,4 @@ export const APP_SUPPORTED_THEMES: { value: AppTheme; label: string }[] = [
     value: 'dark',
     label: 'Dark',
   },
-  {
-    value: 'ocean',
-    label: 'Ocean',
-  },
 ];

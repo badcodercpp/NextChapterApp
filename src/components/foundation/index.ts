@@ -26,3 +26,4 @@ export * from './AppPopover';
 export * from './AppDateRangePicker';
 export * from './AppStatusBar';
 export * from './NoInternet';
+export * from './AppKeyboardAwareView';

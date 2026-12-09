@@ -12,7 +12,9 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		1F77E882848E4142BA01B183 /* PlusJakartaSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 11CD7747ED2D418BBBA318C5 /* PlusJakartaSans-ExtraBold.ttf */; };
 		39DE41B09A9C40D8A87E0E6D /* PlusJakartaSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FF2D277E085E45D09A9401E7 /* PlusJakartaSans-Regular.ttf */; };
+		710C2E0CB1254F9C8C7CD3E5 /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 076B3F00A76641ACA410E885 /* BootSplash.storyboard */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		770A00AD426E4E39950182CA /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E940AFA3256A451291E3D745 /* Colors.xcassets */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		A30ACFAD210245468BC08700 /* PlusJakartaSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4951ED5A1FA14436A3BA2BE9 /* PlusJakartaSans-SemiBold.ttf */; };
 		C09D61FCDB6B82E696AEB6A7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
@@ -20,6 +22,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		076B3F00A76641ACA410E885 /* BootSplash.storyboard */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = BootSplash.storyboard; path = KhudSe/BootSplash.storyboard; sourceTree = "<group>"; };
 		11CD7747ED2D418BBBA318C5 /* PlusJakartaSans-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-ExtraBold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-ExtraBold.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* KhudSe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KhudSe.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = KhudSe/Images.xcassets; sourceTree = "<group>"; };
@@ -34,6 +37,7 @@
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = KhudSe/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		B3E1723830473707006F61DE /* KhudSe-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "KhudSe-Bridging-Header.h"; sourceTree = "<group>"; };
 		B64B58E4D21B46258A64813E /* PlusJakartaSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Medium.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Medium.ttf"; sourceTree = "<group>"; };
+		E940AFA3256A451291E3D745 /* Colors.xcassets */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = folder.assetcatalog; name = Colors.xcassets; path = KhudSe/Colors.xcassets; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		FF2D277E085E45D09A9401E7 /* PlusJakartaSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Regular.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Regular.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -59,6 +63,8 @@
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
 				B3E1723830473707006F61DE /* KhudSe-Bridging-Header.h */,
+				076B3F00A76641ACA410E885 /* BootSplash.storyboard */,
+				E940AFA3256A451291E3D745 /* Colors.xcassets */,
 			);
 			name = KhudSe;
 			sourceTree = "<group>";
@@ -192,6 +198,8 @@
 				39DE41B09A9C40D8A87E0E6D /* PlusJakartaSans-Regular.ttf in Resources */,
 				0869847859ED46C784A3BA4D /* PlusJakartaSans-Bold.ttf in Resources */,
 				1F77E882848E4142BA01B183 /* PlusJakartaSans-ExtraBold.ttf in Resources */,
+				710C2E0CB1254F9C8C7CD3E5 /* BootSplash.storyboard in Resources */,
+				770A00AD426E4E39950182CA /* Colors.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

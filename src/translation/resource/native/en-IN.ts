@@ -1130,6 +1130,10 @@ export const enLanguage = {
     'Contact support and we will help you with your request.',
   'app.locale.help.billing.tip':
     'Cancel at least 24 hours before renewal to avoid being charged.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp': 'Setting everything up for you',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'This may take a little while...',
 };
 
 export default enLanguage;

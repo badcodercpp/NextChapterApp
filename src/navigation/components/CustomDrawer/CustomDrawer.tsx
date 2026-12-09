@@ -12,7 +12,7 @@ import { DrawerStats } from './DrawerStats';
 import LinearGradient from 'react-native-linear-gradient';
 import React from 'react';
 import { SETTINGS_MENU } from './constants';
-import { rateKhudSe } from '@/services/review/app-review.service';
+import { rateKhudSeDirectly } from '@/services/review/app-review.service';
 import { styles } from './styles';
 import { useCSSVariable } from 'uniwind';
 import { useOptimisticLogout } from '@/features/Profile/hooks/useOptimisticLogout';
@@ -58,6 +58,7 @@ export function CustomDrawerComponent({
           {
             paddingTop: Math.max(insets.top - 8, 0),
             paddingBottom: Math.max(insets.bottom * 0.5, 8),
+            marginBottom: Math.max(insets.bottom * 0.5, 8),
           },
         ]}
       >
@@ -73,7 +74,7 @@ export function CustomDrawerComponent({
               focused={currentRoute === item.route}
               onPress={() => {
                 if (item.route === DrawerRoutes.RateUs) {
-                  rateKhudSe();
+                  rateKhudSeDirectly();
                   return;
                 }
                 navigate(item.route);

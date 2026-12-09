@@ -14,11 +14,11 @@ import { useSelector } from 'react-redux';
 const Root = createNativeStackNavigator<RootStackParamList>();
 
 export default function RootNavigator() {
+  const navigationTheme = useNavigationTheme();
   const { bootstrapFinished, isBootstrapping } = useAuthBootstrap();
 
   const authStatus = useSelector(selectAuthStatus);
   const isLoggedIn = bootstrapFinished && authStatus === 'authenticated';
-  const navigationTheme = useNavigationTheme();
 
   if (isBootstrapping || authStatus === 'checking') {
     return <AppScreenLoader />;
