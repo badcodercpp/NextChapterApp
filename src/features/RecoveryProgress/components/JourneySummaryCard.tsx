@@ -11,9 +11,14 @@ import {
   selectActiveJourney,
   selectApplicationConfig,
 } from '@/state/selectors';
+import {
+  useDailySessionHistoryQuery,
+  useMyJournalEntriesQuery,
+} from '@/__generated__/graphql';
 
 import { View } from 'react-native';
 import { cn } from '@/utils';
+import { getProgressStats } from '../utils/progressStats';
 import { useCardAccess } from '@/components/foundation/AppCard/CardAccess';
 import { useResolveClassNames } from 'uniwind';
 import { useSelector } from 'react-redux';
@@ -21,7 +26,7 @@ import { useTranslation } from 'react-i18next';
 
 type JourneyStat = {
   id: string;
-  value: number;
+  value: number | string;
   label: string;
   icon: typeof MessageCircle;
   iconColorClassName: string;
@@ -41,6 +46,9 @@ export function JourneySummaryCard({
 }: JourneySummaryCardProps) {
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
   const { data: activeJourney } = useSelector(selectActiveJourney);
+  const { data: history, isError: historyError } =
+    useDailySessionHistoryQuery();
+  const { data: journal, isError: journalError } = useMyJournalEntriesQuery();
   const { backgroundColor: background } =
     useResolveClassNames('bg-background-v2');
   const { backgroundColor: accent } = useResolveClassNames('bg-primary-v2');
@@ -50,10 +58,10 @@ export function JourneySummaryCard({
   const access = useCardAccess();
 
   const JOURNEY_STATS = (
-    daysActive: number,
-    tasksCompleted: number,
-    journalEntries: number,
-    reflections: number,
+    daysActive: number | string,
+    tasksCompleted: number | string,
+    journalEntries: number | string,
+    reflections: number | string,
   ): JourneyStat[] => [
     {
       id: 'days-active',
@@ -66,7 +74,9 @@ export function JourneySummaryCard({
     {
       id: 'tasks-completed',
       value: tasksCompleted,
-      label: t('app.locale.screen.misc.tasksCompleted'),
+      label: t('app.locale.screen.recoveryInsights.missionsCompleted', {
+        defaultValue: 'Missions completed',
+      }),
       icon: CheckCircle,
       iconColorClassName: 'text-link-v2',
       iconBackgroundClassName: 'bg-primary-v2/15',
@@ -89,7 +99,16 @@ export function JourneySummaryCard({
     },
   ];
 
-  const stats = JOURNEY_STATS(activeJourney?.currentDay ?? 1, 10, 5, 3);
+  const progress =
+    history && !historyError
+      ? getProgressStats(history.dailySessionHistory, 7)
+      : undefined;
+  const stats = JOURNEY_STATS(
+    progress?.daysActive ?? '-',
+    progress?.missions ?? '-',
+    journal && !journalError ? journal.myJournalEntries.length : '-',
+    progress?.reflections ?? '-',
+  );
 
   const content = (
     <>
@@ -186,6 +205,13 @@ export function JourneySummaryCard({
           </View>
         ))}
       </View>
+      {(historyError || journalError) && (
+        <AppText variant="xs" className="mt-3 text-error">
+          {t('app.locale.screen.recoveryInsights.error', {
+            defaultValue: 'Unable to load progress. Please try again later.',
+          })}
+        </AppText>
+      )}
     </>
   );
 
