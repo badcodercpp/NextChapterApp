@@ -7,6 +7,7 @@ import {
 import React, { useCallback } from 'react';
 
 import { RecoveryProgressShareButton } from '@/features/RecoveryProgress/components/RecoveryProgressShareButton';
+import { ProgressInsights } from '../components/ProgressInsights';
 import { View } from 'react-native';
 import ViewShot from 'react-native-view-shot';
 import { useScreenHeader } from '@/navigation/hooks';
@@ -43,6 +44,7 @@ export function RecoveryProgressScreen() {
           </View>
         </View>
       </ViewShot>
+      <ProgressInsights />
       <AppLoadingModal
         visible={isGenerating}
         message={t(

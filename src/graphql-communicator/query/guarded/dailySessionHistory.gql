@@ -1,0 +1,9 @@
+query DailySessionHistory {
+  dailySessionHistory {
+    id
+    status
+    reflectionId
+    missionCompletedAt
+    completedAt
+  }
+}

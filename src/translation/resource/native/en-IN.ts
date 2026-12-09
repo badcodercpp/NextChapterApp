@@ -771,6 +771,37 @@ export const enLanguage = {
     'Tell us what you like or how we can improve (optional)',
   'app.locale.screen.misc.submitRating': 'Submit Rating',
   'app.locale.screen.misc.yourJourneySummary': 'Your Journey Summary',
+  'app.locale.screen.recoveryInsights.loading': 'Loading progress...',
+  'app.locale.screen.recoveryInsights.error':
+    'Unable to load progress. Please try again later.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'Consecutive days with a completed session, including today or yesterday.',
+  'app.locale.screen.recoveryInsights.summary': 'Activity summary',
+  'app.locale.screen.recoveryInsights.last7Days': 'Last 7 days',
+  'app.locale.screen.recoveryInsights.last30Days': 'Last 30 days',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'Completed sessions',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'Completed missions',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'Reflections in completed sessions',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{unlocked}} of {{total}} unlocked',
+  'app.locale.screen.recoveryInsights.unlocked': 'Unlocked',
+  'app.locale.screen.recoveryInsights.locked': 'Locked',
+  'app.locale.screen.recoveryInsights.showAll': 'Show all achievements',
+  'app.locale.screen.recoveryInsights.showFewer': 'Show fewer achievements',
+  'app.locale.screen.recoveryInsights.sessions':
+    'Completed sessions: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'Completed missions: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'Reflections in completed sessions: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'Missions completed',
+  'app.locale.screen.recoveryInsights.noMoods': 'No moods recorded this week.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'Your achievements will appear here.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'Next session milestone',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'All session milestones unlocked.',
   'app.locale.screen.misc.daysActive': 'Days Active',
   'app.locale.screen.misc.journalEntries': 'Journal Entries',
   'app.locale.screen.misc.reflections': 'Reflections',
