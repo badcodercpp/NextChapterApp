@@ -1,10 +1,10 @@
-import { ActivityIndicator, Pressable, View } from 'react-native';
 import {
   AppAuthenticatedLayout,
   AppButton,
   AppCard,
   AppExpandableText,
   AppIcon,
+  AppLoadingModal,
   AppText,
 } from '@/components';
 import {
@@ -22,6 +22,7 @@ import {
   DailySessionStatus,
   useDailySessionHistoryByDayQuery,
 } from '@/__generated__/graphql';
+import { Pressable, View } from 'react-native';
 import React, { useState } from 'react';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import {
@@ -188,12 +189,7 @@ export function DailySessionHistoryScreen() {
         </CardAccessBoundary>
 
         {isFetching ? (
-          <View className="items-center py-12">
-            <ActivityIndicator />
-            <AppText variant="sm" className="mt-3 text-text-muted-v2">
-              {t('app.locale.screen.misc.loadingYourSession')}
-            </AppText>
-          </View>
+          <View className="items-center py-12" />
         ) : isError ? (
           <AppCard
             lockExempt
@@ -428,6 +424,10 @@ export function DailySessionHistoryScreen() {
           </>
         )}
       </View>
+      <AppLoadingModal
+        visible={isFetching}
+        message={t('app.locale.screen.misc.loadingYourSession')}
+      />
     </AppAuthenticatedLayout>
   );
 }

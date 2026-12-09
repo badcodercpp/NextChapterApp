@@ -30,7 +30,10 @@ export const useActiveSessionStepNavigation = () => {
     }, [dailySessionCurrentStep]);
 
   const navigateToNextStep = useCallback(() => {
-    navigation.replace(getNextStepScreenName());
+    navigation.reset({
+      index: 0,
+      routes: [{ name: getNextStepScreenName() }],
+    });
   }, [getNextStepScreenName, navigation]);
 
   return {

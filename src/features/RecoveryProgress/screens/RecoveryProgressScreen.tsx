@@ -6,8 +6,8 @@ import {
 } from '../components';
 import React, { useCallback } from 'react';
 
-import { RecoveryProgressShareButton } from '@/features/RecoveryProgress/components/RecoveryProgressShareButton';
 import { ProgressInsights } from '../components/ProgressInsights';
+import { RecoveryProgressShareButton } from '@/features/RecoveryProgress/components/RecoveryProgressShareButton';
 import { View } from 'react-native';
 import ViewShot from 'react-native-view-shot';
 import { useScreenHeader } from '@/navigation/hooks';
@@ -42,9 +42,9 @@ export function RecoveryProgressScreen() {
           <View className="mt-4">
             <RecoveryScoreChart />
           </View>
+          <ProgressInsights />
         </View>
       </ViewShot>
-      <ProgressInsights />
       <AppLoadingModal
         visible={isGenerating}
         message={t(

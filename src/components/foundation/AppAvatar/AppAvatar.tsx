@@ -31,7 +31,6 @@ export function AppAvatar({
   photoActionsRef,
   ...props
 }: AppAvatarProps) {
-  // One modal for every photo step, so switching steps never closes/re-opens it.
   const [photoStep, setPhotoStep] = useState<PhotoStep | null>(null);
   const [picking, setPicking] = useState(false);
 
@@ -41,13 +40,17 @@ export function AppAvatar({
 
   const [loading, setLoading] = useState(false);
 
+  // Forces React Native Image to request a fresh image after upload.
+  const [avatarVersion, setAvatarVersion] = useState(Date.now());
+
   const [uploadSingleFiles] = useUploadSingleFilesMutation();
+
   const [triggerUpdateProfileMutation] = useUpdateProfileMutation({
     fixedCacheKey: RTKQueryFixedCacheKey.UPDATE_PROFILE,
   });
+
   const [triggerMeQuery] = useLazyMeQuery();
 
-  // Lets sibling UI (e.g. a "Change photo" label) open the photo actions modal.
   useImperativeHandle(
     photoActionsRef,
     () => ({ open: () => setPhotoStep('actions') }),
@@ -66,8 +69,14 @@ export function AppAvatar({
       .toUpperCase() ?? '';
 
   /**
-   * Show the existing remote image.
+   * Build a cache-busted remote image URL.
    */
+  const getCacheBustedUri = (imageUri: string) => {
+    const separator = imageUri.includes('?') ? '&' : '?';
+
+    return `${imageUri}${separator}v=${avatarVersion}`;
+  };
+
   const handleViewPhoto = () => {
     if (uri) {
       setPhotoStep('view');
@@ -75,7 +84,7 @@ export function AppAvatar({
   };
 
   /**
-   * Change profile photo. The native picker presents over the open modal.
+   * Pick a new avatar.
    */
   const handleChangePhoto = async () => {
     if (picking) {
@@ -102,32 +111,27 @@ export function AppAvatar({
    * Avatar press.
    */
   const handlePress = () => {
-    // Preserve custom press behavior.
     if (onPress) {
       onPress();
       return;
     }
 
-    // No image + no photo actions = nothing to do.
     if (!uri && !source && !enablePhotoActions) {
       return;
     }
 
-    // Photo actions enabled.
     if (enablePhotoActions) {
       setPhotoStep('actions');
       return;
     }
 
-    // Photo exists but actions are disabled.
-    // Simply preview the image.
     if (uri) {
       setPhotoStep('view');
     }
   };
 
   /**
-   * Close the photo modal entirely.
+   * Close photo modal.
    */
   const handleClosePhotoModal = () => {
     if (loading) {
@@ -139,7 +143,7 @@ export function AppAvatar({
   };
 
   /**
-   * OK / Cancel return to the View / Change photo actions.
+   * Return to photo actions.
    */
   const handleBackToPhotoActions = () => {
     if (loading) {
@@ -156,7 +160,7 @@ export function AppAvatar({
   };
 
   /**
-   * Upload newly selected avatar.
+   * Upload and update profile avatar.
    */
   const handleConfirmAvatar = async () => {
     if (!selectedAvatar || loading) {
@@ -166,6 +170,7 @@ export function AppAvatar({
     setLoading(true);
 
     try {
+      // 1. Upload image.
       const uploadResult = await uploadSingleFiles({
         file: {
           uri: selectedAvatar.uri,
@@ -174,14 +179,22 @@ export function AppAvatar({
         },
       }).unwrap();
 
+      const uploadedImageUrl = uploadResult.uploadSingleFiles.url;
+
+      // 2. Update profile.
       await triggerUpdateProfileMutation({
         input: {
-          avatarUrl: uploadResult.uploadSingleFiles.url,
+          avatarUrl: uploadedImageUrl,
         },
       }).unwrap();
 
+      // 3. Refresh user information.
       await triggerMeQuery().unwrap();
 
+      // 4. Force image refresh.
+      setAvatarVersion(Date.now());
+
+      // 5. Close modal.
       setSelectedAvatar(null);
       setPhotoStep(null);
     } catch (error) {
@@ -191,6 +204,11 @@ export function AppAvatar({
     }
   };
 
+  /**
+   * Render avatar.
+   */
+  const imageUri = uri ? getCacheBustedUri(uri) : undefined;
+
   const avatar = (
     <View
       className={cn(
@@ -199,9 +217,10 @@ export function AppAvatar({
         className,
       )}
     >
-      {uri || source ? (
+      {imageUri || source ? (
         <Image
-          source={uri ? { uri } : source}
+          key={imageUri ?? 'avatar-source'}
+          source={imageUri ? { uri: imageUri } : source}
           className="h-full w-full"
           resizeMode="cover"
         />
@@ -213,7 +232,7 @@ export function AppAvatar({
     </View>
   );
 
-  /*
+  /**
    * Nothing interactive.
    */
   if (!onPress && !enablePhotoActions && !uri) {
@@ -242,7 +261,7 @@ export function AppAvatar({
 
         {photoStep === 'view' && uri && (
           <AppImagePreviewContent
-            uri={uri}
+            uri={getCacheBustedUri(uri)}
             title="Profile Photo"
             message="View your profile picture"
             confirmText="OK"
