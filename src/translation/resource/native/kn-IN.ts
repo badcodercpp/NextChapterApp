@@ -1149,6 +1149,33 @@ export const knLanguage = {
     'ಬೆಂಬಲ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ. ನಿಮ್ಮ ವಿನಂತಿಗೆ ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.',
   'app.locale.help.billing.tip':
     'ಮುಂದಿನ ಶುಲ್ಕ ವಿಧಿಸುವುದನ್ನು ತಪ್ಪಿಸಲು ನವೀಕರಣದ ಕನಿಷ್ಠ 24 ಗಂಟೆಗಳ ಮೊದಲು ರದ್ದುಗೊಳಿಸಿ.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'ನಿಮಗಾಗಿ ಎಲ್ಲವನ್ನೂ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'ಇದಕ್ಕೆ ಸ್ವಲ್ಪ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'ನೀವು ಖಚಿತವಾಗಿಯೂ ಮುಂದುವರಿಯಲು ಬಯಸುವಿರಾ?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'ಉತ್ತಮ ಒಳನೋಟಗಳನ್ನು ಪಡೆಯಲು ನಿಮ್ಮ ಭಾವನೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ನಾವು ಸಲಹೆ ನೀಡುತ್ತೇವೆ. ನೀವು ಈ ಹಂತವನ್ನು ಬಿಟ್ಟು ಮುಂದಿನ ಹಂತಕ್ಕೆ ಹೋಗಬಹುದು.',
+  'app.locale.screen.misc.stay': 'ಇಲ್ಲೇ ಇರಿ',
+  'app.locale.common.completeMission': 'ಮಿಷನ್ ಪೂರ್ಣಗೊಳಿಸಿ',
+  'app.locale.common.startMission': 'ಮಿಷನ್ ಪ್ರಾರಂಭಿಸಿ',
+  'app.locale.common.stayTrueToYourself': 'ನಿಮ್ಮ ನಿಜವಾದ ಸ್ವರೂಪಕ್ಕೆ ಬದ್ಧರಾಗಿರಿ',
+  'app.locale.common.stayTrueToYourself.message':
+    'ಕಷ್ಟದ ಸಮಯಗಳು ನೀವು ಯಾರೆಂಬುದರ ಬಗ್ಗೆ ಅನುಮಾನ ಮೂಡಿಸಬಹುದು. ನಿಮ್ಮ ಮೌಲ್ಯಗಳು, ನಿಮ್ಮ ಗುರುತು ಮತ್ತು ನೀವು ಆಗಲು ಬಯಸುವ ವ್ಯಕ್ತಿತ್ವವನ್ನು ದೃಢವಾಗಿ ಹಿಡಿದುಕೊಳ್ಳಿ. ಜೀವನ ಎಷ್ಟೇ ಭಾರವೆನಿಸಿದರೂ, ಅದನ್ನು ಎದುರಿಸುವ ಪ್ರಯತ್ನದಲ್ಲಿ ನಿಮ್ಮನ್ನೇ ಕಳೆದುಕೊಳ್ಳಬೇಡಿ.',
+  'app.locale.common.stayHere': 'ಇಲ್ಲೇ ಇರಿ',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಇಂದಿನ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಿ.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'ನಮ್ಮ ರಿಕವರಿ ಎಂಜಿನ್ ಉತ್ತಮವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ನಿಮ್ಮ ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳ ಉತ್ತರಗಳ ಅಗತ್ಯವಿದೆ.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'ದಯವಿಟ್ಟು ಲಾಗ್ ಔಟ್ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'ನೀವು ಪ್ರಸ್ತುತ ಸಾಧನದಿಂದ ಅಥವಾ ಎಲ್ಲಾ ಸಾಧನಗಳಿಂದ ಲಾಗ್ ಔಟ್ ಮಾಡಬಹುದು. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಒಂದು ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ.',
+  'app.locale.screen.misc.currentDevice': 'ಪ್ರಸ್ತುತ ಸಾಧನ',
+  'app.locale.screen.misc.allDevices': 'ಎಲ್ಲಾ ಸಾಧನಗಳು',
 };
 
 export default knLanguage;

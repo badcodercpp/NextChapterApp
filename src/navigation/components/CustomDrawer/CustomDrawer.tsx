@@ -17,6 +17,7 @@ import { styles } from './styles';
 import { useCSSVariable } from 'uniwind';
 import { useOptimisticLogout } from '@/features/Profile/hooks/useOptimisticLogout';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useTranslation } from 'react-i18next';
 
 export function CustomDrawerComponent({
   navigation,
@@ -24,6 +25,7 @@ export function CustomDrawerComponent({
 }: DrawerContentComponentProps) {
   const insets = useSafeAreaInsets();
   const [confirmLogout, setConfirmLogout] = React.useState(false);
+  const { t } = useTranslation();
   const { logoutCurrentDevice, logoutAllDevices } = useOptimisticLogout();
   const primary = useCSSVariable('--color-primary');
   const primaryHex =
@@ -92,10 +94,10 @@ export function CustomDrawerComponent({
 
       <AppConfirmModal
         visible={confirmLogout}
-        title="Please select Log Out option"
-        message="You can log out from the current device or all devices. Please select an option to proceed."
-        confirmText="Current Device"
-        cancelText="All Devices"
+        title={t('app.locale.screen.misc.pleaseSelectLogOut')}
+        message={t('app.locale.screen.misc.pleaseSelectLogOut.message')}
+        confirmText={t('app.locale.screen.misc.currentDevice')}
+        cancelText={t('app.locale.screen.misc.allDevices')}
         onCancel={logoutAllDevices}
         onConfirm={logoutCurrentDevice}
         onBackdropPress={() => setConfirmLogout(false)}

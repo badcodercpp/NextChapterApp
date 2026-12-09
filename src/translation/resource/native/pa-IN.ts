@@ -1125,6 +1125,33 @@ export const paLanguage = {
     'ਸਹਾਇਤਾ ਟੀਮ ਨਾਲ ਸੰਪਰਕ ਕਰੋ ਅਤੇ ਅਸੀਂ ਤੁਹਾਡੀ ਬੇਨਤੀ ਵਿੱਚ ਮਦਦ ਕਰਾਂਗੇ।',
   'app.locale.help.billing.tip':
     'ਅਗਲੇ ਭੁਗਤਾਨ ਤੋਂ ਬਚਣ ਲਈ ਰੀਨਿਊਅਲ ਤੋਂ ਘੱਟੋ-ਘੱਟ 24 ਘੰਟੇ ਪਹਿਲਾਂ ਰੱਦ ਕਰੋ।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'ਤੁਹਾਡੇ ਲਈ ਸਭ ਕੁਝ ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'ਇਸ ਵਿੱਚ ਥੋੜ੍ਹਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'ਕੀ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਅੱਗੇ ਵਧਣਾ ਚਾਹੁੰਦੇ ਹੋ?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'ਬਿਹਤਰ ਜਾਣਕਾਰੀ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਅਸੀਂ ਤੁਹਾਨੂੰ ਆਪਣੀ ਭਾਵਨਾ ਚੁਣਨ ਦੀ ਸਲਾਹ ਦਿੰਦੇ ਹਾਂ। ਤੁਸੀਂ ਇਸ ਕਦਮ ਨੂੰ ਛੱਡ ਕੇ ਅਗਲੇ ਕਦਮ ਵੱਲ ਵੀ ਵਧ ਸਕਦੇ ਹੋ।',
+  'app.locale.screen.misc.stay': 'ਰੁਕੋ',
+  'app.locale.common.completeMission': 'ਮਿਸ਼ਨ ਪੂਰਾ ਕਰੋ',
+  'app.locale.common.startMission': 'ਮਿਸ਼ਨ ਸ਼ੁਰੂ ਕਰੋ',
+  'app.locale.common.stayTrueToYourself': 'ਆਪਣੇ ਪ੍ਰਤੀ ਸੱਚੇ ਰਹੋ',
+  'app.locale.common.stayTrueToYourself.message':
+    'ਮੁਸ਼ਕਲ ਸਮਾਂ ਤੁਹਾਨੂੰ ਆਪਣੀ ਪਛਾਣ ਬਾਰੇ ਸਵਾਲ ਕਰਨ ਲਈ ਮਜਬੂਰ ਕਰ ਸਕਦਾ ਹੈ। ਆਪਣੇ ਮੁੱਲਾਂ, ਆਪਣੀ ਪਛਾਣ ਅਤੇ ਉਸ ਇਨਸਾਨ ਨੂੰ ਮਜ਼ਬੂਤੀ ਨਾਲ ਫੜੀ ਰੱਖੋ ਜੋ ਤੁਸੀਂ ਬਣਨਾ ਚਾਹੁੰਦੇ ਹੋ। ਜ਼ਿੰਦਗੀ ਭਾਵੇਂ ਕਿੰਨੀ ਵੀ ਔਖੀ ਲੱਗੇ, ਇਸ ਦਾ ਸਾਹਮਣਾ ਕਰਦੇ ਹੋਏ ਆਪਣੇ ਆਪ ਨੂੰ ਨਾ ਗੁਆਓ।',
+  'app.locale.common.stayHere': 'ਇੱਥੇ ਹੀ ਰਹੋ',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'ਅੱਗੇ ਵਧਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਅੱਜ ਦੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿਓ।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'ਸਾਡੇ ਰਿਕਵਰੀ ਇੰਜਣ ਨੂੰ ਬਿਹਤਰ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਸਾਰੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬਾਂ ਦੀ ਲੋੜ ਹੈ।',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'ਕਿਰਪਾ ਕਰਕੇ ਲੌਗ ਆਉਟ ਕਰਨ ਦਾ ਵਿਕਲਪ ਚੁਣੋ',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'ਤੁਸੀਂ ਮੌਜੂਦਾ ਡਿਵਾਈਸ ਜਾਂ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਤੋਂ ਲੌਗ ਆਉਟ ਕਰ ਸਕਦੇ ਹੋ। ਅੱਗੇ ਵਧਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਿਕਲਪ ਚੁਣੋ।',
+  'app.locale.screen.misc.currentDevice': 'ਮੌਜੂਦਾ ਡਿਵਾਈਸ',
+  'app.locale.screen.misc.allDevices': 'ਸਾਰੇ ਡਿਵਾਈਸ',
 };
 
 export default paLanguage;

@@ -25,28 +25,3 @@ export const useBeforeRemove = () => {
     setShowLeaveModal,
   };
 };
-
-/**
- * 
- * usase with AppConfirmModal
- * 
- * <AppConfirmModal
-  visible={showLeaveModal}
-  title="Leave Daily Session?"
-  message="Are you sure you want to leave? Your current session progress may be lost."
-  confirmText="Leave"
-  cancelText="Stay"
-  onCancel={() => {
-    setShowLeaveModal(false);
-    setPendingAction(null);
-  }}
-  onConfirm={() => {
-    setShowLeaveModal(false);
-
-    if (pendingAction) {
-      navigation.dispatch(pendingAction);
-      setPendingAction(null);
-    }
-  }}
-/>
- */

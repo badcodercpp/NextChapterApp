@@ -1114,6 +1114,32 @@ export const mrLanguage = {
     'सपोर्टशी संपर्क साधा आणि आम्ही तुमच्या विनंतीसाठी मदत करू.',
   'app.locale.help.billing.tip':
     'पुढील पेमेंट आकारले जाणे टाळण्यासाठी रिन्यूअलच्या किमान 24 तास आधी सबस्क्रिप्शन रद्द करा.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'तुमच्यासाठी सर्व काही तयार केले जात आहे',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'यासाठी थोडा वेळ लागू शकतो...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'तुम्हाला खात्रीने पुढे जायचे आहे का?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'अधिक चांगली माहिती मिळवण्यासाठी तुमची भावना निवडण्याचा आम्ही तुम्हाला सल्ला देतो. तुम्ही ही पायरी वगळून पुढील पायरीवरही जाऊ शकता.',
+  'app.locale.screen.misc.stay': 'थांबा',
+  'app.locale.common.completeMission': 'मिशन पूर्ण करा',
+  'app.locale.common.startMission': 'मिशन सुरू करा',
+  'app.locale.common.stayTrueToYourself': 'स्वतःशी प्रामाणिक राहा',
+  'app.locale.common.stayTrueToYourself.message':
+    'कठीण काळात तुम्हाला स्वतःच्या अस्तित्वाबद्दल प्रश्न पडू शकतात. तुमची मूल्ये, तुमची ओळख आणि तुम्हाला जी व्यक्ती बनायचे आहे, त्यावर ठाम राहा. आयुष्य कितीही कठीण वाटले तरी त्यातून मार्ग काढताना स्वतःला हरवू नका.',
+  'app.locale.common.stayHere': 'इथेच थांबा',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'पुढे जाण्यासाठी कृपया आजच्या प्रश्नाचे उत्तर द्या.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'आमच्या रिकव्हरी इंजिनला अधिक चांगल्या प्रकारे काम करण्यासाठी तुमच्या सर्व प्रश्नांची उत्तरे आवश्यक आहेत.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'कृपया लॉग आउट करण्याचा पर्याय निवडा',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'तुम्ही सध्याच्या डिव्हाइसवरून किंवा सर्व डिव्हाइसेसवरून लॉग आउट करू शकता. पुढे जाण्यासाठी कृपया एक पर्याय निवडा.',
+  'app.locale.screen.misc.currentDevice': 'सध्याचे डिव्हाइस',
+  'app.locale.screen.misc.allDevices': 'सर्व डिव्हाइसेस',
 };
 
 export default mrLanguage;

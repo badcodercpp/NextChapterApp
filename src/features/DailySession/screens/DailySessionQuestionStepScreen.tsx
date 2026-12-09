@@ -72,10 +72,10 @@ export function DailySessionQuestionStepScreen() {
       </View>
       <AppConfirmModal
         visible={showProceedModal}
-        title="Please answer today's question to proceed."
-        message="Our recovery engine need your answer to all question to work better."
-        confirmText="Ok"
-        cancelText="Cancel"
+        title={t('app.locale.screen.misc.pleaseAnswerTodaysQuestion')}
+        message={t('app.locale.screen.misc.pleaseAnswerTodaysQuestion.message')}
+        confirmText={t('app.locale.screen.misc.ok')}
+        cancelText={t('app.locale.screen.misc.cancel')}
         onCancel={closeProceedModal}
         onConfirm={() => {
           closeProceedModal();

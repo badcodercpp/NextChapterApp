@@ -1091,6 +1091,31 @@ export const bgcLanguage = {
     'सपोर्ट तै संपर्क करो, हम तुम्हारी रिक्वेस्ट में मदद करांगे।',
   'app.locale.help.billing.tip':
     'अगला पेमेंट कटण तै बचण खातर रिन्यूअल तै कम से कम 24 घंटे पहले कैंसिल कर दो।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'थारे खातर सब कुछ तैयार कर रहे हैं',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'इसमें थोड़ा टैम लाग सके सै...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'के थम पक्के हो के आगै बढ़ना चाहो हो?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'बेहतर जानकारी खातर हम थमने अपनी भावना चुनण की सलाह दें सैं। थम इस कदम नै छोड़ कै अगले कदम पै भी जा सको हो।',
+  'app.locale.screen.misc.stay': 'रुको',
+  'app.locale.common.completeMission': 'मिशन पूरा करो',
+  'app.locale.common.startMission': 'मिशन शुरू करो',
+  'app.locale.common.stayTrueToYourself': 'अपने असली आप बणे रहो',
+  'app.locale.common.stayTrueToYourself.message':
+    'बुरे टैम में थम अपने आप पै शक कर सको हो। अपने उसूल, अपनी पहचान अर उस इंसान नै पकड़े राखो जो थम बणना चाहो हो। जिंदगी कितनी भी भारी लागे, उससे जूझते-जूझते अपने आप नै मत खो देना।',
+  'app.locale.common.stayHere': 'यहीं रुको',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'आगै बढ़ण खातर आज के सवाल का जवाब जरूर दो।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'हमारे रिकवरी इंजन नै बेहतर काम करण खातर थारे सारे सवालां के जवाब चाहिएं।',
+  'app.locale.screen.misc.pleaseSelectLogOut': 'कृपया लॉग आउट का विकल्प चुनो',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'थम मौजूदा डिवाइस तै या सारे डिवाइसां तै लॉग आउट कर सको हो। आगै बढ़ण खातर एक विकल्प चुनो।',
+  'app.locale.screen.misc.currentDevice': 'मौजूदा डिवाइस',
+  'app.locale.screen.misc.allDevices': 'सारे डिवाइस',
 };
 
 export default bgcLanguage;

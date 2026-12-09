@@ -1131,6 +1131,32 @@ export const teLanguage = {
     'సపోర్ట్‌ను సంప్రదించండి. మీ అభ్యర్థనలో మేము సహాయం చేస్తాము.',
   'app.locale.help.billing.tip':
     'తదుపరి ఛార్జీ పడకుండా ఉండేందుకు రెన్యూవల్‌కు కనీసం 24 గంటల ముందే రద్దు చేయండి.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'మీ కోసం అన్నీ సిద్ధం చేస్తున్నాము',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'దీనికి కొంత సమయం పట్టవచ్చు...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'మీరు ఖచ్చితంగా కొనసాగాలనుకుంటున్నారా?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'మరింత మెరుగైన అవగాహన కోసం మీ భావాన్ని ఎంచుకోవాలని మేము సూచిస్తున్నాము. మీరు ఈ దశను దాటవేసి తదుపరి దశకు వెళ్లవచ్చు.',
+  'app.locale.screen.misc.stay': 'ఉండండి',
+  'app.locale.common.completeMission': 'మిషన్‌ను పూర్తి చేయండి',
+  'app.locale.common.startMission': 'మిషన్‌ను ప్రారంభించండి',
+  'app.locale.common.stayTrueToYourself': 'మీ పట్ల మీరు నిజాయితీగా ఉండండి',
+  'app.locale.common.stayTrueToYourself.message':
+    'కష్ట సమయాలు మీరు ఎవరో అనే విషయంపై మీలో సందేహాలను కలిగించవచ్చు. మీ విలువలు, మీ వ్యక్తిత్వం, మీరు కావాలనుకునే వ్యక్తిని గట్టిగా పట్టుకోండి. జీవితం ఎంత భారంగా అనిపించినా, దాన్ని ఎదుర్కొనే క్రమంలో మిమ్మల్ని మీరు కోల్పోకండి.',
+  'app.locale.common.stayHere': 'ఇక్కడే ఉండండి',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'కొనసాగించడానికి దయచేసి ఈరోజు ప్రశ్నకు సమాధానం ఇవ్వండి.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'మా రికవరీ ఇంజిన్ మెరుగ్గా పనిచేయడానికి మీ అన్ని ప్రశ్నలకు సమాధానాలు అవసరం.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'దయచేసి లాగ్ అవుట్ ఎంపికను ఎంచుకోండి',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'మీరు ప్రస్తుత పరికరం నుండి లేదా అన్ని పరికరాల నుండి లాగ్ అవుట్ చేయవచ్చు. కొనసాగించడానికి దయచేసి ఒక ఎంపికను ఎంచుకోండి.',
+  'app.locale.screen.misc.currentDevice': 'ప్రస్తుత పరికరం',
+  'app.locale.screen.misc.allDevices': 'అన్ని పరికరాలు',
 };
 
 export default teLanguage;

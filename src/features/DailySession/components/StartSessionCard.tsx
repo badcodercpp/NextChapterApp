@@ -9,6 +9,7 @@ import { useCallback, useState } from 'react';
 
 import { DailySessionStackParamList } from '@/features/DailySession/navigation';
 import { useOptimisticSessionStepUpdate } from '../hooks/useOptimisticSessionStepUpdate';
+import { useTranslation } from 'react-i18next';
 
 interface StartSessionCardProps {
   onRemindLater?: () => void;
@@ -19,6 +20,8 @@ export function StartSessionCard({ currentMood }: StartSessionCardProps) {
   const [showProceedModal, setShowProceedModal] = useState<boolean>(false);
   const navigation =
     useNavigation<NavigationProp<DailySessionStackParamList>>();
+
+  const { t } = useTranslation();
 
   const { updateDailySessionStep } = useOptimisticSessionStepUpdate();
 
@@ -34,7 +37,7 @@ export function StartSessionCard({ currentMood }: StartSessionCardProps) {
   return (
     <>
       <AppButton
-        title="Continue Daily Session"
+        title={t('app.locale.home.continueSession')}
         size="lg"
         leftIcon={Play}
         fullWidth
@@ -44,10 +47,10 @@ export function StartSessionCard({ currentMood }: StartSessionCardProps) {
       />
       <AppConfirmModal
         visible={showProceedModal}
-        title="Are you sure you want to proceed ?"
-        message="We suggest you to select your feeling to get better insights. You can also skip this step and proceed to the next step."
-        confirmText="Proceed"
-        cancelText="Stay"
+        title={t('app.locale.screen.misc.areYouSureYouWantToProceed')}
+        message={t('app.locale.screen.misc.proceedWithoutFeeling')}
+        confirmText={t('app.locale.screen.misc.proceed')}
+        cancelText={t('app.locale.screen.misc.stay')}
         onCancel={() => {
           setShowProceedModal(false);
         }}

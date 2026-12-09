@@ -1103,6 +1103,31 @@ export const bhoLanguage = {
     'सपोर्ट से संपर्क करीं, हम राउर अनुरोध में मदद करब।',
   'app.locale.help.billing.tip':
     'अगिला पेमेंट कटे से बचे खातिर रिन्यूअल से कम से कम 24 घंटा पहिले कैंसिल करीं।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'रउआ खातिर सब कुछ तैयार कइल जा रहल बा',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'एहमें तनिका समय लाग सकेला...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'का रउआ पक्का बानी कि आगे बढ़े के चाहत बानी?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'बेहतर जानकारी पावे खातिर हम रउआ के आपन भावना चुने के सलाह देत बानी। रउआ एह कदम के छोड़ के अगिला कदम पर भी जा सकत बानी।',
+  'app.locale.screen.misc.stay': 'रुकीं',
+  'app.locale.common.completeMission': 'मिशन पूरा करीं',
+  'app.locale.common.startMission': 'मिशन शुरू करीं',
+  'app.locale.common.stayTrueToYourself': 'अपना असली रूप में बनीं रहीं',
+  'app.locale.common.stayTrueToYourself.message':
+    'कठिन समय में रउआ अपना पहचान पर सवाल उठा सकत बानी। अपना मूल्य, अपना पहचान आ ओह इंसान के याद रखीं जे रउआ बनल चाहत बानी। जिंदगी चाहे केतनो भारी लागे, ओकरा से जूझत-जूझत अपना के मत खोईं।',
+  'app.locale.common.stayHere': 'एहिजे रहीं',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'आगे बढ़े खातिर कृपया आज के सवाल के जवाब दीं।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'हमार रिकवरी इंजन के बेहतर तरीका से काम करे खातिर रउआ के सभ सवाल के जवाब जरूरी बा।',
+  'app.locale.screen.misc.pleaseSelectLogOut': 'कृपया लॉग आउट के विकल्प चुनीं',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'रउआ मौजूदा डिवाइस से या सभ डिवाइस से लॉग आउट कर सकत बानी। आगे बढ़े खातिर कृपया एगो विकल्प चुनीं।',
+  'app.locale.screen.misc.currentDevice': 'मौजूदा डिवाइस',
+  'app.locale.screen.misc.allDevices': 'सभ डिवाइस',
 };
 
 export default bhoLanguage;

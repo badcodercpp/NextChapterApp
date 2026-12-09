@@ -1136,6 +1136,32 @@ export const bnLanguage = {
     'সাপোর্টের সঙ্গে যোগাযোগ করুন, আমরা আপনার অনুরোধে সাহায্য করব।',
   'app.locale.help.billing.tip':
     'পরবর্তী চার্জ এড়াতে নবীকরণের অন্তত ২৪ ঘণ্টা আগে বাতিল করুন।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'আপনার জন্য সবকিছু প্রস্তুত করা হচ্ছে',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'এতে একটু সময় লাগতে পারে...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'আপনি কি নিশ্চিত যে এগিয়ে যেতে চান?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'আরও ভালো অন্তর্দৃষ্টি পেতে আমরা আপনাকে আপনার অনুভূতি নির্বাচন করার পরামর্শ দিই। আপনি এই ধাপটি এড়িয়ে পরবর্তী ধাপেও এগিয়ে যেতে পারেন।',
+  'app.locale.screen.misc.stay': 'থাকুন',
+  'app.locale.common.completeMission': 'মিশন সম্পূর্ণ করুন',
+  'app.locale.common.startMission': 'মিশন শুরু করুন',
+  'app.locale.common.stayTrueToYourself': 'নিজের প্রতি সৎ থাকুন',
+  'app.locale.common.stayTrueToYourself.message':
+    'কঠিন সময় আপনাকে নিজের পরিচয় নিয়ে প্রশ্ন করতে বাধ্য করতে পারে। নিজের মূল্যবোধ, পরিচয় এবং আপনি যে মানুষটি হতে চান, সেগুলো আঁকড়ে ধরে রাখুন। জীবন যতই কঠিন মনে হোক না কেন, পরিস্থিতির সঙ্গে লড়াই করতে গিয়ে নিজেকে হারিয়ে ফেলবেন না।',
+  'app.locale.common.stayHere': 'এখানেই থাকুন',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'এগিয়ে যেতে অনুগ্রহ করে আজকের প্রশ্নের উত্তর দিন।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'আমাদের রিকভারি ইঞ্জিনকে আরও ভালোভাবে কাজ করতে আপনার সমস্ত প্রশ্নের উত্তর প্রয়োজন।',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'অনুগ্রহ করে লগ আউট করার বিকল্পটি নির্বাচন করুন',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'আপনি বর্তমান ডিভাইস থেকে অথবা সমস্ত ডিভাইস থেকে লগ আউট করতে পারেন। এগিয়ে যেতে অনুগ্রহ করে একটি বিকল্প নির্বাচন করুন।',
+  'app.locale.screen.misc.currentDevice': 'বর্তমান ডিভাইস',
+  'app.locale.screen.misc.allDevices': 'সমস্ত ডিভাইস',
 };
 
 export default bnLanguage;

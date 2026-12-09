@@ -1119,6 +1119,31 @@ export const kokLanguage = {
     'सपोर्टाक संपर्क करात आनी आमी तुमच्या विनंतींत मदत करतले.',
   'app.locale.help.billing.tip':
     'पुन्हा शुल्क लागू जावचें टाळपाक नूतनीकरणाच्या किमान 24 वरां पयलीं रद्द करात.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp': 'तुमच्यासाठी सगळें तयार केलां',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'हाका थोडो वेळ लागू शकता...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'तुमकां खात्रीन फुडें वचपाक जाय?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'चड बरी माहिती मेळोवपाक तुमची भावना निवडपाचो आमचो सल्लो आसा. तुमी हो टप्पो सोडून फुडल्या टप्प्यार वचूंक शकतात.',
+  'app.locale.screen.misc.stay': 'रावात',
+  'app.locale.common.completeMission': 'मिशन पुराय करात',
+  'app.locale.common.startMission': 'मिशन सुरू करात',
+  'app.locale.common.stayTrueToYourself': 'स्वतःशी प्रामाणिक रावात',
+  'app.locale.common.stayTrueToYourself.message':
+    'कठीण वेळ तुमकां तुमी कोण आसा हाचेर प्रश्न विचारपाक लावूंक शकता. तुमचीं मूल्यां, तुमची वळख आनी तुमकां जावपाक जाय आशिल्ली व्यक्ती घट्ट धरून दवरात. जिणें कितलीय कठीण दिसली तरी, तिच्याशी झुजतना स्वतःक हरवूंक नाकात.',
+  'app.locale.common.stayHere': 'हांगाच रावात',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'फुडें वचपाक कृपया आयजच्या प्रस्नाचें जाप दिवची.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'आमच्या रिकव्हरी इंजिनाक चड बरेपणान काम करपाक तुमच्या सगळ्या प्रस्नांचीं जापां जाय आसात.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'कृपया लॉग आउट करपाचो पर्याय निवडात',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'तुमी सद्याच्या डिव्हायसांतल्यान वा सगळ्या डिव्हायसांतल्यान लॉग आउट करूंक शकतात. फुडें वचपाक कृपया एक पर्याय निवडात.',
+  'app.locale.screen.misc.currentDevice': 'सद्याचें डिव्हायस',
+  'app.locale.screen.misc.allDevices': 'सगळे डिव्हायस',
 };
 
 export default kokLanguage;

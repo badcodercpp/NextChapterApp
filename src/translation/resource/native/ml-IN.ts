@@ -1172,6 +1172,33 @@ export const mlLanguage = {
     'പിന്തുണാ വിഭാഗവുമായി ബന്ധപ്പെടുക. നിങ്ങളുടെ അഭ്യർത്ഥനയിൽ ഞങ്ങൾ സഹായിക്കും.',
   'app.locale.help.billing.tip':
     'അടുത്ത തവണ പണം ഈടാക്കുന്നത് ഒഴിവാക്കാൻ പുതുക്കൽ തീയതിക്ക് കുറഞ്ഞത് 24 മണിക്കൂർ മുമ്പെങ്കിലും റദ്ദാക്കുക.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'നിങ്ങൾക്കായി എല്ലാം തയ്യാറാക്കിക്കൊണ്ടിരിക്കുന്നു',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'ഇതിന് കുറച്ച് സമയമെടുത്തേക്കാം...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'നിങ്ങൾക്ക് തീർച്ചയായും മുന്നോട്ട് പോകണോ?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'കൂടുതൽ മികച്ച ഉൾക്കാഴ്ചകൾ ലഭിക്കാൻ നിങ്ങളുടെ വികാരം തിരഞ്ഞെടുക്കാൻ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു. ഈ ഘട്ടം ഒഴിവാക്കി അടുത്ത ഘട്ടത്തിലേക്ക് പോകാനും നിങ്ങൾക്ക് കഴിയും.',
+  'app.locale.screen.misc.stay': 'തുടരുക',
+  'app.locale.common.completeMission': 'മിഷൻ പൂർത്തിയാക്കുക',
+  'app.locale.common.startMission': 'മിഷൻ ആരംഭിക്കുക',
+  'app.locale.common.stayTrueToYourself': 'നിങ്ങളോട് തന്നെ സത്യസന്ധരായിരിക്കുക',
+  'app.locale.common.stayTrueToYourself.message':
+    'പ്രയാസകരമായ സമയങ്ങൾ നിങ്ങൾ ആരാണെന്നതിനെക്കുറിച്ച് സംശയങ്ങൾ ഉയർത്തിയേക്കാം. നിങ്ങളുടെ മൂല്യങ്ങൾ, വ്യക്തിത്വം, നിങ്ങൾ ആയിത്തീരാൻ ആഗ്രഹിക്കുന്ന വ്യക്തി എന്നിവ മുറുകെപ്പിടിക്കുക. ജീവിതം എത്ര ഭാരമുള്ളതായി തോന്നിയാലും, അതിനെ അതിജീവിക്കാൻ ശ്രമിക്കുന്നതിനിടെ നിങ്ങളെത്തന്നെ നഷ്ടപ്പെടുത്തരുത്.',
+  'app.locale.common.stayHere': 'ഇവിടെ തന്നെ തുടരുക',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'മുന്നോട്ട് പോകാൻ ഇന്നത്തെ ചോദ്യത്തിന് ദയവായി ഉത്തരം നൽകുക.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'ഞങ്ങളുടെ റിക്കവറി എഞ്ചിൻ കൂടുതൽ മികച്ച രീതിയിൽ പ്രവർത്തിക്കാൻ നിങ്ങളുടെ എല്ലാ ചോദ്യങ്ങൾക്കുമുള്ള ഉത്തരങ്ങൾ ആവശ്യമാണ്.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'ദയവായി ലോഗ് ഔട്ട് ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'നിലവിലെ ഉപകരണത്തിൽ നിന്നോ എല്ലാ ഉപകരണങ്ങളിൽ നിന്നോ നിങ്ങൾക്ക് ലോഗ് ഔട്ട് ചെയ്യാം. മുന്നോട്ട് പോകാൻ ദയവായി ഒരു ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക.',
+  'app.locale.screen.misc.currentDevice': 'നിലവിലെ ഉപകരണം',
+  'app.locale.screen.misc.allDevices': 'എല്ലാ ഉപകരണങ്ങളും',
 };
 
 export default mlLanguage;

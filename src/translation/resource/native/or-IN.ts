@@ -1144,6 +1144,32 @@ export const orLanguage = {
     'ସପୋର୍ଟ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ଆମେ ଆପଣଙ୍କ ଅନୁରୋଧରେ ସାହାଯ୍ୟ କରିବୁ।',
   'app.locale.help.billing.tip':
     'ପରବର୍ତ୍ତୀ ଶୁଳ୍କ କଟିବା ଏଡ଼ାଇବା ପାଇଁ ନବୀକରଣର ଅତି କମ୍‌ରେ 24 ଘଣ୍ଟା ପୂର୍ବରୁ ବାତିଲ୍ କରନ୍ତୁ।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'ଆପଣଙ୍କ ପାଇଁ ସବୁକିଛି ପ୍ରସ୍ତୁତ କରାଯାଉଛି',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'ଏଥିପାଇଁ କିଛି ସମୟ ଲାଗିପାରେ...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'ଆପଣ ନିଶ୍ଚିତ ଭାବରେ ଆଗକୁ ବଢ଼ିବାକୁ ଚାହୁଁଛନ୍ତି କି?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'ଅଧିକ ଭଲ ତଥ୍ୟ ପାଇବା ପାଇଁ ଆମେ ଆପଣଙ୍କୁ ନିଜ ଭାବନା ବାଛିବାକୁ ପରାମର୍ଶ ଦେଉଛୁ। ଆପଣ ଏହି ପଦକ୍ଷେପକୁ ଛାଡ଼ି ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପକୁ ମଧ୍ୟ ଯାଇପାରିବେ।',
+  'app.locale.screen.misc.stay': 'ରୁହନ୍ତୁ',
+  'app.locale.common.completeMission': 'ମିଶନ୍ ସମ୍ପୂର୍ଣ୍ଣ କରନ୍ତୁ',
+  'app.locale.common.startMission': 'ମିଶନ୍ ଆରମ୍ଭ କରନ୍ତୁ',
+  'app.locale.common.stayTrueToYourself': 'ନିଜ ପ୍ରତି ସତ୍ୟ ରୁହନ୍ତୁ',
+  'app.locale.common.stayTrueToYourself.message':
+    'କଠିନ ସମୟ ଆପଣଙ୍କୁ ନିଜ ପରିଚୟ ବିଷୟରେ ପ୍ରଶ୍ନ କରିବାକୁ ବାଧ୍ୟ କରିପାରେ। ନିଜର ମୂଲ୍ୟବୋଧ, ପରିଚୟ ଏବଂ ଆପଣ ଯେଉଁ ବ୍ୟକ୍ତି ହେବାକୁ ଚାହୁଁଛନ୍ତି, ତାହାକୁ ଦୃଢ଼ ଭାବରେ ଧରି ରଖନ୍ତୁ। ଜୀବନ ଯେତେ କଷ୍ଟକର ଲାଗିଲେ ମଧ୍ୟ, ତାହାକୁ ସାମ୍ନା କରିବାକୁ ଯାଇ ନିଜକୁ ହରାନ୍ତୁ ନାହିଁ।',
+  'app.locale.common.stayHere': 'ଏଠାରେ ରୁହନ୍ତୁ',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଦୟାକରି ଆଜିର ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଅନ୍ତୁ।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'ଆମର ରିକଭରି ଇଞ୍ଜିନ୍‌କୁ ଅଧିକ ଭଲ ଭାବରେ କାମ କରିବା ପାଇଁ ଆପଣଙ୍କର ସମସ୍ତ ପ୍ରଶ୍ନର ଉତ୍ତର ଆବଶ୍ୟକ।',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'ଦୟାକରି ଲଗ୍ ଆଉଟ୍ ବିକଳ୍ପ ଚୟନ କରନ୍ତୁ',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'ଆପଣ ବର୍ତ୍ତମାନର ଡିଭାଇସ୍ କିମ୍ବା ସମସ୍ତ ଡିଭାଇସ୍‌ରୁ ଲଗ୍ ଆଉଟ୍ କରିପାରିବେ। ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଦୟାକରି ଗୋଟିଏ ବିକଳ୍ପ ଚୟନ କରନ୍ତୁ।',
+  'app.locale.screen.misc.currentDevice': 'ବର୍ତ୍ତମାନର ଡିଭାଇସ୍',
+  'app.locale.screen.misc.allDevices': 'ସମସ୍ତ ଡିଭାଇସ୍',
 };
 
 export default orLanguage;

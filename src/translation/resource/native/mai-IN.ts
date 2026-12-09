@@ -1097,6 +1097,32 @@ export const maiLanguage = {
     'सपोर्टसँ संपर्क करू आ हम अहाँक अनुरोधमे मदद करब।',
   'app.locale.help.billing.tip':
     'अगिला भुगतान कटबाक रोकबाक लेल रिन्यूअलसँ कमसँ कम 24 घंटा पहिने कैंसल करू।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'अहाँक लेल सब किछु तैयार कएल जा रहल अछि',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'एहि में किछु समय लागि सकैत अछि...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'की अहाँ सचमुच आगाँ बढ़य चाहैत छी?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'बेहतर जानकारी पाबय लेल हम अहाँकेँ अपन भावना चुनबाक सलाह दैत छी। अहाँ एहि चरणकेँ छोड़ि कऽ अगिला चरण पर जा सकैत छी।',
+  'app.locale.screen.misc.stay': 'रुकू',
+  'app.locale.common.completeMission': 'मिशन पूरा करू',
+  'app.locale.common.startMission': 'मिशन शुरू करू',
+  'app.locale.common.stayTrueToYourself': 'अपना प्रति सच्चा रहू',
+  'app.locale.common.stayTrueToYourself.message':
+    'कठिन समय अहाँकेँ अपन पहचान पर सवाल उठाबय लेल मजबूर कऽ सकैत अछि। अपन मूल्य, अपन पहचान आ ओहि व्यक्ति केँ मजबूती सँ पकड़ने रहू जे अहाँ बनय चाहैत छी। जीवन जतेक कठिन लागय, ओकर सामना करैत अपनाकेँ नहि हराउ।',
+  'app.locale.common.stayHere': 'एतहि रहू',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'आगाँ बढ़बाक लेल कृपया आइुक प्रश्नक उत्तर दिअ।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'हमर रिकवरी इंजनकेँ बेहतर ढंग सँ काज करबाक लेल अहाँक सभ प्रश्नक उत्तर चाही।',
+  'app.locale.screen.misc.pleaseSelectLogOut': 'कृपया लॉग आउट विकल्प चुनू',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'अहाँ वर्तमान डिवाइस वा सभ डिवाइस सँ लॉग आउट कऽ सकैत छी। आगाँ बढ़बाक लेल कृपया एकटा विकल्प चुनू।',
+  'app.locale.screen.misc.currentDevice': 'वर्तमान डिवाइस',
+  'app.locale.screen.misc.allDevices': 'सभ डिवाइस',
 };
 
 export default maiLanguage;

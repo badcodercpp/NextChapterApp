@@ -1130,6 +1130,33 @@ export const asLanguage = {
     'সহায়তাৰ বাবে আমাৰ সৈতে যোগাযোগ কৰক, আমি আপোনাৰ অনুৰোধত সহায় কৰিম।',
   'app.locale.help.billing.tip':
     'পুনৰ নবীকৰণৰ ধন কটা এৰাবলৈ কমেও ২৪ ঘণ্টা আগতে বাতিল কৰক।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'আপোনাৰ বাবে সকলো সাজু কৰা হৈছে',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'ইয়াৰ বাবে অলপ সময় লাগিব পাৰে...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'আপুনি নিশ্চিতনে যে আগবাঢ়িব বিচাৰে?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'উন্নত অন্তৰ্দৃষ্টি লাভ কৰিবলৈ আমি আপোনাক আপোনাৰ অনুভৱ বাছনি কৰিবলৈ পৰামৰ্শ দিওঁ। আপুনি এই পদক্ষেপটো এৰি পৰৱৰ্তী পদক্ষেপলৈও আগবাঢ়িব পাৰে।',
+  'app.locale.screen.misc.stay': 'ৰৈ থাকক',
+  'app.locale.common.completeMission': 'মিছন সম্পূৰ্ণ কৰক',
+  'app.locale.common.startMission': 'মিছন আৰম্ভ কৰক',
+  'app.locale.common.stayTrueToYourself': 'নিজৰ প্ৰকৃত সত্তাৰ সৈতে থাকক',
+  'app.locale.common.stayTrueToYourself.message':
+    'কঠিন সময়ে আপোনাক নিজৰ পৰিচয়ক লৈ প্ৰশ্ন কৰিবলৈ বাধ্য কৰিব পাৰে। নিজৰ মূল্যবোধ, পৰিচয় আৰু আপুনি কেনে ব্যক্তি হ’ব বিচাৰে, সেই কথা দৃঢ়তাৰে ধৰি ৰাখক। জীৱন যিমানেই কঠিন নহওক কিয়, তাৰ সৈতে যুঁজিবলৈ গৈ নিজকে হেৰুৱাই নেপেলাব।',
+  'app.locale.common.stayHere': 'ইয়াতেই থাকক',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'আগবাঢ়িবলৈ অনুগ্ৰহ কৰি আজিৰ প্ৰশ্নটোৰ উত্তৰ দিয়ক।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'আমাৰ ৰিকভাৰী ইঞ্জিনটোৱে ভালদৰে কাম কৰিবলৈ আপোনাৰ সকলো প্ৰশ্নৰ উত্তৰ প্ৰয়োজন।',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'অনুগ্ৰহ কৰি লগ আউট কৰাৰ বিকল্পটো বাছনি কৰক।',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'আপুনি বৰ্তমানৰ ডিভাইচৰ পৰা অথবা সকলো ডিভাইচৰ পৰা লগ আউট কৰিব পাৰে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি এটা বিকল্প বাছনি কৰক।',
+  'app.locale.screen.misc.currentDevice': 'বৰ্তমানৰ ডিভাইচ',
+  'app.locale.screen.misc.allDevices': 'সকলো ডিভাইচ',
 };
 
 export default asLanguage;

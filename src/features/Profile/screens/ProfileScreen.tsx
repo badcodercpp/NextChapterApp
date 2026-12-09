@@ -23,10 +23,12 @@ import { DrawerParamList } from '@/navigation/Drawer/DrawerParamList';
 import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
 import { TabRoutes } from '@/navigation/Tab/TabRoutes';
 import { RecoveryProgressRoutes } from '@/features/RecoveryProgress/navigation/RecoveryProgressRoutes';
+import { useTranslation } from 'react-i18next';
 
 export function ProfileScreen() {
   const { data: me } = useSelector(selectMe);
   const navigation = useNavigation<ProfileNavigationProp>();
+  const { t } = useTranslation();
   useProfileBootstrap();
 
   const {
@@ -99,10 +101,10 @@ export function ProfileScreen() {
       </View>
       <AppConfirmModal
         visible={showProceedModal}
-        title="Please select Log Out option"
-        message="You can log out from the current device or all devices. Please select an option to proceed."
-        confirmText="Current Device"
-        cancelText="All Devices"
+        title={t('app.locale.screen.misc.pleaseSelectLogOut')}
+        message={t('app.locale.screen.misc.pleaseSelectLogOut.message')}
+        confirmText={t('app.locale.screen.misc.currentDevice')}
+        cancelText={t('app.locale.screen.misc.allDevices')}
         onCancel={logoutAllDevices}
         onConfirm={logoutCurrentDevice}
         onBackdropPress={() => setShowProceedModal(false)}

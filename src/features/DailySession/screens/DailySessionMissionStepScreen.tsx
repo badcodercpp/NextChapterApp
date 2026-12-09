@@ -54,7 +54,7 @@ export function DailySessionMissionStepScreen() {
       <View className="mt-4">
         {!isMissionStarted && !isMissionCompleted && (
           <AppButton
-            title="Start Mission"
+            title={t('app.locale.common.startMission')}
             size="lg"
             fullWidth
             className="mb-0"
@@ -66,7 +66,7 @@ export function DailySessionMissionStepScreen() {
         )}
         {isMissionStarted && (
           <AppButton
-            title="Complete Mission"
+            title={t('app.locale.common.completeMission')}
             size="lg"
             fullWidth
             className="mb-0"
@@ -78,7 +78,7 @@ export function DailySessionMissionStepScreen() {
         )}
         {isMissionCompleted && (
           <AppButton
-            title="Continue"
+            title={t('app.locale.common.continue')}
             size="lg"
             fullWidth
             className="mb-0"
@@ -90,10 +90,10 @@ export function DailySessionMissionStepScreen() {
 
       <AppConfirmModal
         visible={showProceedModal}
-        title="Stay True to Yourself"
-        message="Hard times can make you question who you are. Keep holding on to your values, your identity, and the person you want to become. Even when life feels heavy, don't lose yourself trying to survive it."
-        confirmText="Continue"
-        cancelText="Stay here"
+        title={t('app.locale.common.stayTrueToYourself')}
+        message={t('app.locale.common.stayTrueToYourself.message')}
+        confirmText={t('app.locale.common.continue')}
+        cancelText={t('app.locale.common.stayHere')}
         onCancel={closeProceedModal}
         onConfirm={() => {
           closeProceedModal();

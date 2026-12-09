@@ -1119,6 +1119,32 @@ export const guLanguage = {
     'સપોર્ટનો સંપર્ક કરો અને અમે તમારી વિનંતીમાં મદદ કરીશું.',
   'app.locale.help.billing.tip':
     'ચાર્જ લાગવાથી બચવા માટે રિન્યુઅલના ઓછામાં ઓછા 24 કલાક પહેલાં રદ કરો.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'તમારા માટે બધું તૈયાર કરવામાં આવી રહ્યું છે',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'આમાં થોડો સમય લાગી શકે છે...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'શું તમે ખરેખર આગળ વધવા માંગો છો?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'વધુ સારી સમજ મેળવવા માટે અમે તમને તમારી લાગણી પસંદ કરવાની સલાહ આપીએ છીએ. તમે આ પગલું છોડી દઈને આગળના પગલા પર પણ જઈ શકો છો.',
+  'app.locale.screen.misc.stay': 'રોકાઓ',
+  'app.locale.common.completeMission': 'મિશન પૂર્ણ કરો',
+  'app.locale.common.startMission': 'મિશન શરૂ કરો',
+  'app.locale.common.stayTrueToYourself': 'પોતાના પ્રત્યે સાચા રહો',
+  'app.locale.common.stayTrueToYourself.message':
+    'મુશ્કેલ સમય તમને તમારી ઓળખ વિશે પ્રશ્નો કરવા મજબૂર કરી શકે છે. તમારા મૂલ્યો, તમારી ઓળખ અને તમે જે વ્યક્તિ બનવા માંગો છો તેને મજબૂતીથી પકડી રાખો. જીવન ગમે તેટલું મુશ્કેલ લાગે, તેમાંથી પસાર થતી વખતે તમારી જાતને ગુમાવશો નહીં.',
+  'app.locale.common.stayHere': 'અહીં જ રહો',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'આગળ વધવા માટે કૃપા કરીને આજના પ્રશ્નનો જવાબ આપો.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'અમારા રિકવરી એન્જિનને વધુ સારી રીતે કાર્ય કરવા માટે તમારા બધા પ્રશ્નોના જવાબોની જરૂર છે.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'કૃપા કરીને લૉગ આઉટ કરવાનો વિકલ્પ પસંદ કરો',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'તમે વર્તમાન ડિવાઇસમાંથી અથવા બધા ડિવાઇસમાંથી લૉગ આઉટ કરી શકો છો. આગળ વધવા માટે કૃપા કરીને એક વિકલ્પ પસંદ કરો.',
+  'app.locale.screen.misc.currentDevice': 'વર્તમાન ડિવાઇસ',
+  'app.locale.screen.misc.allDevices': 'બધા ડિવાઇસ',
 };
 
 export default guLanguage;

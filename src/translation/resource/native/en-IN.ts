@@ -1134,6 +1134,26 @@ export const enLanguage = {
   // final catch-all for any missing translations
   'app.locale.screen.misc.settingEverythingUp': 'Setting everything up for you',
   'app.locale.screen.misc.thisMayTakeAWhile': 'This may take a little while...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'Are you sure you want to proceed?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'We suggest you to select your feeling to get better insights. You can also skip this step and proceed to the next step.',
+  'app.locale.screen.misc.stay': 'Stay',
+  'app.locale.common.completeMission': 'Complete Mission',
+  'app.locale.common.startMission': 'Start Mission',
+  'app.locale.common.stayTrueToYourself': 'Stay True to Yourself',
+  'app.locale.common.stayTrueToYourself.message':
+    "Hard times can make you question who you are. Keep holding on to your values, your identity, and the person you want to become. Even when life feels heavy, don't lose yourself trying to survive it.",
+  'app.locale.common.stayHere': 'Stay here',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    "Please answer today's question to proceed.",
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'Our recovery engine needs your answer to all questions to work better.',
+  'app.locale.screen.misc.pleaseSelectLogOut': 'Please select Log Out option',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'You can log out from the current device or all devices. Please select an option to proceed.',
+  'app.locale.screen.misc.currentDevice': 'Current Device',
+  'app.locale.screen.misc.allDevices': 'All Devices',
 };
 
 export default enLanguage;

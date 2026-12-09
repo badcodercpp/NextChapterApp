@@ -1125,6 +1125,31 @@ export const saLanguage = {
     'सहायता-सम्पर्ककेन सह सम्पर्कं करोतु, वयं च भवतः निवेदने साहाय्यं करिष्यामः।',
   'app.locale.help.billing.tip':
     'नवीकरणशुल्कात् रक्षितुं नवीकरणात् न्यूनातिन्यूनं २४ होराः पूर्वं सदस्यतां निरस्तं करोतु।',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp': 'भवतः कृते सर्वं सज्जीक्रियते',
+  'app.locale.screen.misc.thisMayTakeAWhile':
+    'अस्मिन् किञ्चित् समयः लगितुं शक्नोति...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'किं भवान् निश्चयेन अग्रे गन्तुम् इच्छति?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'उत्तमां जानकारीं प्राप्तुं स्वभावनां चयनं कर्तुम् अस्माकं परामर्शः अस्ति। भवान् एतं चरणं त्यक्त्वा अग्रिमं चरणं प्रति अपि गन्तुं शक्नोति।',
+  'app.locale.screen.misc.stay': 'तिष्ठतु',
+  'app.locale.common.completeMission': 'मिशनं सम्पूरयतु',
+  'app.locale.common.startMission': 'मिशनम् आरभताम्',
+  'app.locale.common.stayTrueToYourself': 'स्वस्मै सत्यनिष्ठः भवतु',
+  'app.locale.common.stayTrueToYourself.message':
+    'कठिनाः समयाः भवतः स्वपरिचयं प्रति प्रश्नान् जनयितुं शक्नुवन्ति। स्वमूल्यानि, स्वपरिचयं, तथा च भवन्तं यादृशः व्यक्तिः भवितुम् इच्छति तं दृढतया धारयतु। जीवनं यद्यपि अतीव कठिनं प्रतीयते, तथापि तस्य सामना कुर्वन् स्वात्मानं मा विस्मरतु।',
+  'app.locale.common.stayHere': 'अत्रैव तिष्ठतु',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'अग्रे गन्तुं कृपया अद्यतनस्य प्रश्नस्य उत्तरं ददातु।',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'अस्माकं रिकवरी इञ्जिनस्य उत्तमकार्याय भवतः सर्वेषां प्रश्नानाम् उत्तराणि आवश्यकानि सन्ति।',
+  'app.locale.screen.misc.pleaseSelectLogOut': 'कृपया लॉग् आउट् विकल्पं चिनोतु',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'भवान् वर्तमानयन्त्रात् अथवा सर्वेभ्यः यन्त्रेभ्यः लॉग् आउट् कर्तुं शक्नोति। अग्रे गन्तुं कृपया एकं विकल्पं चिनोतु।',
+  'app.locale.screen.misc.currentDevice': 'वर्तमानं यन्त्रम्',
+  'app.locale.screen.misc.allDevices': 'सर्वाणि यन्त्राणि',
 };
 
 export default saLanguage;

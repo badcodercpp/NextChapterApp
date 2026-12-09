@@ -1189,6 +1189,33 @@ export const taLanguage = {
     'ஆதரவுக் குழுவைத் தொடர்புகொள்ளுங்கள்; உங்கள் கோரிக்கைக்கு நாங்கள் உதவுவோம்.',
   'app.locale.help.billing.tip':
     'அடுத்த கட்டணம் வசூலிக்கப்படுவதைத் தவிர்க்க, புதுப்பிக்கும் தேதிக்கு குறைந்தது 24 மணி நேரத்திற்கு முன்பே ரத்துசெய்யுங்கள்.',
+
+  // final catch-all for any missing translations
+  'app.locale.screen.misc.settingEverythingUp':
+    'உங்களுக்காக அனைத்தும் தயாராகிக் கொண்டிருக்கின்றன',
+  'app.locale.screen.misc.thisMayTakeAWhile': 'இதற்குச் சிறிது நேரம் ஆகலாம்...',
+  'app.locale.screen.misc.areYouSureYouWantToProceed':
+    'நீங்கள் நிச்சயமாகத் தொடர விரும்புகிறீர்களா?',
+  'app.locale.screen.misc.proceedWithoutFeeling':
+    'சிறந்த புரிதலைப் பெற உங்கள் உணர்வைத் தேர்ந்தெடுக்குமாறு பரிந்துரைக்கிறோம். இந்தப் படிநிலையைத் தவிர்த்துவிட்டு அடுத்த படிநிலைக்குச் செல்லவும் முடியும்.',
+  'app.locale.screen.misc.stay': 'இங்கேயே இருங்கள்',
+  'app.locale.common.completeMission': 'பணியை முடிக்கவும்',
+  'app.locale.common.startMission': 'பணியைத் தொடங்கவும்',
+  'app.locale.common.stayTrueToYourself':
+    'உங்களுக்கு நீங்களே உண்மையாக இருங்கள்',
+  'app.locale.common.stayTrueToYourself.message':
+    'கடினமான காலங்கள் நீங்கள் யார் என்பதைக் குறித்து உங்களையே கேள்வி கேட்க வைக்கலாம். உங்கள் மதிப்புகள், உங்கள் அடையாளம், நீங்கள் ஆக விரும்பும் நபர் ஆகியவற்றை உறுதியாகப் பற்றிக்கொள்ளுங்கள். வாழ்க்கை எவ்வளவு கடினமாகத் தோன்றினாலும், அதைச் சமாளிக்க முயற்சிக்கும்போது உங்களை நீங்களே இழந்துவிடாதீர்கள்.',
+  'app.locale.common.stayHere': 'இங்கேயே இருங்கள்',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion':
+    'தொடர, இன்றைய கேள்விக்குப் பதிலளிக்கவும்.',
+  'app.locale.screen.misc.pleaseAnswerTodaysQuestion.message':
+    'எங்கள் மீட்புப் பொறி சிறப்பாகச் செயல்பட உங்கள் அனைத்துக் கேள்விகளுக்கும் நீங்கள் அளிக்கும் பதில்கள் தேவை.',
+  'app.locale.screen.misc.pleaseSelectLogOut':
+    'வெளியேறு விருப்பத்தைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.screen.misc.pleaseSelectLogOut.message':
+    'நீங்கள் தற்போதைய சாதனத்திலிருந்து அல்லது அனைத்து சாதனங்களிலிருந்தும் வெளியேறலாம். தொடர, தயவுசெய்து ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்.',
+  'app.locale.screen.misc.currentDevice': 'தற்போதைய சாதனம்',
+  'app.locale.screen.misc.allDevices': 'அனைத்து சாதனங்கள்',
 };
 
 export default taLanguage;
