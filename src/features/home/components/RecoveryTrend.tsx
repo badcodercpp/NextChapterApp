@@ -1,11 +1,9 @@
-import { AppText } from '@/components';
 import { LineChart } from 'react-native-gifted-charts';
 import { View } from 'react-native';
 import { useResolveClassNames } from 'uniwind';
-import { useTranslation } from 'react-i18next';
 
 interface RecoveryTrendProps {
-  data: number[];
+  data?: number[] | null;
   color?: string;
   width?: number;
   height?: number;
@@ -19,28 +17,36 @@ export function RecoveryTrend({
 }: RecoveryTrendProps) {
   const { color: chartPrimaryColor } = useResolveClassNames('text-primary-v2');
 
-  const { t } = useTranslation();
-
-  const minValue = data.length ? Math.min(...data) : 0;
-  const maxValue = data.length ? Math.max(...data) : 1;
-  const valueRange = maxValue - minValue;
-  const scalePadding = Math.max(valueRange * 0.2, 1);
   const chartColor = chartPrimaryColor?.toString() ?? color;
 
-  if (!data.length) {
+  const chartData = (data ?? []).filter(Number.isFinite);
+
+  if (!chartData.length) {
     return (
-      <View className="flex items-center justify-center">
-        <AppText className="text-xs text-center text-text-muted-v2">
-          {t('app.locale.screen.misc.yourProgressWillAppearHere')}
-        </AppText>
+      <View style={{ width, height }} className="items-center justify-center">
+        <View
+          // eslint-disable-next-line react-native/no-inline-styles
+          style={{
+            width: '100%',
+            height: 2,
+            backgroundColor: chartColor,
+            opacity: 0.3,
+            borderRadius: 2,
+          }}
+        />
       </View>
     );
   }
 
+  const minValue = Math.min(...chartData);
+  const maxValue = Math.max(...chartData);
+  const valueRange = Math.max(maxValue - minValue, 2);
+  const scalePadding = Math.max(valueRange * 0.2, 1);
+
   return (
-    <View>
+    <View style={{ width, height }}>
       <LineChart
-        data={data.map(value => ({ value }))}
+        data={chartData.map(value => ({ value }))}
         width={width}
         height={height}
         color={chartColor}
@@ -54,9 +60,9 @@ export function RecoveryTrend({
         initialSpacing={0}
         endSpacing={0}
         yAxisOffset={minValue - scalePadding}
-        maxValue={Math.max(valueRange + scalePadding * 2, 2)}
+        maxValue={valueRange + scalePadding * 2}
         noOfSections={3}
-        spacing={width / Math.max(data.length - 1, 1)}
+        spacing={width / Math.max(chartData.length - 1, 1)}
         startFillColor={chartColor}
         endFillColor={chartColor}
         startOpacity={0.28}

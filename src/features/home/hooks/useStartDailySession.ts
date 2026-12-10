@@ -4,11 +4,11 @@ import { ActiveDailySessionQuery } from '@/__generated__/graphql';
 import { TabRoutes } from '@/navigation/Tab/TabRoutes';
 import { selectActiveDailySession } from '@/state/selectors';
 import { useActiveSessionStepNavigation } from '@/features/DailySession/hooks/useActiveSessionStepNavigation';
+import { useCardAccess } from '@/components/foundation/AppCard/CardAccess';
 import { useHomeBootstrapQueries } from './useHomeBootstrapQueries';
 import { useSelector } from 'react-redux';
 import { useTabNavigation } from '@/navigation/Tab/hooks/useTabNavigation';
 import { useUserAccess } from '@/hooks';
-import { useCardAccess } from '@/components/foundation/AppCard/CardAccess';
 
 export const useStartDailySession = () => {
   const [dailySessionMetadataProcessing, setDailySessionMetadataProcessing] =
@@ -64,8 +64,26 @@ export const useStartDailySession = () => {
 
       // session created or resumed successfully now can safely navigate
 
-      navigation.navigate(TabRoutes.DailySessionTab, {
-        screen: nextStepScreenName,
+      // navigation.navigate(TabRoutes.DailySessionTab, {
+      //   screen: nextStepScreenName,
+      // });
+
+      // using reset to avoid going back to home screen on back press from daily session
+      navigation.reset({
+        index: 0,
+        routes: [
+          {
+            name: TabRoutes.DailySessionTab,
+            state: {
+              index: 0,
+              routes: [
+                {
+                  name: nextStepScreenName,
+                },
+              ],
+            },
+          },
+        ],
       });
     } catch (error) {
       console.log(error);
