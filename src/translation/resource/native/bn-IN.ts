@@ -1162,6 +1162,40 @@ export const bnLanguage = {
     'আপনি বর্তমান ডিভাইস থেকে অথবা সমস্ত ডিভাইস থেকে লগ আউট করতে পারেন। এগিয়ে যেতে অনুগ্রহ করে একটি বিকল্প নির্বাচন করুন।',
   'app.locale.screen.misc.currentDevice': 'বর্তমান ডিভাইস',
   'app.locale.screen.misc.allDevices': 'সমস্ত ডিভাইস',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'এখন ভাবুন',
+  'app.locale.screen.recoveryInsights.loading': 'অগ্রগতি লোড হচ্ছে...',
+  'app.locale.screen.recoveryInsights.error':
+    'অগ্রগতি লোড করা যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'আজ বা গতকালসহ, সম্পূর্ণ সেশন থাকা টানা দিনগুলো।',
+  'app.locale.screen.recoveryInsights.summary': 'কার্যকলাপের সারাংশ',
+  'app.locale.screen.recoveryInsights.last7Days': 'গত 7 দিন',
+  'app.locale.screen.recoveryInsights.last30Days': 'গত 30 দিন',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'সম্পূর্ণ সেশন',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'সম্পূর্ণ মিশন',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'সম্পূর্ণ সেশনে প্রতিফলন',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} এর মধ্যে {{unlocked}} আনলক',
+  'app.locale.screen.recoveryInsights.unlocked': 'আনলক',
+  'app.locale.screen.recoveryInsights.locked': 'লক করা',
+  'app.locale.screen.recoveryInsights.showAll': 'সব অর্জন দেখুন',
+  'app.locale.screen.recoveryInsights.showFewer': 'কম অর্জন দেখুন',
+  'app.locale.screen.recoveryInsights.sessions':
+    'সম্পূর্ণ সেশন: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'সম্পূর্ণ মিশন: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'সম্পূর্ণ সেশনে প্রতিফলন: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'মিশন সম্পন্ন',
+  'app.locale.screen.recoveryInsights.noMoods': 'এই সপ্তাহে কোনো মুড রেকর্ড করা হয়নি।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'আপনার অর্জনগুলো এখানে দেখাবে।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'পরবর্তী সেশন মাইলস্টোন',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'সব সেশন মাইলস্টোন আনলক হয়েছে।',
 };
 
 export default bnLanguage;

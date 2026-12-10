@@ -1176,6 +1176,39 @@ export const knLanguage = {
     'ನೀವು ಪ್ರಸ್ತುತ ಸಾಧನದಿಂದ ಅಥವಾ ಎಲ್ಲಾ ಸಾಧನಗಳಿಂದ ಲಾಗ್ ಔಟ್ ಮಾಡಬಹುದು. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು ಒಂದು ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ.',
   'app.locale.screen.misc.currentDevice': 'ಪ್ರಸ್ತುತ ಸಾಧನ',
   'app.locale.screen.misc.allDevices': 'ಎಲ್ಲಾ ಸಾಧನಗಳು',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'ಪ್ರಗತಿ ಲೋಡ್ ಆಗುತ್ತಿದೆ...',
+  'app.locale.screen.recoveryInsights.error':
+    'ಪ್ರಗತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'ಇಂದು ಅಥವಾ ನಿನ್ನೆ ಸೇರಿ, ಪೂರ್ಣಗೊಂಡ ಸತ್ರಗಳ ನಿರಂತರ ದಿನಗಳು.',
+  'app.locale.screen.recoveryInsights.summary': 'ಚಟುವಟಿಕೆ ಸಾರಾಂಶ',
+  'app.locale.screen.recoveryInsights.last7Days': 'ಕಳೆದ 7 ದಿನಗಳು',
+  'app.locale.screen.recoveryInsights.last30Days': 'ಕಳೆದ 30 ದಿನಗಳು',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'ಪೂರ್ಣಗೊಂಡ ಸತ್ರಗಳು',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'ಪೂರ್ಣಗೊಂಡ ಮಿಷನ್‌ಗಳು',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'ಪೂರ್ಣಗೊಂಡ ಸತ್ರಗಳಲ್ಲಿನ ಪ್ರತಿಬಿಂಬಗಳು',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}}ರಲ್ಲಿ {{unlocked}} ಅನ್ಲಾಕ್',
+  'app.locale.screen.recoveryInsights.unlocked': 'ಅನ್ಲಾಕ್',
+  'app.locale.screen.recoveryInsights.locked': 'ಲಾಕ್',
+  'app.locale.screen.recoveryInsights.showAll': 'ಎಲ್ಲಾ ಸಾಧನೆಗಳನ್ನು ತೋರಿಸಿ',
+  'app.locale.screen.recoveryInsights.showFewer': 'ಕಡಿಮೆ ಸಾಧನೆಗಳನ್ನು ತೋರಿಸಿ',
+  'app.locale.screen.recoveryInsights.sessions':
+    'ಪೂರ್ಣಗೊಂಡ ಸತ್ರಗಳು: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'ಪೂರ್ಣಗೊಂಡ ಮಿಷನ್‌ಗಳು: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'ಪೂರ್ಣಗೊಂಡ ಸತ್ರಗಳಲ್ಲಿನ ಪ್ರತಿಬಿಂಬಗಳು: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'ಮಿಷನ್‌ಗಳು ಪೂರ್ಣಗೊಂಡಿವೆ',
+  'app.locale.screen.recoveryInsights.noMoods': 'ಈ ವಾರ ಯಾವುದೇ ಮೂಡ್ ದಾಖಲಾಗಿಲ್ಲ.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'ನಿಮ್ಮ ಸಾಧನೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'ಮುಂದಿನ ಸತ್ರ ಮೈಲ್ಸ್ಟೋನ್',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'ಎಲ್ಲಾ ಸತ್ರ ಮೈಲ್ಸ್ಟೋನ್‌ಗಳು ಅನ್ಲಾಕ್ ಆಗಿವೆ.',
 };
 
 export default knLanguage;

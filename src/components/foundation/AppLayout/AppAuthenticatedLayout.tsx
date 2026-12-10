@@ -8,6 +8,7 @@ interface AppAuthenticatedLayoutProps {
   noBottomPadding?: boolean;
   withoutScrollView?: boolean;
   backgroundClassName?: string;
+  keyboard?: boolean;
 }
 
 export function AppAuthenticatedLayout({
@@ -15,6 +16,7 @@ export function AppAuthenticatedLayout({
   noBottomPadding,
   withoutScrollView,
   backgroundClassName = 'bg-background',
+  keyboard = true,
 }: AppAuthenticatedLayoutProps) {
   return (
     <AppScreen
@@ -23,6 +25,7 @@ export function AppAuthenticatedLayout({
       className={`flex-1 ${backgroundClassName}`}
       contentClassName={`flex-1 ${backgroundClassName}`}
       safeArea={false}
+      keyboard={keyboard}
     >
       {withoutScrollView ? (
         <View className="flex-1 px-4">

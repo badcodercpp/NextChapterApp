@@ -1145,6 +1145,40 @@ export const guLanguage = {
     'તમે વર્તમાન ડિવાઇસમાંથી અથવા બધા ડિવાઇસમાંથી લૉગ આઉટ કરી શકો છો. આગળ વધવા માટે કૃપા કરીને એક વિકલ્પ પસંદ કરો.',
   'app.locale.screen.misc.currentDevice': 'વર્તમાન ડિવાઇસ',
   'app.locale.screen.misc.allDevices': 'બધા ડિવાઇસ',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'હવે વિચાર કરો',
+  'app.locale.screen.recoveryInsights.loading': 'પ્રગતિ લોડ થઈ રહી છે...',
+  'app.locale.screen.recoveryInsights.error':
+    'પ્રગતિ લોડ થઈ શકી નથી. કૃપા કરીને પછી ફરી પ્રયાસ કરો.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'આજે અથવા કાલ સહિત, પૂર્ણ થયેલા સત્રોના સતત દિવસો.',
+  'app.locale.screen.recoveryInsights.summary': 'પ્રવૃત્તિ સારાંશ',
+  'app.locale.screen.recoveryInsights.last7Days': 'છેલ્લા 7 દિવસ',
+  'app.locale.screen.recoveryInsights.last30Days': 'છેલ્લા 30 દિવસ',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'પૂર્ણ થયેલ સત્રો',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'પૂર્ણ થયેલ મિશન',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'પૂર્ણ થયેલ સત્રોમાં પ્રતિબિંબો',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} માંથી {{unlocked}} અનલોક',
+  'app.locale.screen.recoveryInsights.unlocked': 'અનલોક',
+  'app.locale.screen.recoveryInsights.locked': 'લોક',
+  'app.locale.screen.recoveryInsights.showAll': 'બધી સિદ્ધિઓ બતાવો',
+  'app.locale.screen.recoveryInsights.showFewer': 'ઓછી સિદ્ધિઓ બતાવો',
+  'app.locale.screen.recoveryInsights.sessions':
+    'પૂર્ણ થયેલ સત્રો: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'પૂર્ણ થયેલ મિશન: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'પૂર્ણ થયેલ સત્રોમાં પ્રતિબિંબો: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'મિશન પૂર્ણ',
+  'app.locale.screen.recoveryInsights.noMoods': 'આ અઠવાડિયામાં કોઈ મૂડ નોંધાયો નથી.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'તમારી સિદ્ધિઓ અહીં દેખાશે.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'આગલું સત્ર માઇલસ્ટોન',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'બધા સત્ર માઇલસ્ટોન અનલોક થયા છે.',
 };
 
 export default guLanguage;

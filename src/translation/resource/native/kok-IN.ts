@@ -1144,6 +1144,40 @@ export const kokLanguage = {
     'तुमी सद्याच्या डिव्हायसांतल्यान वा सगळ्या डिव्हायसांतल्यान लॉग आउट करूंक शकतात. फुडें वचपाक कृपया एक पर्याय निवडात.',
   'app.locale.screen.misc.currentDevice': 'सद्याचें डिव्हायस',
   'app.locale.screen.misc.allDevices': 'सगळे डिव्हायस',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'आता चिंतन करात',
+  'app.locale.screen.recoveryInsights.loading': 'प्रगती लोड जाता...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगती लोड करूंक जमना. कृपया उपरांत परत प्रयत्न करात.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आयज वा काल धरून, पुराय जालेले सत्रांचे सलग दीस.',
+  'app.locale.screen.recoveryInsights.summary': 'क्रियाकलाप सारांश',
+  'app.locale.screen.recoveryInsights.last7Days': 'फाटले 7 दीस',
+  'app.locale.screen.recoveryInsights.last30Days': 'फाटले 30 दीस',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पुराय जालेले सत्र',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पुराय जालेल्यो मोहिमा',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पुराय जालेल्या सत्रांत चिंतन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} पयकी {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सगळी सिद्धी दाखयात',
+  'app.locale.screen.recoveryInsights.showFewer': 'कामी सिद्धी दाखयात',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पुराय जालेले सत्र: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पुराय जालेल्यो मोहिमा: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पुराय जालेल्या सत्रांत चिंतन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मोहिमा पुराय जाल्या',
+  'app.locale.screen.recoveryInsights.noMoods': 'ह्या आठवड्यांत कोणूच मूड नोंद जावंक ना.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'तुमची सिद्धी हांगा दिसतली.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'फुडील सत्र मैलाचा दगड',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सगळी सत्र मैलाचे दगड अनलॉक जाल्यात.',
 };
 
 export default kokLanguage;

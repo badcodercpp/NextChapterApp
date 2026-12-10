@@ -1216,6 +1216,39 @@ export const taLanguage = {
     'நீங்கள் தற்போதைய சாதனத்திலிருந்து அல்லது அனைத்து சாதனங்களிலிருந்தும் வெளியேறலாம். தொடர, தயவுசெய்து ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்.',
   'app.locale.screen.misc.currentDevice': 'தற்போதைய சாதனம்',
   'app.locale.screen.misc.allDevices': 'அனைத்து சாதனங்கள்',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'முன்னேற்றம் ஏற்றப்படுகிறது...',
+  'app.locale.screen.recoveryInsights.error':
+    'முன்னேற்றத்தை ஏற்ற முடியவில்லை. தயவுசெய்து பிறகு மீண்டும் முயற்சிக்கவும்.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'இன்று அல்லது நேற்று உட்பட, முடிக்கப்பட்ட அமர்வுகள் கொண்ட தொடர்ச்சியான நாட்கள்.',
+  'app.locale.screen.recoveryInsights.summary': 'செயல்பாட்டு சுருக்கம்',
+  'app.locale.screen.recoveryInsights.last7Days': 'கடந்த 7 நாட்கள்',
+  'app.locale.screen.recoveryInsights.last30Days': 'கடந்த 30 நாட்கள்',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'முடிக்கப்பட்ட அமர்வுகள்',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'முடிக்கப்பட்ட மிஷன்கள்',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'முடிக்கப்பட்ட அமர்வுகளில் பிரதிபலிப்புகள்',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} இல் {{unlocked}} திறக்கப்பட்டது',
+  'app.locale.screen.recoveryInsights.unlocked': 'திறக்கப்பட்டது',
+  'app.locale.screen.recoveryInsights.locked': 'பூட்டப்பட்டது',
+  'app.locale.screen.recoveryInsights.showAll': 'அனைத்து சாதனைகளையும் காண்பி',
+  'app.locale.screen.recoveryInsights.showFewer': 'குறைவான சாதனைகளைக் காண்பி',
+  'app.locale.screen.recoveryInsights.sessions':
+    'முடிக்கப்பட்ட அமர்வுகள்: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'முடிக்கப்பட்ட மிஷன்கள்: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'முடிக்கப்பட்ட அமர்வுகளில் பிரதிபலிப்புகள்: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'மிஷன்கள் முடிந்தது',
+  'app.locale.screen.recoveryInsights.noMoods': 'இந்த வாரம் எந்த மனநிலையும் பதிவு செய்யப்படவில்லை.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'உங்கள் சாதனைகள் இங்கே தோன்றும்.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'அடுத்த அமர்வு மைல்கல்',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'அனைத்து அமர்வு மைல்கற்களும் திறக்கப்பட்டுள்ளன.',
 };
 
 export default taLanguage;

@@ -12,7 +12,8 @@ export function LandingScreen() {
     <AppScreen
       scroll
       safeArea={false}
-      safeBottom={false}
+      safeBottom={true}
+      keyboard={true}
       className="bg-background-v2"
       contentClassName="grow bg-background-v2"
     >

@@ -11,7 +11,7 @@ export function LandingCTA() {
   const { t } = useTranslation();
 
   return (
-    <View className="mt-32 items-center px-6 pb-14">
+    <View className="mt-32 items-center px-6 pb-1">
       <AppPressable
         accessibilityRole="button"
         accessibilityLabel="Begin Your Journey"

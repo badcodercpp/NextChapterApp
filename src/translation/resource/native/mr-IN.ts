@@ -1140,6 +1140,40 @@ export const mrLanguage = {
     'तुम्ही सध्याच्या डिव्हाइसवरून किंवा सर्व डिव्हाइसेसवरून लॉग आउट करू शकता. पुढे जाण्यासाठी कृपया एक पर्याय निवडा.',
   'app.locale.screen.misc.currentDevice': 'सध्याचे डिव्हाइस',
   'app.locale.screen.misc.allDevices': 'सर्व डिव्हाइसेस',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'आता चिंतन करा',
+  'app.locale.screen.recoveryInsights.loading': 'प्रगती लोड होत आहे...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगती लोड करता आली नाही. कृपया नंतर पुन्हा प्रयत्न करा.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आज किंवा कालसह, पूर्ण सत्रांचे सलग दिवस.',
+  'app.locale.screen.recoveryInsights.summary': 'क्रियाकलाप सारांश',
+  'app.locale.screen.recoveryInsights.last7Days': 'मागील 7 दिवस',
+  'app.locale.screen.recoveryInsights.last30Days': 'मागील 30 दिवस',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूर्ण सत्रे',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूर्ण मोहिमा',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूर्ण सत्रांतील चिंतन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} पैकी {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सर्व उपलब्धी दाखवा',
+  'app.locale.screen.recoveryInsights.showFewer': 'कमी उपलब्धी दाखवा',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूर्ण सत्रे: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूर्ण मोहिमा: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूर्ण सत्रांतील चिंतन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मोहिमा पूर्ण',
+  'app.locale.screen.recoveryInsights.noMoods': 'या आठवड्यात कोणतेही मूड नोंदलेले नाहीत।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'तुमच्या उपलब्धी येथे दिसतील।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'पुढील सत्र मैलाचा दगड',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सर्व सत्र मैलाचे दगड अनलॉक झाले आहेत।',
 };
 
 export default mrLanguage;

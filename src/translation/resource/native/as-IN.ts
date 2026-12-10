@@ -1157,6 +1157,42 @@ export const asLanguage = {
     'আপুনি বৰ্তমানৰ ডিভাইচৰ পৰা অথবা সকলো ডিভাইচৰ পৰা লগ আউট কৰিব পাৰে। আগবাঢ়িবলৈ অনুগ্ৰহ কৰি এটা বিকল্প বাছনি কৰক।',
   'app.locale.screen.misc.currentDevice': 'বৰ্তমানৰ ডিভাইচ',
   'app.locale.screen.misc.allDevices': 'সকলো ডিভাইচ',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'এতিয়াই চিন্তা কৰক',
+  'app.locale.screen.recoveryInsights.loading': 'অগ্ৰগতি লোড হৈ আছে...',
+  'app.locale.screen.recoveryInsights.error':
+    'অগ্ৰগতি লোড কৰিব পৰা নগল। অনুগ্ৰহ কৰি পাছত পুনৰ চেষ্টা কৰক।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'আজিৰ দিন বা কালি সহ সম্পূর্ণ সেশ্যন থকা একেৰাহে দিনসমূহ।',
+  'app.locale.screen.recoveryInsights.summary': 'কাৰ্যকলাপৰ সাৰাংশ',
+  'app.locale.screen.recoveryInsights.last7Days': 'গত 7 দিন',
+  'app.locale.screen.recoveryInsights.last30Days': 'গত 30 দিন',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'সম্পূর্ণ সেশ্যন',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'সম্পূর্ণ মিশ্যন',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'সম্পূর্ণ সেশ্যনত প্ৰতিফলন',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}}ৰ ভিতৰত {{unlocked}} আনলক',
+  'app.locale.screen.recoveryInsights.unlocked': 'আনলক',
+  'app.locale.screen.recoveryInsights.locked': 'লক',
+  'app.locale.screen.recoveryInsights.showAll': 'সকলো সফলতা দেখুৱাওক',
+  'app.locale.screen.recoveryInsights.showFewer': 'কম সফলতা দেখুৱাওক',
+  'app.locale.screen.recoveryInsights.sessions':
+    'সম্পূর্ণ সেশ্যন: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'সম্পূর্ণ মিশ্যন: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'সম্পূর্ণ সেশ্যনত প্ৰতিফলন: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'মিশ্যন সম্পূর্ণ',
+  'app.locale.screen.recoveryInsights.noMoods': 'এই সপ্তাহত কোনো মুড নথিভুক্ত হোৱা নাই।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'আপোনাৰ সফলতাসমূহ ইয়াত দেখাব।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'পৰৱৰ্তী সেশ্যন মাইলষ্টোন',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'সকলো সেশ্যন মাইলষ্টোন আনলক কৰা হৈছে।',
+  'app.locale.toast.somethingWentWrongPleaseTryAgain':
+    'কিবা ভুল হৈছে, অনুগ্ৰহ কৰি পাছত পুনৰ চেষ্টা কৰক',
 };
 
 export default asLanguage;

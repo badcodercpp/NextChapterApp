@@ -1,4 +1,3 @@
-import { Platform, View } from 'react-native';
 import {
   SafeAreaView,
   useSafeAreaInsets,
@@ -9,6 +8,7 @@ import { AppScreenProps } from './types';
 import { KeyboardAvoidingView } from 'react-native-keyboard-controller';
 import React from 'react';
 import { TAB_BAR_HEIGHT } from '@/navigation/constants';
+import { View } from 'react-native';
 import { cn } from '@/utils';
 
 export function AppScreen({
@@ -62,7 +62,8 @@ export function AppScreen({
   return (
     <KeyboardAvoidingView
       className="flex-1"
-      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+      behavior="padding"
+      keyboardVerticalOffset={16}
     >
       {screen}
     </KeyboardAvoidingView>

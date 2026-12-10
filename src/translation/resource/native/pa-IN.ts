@@ -1152,6 +1152,39 @@ export const paLanguage = {
     'ਤੁਸੀਂ ਮੌਜੂਦਾ ਡਿਵਾਈਸ ਜਾਂ ਸਾਰੇ ਡਿਵਾਈਸਾਂ ਤੋਂ ਲੌਗ ਆਉਟ ਕਰ ਸਕਦੇ ਹੋ। ਅੱਗੇ ਵਧਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਿਕਲਪ ਚੁਣੋ।',
   'app.locale.screen.misc.currentDevice': 'ਮੌਜੂਦਾ ਡਿਵਾਈਸ',
   'app.locale.screen.misc.allDevices': 'ਸਾਰੇ ਡਿਵਾਈਸ',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'ਪ੍ਰਗਤੀ ਲੋਡ ਹੋ ਰਹੀ ਹੈ...',
+  'app.locale.screen.recoveryInsights.error':
+    'ਪ੍ਰਗਤੀ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ। ਕਿਰਪਾ ਕਰਕੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'ਅੱਜ ਜਾਂ ਕੱਲ੍ਹ ਸਮੇਤ, ਪੂਰੇ ਕੀਤੇ ਸੈਸ਼ਨਾਂ ਵਾਲੇ ਲਗਾਤਾਰ ਦਿਨ।',
+  'app.locale.screen.recoveryInsights.summary': 'ਗਤੀਵਿਧੀ ਸੰਖੇਪ',
+  'app.locale.screen.recoveryInsights.last7Days': 'ਪਿਛਲੇ 7 ਦਿਨ',
+  'app.locale.screen.recoveryInsights.last30Days': 'ਪਿਛਲੇ 30 ਦਿਨ',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'ਪੂਰੇ ਕੀਤੇ ਸੈਸ਼ਨ',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'ਪੂਰੇ ਕੀਤੇ ਮਿਸ਼ਨ',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'ਪੂਰੇ ਕੀਤੇ ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਮਨਨ',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} ਵਿੱਚੋਂ {{unlocked}} ਅਨਲਾਕ',
+  'app.locale.screen.recoveryInsights.unlocked': 'ਅਨਲਾਕ',
+  'app.locale.screen.recoveryInsights.locked': 'ਲਾਕ',
+  'app.locale.screen.recoveryInsights.showAll': 'ਸਾਰੀਆਂ ਉਪਲਬਧੀਆਂ ਵੇਖੋ',
+  'app.locale.screen.recoveryInsights.showFewer': 'ਘੱਟ ਉਪਲਬਧੀਆਂ ਵੇਖੋ',
+  'app.locale.screen.recoveryInsights.sessions':
+    'ਪੂਰੇ ਕੀਤੇ ਸੈਸ਼ਨ: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'ਪੂਰੇ ਕੀਤੇ ਮਿਸ਼ਨ: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'ਪੂਰੇ ਕੀਤੇ ਸੈਸ਼ਨਾਂ ਵਿੱਚ ਮਨਨ: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'ਮਿਸ਼ਨ ਪੂਰੇ ਹੋਏ',
+  'app.locale.screen.recoveryInsights.noMoods': 'ਇਸ ਹਫ਼ਤੇ ਕੋਈ ਮੂਡ ਦਰਜ ਨਹੀਂ ਹੋਇਆ।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'ਤੁਹਾਡੀਆਂ ਉਪਲਬਧੀਆਂ ਇੱਥੇ ਦਿਖਣਗੀਆਂ।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'ਅਗਲਾ ਸੈਸ਼ਨ ਮਾਈਲਸਟੋਨ',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'ਸਾਰੇ ਸੈਸ਼ਨ ਮਾਈਲਸਟੋਨ ਅਨਲਾਕ ਹੋ ਗਏ ਹਨ।',
 };
 
 export default paLanguage;

@@ -1123,6 +1123,39 @@ export const maiLanguage = {
     'अहाँ वर्तमान डिवाइस वा सभ डिवाइस सँ लॉग आउट कऽ सकैत छी। आगाँ बढ़बाक लेल कृपया एकटा विकल्प चुनू।',
   'app.locale.screen.misc.currentDevice': 'वर्तमान डिवाइस',
   'app.locale.screen.misc.allDevices': 'सभ डिवाइस',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'प्रगति लोड भ रहल अछि...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगति लोड नहि भ सकल। कृपया बादमे फेर प्रयास करू।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आइ वा काल्हि सहित, पूरा कयल सत्रसभक लगातार दिन।',
+  'app.locale.screen.recoveryInsights.summary': 'गतिविधि सारांश',
+  'app.locale.screen.recoveryInsights.last7Days': 'पछिला 7 दिन',
+  'app.locale.screen.recoveryInsights.last30Days': 'पछिला 30 दिन',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूरा कयल सत्र',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूरा कयल मिशन',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूरा कयल सत्रमे चिंतन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} मे सँ {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सभ उपलब्धि देखाउ',
+  'app.locale.screen.recoveryInsights.showFewer': 'कम उपलब्धि देखाउ',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूरा कयल सत्र: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूरा कयल मिशन: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूरा कयल सत्रमे चिंतन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मिशन पूरा भेल',
+  'app.locale.screen.recoveryInsights.noMoods': 'एहि सप्ताह कोनो मूड दर्ज नहि भेल।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'अहाँक उपलब्धिसभ एतय देखाएत।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'अगिला सत्र माइलस्टोन',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सभ सत्र माइलस्टोन अनलॉक भ गेल अछि।',
 };
 
 export default maiLanguage;

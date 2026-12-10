@@ -1,6 +1,26 @@
 @import 'tailwindcss';
 @import 'uniwind';
 
+@utility font-normal {
+  font-family: 'PlusJakartaSans-Regular';
+}
+
+@utility font-medium {
+  font-family: 'PlusJakartaSans-Medium';
+}
+
+@utility font-semibold {
+  font-family: 'PlusJakartaSans-SemiBold';
+}
+
+@utility font-bold {
+  font-family: 'PlusJakartaSans-Bold';
+}
+
+@utility font-extrabold {
+  font-family: 'PlusJakartaSans-ExtraBold';
+}
+
 /* 1. Global design tokens shared by ALL themes */
 @theme {
   /* Spacing */
@@ -51,6 +71,12 @@
 
   /* Font Families */
   --font-sans: 'PlusJakartaSans-Regular';
+
+  --font-jakarta: 'PlusJakartaSans-Regular';
+  --font-jakarta-medium: 'PlusJakartaSans-Medium';
+  --font-jakarta-semibold: 'PlusJakartaSans-SemiBold';
+  --font-jakarta-bold: 'PlusJakartaSans-Bold';
+  --font-jakarta-extra-bold: 'PlusJakartaSans-ExtraBold';
 }
 
 @utility shadow-sm {

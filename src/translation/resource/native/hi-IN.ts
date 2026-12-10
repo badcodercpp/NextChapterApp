@@ -1146,6 +1146,40 @@ export const hiLanguage = {
     'आप मौजूदा डिवाइस या सभी डिवाइस से लॉग आउट कर सकते हैं। आगे बढ़ने के लिए कृपया एक विकल्प चुनें।',
   'app.locale.screen.misc.currentDevice': 'वर्तमान डिवाइस',
   'app.locale.screen.misc.allDevices': 'सभी डिवाइस',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.home.todayFocus.reflectNow': 'अभी मनन करें',
+  'app.locale.screen.recoveryInsights.loading': 'प्रगति लोड हो रही है...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगति लोड नहीं हो सकी। कृपया बाद में फिर प्रयास करें।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आज या कल सहित, पूर्ण सत्र वाले लगातार दिन।',
+  'app.locale.screen.recoveryInsights.summary': 'गतिविधि सारांश',
+  'app.locale.screen.recoveryInsights.last7Days': 'पिछले 7 दिन',
+  'app.locale.screen.recoveryInsights.last30Days': 'पिछले 30 दिन',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूर्ण सत्र',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूर्ण मिशन',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूर्ण सत्रों में चिंतन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} में से {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सभी उपलब्धियां दिखाएं',
+  'app.locale.screen.recoveryInsights.showFewer': 'कम उपलब्धियां दिखाएं',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूर्ण सत्र: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूर्ण मिशन: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूर्ण सत्रों में चिंतन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मिशन पूरे हुए',
+  'app.locale.screen.recoveryInsights.noMoods': 'इस सप्ताह कोई मूड दर्ज नहीं हुआ।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'आपकी उपलब्धियां यहां दिखाई देंगी।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'अगला सत्र माइलस्टोन',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सभी सत्र माइलस्टोन अनलॉक हो गए हैं।',
 };
 
 export default hiLanguage;

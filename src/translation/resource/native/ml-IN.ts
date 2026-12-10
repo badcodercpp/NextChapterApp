@@ -1199,6 +1199,39 @@ export const mlLanguage = {
     'നിലവിലെ ഉപകരണത്തിൽ നിന്നോ എല്ലാ ഉപകരണങ്ങളിൽ നിന്നോ നിങ്ങൾക്ക് ലോഗ് ഔട്ട് ചെയ്യാം. മുന്നോട്ട് പോകാൻ ദയവായി ഒരു ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക.',
   'app.locale.screen.misc.currentDevice': 'നിലവിലെ ഉപകരണം',
   'app.locale.screen.misc.allDevices': 'എല്ലാ ഉപകരണങ്ങളും',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'പുരോഗതി ലോഡ് ചെയ്യുന്നു...',
+  'app.locale.screen.recoveryInsights.error':
+    'പുരോഗതി ലോഡ് ചെയ്യാനായില്ല. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'ഇന്ന് അല്ലെങ്കിൽ ഇന്നലെ ഉൾപ്പെടെ, പൂർത്തിയായ സെഷനുകളുള്ള തുടർച്ചയായ ദിവസങ്ങൾ.',
+  'app.locale.screen.recoveryInsights.summary': 'പ്രവർത്തനങ്ങളുടെ സംഗ്രഹം',
+  'app.locale.screen.recoveryInsights.last7Days': 'കഴിഞ്ഞ 7 ദിവസം',
+  'app.locale.screen.recoveryInsights.last30Days': 'കഴിഞ്ഞ 30 ദിവസം',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'പൂർത്തിയായ സെഷനുകൾ',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'പൂർത്തിയായ മിഷനുകൾ',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'പൂർത്തിയായ സെഷനുകളിലെ പ്രതിഫലനങ്ങൾ',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} ൽ {{unlocked}} അൺലോക്ക് ചെയ്തു',
+  'app.locale.screen.recoveryInsights.unlocked': 'അൺലോക്ക് ചെയ്തു',
+  'app.locale.screen.recoveryInsights.locked': 'ലോക്ക് ചെയ്തു',
+  'app.locale.screen.recoveryInsights.showAll': 'എല്ലാ നേട്ടങ്ങളും കാണിക്കുക',
+  'app.locale.screen.recoveryInsights.showFewer': 'കുറച്ച് നേട്ടങ്ങൾ കാണിക്കുക',
+  'app.locale.screen.recoveryInsights.sessions':
+    'പൂർത്തിയായ സെഷനുകൾ: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'പൂർത്തിയായ മിഷനുകൾ: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'പൂർത്തിയായ സെഷനുകളിലെ പ്രതിഫലനങ്ങൾ: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'മിഷനുകൾ പൂർത്തിയായി',
+  'app.locale.screen.recoveryInsights.noMoods': 'ഈ ആഴ്ച ഒരു മൂഡും രേഖപ്പെടുത്തിയിട്ടില്ല.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'നിങ്ങളുടെ നേട്ടങ്ങൾ ഇവിടെ കാണിക്കും.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'അടുത്ത സെഷൻ മൈൽസ്റ്റോൺ',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'എല്ലാ സെഷൻ മൈൽസ്റ്റോണുകളും അൺലോക്ക് ചെയ്തു.',
 };
 
 export default mlLanguage;

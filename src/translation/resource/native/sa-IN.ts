@@ -1150,6 +1150,39 @@ export const saLanguage = {
     'भवान् वर्तमानयन्त्रात् अथवा सर्वेभ्यः यन्त्रेभ्यः लॉग् आउट् कर्तुं शक्नोति। अग्रे गन्तुं कृपया एकं विकल्पं चिनोतु।',
   'app.locale.screen.misc.currentDevice': 'वर्तमानं यन्त्रम्',
   'app.locale.screen.misc.allDevices': 'सर्वाणि यन्त्राणि',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'प्रगतिः सञ्चीयते...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगतिः आदातुं न शक्यते। कृपया पश्चात् पुनः प्रयतध्वम्।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'अद्य वा ह्यः सहित, पूर्णसत्रयुक्ताः अनुवर्तिनः दिवसाः।',
+  'app.locale.screen.recoveryInsights.summary': 'क्रियासारांशः',
+  'app.locale.screen.recoveryInsights.last7Days': 'गत 7 दिवसाः',
+  'app.locale.screen.recoveryInsights.last30Days': 'गत 30 दिवसाः',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूर्णसत्राणि',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूर्णमिशनानि',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूर्णसत्रेषु चिन्तनानि',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} मध्ये {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सर्वाः सिद्धयः दर्शयतु',
+  'app.locale.screen.recoveryInsights.showFewer': 'अल्पाः सिद्धयः दर्शयतु',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूर्णसत्राणि: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूर्णमिशनानि: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूर्णसत्रेषु चिन्तनानि: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मिशनानि पूर्णानि',
+  'app.locale.screen.recoveryInsights.noMoods': 'अस्मिन् सप्ताहे कश्चन मूड् न लिपिबद्धः।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'भवतः सिद्धयः अत्र दृश्यन्ते।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'अग्रिमः सत्र-माइलस्टोनः',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सर्वे सत्र-माइलस्टोनाः अनलॉक।',
 };
 
 export default saLanguage;

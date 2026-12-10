@@ -1116,6 +1116,39 @@ export const bgcLanguage = {
     'थम मौजूदा डिवाइस तै या सारे डिवाइसां तै लॉग आउट कर सको हो। आगै बढ़ण खातर एक विकल्प चुनो।',
   'app.locale.screen.misc.currentDevice': 'मौजूदा डिवाइस',
   'app.locale.screen.misc.allDevices': 'सारे डिवाइस',
+  // Auto-added missing keys from en-US master
+
+  'app.locale.screen.recoveryInsights.loading': 'प्रगति लोड हो री है...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगति लोड नीं हो सकी। कृपया बाद में फेर कोशिश करो।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आज या काल समेत, पूरे हुए सैशन वाले लगातार दिन।',
+  'app.locale.screen.recoveryInsights.summary': 'गतिविधि सार',
+  'app.locale.screen.recoveryInsights.last7Days': 'पिछले 7 दिन',
+  'app.locale.screen.recoveryInsights.last30Days': 'पिछले 30 दिन',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूरे हुए सैशन',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूरे हुए मिशन',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूरे हुए सैशनां में मनन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} में से {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सारी उपलब्धियां दिखाओ',
+  'app.locale.screen.recoveryInsights.showFewer': 'कम उपलब्धियां दिखाओ',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूरे हुए सैशन: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूरे हुए मिशन: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूरे हुए सैशनां में मनन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मिशन पूरे हुए',
+  'app.locale.screen.recoveryInsights.noMoods': 'इस हफ्ते कोई मूड दर्ज नीं हुआ।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'थारी उपलब्धियां यहां दिखेंगी।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'अगला सैशन माइलस्टोन',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सारे सैशन माइलस्टोन अनलॉक हो चुके हैं।',
 };
 
 export default bgcLanguage;

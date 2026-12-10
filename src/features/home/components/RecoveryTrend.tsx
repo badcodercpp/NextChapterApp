@@ -30,7 +30,7 @@ export function RecoveryTrend({
   if (!data.length) {
     return (
       <View className="flex items-center justify-center">
-        <AppText className="text-xs text-muted-foreground text-center">
+        <AppText className="text-xs text-center text-text-muted-v2">
           {t('app.locale.screen.misc.yourProgressWillAppearHere')}
         </AppText>
       </View>

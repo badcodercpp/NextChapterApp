@@ -50,38 +50,40 @@ export const MAIN_MENU: DrawerMenuItem[] = [
   },
 ];
 
-export const SETTINGS_MENU: DrawerMenuItem[] = [
-  {
-    id: 'profile',
-    title: getLocaleString('app.locale.settingMenu.profile'),
-    route: DrawerRoutes.Profile,
-    icon: User,
-  },
-  {
-    id: 'settings',
-    title: getLocaleString('app.locale.settingMenu.settings'),
-    route: DrawerRoutes.Settings,
-    icon: SettingsIcon,
-  },
-  {
-    id: 'rateus',
-    title: getLocaleString('app.locale.settingMenu.rateUs'),
-    route: DrawerRoutes.RateUs,
-    icon: StarPlus,
-  },
-  {
-    id: 'refertofriend',
-    title: getLocaleString('app.locale.settingMenu.referToFriend'),
-    route: DrawerRoutes.ReferToFriend,
-    icon: Share2,
-  },
-  {
-    id: 'help',
-    title: getLocaleString('app.locale.settingMenu.help'),
-    route: DrawerRoutes.Help,
-    icon: HelpCircleIcon,
-  },
-];
+export const getSettingsMenu = () => {
+  return [
+    {
+      id: 'profile',
+      title: getLocaleString('app.locale.settingMenu.profile'),
+      route: DrawerRoutes.Profile,
+      icon: User,
+    },
+    {
+      id: 'settings',
+      title: getLocaleString('app.locale.settingMenu.settings'),
+      route: DrawerRoutes.Settings,
+      icon: SettingsIcon,
+    },
+    {
+      id: 'rateus',
+      title: getLocaleString('app.locale.settingMenu.rateUs'),
+      route: DrawerRoutes.RateUs,
+      icon: StarPlus,
+    },
+    {
+      id: 'refertofriend',
+      title: getLocaleString('app.locale.settingMenu.referToFriend'),
+      route: DrawerRoutes.ReferToFriend,
+      icon: Share2,
+    },
+    {
+      id: 'help',
+      title: getLocaleString('app.locale.settingMenu.help'),
+      route: DrawerRoutes.Help,
+      icon: HelpCircleIcon,
+    },
+  ];
+};
 
 export const LOGOUT_ITEM: DrawerMenuItem = {
   id: 'logout',

@@ -1157,6 +1157,39 @@ export const teLanguage = {
     'మీరు ప్రస్తుత పరికరం నుండి లేదా అన్ని పరికరాల నుండి లాగ్ అవుట్ చేయవచ్చు. కొనసాగించడానికి దయచేసి ఒక ఎంపికను ఎంచుకోండి.',
   'app.locale.screen.misc.currentDevice': 'ప్రస్తుత పరికరం',
   'app.locale.screen.misc.allDevices': 'అన్ని పరికరాలు',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'పురోగతి లోడ్ అవుతోంది...',
+  'app.locale.screen.recoveryInsights.error':
+    'పురోగతిని లోడ్ చేయలేకపోయాము. దయచేసి తరువాత మళ్లీ ప్రయత్నించండి.',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'ఈ రోజు లేదా నిన్నతో సహా, పూర్తి చేసిన సెషన్‌లు ఉన్న వరుస రోజుల సంఖ్య.',
+  'app.locale.screen.recoveryInsights.summary': 'కార్యకలాపాల సారాంశం',
+  'app.locale.screen.recoveryInsights.last7Days': 'గత 7 రోజులు',
+  'app.locale.screen.recoveryInsights.last30Days': 'గత 30 రోజులు',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'పూర్తి చేసిన సెషన్‌లు',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'పూర్తి చేసిన మిషన్‌లు',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'పూర్తి చేసిన సెషన్‌లలో ప్రతిబింబాలు',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} లో {{unlocked}} అన్‌లాక్ అయ్యాయి',
+  'app.locale.screen.recoveryInsights.unlocked': 'అన్‌లాక్ అయ్యింది',
+  'app.locale.screen.recoveryInsights.locked': 'లాక్ చేయబడింది',
+  'app.locale.screen.recoveryInsights.showAll': 'అన్ని విజయాలను చూపించండి',
+  'app.locale.screen.recoveryInsights.showFewer': 'తక్కువ విజయాలను చూపించండి',
+  'app.locale.screen.recoveryInsights.sessions':
+    'పూర్తి చేసిన సెషన్‌లు: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'పూర్తి చేసిన మిషన్‌లు: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'పూర్తి చేసిన సెషన్‌లలో ప్రతిబింబాలు: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'మిషన్‌లు పూర్తి అయ్యాయి',
+  'app.locale.screen.recoveryInsights.noMoods': 'ఈ వారం ఏ మూడ్ నమోదు కాలేదు.',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'మీ విజయాలు ఇక్కడ కనిపిస్తాయి.',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'తదుపరి సెషన్ మైల్స్‌టోన్',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'అన్ని సెషన్ మైల్స్‌టోన్‌లు అన్‌లాక్ అయ్యాయి.',
 };
 
 export default teLanguage;

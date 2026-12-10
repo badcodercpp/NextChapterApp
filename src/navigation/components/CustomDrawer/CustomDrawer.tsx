@@ -11,7 +11,7 @@ import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
 import { DrawerStats } from './DrawerStats';
 import LinearGradient from 'react-native-linear-gradient';
 import React from 'react';
-import { SETTINGS_MENU } from './constants';
+import { getSettingsMenu } from './constants';
 import { rateKhudSeDirectly } from '@/services/review/app-review.service';
 import { styles } from './styles';
 import { useCSSVariable } from 'uniwind';
@@ -69,7 +69,7 @@ export function CustomDrawerComponent({
         <DrawerStats />
 
         <View style={styles.menu}>
-          {SETTINGS_MENU.map(item => (
+          {getSettingsMenu().map(item => (
             <DrawerItem
               key={item.id}
               item={item}

@@ -1128,6 +1128,39 @@ export const bhoLanguage = {
     'रउआ मौजूदा डिवाइस से या सभ डिवाइस से लॉग आउट कर सकत बानी। आगे बढ़े खातिर कृपया एगो विकल्प चुनीं।',
   'app.locale.screen.misc.currentDevice': 'मौजूदा डिवाइस',
   'app.locale.screen.misc.allDevices': 'सभ डिवाइस',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'प्रगति लोड होत बा...',
+  'app.locale.screen.recoveryInsights.error':
+    'प्रगति लोड ना हो पावल। कृपया बाद में फेर कोशिश करीं।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'आज या काल्ह समेत, पूरा भइल सेशन वाला लगातार दिन।',
+  'app.locale.screen.recoveryInsights.summary': 'गतिविधि सारांश',
+  'app.locale.screen.recoveryInsights.last7Days': 'पिछला 7 दिन',
+  'app.locale.screen.recoveryInsights.last30Days': 'पिछला 30 दिन',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'पूरा भइल सेशन',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'पूरा भइल मिशन',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'पूरा भइल सेशन में मनन',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} में से {{unlocked}} अनलॉक',
+  'app.locale.screen.recoveryInsights.unlocked': 'अनलॉक',
+  'app.locale.screen.recoveryInsights.locked': 'लॉक',
+  'app.locale.screen.recoveryInsights.showAll': 'सभे उपलब्धि देखाईं',
+  'app.locale.screen.recoveryInsights.showFewer': 'कम उपलब्धि देखाईं',
+  'app.locale.screen.recoveryInsights.sessions':
+    'पूरा भइल सेशन: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'पूरा भइल मिशन: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'पूरा भइल सेशन में मनन: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'मिशन पूरा भइल',
+  'app.locale.screen.recoveryInsights.noMoods': 'एह हफ्ता कवनो मूड दर्ज नइखे भइल।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'रउआ उपलब्धि इहंवा देखाई।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'अगिला सेशन माइलस्टोन',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'सभे सेशन माइलस्टोन अनलॉक हो गइल बा।',
 };
 
 export default bhoLanguage;

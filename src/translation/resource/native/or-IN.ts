@@ -1170,6 +1170,39 @@ export const orLanguage = {
     'ଆପଣ ବର୍ତ୍ତମାନର ଡିଭାଇସ୍ କିମ୍ବା ସମସ୍ତ ଡିଭାଇସ୍‌ରୁ ଲଗ୍ ଆଉଟ୍ କରିପାରିବେ। ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଦୟାକରି ଗୋଟିଏ ବିକଳ୍ପ ଚୟନ କରନ୍ତୁ।',
   'app.locale.screen.misc.currentDevice': 'ବର୍ତ୍ତମାନର ଡିଭାଇସ୍',
   'app.locale.screen.misc.allDevices': 'ସମସ୍ତ ଡିଭାଇସ୍',
+
+  // Auto-added missing keys from en-US master
+  'app.locale.screen.recoveryInsights.loading': 'ପ୍ରଗତି ଲୋଡ୍ ହେଉଛି...',
+  'app.locale.screen.recoveryInsights.error':
+    'ପ୍ରଗତି ଲୋଡ୍ କରିପାରିଲା ନାହିଁ। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।',
+  'app.locale.screen.recoveryInsights.streakDescription':
+    'ଆଜି କିମ୍ବା ଗତକାଲି ସହିତ, ସମ୍ପୂର୍ଣ୍ଣ ସେସନ୍ ଥିବା ଲଗାତାର ଦିନଗୁଡିକ।',
+  'app.locale.screen.recoveryInsights.summary': 'କାର୍ଯ୍ୟକଳାପ ସାରାଂଶ',
+  'app.locale.screen.recoveryInsights.last7Days': 'ଗତ 7 ଦିନ',
+  'app.locale.screen.recoveryInsights.last30Days': 'ଗତ 30 ଦିନ',
+  'app.locale.screen.recoveryInsights.sessionsLabel': 'ସମ୍ପୂର୍ଣ୍ଣ ସେସନ୍',
+  'app.locale.screen.recoveryInsights.missionsLabel': 'ସମ୍ପୂର୍ଣ୍ଣ ମିଶନ୍',
+  'app.locale.screen.recoveryInsights.reflectionsLabel':
+    'ସମ୍ପୂର୍ଣ୍ଣ ସେସନ୍‌ରେ ଚିନ୍ତନ',
+  'app.locale.screen.recoveryInsights.unlockedCount':
+    '{{total}} ମଧ୍ୟରୁ {{unlocked}} ଅନଲକ୍',
+  'app.locale.screen.recoveryInsights.unlocked': 'ଅନଲକ୍',
+  'app.locale.screen.recoveryInsights.locked': 'ଲକ୍',
+  'app.locale.screen.recoveryInsights.showAll': 'ସମସ୍ତ ସଫଳତା ଦେଖାନ୍ତୁ',
+  'app.locale.screen.recoveryInsights.showFewer': 'କମ୍ ସଫଳତା ଦେଖାନ୍ତୁ',
+  'app.locale.screen.recoveryInsights.sessions':
+    'ସମ୍ପୂର୍ଣ୍ଣ ସେସନ୍: {{count}}',
+  'app.locale.screen.recoveryInsights.missions':
+    'ସମ୍ପୂର୍ଣ୍ଣ ମିଶନ୍: {{count}}',
+  'app.locale.screen.recoveryInsights.reflections':
+    'ସମ୍ପୂର୍ଣ୍ଣ ସେସନ୍‌ରେ ଚିନ୍ତନ: {{count}}',
+  'app.locale.screen.recoveryInsights.missionsCompleted': 'ମିଶନ୍ ସମ୍ପୂର୍ଣ୍ଣ',
+  'app.locale.screen.recoveryInsights.noMoods': 'ଏହି ସପ୍ତାହରେ କୌଣସି ମୁଡ୍ ରେକର୍ଡ ହୋଇନାହିଁ।',
+  'app.locale.screen.recoveryInsights.noAchievements':
+    'ଆପଣଙ୍କ ସଫଳତାଗୁଡିକ ଏଠାରେ ଦେଖାଯିବ।',
+  'app.locale.screen.recoveryInsights.nextMilestone': 'ପରବର୍ତ୍ତୀ ସେସନ୍ ମାଇଲଷ୍ଟୋନ୍',
+  'app.locale.screen.recoveryInsights.milestonesComplete':
+    'ସମସ୍ତ ସେସନ୍ ମାଇଲଷ୍ଟୋନ୍ ଅନଲକ୍ ହୋଇଯାଇଛି।',
 };
 
 export default orLanguage;
