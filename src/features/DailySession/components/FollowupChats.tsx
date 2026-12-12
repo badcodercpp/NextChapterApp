@@ -4,15 +4,21 @@ import {
   UserChatMessageCard,
 } from '@/features/CommonFeature';
 import {
+  TutorialTarget,
+  dailySessionTutorials,
+  useTutorial,
+} from '@/features/tutorials';
+import {
   selectApplicationConfig,
   selectMe,
   selectTodayQuestion,
 } from '@/state/selectors';
 import { useCallback, useMemo } from 'react';
 
-import { ConversationRole } from '@/__generated__/graphql';
 import { CardAccessBoundary } from '@/components/foundation/AppCard/CardAccess';
+import { ConversationRole } from '@/__generated__/graphql';
 import { View } from 'react-native';
+import { useFocusEffect } from '@react-navigation/native';
 import { useSelector } from 'react-redux';
 
 interface FollowUpChatsProps {}
@@ -21,6 +27,7 @@ export function FollowUpChats({}: FollowUpChatsProps) {
   const { data: todayQuestion } = useSelector(selectTodayQuestion);
   const { data: me } = useSelector(selectMe);
   const { data: applicationConfig } = useSelector(selectApplicationConfig);
+  const { startTutorial, closeTutorial } = useTutorial();
 
   const getTodayQuestionContent = useCallback(() => {
     const firstItem = [...(todayQuestion?.conversation ?? [])].find(
@@ -64,18 +71,30 @@ export function FollowUpChats({}: FollowUpChatsProps) {
     return getRemainingConversation() ?? [];
   }, [getRemainingConversation]);
 
+  useFocusEffect(
+    useCallback(() => {
+      startTutorial(dailySessionTutorials.followUp);
+
+      return () => {
+        closeTutorial();
+      };
+    }, [startTutorial, closeTutorial]),
+  );
+
   return (
     <View className="flex-1">
       <CardAccessBoundary>
-        <AssistantChatMessageCard
-          themed
-          content={
-            todayQuestionContent?.content ??
-            todayQuestionContent?.question ??
-            ''
-          }
-          createdAt={todayQuestionContent?.createdAt?.toString() ?? ''}
-        />
+        <TutorialTarget id="daily-session-follow-up">
+          <AssistantChatMessageCard
+            themed
+            content={
+              todayQuestionContent?.content ??
+              todayQuestionContent?.question ??
+              ''
+            }
+            createdAt={todayQuestionContent?.createdAt?.toString() ?? ''}
+          />
+        </TutorialTarget>
       </CardAccessBoundary>
       {todayUserReplyContent && (
         <View className="mt-4">

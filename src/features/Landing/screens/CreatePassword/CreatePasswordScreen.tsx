@@ -17,9 +17,9 @@ import {
   X,
 } from 'lucide-react-native';
 import { Controller, useWatch } from 'react-hook-form';
+import { Image, View } from 'react-native';
 import { PASSWORD_RULES, PASSWORD_TIPS } from './rules';
 
-import { Image, View } from 'react-native';
 import { cn } from '@/utils';
 import { useCreatePassword } from './useCreatePassword';
 import { useTranslation } from 'react-i18next';
@@ -106,6 +106,7 @@ export function CreatePasswordScreen() {
             name="createPassword.password"
             render={({ field: { value, onBlur, onChange } }) => (
               <AppInput
+                variant="v2"
                 accessibilityLabel="New Password"
                 placeholder={t(
                   'app.locale.screen.createPassword.enterNewPassword',
@@ -113,18 +114,17 @@ export function CreatePasswordScreen() {
                 startIcon={Lock}
                 startIconClassName="text-text-secondary"
                 secureTextEntry={!showPassword}
-                endIcon={showPassword ? Eye : EyeOff}
-                endIconClassName="text-text-secondary"
-                onEndIconPress={() => setShowPassword(!showPassword)}
+                keyboardType="default"
                 autoCapitalize="none"
                 autoCorrect={false}
-                autoComplete="new-password"
-                containerClassName={cn(
-                  'min-h-14 rounded-2xl bg-background',
-                  !errors?.createPassword?.password?.message &&
-                    'border-primary/50',
-                )}
-                inputClassName="text-text"
+                spellCheck={false}
+                autoComplete="off"
+                importantForAutofill="no"
+                endIcon={showPassword ? Eye : EyeOff}
+                endIconClassName="text-text-secondary"
+                onEndIconPress={() => setShowPassword(prev => !prev)}
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
                 onFocus={() => clearErrors('createPassword.password')}
                 onBlur={onBlur}
                 onChangeText={onChange}
@@ -216,20 +216,19 @@ export function CreatePasswordScreen() {
                 startIcon={Lock}
                 startIconClassName="text-text-secondary"
                 secureTextEntry={!showConfirmPassword}
+                keyboardType="default"
+                autoCapitalize="none"
+                autoCorrect={false}
+                spellCheck={false}
+                autoComplete="off"
+                importantForAutofill="no"
                 endIcon={showConfirmPassword ? Eye : EyeOff}
                 endIconClassName="text-text-secondary"
                 onEndIconPress={() =>
                   setShowConfirmPassword(!showConfirmPassword)
                 }
-                autoCapitalize="none"
-                autoCorrect={false}
-                autoComplete="new-password"
-                containerClassName={cn(
-                  'min-h-14 rounded-2xl bg-background',
-                  !errors?.createPassword?.confirmPassword?.message &&
-                    'border-primary/50',
-                )}
-                inputClassName="text-text"
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
                 onFocus={() => clearErrors('createPassword.confirmPassword')}
                 onBlur={onBlur}
                 onChangeText={onChange}

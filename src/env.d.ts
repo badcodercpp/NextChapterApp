@@ -8,6 +8,7 @@ declare module '@env' {
   export const IOS_APP_STORE_URL: string;
   export const SUPPORT_EMAIL: string;
   export const APP_DISPLAY_NAME: string;
+  export const FORCE_TUTORIAL: string;
   // Add any other environment variables you use here, for example:
   // export const API_URL: string;
 }

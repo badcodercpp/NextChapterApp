@@ -12,15 +12,21 @@ import {
   ReflectionAddiotionalUserMessageInputCard,
   RememberCard,
 } from '@/features/CommonFeature';
+import React, { useCallback } from 'react';
 import {
   ReflectionIntroCard,
   ReflectionPrompts,
   SessionProgress,
 } from '../components';
+import {
+  TutorialTarget,
+  dailySessionTutorials,
+  useTutorial,
+} from '@/features/tutorials';
 
-import React from 'react';
 import { View } from 'react-native';
 import { useDailySessionReflectStep } from '../hooks/useDailySessionReflectStep';
+import { useFocusEffect } from '@react-navigation/native';
 import { useOptimisticSessionEndMoodUpdate } from '../hooks/useOptimisticSessionEndMoodUpdate';
 import { useTranslation } from 'react-i18next';
 
@@ -35,6 +41,17 @@ export function DailySessionReflectStepScreen() {
   } = useDailySessionReflectStep();
 
   const { t } = useTranslation();
+  const { startTutorial, closeTutorial } = useTutorial();
+
+  useFocusEffect(
+    useCallback(() => {
+      startTutorial(dailySessionTutorials.reflection);
+
+      return () => {
+        closeTutorial();
+      };
+    }, [startTutorial, closeTutorial]),
+  );
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -42,7 +59,9 @@ export function DailySessionReflectStepScreen() {
         <SessionProgress currentStep={'REFLECTION'} />
       </View>
       <View className="mt-5">
-        <ReflectionIntroCard />
+        <TutorialTarget id="daily-session-reflection">
+          <ReflectionIntroCard />
+        </TutorialTarget>
       </View>
       <View className="mt-4">
         <ReflectionPrompts />

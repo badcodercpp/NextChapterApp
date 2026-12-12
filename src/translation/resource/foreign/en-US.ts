@@ -1154,6 +1154,25 @@ export const enLanguage = {
     'You can log out from the current device or all devices. Please select an option to proceed.',
   'app.locale.screen.misc.currentDevice': 'Current Device',
   'app.locale.screen.misc.allDevices': 'All Devices',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'Previous',
+  'app.locale.screen.tutorial.gotIt': 'Got it!',
+  'app.locale.screen.tutorial.next': 'Next',
+  'app.locale.screen.tutorial.finish': 'Finish',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'Your daily question',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'Take a moment to understand your feelings. Be honest with yourself. There are no right or wrong answers.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'Explore your thoughts',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'These follow-up questions help you explore your feelings more deeply. Take your time answering.',
+  'app.locale.screen.tutorial.yourDailyMission': 'Take a small action',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'Your mission is a small activity designed to help you put what you learned into practice.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'Reflect on your experience',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'Look back at your experience. Recognize what you felt, what you learned and how far you have come.',
 };
 
 export default enLanguage;

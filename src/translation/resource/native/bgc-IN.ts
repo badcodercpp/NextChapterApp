@@ -1149,6 +1149,26 @@ export const bgcLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'अगला सैशन माइलस्टोन',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सारे सैशन माइलस्टोन अनलॉक हो चुके हैं।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'पिछलो',
+  'app.locale.screen.tutorial.gotIt': 'समझ गयो!',
+  'app.locale.screen.tutorial.next': 'अग्गे',
+  'app.locale.screen.tutorial.finish': 'पूरा',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'थारो रोज़ को सवाल',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'अपणी भावनां समझण खातर इक पल लो। अपने आप संग सच्चे रहो। कोई सही या गलत जवाब ना हैं।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'अपणे विचारां ने जाणो',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ये फॉलो-अप सवाल थारी भावनां ने और गहराई तै समझण में मदद करैं। आराम तै जवाब दो।',
+  'app.locale.screen.tutorial.yourDailyMission': 'इक छोटो कदम लो',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'थारो मिशन इक छोटी गतिविधि है, जो सीखी बातां ने अमल में लाण में मदद करे।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'अपणे अनुभव पर सोचो',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'अपणे अनुभव ने पाछो देखो। जो महसूस कियो, जो सीख्यो अर कित्ता आग्गे बढ्यो, ने पहचानो।',
+
 };
 
 export default bgcLanguage;

@@ -78,11 +78,15 @@ export function HowAreYouFeelingScreen() {
                       <AppPressable
                         key={item.id}
                         className="mb-3 w-[48.5%]"
-                        onPress={() =>
-                          onChange(
-                            Array.from(new Set([...(value ?? []), item.id])),
-                          )
-                        }
+                        onPress={() => {
+                          const currentValues = value ?? [];
+
+                          const updatedValues = currentValues.includes(item.id)
+                            ? currentValues.filter(id => id !== item.id)
+                            : [...currentValues, item.id];
+
+                          onChange(updatedValues);
+                        }}
                       >
                         <AppCard
                           className={cn(

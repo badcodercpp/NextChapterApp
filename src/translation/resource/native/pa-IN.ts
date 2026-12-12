@@ -1185,6 +1185,26 @@ export const paLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'ਅਗਲਾ ਸੈਸ਼ਨ ਮਾਈਲਸਟੋਨ',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'ਸਾਰੇ ਸੈਸ਼ਨ ਮਾਈਲਸਟੋਨ ਅਨਲਾਕ ਹੋ ਗਏ ਹਨ।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'ਪਿਛਲਾ',
+  'app.locale.screen.tutorial.gotIt': 'ਸਮਝ ਆ ਗਿਆ!',
+  'app.locale.screen.tutorial.next': 'ਅੱਗੇ',
+  'app.locale.screen.tutorial.finish': 'ਮੁਕੰਮਲ',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'ਤੁਹਾਡਾ ਰੋਜ਼ਾਨਾ ਪ੍ਰਸ਼ਨ',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'ਆਪਣੀਆਂ ਭਾਵਨਾਵਾਂ ਨੂੰ ਸਮਝਣ ਲਈ ਕੁਝ ਪਲ ਲਓ। ਆਪਣੇ ਨਾਲ ਇਮਾਨਦਾਰ ਰਹੋ। ਇੱਥੇ ਸਹੀ ਜਾਂ ਗਲਤ ਜਵਾਬ ਨਹੀਂ ਹਨ।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'ਆਪਣੇ ਵਿਚਾਰਾਂ ਦੀ ਖੋਜ ਕਰੋ',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ਇਹ ਫਾਲੋ-ਅੱਪ ਪ੍ਰਸ਼ਨ ਤੁਹਾਡੀਆਂ ਭਾਵਨਾਵਾਂ ਨੂੰ ਹੋਰ ਡੂੰਘਾਈ ਨਾਲ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ। ਜਵਾਬ ਦੇਣ ਲਈ ਸਮਾਂ ਲਓ।',
+  'app.locale.screen.tutorial.yourDailyMission': 'ਇੱਕ ਛੋਟਾ ਕਦਮ ਚੁੱਕੋ',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'ਤੁਹਾਡਾ ਮਿਸ਼ਨ ਇੱਕ ਛੋਟੀ ਗਤੀਵਿਧੀ ਹੈ, ਜੋ ਸਿੱਖੀਆਂ ਗੱਲਾਂ ਨੂੰ ਅਮਲ ਵਿੱਚ ਲਿਆਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'ਆਪਣੇ ਅਨੁਭਵ ਬਾਰੇ ਵਿਚਾਰ ਕਰੋ',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'ਆਪਣੇ ਅਨੁਭਵ ਵੱਲ ਮੁੜ ਵੇਖੋ। ਤੁਸੀਂ ਕੀ ਮਹਿਸੂਸ ਕੀਤਾ, ਕੀ ਸਿੱਖਿਆ ਅਤੇ ਕਿੰਨਾ ਅੱਗੇ ਵਧੇ, ਇਹ ਪਛਾਣੋ।',
+
 };
 
 export default paLanguage;

@@ -1179,6 +1179,26 @@ export const guLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'આગલું સત્ર માઇલસ્ટોન',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'બધા સત્ર માઇલસ્ટોન અનલોક થયા છે.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'પાછળ',
+  'app.locale.screen.tutorial.gotIt': 'સમજી લીધું!',
+  'app.locale.screen.tutorial.next': 'આગળ',
+  'app.locale.screen.tutorial.finish': 'પૂર્ણ',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'તમારો દૈનિક પ્રશ્ન',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'તમારી લાગણીઓ સમજવા માટે થોડો સમય લો. તમારા સાથે ઈમાનદાર રહો. અહીં સાચો કે ખોટો જવાબ નથી.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'તમારા વિચારોને શોધો',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'આ ફોલો-અપ પ્રશ્નો તમને તમારી લાગણીઓને વધુ ઊંડાણથી સમજવામાં મદદ કરે છે. જવાબ આપવા સમય લો.',
+  'app.locale.screen.tutorial.yourDailyMission': 'એક નાનું પગલું લો',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'તમારું મિશન એક નાની પ્રવૃત્તિ છે, જે તમે શીખ્યા તે અમલમાં મૂકવામાં મદદ કરે છે.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'તમારા અનુભવ પર વિચાર કરો',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'તમારા અનુભવ પર ફરી નજર કરો. તમે શું અનુભવ્યું, શું શીખ્યા અને કેટલા આગળ આવ્યા તે ઓળખો.',
+
 };
 
 export default guLanguage;

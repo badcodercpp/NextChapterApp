@@ -1161,6 +1161,26 @@ export const bhoLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'अगिला सेशन माइलस्टोन',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सभे सेशन माइलस्टोन अनलॉक हो गइल बा।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'पिछला',
+  'app.locale.screen.tutorial.gotIt': 'समझ गइल!',
+  'app.locale.screen.tutorial.next': 'आगे',
+  'app.locale.screen.tutorial.finish': 'समाप्त',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'रउआ रोज के सवाल',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'अपना भावना के समझे खातिर थोड़ा रुकल जाव। अपने से ईमानदार रहीं। इहाँ सही-गलत जवाब नइखे।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'अपना सोच के जानल जाव',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ई फॉलो-अप सवाल रउआ भावना के अउरी गहराई से समझे में मदद करेला। आराम से जवाब दीं।',
+  'app.locale.screen.tutorial.yourDailyMission': 'एक छोट कदम उठाईं',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'रउआ मिशन एगो छोट गतिविधि बा, जे रउआ सीखन बात के व्यवहार में उतारे में मदद करेला।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'अपना अनुभव पर सोचीं',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'अपना अनुभव के फेर देखीं। रउआ का महसूस कइनी, का सीखनी आ कतना आगे बढ़नी, ई पहिचानीं।',
+
 };
 
 export default bhoLanguage;

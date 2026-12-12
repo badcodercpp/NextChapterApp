@@ -1183,6 +1183,26 @@ export const saLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'अग्रिमः सत्र-माइलस्टोनः',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सर्वे सत्र-माइलस्टोनाः अनलॉक।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'पूर्वम्',
+  'app.locale.screen.tutorial.gotIt': 'बोधितम्!',
+  'app.locale.screen.tutorial.next': 'अनन्तरम्',
+  'app.locale.screen.tutorial.finish': 'समाप्तम्',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'भवतः दैनिकप्रश्नः',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'स्वभावनाः अवगन्तुं क्षणं गृह्णीत। स्वयमेव प्रति सत्यनिष्ठः भवत। अत्र सम्यक्-विपरीत-उत्तरयोः भेदो नास्ति।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'स्वविचारान् अन्वेषयत',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'एते अनुवर्तीप्रश्नाः भवतः भावनाः अधिकगाढतया ज्ञातुं सहायन्ति। उत्तरदाने समयं गृह्णीत।',
+  'app.locale.screen.tutorial.yourDailyMission': 'लघु कर्म कुरुत',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'भवतः मिशनं लघुक्रिया अस्ति, या भवता शिक्षितं व्यवहारे स्थापयितुं साहाय्यं करोति।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'स्वानुभवं चिन्तयत',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'स्वानुभवं पुनरवलोकयत। किं अनुभूतम्, किं शिक्षितम्, कथं च प्रगतिः जाता इति ज्ञातयत।',
+
 };
 
 export default saLanguage;

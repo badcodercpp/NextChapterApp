@@ -1180,6 +1180,26 @@ export const hiLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'अगला सत्र माइलस्टोन',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सभी सत्र माइलस्टोन अनलॉक हो गए हैं।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'पिछला',
+  'app.locale.screen.tutorial.gotIt': 'समझ गया!',
+  'app.locale.screen.tutorial.next': 'अगला',
+  'app.locale.screen.tutorial.finish': 'समाप्त',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'आपका दैनिक प्रश्न',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'अपनी भावनाओं को समझने के लिए एक पल लें। अपने साथ ईमानदार रहें। कोई सही या गलत उत्तर नहीं है।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'अपने विचारों को जानें',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ये फॉलो-अप प्रश्न आपकी भावनाओं को और गहराई से समझने में मदद करते हैं। उत्तर देने के लिए समय लें।',
+  'app.locale.screen.tutorial.yourDailyMission': 'एक छोटा कदम उठाएं',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'आपका मिशन एक छोटी गतिविधि है, जो सीखी हुई बातों को व्यवहार में लाने में मदद करता है।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'अपने अनुभव पर चिंतन करें',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'अपने अनुभव को पीछे मुड़कर देखें। महसूस की गई बातों, सीखी हुई बातों और आपकी प्रगति को पहचानें।',
+
 };
 
 export default hiLanguage;

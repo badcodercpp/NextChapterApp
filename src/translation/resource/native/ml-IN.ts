@@ -1232,6 +1232,26 @@ export const mlLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'അടുത്ത സെഷൻ മൈൽസ്റ്റോൺ',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'എല്ലാ സെഷൻ മൈൽസ്റ്റോണുകളും അൺലോക്ക് ചെയ്തു.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'മുമ്പത്തെത്',
+  'app.locale.screen.tutorial.gotIt': 'മനസ്സിലായി!',
+  'app.locale.screen.tutorial.next': 'അടുത്തത്',
+  'app.locale.screen.tutorial.finish': 'പൂർത്തിയാക്കുക',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'നിങ്ങളുടെ ദിവസേനത്തെ ചോദ്യം',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'നിങ്ങളുടെ വികാരങ്ങൾ മനസ്സിലാക്കാൻ ഒരു നിമിഷം എടുത്തോളൂ. നിങ്ങളോട് നിങ്ങളേത് സത്യസന്ധരാകൂ. ശരിയോ തെറ്റോ ആയ ഉത്തരമില്ല.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'നിങ്ങളുടെ ചിന്തകൾ അന്വേഷിക്കുക',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ഈ ഫോളോ-അപ്പ് ചോദ്യങ്ങൾ നിങ്ങളുടെ വികാരങ്ങളെ കൂടുതൽ ആഴത്തിൽ മനസ്സിലാക്കാൻ സഹായിക്കും. മറുപടി നൽകാൻ സമയം എടുക്കൂ.',
+  'app.locale.screen.tutorial.yourDailyMission': 'ഒരു ചെറിയ നടപടി എടുക്കുക',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'നിങ്ങൾ പഠിച്ചതിനെ പ്രാവർത്തികമാക്കാൻ സഹായിക്കുന്ന ചെറിയ പ്രവർത്തനമാണ് നിങ്ങളുടെ മിഷൻ.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'നിങ്ങളുടെ അനുഭവത്തെ കുറിച്ച് ആലോചിക്കുക',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'നിങ്ങളുടെ അനുഭവത്തെ തിരിഞ്ഞുനോക്കൂ. നിങ്ങൾ എന്ത് അനുഭവിച്ചു, എന്ത് പഠിച്ചു, എത്ര ദൂരം എത്തിയെന്നത് തിരിച്ചറിയൂ.',
+
 };
 
 export default mlLanguage;

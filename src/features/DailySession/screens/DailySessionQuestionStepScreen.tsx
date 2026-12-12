@@ -11,13 +11,19 @@ import {
   AppConfirmModal,
   AppLoadingModal,
 } from '@/components';
+import React, { useCallback } from 'react';
+import {
+  TutorialTarget,
+  dailySessionTutorials,
+  useTutorial,
+} from '@/features/tutorials';
 
 import { CardAccessBoundary } from '@/components/foundation/AppCard/CardAccess';
 import { ChevronRight } from 'lucide-react-native';
-import React from 'react';
 import { TodaysQuestionAnswerInputCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useDailySessionQuestionStep } from '../hooks/useDailySessionQuestionStep';
+import { useFocusEffect } from '@react-navigation/native';
 import { useTranslation } from 'react-i18next';
 
 export function DailySessionQuestionStepScreen() {
@@ -29,6 +35,17 @@ export function DailySessionQuestionStepScreen() {
     isPending,
   } = useDailySessionQuestionStep();
   const { t } = useTranslation();
+  const { startTutorial, closeTutorial } = useTutorial();
+
+  useFocusEffect(
+    useCallback(() => {
+      startTutorial(dailySessionTutorials.question);
+
+      return () => {
+        closeTutorial();
+      };
+    }, [startTutorial, closeTutorial]),
+  );
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -36,7 +53,11 @@ export function DailySessionQuestionStepScreen() {
         <SessionProgress currentStep={'QUESTION'} />
       </View>
       <View className="mt-5">
-        <TodaysQuestionCardInSession />
+        <View>
+          <TutorialTarget id="daily-session-question">
+            <TodaysQuestionCardInSession />
+          </TutorialTarget>
+        </View>
       </View>
       <View className="mt-4">
         <PrivateAnswerCard />

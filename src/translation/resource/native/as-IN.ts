@@ -1193,6 +1193,26 @@ export const asLanguage = {
     'সকলো সেশ্যন মাইলষ্টোন আনলক কৰা হৈছে।',
   'app.locale.toast.somethingWentWrongPleaseTryAgain':
     'কিবা ভুল হৈছে, অনুগ্ৰহ কৰি পাছত পুনৰ চেষ্টা কৰক',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'পূৰ্বৱৰ্তী',
+  'app.locale.screen.tutorial.gotIt': 'বুজিলোঁ!',
+  'app.locale.screen.tutorial.next': 'পৰৱৰ্তী',
+  'app.locale.screen.tutorial.finish': 'সমাপ্ত',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'আপোনাৰ দৈনিক প্ৰশ্ন',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'নিজৰ অনুভূতিবোৰ বুজিবলৈ অলপ সময় লওক। নিজৰ সৈতে সৎ থাকক। সঠিক বা ভুল উত্তৰ নাই।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'আপোনাৰ ভাবনাবোৰ অন্বেষণ কৰক',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'এই ফ’ল’আপ প্ৰশ্নবোৰে আপোনাৰ অনুভূতিবোৰ গভীৰভাৱে অন্বেষণ কৰাত সহায় কৰে। উত্তৰ দিবলৈ সময় লওক।',
+  'app.locale.screen.tutorial.yourDailyMission': 'এটা সৰু পদক্ষেপ লওক',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'আপোনাৰ মিছনটো এটা সৰু কাৰ্যকলাপ, যিয়ে শিকি উঠা কথাবোৰ বাস্তৱত প্ৰয়োগ কৰাত সহায় কৰে।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'নিজৰ অভিজ্ঞতাৰ ওপৰত চিন্তা কৰক',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'নিজৰ অভিজ্ঞতালৈ ঘূৰি চাওক। কি অনুভৱ কৰিলে, কি শিকিলে আৰু কিমান আগবাঢ়িলে তাক চিনাকি কৰক।',
+
 };
 
 export default asLanguage;

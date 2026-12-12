@@ -6,6 +6,7 @@ import {
 import { AppKeyboardAwareView } from '@/components/foundation/AppKeyboardAwareView';
 import { AppScreenProps } from './types';
 import { KeyboardAvoidingView } from 'react-native-keyboard-controller';
+import { Platform } from 'react-native';
 import React from 'react';
 import { TAB_BAR_HEIGHT } from '@/navigation/constants';
 import { View } from 'react-native';
@@ -55,7 +56,7 @@ export function AppScreen({
     </Container>
   );
 
-  if (!keyboard) {
+  if (!keyboard || Platform.OS === 'android') {
     return screen;
   }
 

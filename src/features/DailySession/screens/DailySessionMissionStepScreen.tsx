@@ -10,12 +10,18 @@ import {
   MissionStepsCard,
   SessionProgress,
 } from '../components';
+import React, { useCallback } from 'react';
+import {
+  TutorialTarget,
+  dailySessionTutorials,
+  useTutorial,
+} from '@/features/tutorials';
 
 import { ChevronRight } from 'lucide-react-native';
-import React from 'react';
 import { TodaysMissionCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useDailySessionMissionStep } from '../hooks/useDailySessionMissionStep';
+import { useFocusEffect } from '@react-navigation/native';
 import { useMissionMetadata } from '@/features/CommonFeature/hooks/useMissionMetadata';
 import { useTranslation } from 'react-i18next';
 
@@ -31,8 +37,19 @@ export function DailySessionMissionStepScreen() {
     goToNextStep,
   } = useDailySessionMissionStep();
   const { t } = useTranslation();
+  const { startTutorial, closeTutorial } = useTutorial();
 
   const { isMissionStarted, isMissionCompleted } = useMissionMetadata();
+
+  useFocusEffect(
+    useCallback(() => {
+      startTutorial(dailySessionTutorials.mission);
+
+      return () => {
+        closeTutorial();
+      };
+    }, [startTutorial, closeTutorial]),
+  );
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
@@ -40,7 +57,9 @@ export function DailySessionMissionStepScreen() {
         <SessionProgress currentStep={'MISSION'} />
       </View>
       <View className="mt-5">
-        <TodaysMissionCard showProgress={false} />
+        <TutorialTarget id="daily-session-mission">
+          <TodaysMissionCard showProgress={false} />
+        </TutorialTarget>
       </View>
       <View className="mt-4">
         <MissionProgressCard />

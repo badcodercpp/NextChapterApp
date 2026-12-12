@@ -1203,6 +1203,26 @@ export const orLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'ପରବର୍ତ୍ତୀ ସେସନ୍ ମାଇଲଷ୍ଟୋନ୍',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'ସମସ୍ତ ସେସନ୍ ମାଇଲଷ୍ଟୋନ୍ ଅନଲକ୍ ହୋଇଯାଇଛି।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'ପୂର୍ବବର୍ତ୍ତୀ',
+  'app.locale.screen.tutorial.gotIt': 'ବୁଝିଲି!',
+  'app.locale.screen.tutorial.next': 'ପରବର୍ତ୍ତୀ',
+  'app.locale.screen.tutorial.finish': 'ସମାପ୍ତ',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'ଆପଣଙ୍କ ଦୈନିକ ପ୍ରଶ୍ନ',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'ନିଜ ଭାବନାକୁ ବୁଝିବା ପାଇଁ ଏକ ମୁହୂର୍ତ୍ତ ନିଅନ୍ତୁ। ନିଜ ସହ ଇମାନ୍ଦାର ରୁହନ୍ତୁ। ଠିକ କିମ୍ବା ଭୁଲ ଉତ୍ତର କିଛି ନାହିଁ।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'ଆପଣଙ୍କ ଚିନ୍ତାଭାବନାକୁ ଅନୁସନ୍ଧାନ କରନ୍ତୁ',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ଏହି ଫଲୋ-ଅପ୍ ପ୍ରଶ୍ନଗୁଡିକ ଆପଣଙ୍କୁ ଭାବନାକୁ ଅଧିକ ଗଭୀରରେ ବୁଝିବାରେ ସହାୟ କରେ। ଉତ୍ତର ଦେବାକୁ ସମୟ ନିଅନ୍ତୁ।',
+  'app.locale.screen.tutorial.yourDailyMission': 'ଏକ ଛୋଟ ପଦକ୍ଷେପ ନିଅନ୍ତୁ',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'ଆପଣଙ୍କ ମିଶନ ହେଉଛି ଏକ ଛୋଟ କାର୍ଯ୍ୟ, ଯାହା ଆପଣ ଶିଖିଥିବା କଥାକୁ ପ୍ରୟୋଗ କରିବାରେ ସହଯୋଗ କରେ।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'ନିଜ ଅନୁଭବ ଉପରେ ଚିନ୍ତନ କରନ୍ତୁ',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'ନିଜ ଅନୁଭବକୁ ପୁନର୍ଦୃଷ୍ଟି କରନ୍ତୁ। କ’ଣ ଅନୁଭବ କଲେ, କ’ଣ ଶିଖିଲେ ଏବଂ କେତେ ଆଗକୁ ବଢ଼ିଲେ ତାହା ଚିହ୍ନଟ କରନ୍ତୁ।',
+
 };
 
 export default orLanguage;

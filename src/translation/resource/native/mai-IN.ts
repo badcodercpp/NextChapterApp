@@ -1156,6 +1156,26 @@ export const maiLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'अगिला सत्र माइलस्टोन',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सभ सत्र माइलस्टोन अनलॉक भ गेल अछि।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'पछिला',
+  'app.locale.screen.tutorial.gotIt': 'समझि लेलहुँ!',
+  'app.locale.screen.tutorial.next': 'आगाँ',
+  'app.locale.screen.tutorial.finish': 'समाप्त',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'अहाँक दैनिक प्रश्न',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'अपन भावनासभ बुझए लेल किछु क्षण लिअ। अपने सँ ईमानदार रहू। एतय सही या गलत उत्तर नहि अछि।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'अपन विचारक खोज करू',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ई फॉलो-अप प्रश्न अहाँकेँ अपन भावनासभ केँ बेसी गहराइ सँ बुझए मे मदद करैत अछि। उत्तर देबामे समय लिअ।',
+  'app.locale.screen.tutorial.yourDailyMission': 'एकटा छोट कदम उठाउ',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'अहाँक मिशन एकटा छोट गतिविधि अछि, जे सीखल बात केँ व्यवहार मे लाबए मे मदद करैत अछि।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'अपन अनुभव पर चिंतन करू',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'अपन अनुभव पर फेर नजर दिअ। अहाँ की महसूस केलहुँ, की सीखलहुँ आ कतबा आगाँ बढ़लहुँ, एकरा चिन्हू।',
+
 };
 
 export default maiLanguage;

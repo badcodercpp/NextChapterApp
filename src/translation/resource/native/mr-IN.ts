@@ -1174,6 +1174,26 @@ export const mrLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'पुढील सत्र मैलाचा दगड',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सर्व सत्र मैलाचे दगड अनलॉक झाले आहेत।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'मागील',
+  'app.locale.screen.tutorial.gotIt': 'समजले!',
+  'app.locale.screen.tutorial.next': 'पुढे',
+  'app.locale.screen.tutorial.finish': 'पूर्ण करा',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'तुमचा दैनंदिन प्रश्न',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'तुमच्या भावनांना समजून घेण्यासाठी थोडा वेळ घ्या. स्वतःशी प्रामाणिक रहा. बरोबर किंवा चूक अशी उत्तरे नाहीत.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'तुमचे विचार शोधा',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'हे फॉलो-अप प्रश्न तुमच्या भावनांना अधिक खोलवर समजून घेण्यास मदत करतात. उत्तर देताना वेळ घ्या.',
+  'app.locale.screen.tutorial.yourDailyMission': 'एक छोटी कृती करा',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'तुमचे मिशन ही एक छोटी कृती आहे, जी तुम्ही शिकलेले प्रत्यक्षात आणण्यास मदत करते.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'तुमच्या अनुभवावर विचार करा',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'तुमच्या अनुभवाकडे पुन्हा पाहा. तुम्ही काय जाणवले, काय शिकलात आणि किती पुढे आलात हे ओळखा.',
+
 };
 
 export default mrLanguage;

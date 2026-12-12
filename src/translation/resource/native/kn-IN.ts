@@ -1209,6 +1209,26 @@ export const knLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'ಮುಂದಿನ ಸತ್ರ ಮೈಲ್ಸ್ಟೋನ್',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'ಎಲ್ಲಾ ಸತ್ರ ಮೈಲ್ಸ್ಟೋನ್‌ಗಳು ಅನ್ಲಾಕ್ ಆಗಿವೆ.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'ಹಿಂದಿನದು',
+  'app.locale.screen.tutorial.gotIt': 'ಅರ್ಥವಾಯಿತು!',
+  'app.locale.screen.tutorial.next': 'ಮುಂದೆ',
+  'app.locale.screen.tutorial.finish': 'ಮುಗಿಸಿ',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'ನಿಮ್ಮ ದಿನನಿತ್ಯದ ಪ್ರಶ್ನೆ',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಕ್ಷಣಕಾಲ ತೆಗೆದುಕೊಳ್ಳಿ. ನಿಮ್ಮೊಂದಿಗೆ ಪ್ರಾಮಾಣಿಕವಾಗಿರಿ. ಸರಿಯೇ ತಪ್ಪೇ ಎಂಬ ಉತ್ತರ ಇಲ್ಲ.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ಈ ಫಾಲೋ-ಅಪ್ ಪ್ರಶ್ನೆಗಳು ನಿಮ್ಮ ಭಾವನೆಗಳನ್ನು ಇನ್ನಷ್ಟು ಆಳವಾಗಿ ಅರಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಉತ್ತರಿಸಲು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಿ.',
+  'app.locale.screen.tutorial.yourDailyMission': 'ಒಂದು ಸಣ್ಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'ನಿಮ್ಮ ಮಿಷನ್ ಒಂದು ಸಣ್ಣ ಚಟುವಟಿಕೆ; ನೀವು ಕಲಿತುದನ್ನು ಜೀವನದಲ್ಲಿ ಅನುಸರಿಸಲು ಇದು ಸಹಾಯ ಮಾಡುತ್ತದೆ.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'ನಿಮ್ಮ ಅನುಭವದ ಬಗ್ಗೆ ಚಿಂತಿಸಿ',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'ನಿಮ್ಮ ಅನುಭವವನ್ನು ಹಿಂದಿರುಗಿ ನೋಡಿ. ನೀವು ಏನು ಅನುಭವಿಸಿದ್ದೀರಿ, ಏನು ಕಲಿತಿರಿ ಮತ್ತು ಎಷ್ಟು ಮುಂದುವರಿದಿರಿ ಎಂಬುದನ್ನು ಗುರುತಿಸಿ.',
+
 };
 
 export default knLanguage;

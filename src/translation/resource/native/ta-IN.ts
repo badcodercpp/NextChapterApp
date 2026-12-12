@@ -1249,6 +1249,26 @@ export const taLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'அடுத்த அமர்வு மைல்கல்',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'அனைத்து அமர்வு மைல்கற்களும் திறக்கப்பட்டுள்ளன.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'முந்தையது',
+  'app.locale.screen.tutorial.gotIt': 'புரிந்தது!',
+  'app.locale.screen.tutorial.next': 'அடுத்து',
+  'app.locale.screen.tutorial.finish': 'முடிக்க',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'உங்கள் தினசரி கேள்வி',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'உங்கள் உணர்வுகளை புரிந்துகொள்ள ஒரு நிமிடம் எடுத்துக்கொள்ளுங்கள். உங்களுடன் நேர்மையாக இருங்கள். சரி அல்லது தவறு என்ற பதில் எதுவும் இல்லை.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'உங்கள் சிந்தனைகளை ஆராயுங்கள்',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'இந்த தொடர்க் கேள்விகள் உங்கள் உணர்வுகளை மேலும் ஆழமாக ஆராய உதவும். பதிலளிக்க நேரம் எடுத்துக்கொள்ளுங்கள்.',
+  'app.locale.screen.tutorial.yourDailyMission': 'ஒரு சிறிய செயலை எடுத்துக்கொள்ளுங்கள்',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'உங்கள் மிஷன் என்பது நீங்கள் கற்றதை நடைமுறைப்படுத்த உதவும் ஒரு சிறிய செயலாகும்.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'உங்கள் அனுபவத்தை சிந்தியுங்கள்',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'உங்கள் அனுபவத்தை திரும்பப் பாருங்கள். நீங்கள் என்ன உணர்ந்தீர்கள், என்ன கற்றீர்கள், எவ்வளவு முன்னேறியுள்ளீர்கள் என்பதை கவனியுங்கள்.',
+
 };
 
 export default taLanguage;

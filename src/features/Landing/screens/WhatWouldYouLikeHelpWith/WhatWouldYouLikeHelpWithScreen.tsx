@@ -73,11 +73,15 @@ export function WhatWouldYouLikeHelpWithScreen() {
                     <AppPressable
                       key={goal.id}
                       className="mb-3"
-                      onPress={() =>
-                        onChange(
-                          Array.from(new Set([...(value ?? []), goal.id])),
-                        )
-                      }
+                      onPress={() => {
+                        const currentValues = value ?? [];
+
+                        const updatedValues = currentValues.includes(goal.id)
+                          ? currentValues.filter(id => id !== goal.id)
+                          : [...currentValues, goal.id];
+
+                        onChange(updatedValues);
+                      }}
                     >
                       <AppCard
                         className={cn(

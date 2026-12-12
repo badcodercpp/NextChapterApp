@@ -1196,6 +1196,26 @@ export const bnLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'পরবর্তী সেশন মাইলস্টোন',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'সব সেশন মাইলস্টোন আনলক হয়েছে।',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'পূর্ববর্তী',
+  'app.locale.screen.tutorial.gotIt': 'বুঝেছি!',
+  'app.locale.screen.tutorial.next': 'পরবর্তী',
+  'app.locale.screen.tutorial.finish': 'শেষ',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'আপনার দৈনিক প্রশ্ন',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'আপনার অনুভূতিগুলো বুঝতে একটু সময় নিন। নিজের সাথে সৎ থাকুন। এখানে সঠিক বা ভুল উত্তর নেই।',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'আপনার ভাবনা অন্বেষণ করুন',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'এই ফলো-আপ প্রশ্নগুলো আপনার অনুভূতিগুলো আরও গভীরভাবে বুঝতে সাহায্য করে। সময় নিয়ে উত্তর দিন।',
+  'app.locale.screen.tutorial.yourDailyMission': 'একটি ছোট পদক্ষেপ নিন',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'আপনার মিশন একটি ছোট কাজ, যা শিখে নেওয়া বিষয়গুলো বাস্তবে প্রয়োগ করতে সাহায্য করে।',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'আপনার অভিজ্ঞতা নিয়ে ভাবুন',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'আপনার অভিজ্ঞতার দিকে ফিরে তাকান। আপনি কী অনুভব করেছেন, কী শিখেছেন এবং কতটা এগিয়েছেন তা চিনে নিন।',
+
 };
 
 export default bnLanguage;

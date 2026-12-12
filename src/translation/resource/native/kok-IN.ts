@@ -1178,6 +1178,26 @@ export const kokLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'फुडील सत्र मैलाचा दगड',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'सगळी सत्र मैलाचे दगड अनलॉक जाल्यात.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'फाटलें',
+  'app.locale.screen.tutorial.gotIt': 'समजलं!',
+  'app.locale.screen.tutorial.next': 'फुडें',
+  'app.locale.screen.tutorial.finish': 'पूर्ण',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'तुमचो रोजचो प्रश्न',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'तुमच्या भावनां समजपाखातीर थोडो वेळ घेयात. स्वतःकडल्यान प्रामाणिक रावात. हांगां बरें-वायट उत्तर ना.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'तुमचे विचार जाणून घेयात',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ह्या फॉलो-अप प्रश्नांनी तुमच्या भावनांक जास्त खोलपणे समजून घेवपाक मदत जाता. उत्तर दिताना वेळ घेयात.',
+  'app.locale.screen.tutorial.yourDailyMission': 'एक ल्हान पाऊल घेवयात',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'तुमचें मिशन एक ल्हान क्रियाकलाप आसा, जें तुमी शिकलेलें आचरणांत आनपाक मदत करता.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'तुमच्या अनुभवा वांगडा चिंतन करात',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'तुमच्या अनुभवा कडेन परत पळयात. तुमका काय जाणवलें, काय शिकलात आ कितें फुडें वयलात तें ओळखात.',
+
 };
 
 export default kokLanguage;

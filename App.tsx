@@ -12,6 +12,7 @@ import { persistor, store } from '@/state';
 
 import { AppPrefrencesProvider } from '@/prefrences';
 import BootSplash from 'react-native-bootsplash';
+import { GlobalFormDebugger } from '@/components/form-debugger';
 import { KeyboardProvider } from 'react-native-keyboard-controller';
 import { MasterFormProvider } from '@/form';
 import { NetworkProvider } from '@/hooks/NetworkProvider';
@@ -21,6 +22,7 @@ import React from 'react';
 import RootNavigator from './src/navigation/RootStack/RootNavigator';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ToastProvider } from '@/components';
+import { TutorialProvider } from '@/features/tutorials';
 import { Uniwind } from 'uniwind';
 import { View } from 'react-native';
 import { useGoogleAuthConfiguration } from '@/hooks/useGoogleAuthConfiguration';
@@ -42,13 +44,16 @@ function App() {
       >
         <AppPrefrencesProvider>
           <SafeAreaProvider>
-            <MasterFormProvider>
-              <NetworkProvider>
-                <KeyboardProvider>
-                  <RootNavigator />
-                </KeyboardProvider>
-              </NetworkProvider>
-            </MasterFormProvider>
+            <TutorialProvider>
+              <MasterFormProvider>
+                {__DEV__ && <GlobalFormDebugger />}
+                <NetworkProvider>
+                  <KeyboardProvider>
+                    <RootNavigator />
+                  </KeyboardProvider>
+                </NetworkProvider>
+              </MasterFormProvider>
+            </TutorialProvider>
             <ToastProvider />
           </SafeAreaProvider>
         </AppPrefrencesProvider>

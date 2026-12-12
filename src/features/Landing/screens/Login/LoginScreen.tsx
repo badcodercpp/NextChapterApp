@@ -141,12 +141,15 @@ export function LoginScreen() {
                 startIcon={Lock}
                 startIconClassName="text-text-muted-v2"
                 secureTextEntry={!showPassword}
+                keyboardType="default"
+                autoCapitalize="none"
+                autoCorrect={false}
+                spellCheck={false}
+                autoComplete="off"
+                importantForAutofill="no"
                 endIcon={showPassword ? Eye : EyeOff}
                 endIconClassName="text-text-muted-v2"
                 onEndIconPress={() => setShowPassword(!showPassword)}
-                autoCapitalize="none"
-                autoCorrect={false}
-                autoComplete="current-password"
                 disabled={isAuthenticating}
                 onChangeText={onChange}
                 onBlur={onBlur}

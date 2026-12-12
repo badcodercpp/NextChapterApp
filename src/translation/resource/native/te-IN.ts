@@ -1190,6 +1190,26 @@ export const teLanguage = {
   'app.locale.screen.recoveryInsights.nextMilestone': 'తదుపరి సెషన్ మైల్స్‌టోన్',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'అన్ని సెషన్ మైల్స్‌టోన్‌లు అన్‌లాక్ అయ్యాయి.',
+
+  // tutorial layout strings
+  'app.locale.screen.tutorial.previous': 'మునుపటి',
+  'app.locale.screen.tutorial.gotIt': 'అర్థమైంది!',
+  'app.locale.screen.tutorial.next': 'తదుపరి',
+  'app.locale.screen.tutorial.finish': 'ముగించు',
+  'app.locale.screen.tutorial.yourDailyQuestion': 'మీ దైనందిన ప్రశ్న',
+  'app.locale.screen.tutorial.yourDailyQuestion.description':
+    'మీ భావాలను అర్థం చేసుకోవడానికి కాసేపు సమయం తీసుకోండి. మీతో మీరు నిజాయితీగా ఉండండి. సరైనది లేదా తప్పు అన్న సమాధానం లేదు.',
+  'app.locale.screen.tutorial.yourFollowUpQuestion': 'మీ ఆలోచనలను అన్వేషించండి',
+  'app.locale.screen.tutorial.yourFollowUpQuestion.description':
+    'ఈ ఫాలో-అప్ ప్రశ్నలు మీ భావాలను మరింత లోతుగా అర్థం చేసుకోవడంలో సహాయపడతాయి. సమాధానం ఇవ్వడానికి సమయం తీసుకోండి.',
+  'app.locale.screen.tutorial.yourDailyMission': 'ఒక చిన్న చర్య తీసుకోండి',
+  'app.locale.screen.tutorial.yourDailyMission.description':
+    'మీ మిషన్ మీరు నేర్చుకున్నదాన్ని ఆచరణలో పెట్టేందుకు సహాయపడే చిన్న కార్యాచరణ.',
+  'app.locale.screen.tutorial.yourDailyReflection':
+    'మీ అనుభవంపై ఆలోచించండి',
+  'app.locale.screen.tutorial.yourDailyReflection.description':
+    'మీ అనుభవాన్ని వెనక్కి చూసుకోండి. మీరు ఏమి అనుభవించారు, ఏమి నేర్చుకున్నారు, ఎంత ముందుకు వచ్చారో గుర్తించండి.',
+
 };
 
 export default teLanguage;
