@@ -1,5 +1,5 @@
 import React from 'react';
-import { TextInput } from 'react-native';
+import { Platform, ScrollView, TextInput } from 'react-native';
 import { act, create, ReactTestRenderer } from 'react-test-renderer';
 import { FormProvider, useForm, UseFormReturn } from 'react-hook-form';
 import { AiChatRole } from '@/__generated__/graphql';
@@ -9,6 +9,7 @@ import { AIChatMessage } from '../components/AIChatMessage';
 import { AICoachCard } from '../components/AICoachCard';
 import { ChatComposer } from '../components/ChatComposer';
 import { QuickReplies } from '../components/QuickReplies';
+import { AIChatScreen } from '../screens/AIChatScreen';
 
 const mockSend = jest.fn();
 let mockLatest: { quickReplies?: string[] } = {};
@@ -23,6 +24,8 @@ jest.mock('@/components', () => {
   } = jest.requireActual<typeof import('react-native')>('react-native');
   return {
     AppScreen: View,
+    AppAuthenticatedLayout: View,
+    AppLoadingModal: View,
     AppCard: View,
     AppText: Text,
     AppPressable: Pressable,
@@ -40,6 +43,18 @@ jest.mock('@/components', () => {
     AppContentSingleLineLoader: () => <Text>Loading replies</Text>,
   };
 });
+jest.mock('react-native-keyboard-controller', () => ({
+  KeyboardAvoidingView: jest.requireActual('react-native').View,
+}));
+jest.mock('../hooks/useAIChatBootstrap', () => ({
+  useAIChatBootstrap: jest.fn(),
+}));
+jest.mock('../hooks/useAIChatSendMessageBootstrap', () => ({
+  useAIChatSendMessageBootstrap: () => ({
+    sendAiChatMessage: mockSend,
+    isBootstrapPending: false,
+  }),
+}));
 jest.mock('lucide-react-native', () => ({
   Bot: 'Bot',
   CheckCheck: 'CheckCheck',
@@ -125,7 +140,24 @@ beforeEach(() => {
   mockLatest = {};
   mockLoading = false;
 });
-afterEach(() => act(() => screen?.unmount()));
+afterEach(() => {
+  act(() => screen?.unmount());
+  jest.restoreAllMocks();
+});
+
+test.each(['android', 'ios'] as const)(
+  'keeps the composer in keyboard-aware layout on %s',
+  platform => {
+    jest.replaceProperty(Platform, 'OS', platform);
+    jest.spyOn(global, 'requestAnimationFrame').mockImplementation(() => 0);
+    render(<AIChatScreen />);
+    const keyboardView = screen.root.findByProps({ automaticOffset: true });
+    expect(keyboardView.props.enabled).toBe(platform === 'android');
+    expect(keyboardView.props.behavior).toBe('padding');
+    expect(keyboardView.findByType(ChatComposer)).toBeDefined();
+    expect(keyboardView.findByType(AIChatComponent)).toBeDefined();
+  },
+);
 
 test('preserves the personalized greeting and configured introduction', () => {
   render(<AICoachCard />);
@@ -239,6 +271,9 @@ test('opens the themed picker and appends emojis without replacing existing text
 
 test('default quick replies retain their send actions', () => {
   render(<QuickReplies onSend={mockSend} />);
+  expect(screen.root.findByType(ScrollView).props.keyboardShouldPersistTaps).toBe(
+    'handled',
+  );
   press('Help me manage overthinking');
   expect(mockSend).toHaveBeenCalledWith({
     message: 'Help me manage overthinking',

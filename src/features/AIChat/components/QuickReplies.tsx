@@ -61,7 +61,11 @@ export function QuickReplies({
         <></>
       ) : (
         <View className="flex-row  gap-2">
-          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            keyboardShouldPersistTaps="handled"
+          >
             {replies.map((reply, index) => {
               const style = REPLY_STYLES[index] ?? {
                 icon: Sparkles,
