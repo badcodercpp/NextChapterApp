@@ -12,7 +12,7 @@ export const InputVariants = {
   },
 
   input: {
-    base: 'flex-1 py-4 items-center text-text-secondary leading-none',
+    base: 'flex-1 py-4 items-center text-text-secondary',
 
     multiline: 'min-h-[120px] py-4',
 
