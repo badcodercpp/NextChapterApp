@@ -20,15 +20,17 @@ export function RecoveryTrend({
   const chartColor = chartPrimaryColor?.toString() ?? color;
 
   const chartData = (data ?? []).filter(Number.isFinite);
+  const isEmptyChart =
+    !chartData.length || chartData.every(value => value === 0);
 
-  if (!chartData.length) {
+  if (isEmptyChart) {
     return (
-      <View style={{ width, height }} className="items-center justify-center">
+      <View style={{ width, height }} className="items-end justify-center">
         <View
           // eslint-disable-next-line react-native/no-inline-styles
           style={{
             width: '100%',
-            height: 2,
+            height: 4,
             backgroundColor: chartColor,
             opacity: 0.3,
             borderRadius: 2,

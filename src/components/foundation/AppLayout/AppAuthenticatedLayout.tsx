@@ -1,7 +1,7 @@
-import { ScrollView, View } from 'react-native';
-
+import { AppKeyboardAwareView } from '@/components';
 import { AppScreen } from '@/components/foundation/AppScreen';
 import React from 'react';
+import { View } from 'react-native';
 
 interface AppAuthenticatedLayoutProps {
   children?: React.ReactNode;
@@ -39,10 +39,11 @@ export function AppAuthenticatedLayout({
         </View>
       ) : (
         <View className="flex-1 px-4">
-          <ScrollView
+          <AppKeyboardAwareView
             className="flex-1"
+            contentContainerClassName={`flex-grow ${backgroundClassName}`}
             showsVerticalScrollIndicator={false}
-            contentContainerClassName={backgroundClassName}
+            keyboardShouldPersistTaps="handled"
           >
             <View
               className={`flex-1 ${
@@ -51,7 +52,7 @@ export function AppAuthenticatedLayout({
             >
               {children}
             </View>
-          </ScrollView>
+          </AppKeyboardAwareView>
         </View>
       )}
     </AppScreen>

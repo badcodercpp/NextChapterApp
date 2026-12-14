@@ -7,10 +7,13 @@ export const purgeAllStateCache = async () => {
     // 1. Clear the RTK Query cache from memory
     store.dispatch(api.util.resetApiState());
 
-    // 2. Clear out the persisted user data in async storage
+    // 2. Reset the entire Redux store
+    store.dispatch({ type: 'RESET_APP' });
+
+    // 3. Clear out the persisted user data in async storage
     await persistor.purge();
 
-    // 3. (Optional) Force a reload or navigate back to the auth root screen
+    // 4. (Optional) Force a reload or navigate back to the auth root screen
   } catch (error) {
     console.log('purge state failed', error);
   }

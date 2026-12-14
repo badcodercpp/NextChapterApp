@@ -1,3 +1,4 @@
+import { AnyAction, combineReducers, configureStore } from '@reduxjs/toolkit';
 import {
   FLUSH,
   PAUSE,
@@ -10,7 +11,6 @@ import {
 } from 'redux-persist';
 
 import { api } from '@/api/baseApi';
-import { configureStore } from '@reduxjs/toolkit';
 import { getCombinedSlices } from './slices';
 import reactotron from '../../ReactotronConfig';
 import { reduxStorage } from '../storage/appPersist';
@@ -22,13 +22,24 @@ const persistConfig = {
   storage: reduxStorage,
 };
 
-const persistedReducer = persistReducer(persistConfig, combinedSlices);
+const appReducer = combineReducers({
+  app: persistReducer(persistConfig, combinedSlices),
+  [api.reducerPath]: api.reducer,
+});
+
+const rootReducer = (
+  state: ReturnType<typeof appReducer> | undefined,
+  action: AnyAction,
+) => {
+  if (action.type === 'RESET_APP') {
+    state = undefined;
+  }
+
+  return appReducer(state, action);
+};
 
 export const store = configureStore({
-  reducer: {
-    app: persistedReducer,
-    [api.reducerPath]: api.reducer,
-  },
+  reducer: rootReducer,
 
   middleware: getDefaultMiddleware =>
     getDefaultMiddleware({

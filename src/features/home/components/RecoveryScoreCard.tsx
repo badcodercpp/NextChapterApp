@@ -48,6 +48,10 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
       : latestSelectedAssessment?.scoreChange ?? 0;
   const isScoreUp = selectedPeriodChange >= 0;
 
+  const isEmptyChart =
+    !recoveryScoreTrendForLastNDay.length ||
+    recoveryScoreTrendForLastNDay.every(value => value === 0);
+
   const { t } = useTranslation();
 
   return (
@@ -139,7 +143,13 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
               </View>
             </View>
 
-            <View className="mr-3 h-24 w-[46%] justify-center">
+            <View
+              className={
+                !isEmptyChart
+                  ? 'mr-3 h-24 w-[46%] justify-center'
+                  : 'mr-0 h-24 w-[46%] justify-center items-end'
+              }
+            >
               <RecoveryTrend
                 data={recoveryScoreTrendForLastNDay}
                 width={120}
