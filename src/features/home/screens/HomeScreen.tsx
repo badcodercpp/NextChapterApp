@@ -1,4 +1,8 @@
 import { AppAuthenticatedLayout, AppButton } from '@/components';
+import { BreathingRoutes } from '@/features/Breathing/navigation/BreathingRoutes';
+import { CalmSpaceCards } from '@/features/CalmSpace/components';
+import { MeditationRoutes } from '@/features/Meditation/navigation/MeditationRoutes';
+import { TabRoutes } from '@/navigation/Tab/TabRoutes';
 import { ChevronRight, CirclePlay } from 'lucide-react-native';
 import {
   DailyAffirmationCard,
@@ -13,6 +17,7 @@ import { TodaysMissionCard } from '@/features/CommonFeature';
 import { View } from 'react-native';
 import { useHomeBootstrap } from '../hooks/useHomeBootstrap';
 import { useStartDailySession } from '../hooks/useStartDailySession';
+import { useTabNavigation } from '@/navigation/Tab/hooks/useTabNavigation';
 import { useTranslation } from 'react-i18next';
 
 export function HomeScreen() {
@@ -24,6 +29,7 @@ export function HomeScreen() {
   } = useStartDailySession();
 
   const { t } = useTranslation();
+  const navigation = useTabNavigation();
 
   return (
     <AppAuthenticatedLayout>
@@ -62,6 +68,21 @@ export function HomeScreen() {
 
           <View className="mt-4">
             <QuickActionCardComponent />
+          </View>
+
+          <View className="mt-6">
+            <CalmSpaceCards
+              onOpenMeditation={() =>
+                navigation.navigate(TabRoutes.MeditationTab, {
+                  screen: MeditationRoutes.MeditationLibrary,
+                })
+              }
+              onOpenBreathing={() =>
+                navigation.navigate(TabRoutes.BreathingTab, {
+                  screen: BreathingRoutes.BreathingLibrary,
+                })
+              }
+            />
           </View>
 
           <View className="mt-4">

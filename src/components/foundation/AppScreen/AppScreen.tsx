@@ -8,8 +8,14 @@ import { AppScreenProps } from './types';
 import { KeyboardAvoidingView } from 'react-native-keyboard-controller';
 import React from 'react';
 import { TAB_BAR_HEIGHT } from '@/navigation/constants';
-import { View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { cn } from '@/utils';
+
+const styles = StyleSheet.create({
+  flex: {
+    flex: 1,
+  },
+});
 
 export function AppScreen({
   children,
@@ -33,13 +39,16 @@ export function AppScreen({
       {...scrollProps}
       contentContainerClassName={cn('flex-grow', contentClassName)}
       className="flex-1"
+      style={styles.flex}
       showsVerticalScrollIndicator={false}
       keyboardShouldPersistTaps="handled"
     >
       {children}
     </AppKeyboardAwareView>
   ) : (
-    <View className={cn('flex-1', contentClassName)}>{children}</View>
+    <View className={cn('flex-1', contentClassName)} style={styles.flex}>
+      {children}
+    </View>
   );
 
   const screen = (
@@ -48,6 +57,7 @@ export function AppScreen({
       className={cn('flex-1 bg-background', className)}
       // eslint-disable-next-line react-native/no-inline-styles
       style={{
+        flex: 1,
         paddingTop: safeTop ? insets.top : 0,
         paddingBottom: safeBottom
           ? insets.bottom + (considerTabBar ? TAB_BAR_HEIGHT : 0)

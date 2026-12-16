@@ -1,10 +1,12 @@
 import { AIChatNavigator } from '@/features/AIChat';
+import { BreathingNavigator } from '@/features/Breathing/navigation';
 import { CardAccessContext } from '@/components/foundation/AppCard/CardAccess';
 import { BottomTabBar } from '../components/CustomBottomTabBar';
 import { DailySessionHistoryNavigator } from '@/features/DailySessionHistory/navigation';
 import { DailySessionNavigator } from '@/features/DailySession';
 import { HomeNavigator } from '@/features/home';
 import { JournalNavigator } from '@/features/journal';
+import { MeditationNavigator } from '@/features/Meditation/navigation';
 import { MentorChatNavigator } from '@/features/mentors/navigation';
 import { RecoveryProgressNavigator } from '@/features/RecoveryProgress/navigation';
 import { TabParamList } from './TabParamList';
@@ -116,6 +118,32 @@ export function TabNavigator() {
           </CardAccessContext.Provider>
         )}
       </Tab.Screen>
+
+      <Tab.Screen
+        options={{
+          headerShown: false,
+          title: t('app.locale.calm.home.meditation.title'),
+          tabBarStyle: {
+            display: 'none',
+          },
+          tabBarButton: () => null,
+        }}
+        name={TabRoutes.MeditationTab}
+        component={MeditationNavigator}
+      />
+
+      <Tab.Screen
+        options={{
+          headerShown: false,
+          title: t('app.locale.calm.home.breathing.title'),
+          tabBarStyle: {
+            display: 'none',
+          },
+          tabBarButton: () => null,
+        }}
+        name={TabRoutes.BreathingTab}
+        component={BreathingNavigator}
+      />
     </Tab.Navigator>
   );
 }

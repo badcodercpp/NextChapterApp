@@ -1183,11 +1183,13 @@ export const teLanguage = {
     'పూర్తి చేసిన మిషన్‌లు: {{count}}',
   'app.locale.screen.recoveryInsights.reflections':
     'పూర్తి చేసిన సెషన్‌లలో ప్రతిబింబాలు: {{count}}',
-  'app.locale.screen.recoveryInsights.missionsCompleted': 'మిషన్‌లు పూర్తి అయ్యాయి',
+  'app.locale.screen.recoveryInsights.missionsCompleted':
+    'మిషన్‌లు పూర్తి అయ్యాయి',
   'app.locale.screen.recoveryInsights.noMoods': 'ఈ వారం ఏ మూడ్ నమోదు కాలేదు.',
   'app.locale.screen.recoveryInsights.noAchievements':
     'మీ విజయాలు ఇక్కడ కనిపిస్తాయి.',
-  'app.locale.screen.recoveryInsights.nextMilestone': 'తదుపరి సెషన్ మైల్స్‌టోన్',
+  'app.locale.screen.recoveryInsights.nextMilestone':
+    'తదుపరి సెషన్ మైల్స్‌టోన్',
   'app.locale.screen.recoveryInsights.milestonesComplete':
     'అన్ని సెషన్ మైల్స్‌టోన్‌లు అన్‌లాక్ అయ్యాయి.',
 
@@ -1205,11 +1207,225 @@ export const teLanguage = {
   'app.locale.screen.tutorial.yourDailyMission': 'ఒక చిన్న చర్య తీసుకోండి',
   'app.locale.screen.tutorial.yourDailyMission.description':
     'మీ మిషన్ మీరు నేర్చుకున్నదాన్ని ఆచరణలో పెట్టేందుకు సహాయపడే చిన్న కార్యాచరణ.',
-  'app.locale.screen.tutorial.yourDailyReflection':
-    'మీ అనుభవంపై ఆలోచించండి',
+  'app.locale.screen.tutorial.yourDailyReflection': 'మీ అనుభవంపై ఆలోచించండి',
   'app.locale.screen.tutorial.yourDailyReflection.description':
     'మీ అనుభవాన్ని వెనక్కి చూసుకోండి. మీరు ఏమి అనుభవించారు, ఏమి నేర్చుకున్నారు, ఎంత ముందుకు వచ్చారో గుర్తించండి.',
 
+  // Calm space (shared by meditation + breathing)
+  'app.locale.calm.home.sectionTitle': 'A moment of calm',
+  'app.locale.calm.home.meditation.title': 'Guided Meditation',
+  'app.locale.calm.home.meditation.subtitle': 'Reconnect with yourself.',
+  'app.locale.calm.home.meditation.duration': '3–15 min',
+  'app.locale.calm.home.meditation.action': 'Start',
+  'app.locale.calm.home.breathing.title': 'Just Breathe',
+  'app.locale.calm.home.breathing.subtitle': 'Find calm in every breath.',
+  'app.locale.calm.home.breathing.duration': '1–10 min',
+  'app.locale.calm.home.breathing.action': 'Start',
+  'app.locale.calm.minutesShort': '{{count}} min',
+  'app.locale.calm.mindfulMinutes': 'Mindful minutes',
+  'app.locale.calm.sessionStatus': 'Session',
+  'app.locale.calm.statusCompleted': 'Completed',
+  'app.locale.calm.statusEndedEarly': 'Ended early',
+  'app.locale.calm.moodCheckIn.title': 'How are you feeling now?',
+  'app.locale.calm.moodCheckIn.optional': 'Optional. There is no right answer.',
+  'app.locale.calm.moodCheckIn.muchCalmer': 'Much calmer',
+  'app.locale.calm.moodCheckIn.aLittleBetter': 'A little better',
+  'app.locale.calm.moodCheckIn.aboutTheSame': 'About the same',
+  'app.locale.calm.moodCheckIn.stillOverwhelmed': 'Still overwhelmed',
+  'app.locale.calm.moodCheckIn.preferNotToAnswer': 'Prefer not to answer',
+  'app.locale.calm.actions.tryBreathing': 'Try a Breathing Exercise',
+  'app.locale.calm.actions.tryMeditation': 'Try Meditation',
+  'app.locale.calm.actions.meditateAgain': 'Meditate Again',
+  'app.locale.calm.actions.breatheAgain': 'Breathe Again',
+  'app.locale.calm.actions.returnHome': 'Return to Home',
+  'app.locale.calm.actions.finishForToday': 'Finish for Today',
+
+  // Meditation
+  'app.locale.meditation.library.title': 'Guided Meditation',
+  'app.locale.meditation.library.subtitle': 'Find a little peace within.',
+  'app.locale.meditation.details.title': 'Meditation',
+  'app.locale.meditation.complete.title': 'Session complete',
+  'app.locale.meditation.featured': 'Featured',
+  'app.locale.meditation.searchPlaceholder': 'Search meditations',
+  'app.locale.meditation.recentlyPlayed': 'Recently played',
+  'app.locale.meditation.allMeditations': 'All meditations',
+  'app.locale.meditation.results': 'Results',
+  'app.locale.meditation.resultCount': '{{count}} sessions',
+  'app.locale.meditation.filter.all': 'All',
+  'app.locale.meditation.filter.favorites': 'Favourites',
+  'app.locale.meditation.duration.all': 'Any length',
+  'app.locale.meditation.duration.short': 'Under 5 min',
+  'app.locale.meditation.duration.medium': '5–10 min',
+  'app.locale.meditation.duration.long': 'Over 10 min',
+  'app.locale.meditation.category.heartbreak': 'Heartbreak',
+  'app.locale.meditation.category.lettingGo': 'Letting Go',
+  'app.locale.meditation.category.selfLove': 'Self-Love',
+  'app.locale.meditation.category.stressRelief': 'Stress Relief',
+  'app.locale.meditation.category.overthinking': 'Overthinking',
+  'app.locale.meditation.category.loneliness': 'Loneliness',
+  'app.locale.meditation.category.sleep': 'Sleep',
+  'app.locale.meditation.category.innerPeace': 'Inner Peace',
+  'app.locale.meditation.category.morningMindfulness': 'Morning Mindfulness',
+  'app.locale.meditation.addFavorite': 'Add to favourites',
+  'app.locale.meditation.removeFavorite': 'Remove from favourites',
+  'app.locale.meditation.empty.title': 'Nothing here yet',
+  'app.locale.meditation.empty.description':
+    'Try a different word, category or length.',
+  'app.locale.meditation.empty.reset': 'Clear filters',
+  'app.locale.meditation.narratedBy': 'Narrated by',
+  'app.locale.meditation.about': 'About this meditation',
+  'app.locale.meditation.whatToExpect': 'What to expect',
+  'app.locale.meditation.startMeditation': 'Start Meditation',
+  'app.locale.meditation.unlockToStart': 'Unlock with Premium',
+  'app.locale.meditation.placeholderAudioNotice':
+    'Ambient tones only. Guided narration is not included.',
+  'app.locale.meditation.ambient.title': 'Background sound',
+  'app.locale.meditation.ambient.subtitle':
+    'A gentle layer beneath the voice. Tap play to preview.',
+  'app.locale.meditation.ambient.backgroundSound': 'Background sound',
+  'app.locale.meditation.ambient.silence': 'Silence',
+  'app.locale.meditation.ambient.gentleRain': 'Gentle Rain',
+  'app.locale.meditation.ambient.oceanWaves': 'Ocean Waves',
+  'app.locale.meditation.ambient.forest': 'Forest',
+  'app.locale.meditation.ambient.flowingRiver': 'Flowing River',
+  'app.locale.meditation.ambient.nightRain': 'Night Rain',
+  'app.locale.meditation.ambient.softWind': 'Soft Wind',
+  'app.locale.meditation.ambient.unavailable': 'Coming soon',
+  'app.locale.meditation.ambient.preview': 'Preview',
+  'app.locale.meditation.ambient.stopPreview': 'Stop preview',
+  'app.locale.meditation.ambient.volume': 'Ambient volume',
+  'app.locale.meditation.player.nowPlaying': 'Now playing',
+  'app.locale.meditation.player.minimize': 'Minimise player',
+  'app.locale.meditation.player.play': 'Play',
+  'app.locale.meditation.player.pause': 'Pause',
+  'app.locale.meditation.player.rewind': 'Rewind 15 seconds',
+  'app.locale.meditation.player.forward': 'Forward 15 seconds',
+  'app.locale.meditation.player.seek': 'Playback position',
+  'app.locale.meditation.player.speed': 'Playback speed',
+  'app.locale.meditation.player.speedHint':
+    'Slow it down if you would like more space between words.',
+  'app.locale.meditation.player.speedNormal': 'Normal (1×)',
+  'app.locale.meditation.player.volume': 'Volume',
+  'app.locale.meditation.player.narrationVolume': 'Voice volume',
+  'app.locale.meditation.player.ambientOffHint':
+    'Choose a background sound to adjust its volume.',
+  'app.locale.meditation.player.endSession': 'End session',
+  'app.locale.meditation.player.endSessionTitle': 'End this meditation?',
+  'app.locale.meditation.player.endSessionMessage':
+    'Your place will be saved so you can return whenever you like.',
+  'app.locale.meditation.player.loadError':
+    'We could not load this audio right now. Please try again.',
+  'app.locale.meditation.complete.eyebrowCompleted': 'Meditation complete',
+  'app.locale.meditation.complete.eyebrowEnded': 'Session ended',
+  'app.locale.meditation.complete.heading': 'A moment well spent.',
+  'app.locale.meditation.complete.subtitle':
+    'Thank you for taking this time for yourself.',
+
+  // Breathing
+  'app.locale.breathing.library.title': 'Just Breathe',
+  'app.locale.breathing.library.subtitle': 'One breath at a time.',
+  'app.locale.breathing.library.exercises': 'Breathing exercises',
+  'app.locale.breathing.library.progressTitle':
+    'You have paused to breathe {{count}} times',
+  'app.locale.breathing.library.progressSubtitle':
+    '{{minutes}} mindful minutes, one breath at a time.',
+  'app.locale.breathing.config.title': 'Set up your session',
+  'app.locale.breathing.config.subtitle': 'Make it feel right for you.',
+  'app.locale.breathing.config.summary':
+    '{{cycles}} breaths of {{seconds}}s · about {{minutes}} min',
+  'app.locale.breathing.config.customPattern': 'Your pattern',
+  'app.locale.breathing.config.duration': 'Session length',
+  'app.locale.breathing.config.animationStyle': 'Animation style',
+  'app.locale.breathing.config.preferences': 'Preferences',
+  'app.locale.breathing.config.voice': 'Voice guidance',
+  'app.locale.breathing.config.voiceHint': 'Soft spoken cues for each phase.',
+  'app.locale.breathing.config.haptics': 'Haptic feedback',
+  'app.locale.breathing.config.hapticsHint':
+    'A gentle tap as each phase changes.',
+  'app.locale.breathing.config.ambient': 'Ambient sound',
+  'app.locale.breathing.config.ambientHint':
+    'Uses the background sound chosen in meditation.',
+  'app.locale.breathing.config.holds': 'Breath holds',
+  'app.locale.breathing.config.holdsHint':
+    'Turn off to breathe in and out without holding.',
+  'app.locale.breathing.complete.title': 'Session complete',
+  'app.locale.breathing.complete.eyebrowCompleted': 'Breathing complete',
+  'app.locale.breathing.complete.eyebrowEnded': 'Session ended',
+  'app.locale.breathing.complete.heading': 'A little more calm.',
+  'app.locale.breathing.complete.subtitle':
+    'Every moment you make for yourself matters.',
+  'app.locale.breathing.complete.sessionDuration': 'Session length',
+  'app.locale.breathing.complete.cycles': 'Breath cycles',
+  'app.locale.breathing.start': 'Start',
+  'app.locale.breathing.startBreathing': 'Start Breathing',
+  'app.locale.breathing.customise': 'Customise',
+  'app.locale.breathing.min': 'min',
+  'app.locale.breathing.recommended': 'Recommended {{minutes}} min',
+  'app.locale.breathing.noHolds': 'No breath holding',
+  'app.locale.breathing.withHolds': 'Includes breath holds',
+  'app.locale.breathing.holdsOptional': 'Breath holds optional',
+  'app.locale.breathing.level.beginner': 'Beginner',
+  'app.locale.breathing.level.intermediate': 'Steady',
+  'app.locale.breathing.level.advanced': 'Advanced',
+  'app.locale.breathing.phase.inhale': 'Inhale',
+  'app.locale.breathing.phase.hold': 'Hold',
+  'app.locale.breathing.phase.exhale': 'Exhale',
+  'app.locale.breathing.phase.rest': 'Rest',
+  'app.locale.breathing.animation.orb': 'Breathing Orb',
+  'app.locale.breathing.animation.lotus': 'Blooming Lotus',
+  'app.locale.breathing.animation.ripple': 'Ocean Ripple',
+  'app.locale.breathing.exercise.gentle.name': 'Gentle Breathing',
+  'app.locale.breathing.exercise.gentle.description':
+    'An easy, even rhythm. A kind place to begin.',
+  'app.locale.breathing.exercise.extendedExhale.name': 'Extended Exhale',
+  'app.locale.breathing.exercise.extendedExhale.description':
+    'A longer out-breath to help the body settle.',
+  'app.locale.breathing.exercise.box.name': 'Box Breathing',
+  'app.locale.breathing.exercise.box.description':
+    'Four equal sides: in, hold, out, rest. Steady and grounding.',
+  'app.locale.breathing.exercise.fourSevenEight.name': '4-7-8 Breathing',
+  'app.locale.breathing.exercise.fourSevenEight.description':
+    'A slow, deliberate pattern with a longer hold. Optional and advanced.',
+  'app.locale.breathing.exercise.balanced.name': 'Balanced Breathing',
+  'app.locale.breathing.exercise.balanced.description':
+    'Five seconds in, five seconds out. Simple and spacious.',
+  'app.locale.breathing.exercise.custom.name': 'Custom Breathing',
+  'app.locale.breathing.exercise.custom.description':
+    'Shape your own rhythm with the timings that feel best.',
+  'app.locale.breathing.safety.message':
+    'Breathe gently at your own pace. Skip breath holds if uncomfortable. Stop if you feel dizzy, breathless or unwell.',
+  'app.locale.breathing.safety.conditions':
+    'If you have a heart or respiratory condition, avoid prolonged breath holds unless medically appropriate. These exercises are for relaxation and are not medical treatment.',
+  'app.locale.breathing.instruction.getReady': 'Get ready',
+  'app.locale.breathing.instruction.inhale': 'Breathe in',
+  'app.locale.breathing.instruction.hold': 'Hold gently',
+  'app.locale.breathing.instruction.exhale': 'Breathe out',
+  'app.locale.breathing.instruction.rest': 'Relax',
+  'app.locale.breathing.instruction.paused': 'Paused',
+  'app.locale.breathing.instruction.complete': 'Well done',
+  'app.locale.breathing.voice.getReady':
+    'Get ready. Settle in and relax your shoulders.',
+  'app.locale.breathing.voice.inhale': 'Breathe in.',
+  'app.locale.breathing.voice.hold': 'Hold gently.',
+  'app.locale.breathing.voice.exhale': 'Slowly breathe out.',
+  'app.locale.breathing.voice.rest': 'Relax.',
+  'app.locale.breathing.voice.returnToNatural':
+    'Return to your natural breathing.',
+  'app.locale.breathing.voice.sessionComplete': 'Your session is complete.',
+  'app.locale.breathing.player.remaining': 'Remaining',
+  'app.locale.breathing.player.cycles': 'Breaths',
+  'app.locale.breathing.player.pause': 'Pause',
+  'app.locale.breathing.player.resume': 'Resume',
+  'app.locale.breathing.player.pauseHint':
+    'Pause any time. Your session will also pause if you leave the app.',
+  'app.locale.breathing.player.settings': 'Session settings',
+  'app.locale.breathing.player.ambientHint':
+    'Plays the background sound selected in meditation.',
+  'app.locale.breathing.player.endSession': 'End session',
+  'app.locale.breathing.player.endSessionTitle': 'End this session?',
+  'app.locale.breathing.player.endSessionMessage':
+    'That is completely okay. Every breath you took still counts.',
+  'app.locale.breathing.player.keepGoing': 'Keep going',
 };
 
 export default teLanguage;
