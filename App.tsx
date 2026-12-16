@@ -12,7 +12,6 @@ import { persistor, store } from '@/state';
 
 import { AppPrefrencesProvider } from '@/prefrences';
 import BootSplash from 'react-native-bootsplash';
-import { GlobalFormDebugger } from '@/components/form-debugger';
 import { KeyboardProvider } from 'react-native-keyboard-controller';
 import { MasterFormProvider } from '@/form';
 import { NetworkProvider } from '@/hooks/NetworkProvider';
@@ -46,7 +45,6 @@ function App() {
           <SafeAreaProvider>
             <TutorialProvider>
               <MasterFormProvider>
-                {__DEV__ && <GlobalFormDebugger />}
                 <NetworkProvider>
                   <KeyboardProvider>
                     <RootNavigator />

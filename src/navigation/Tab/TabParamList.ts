@@ -1,9 +1,11 @@
 import { AIChatStackParamList } from '@/features/AIChat';
+import { BreathingStackParamList } from '@/features/Breathing/navigation/BreathingStackParamList';
 import { DailySessionHistoryStackParamList } from '@/features/DailySessionHistory/navigation';
 import { DailySessionStackParamList } from '@/features/DailySession';
 // import { AIStackParamList } from '@/features/ai/navigation';
 import { HomeStackParamList } from '@/features/home/navigation';
 import { JournalStackParamList } from '@/features/journal';
+import { MeditationStackParamList } from '@/features/Meditation/navigation/MeditationStackParamList';
 import { MentorChatStackParamList } from '@/features/mentors/navigation';
 // import { JournalStackParamList } from '@/features/journal/navigation';
 // import { JournalStackParamList } from '@/features/journal/navigation';
@@ -26,4 +28,6 @@ export type TabParamList = {
 
   [TabRoutes.DailySessionTab]: NavigatorScreenParams<DailySessionStackParamList>;
   [TabRoutes.DailySessionHistoryTab]: NavigatorScreenParams<DailySessionHistoryStackParamList>;
+  [TabRoutes.MeditationTab]: NavigatorScreenParams<MeditationStackParamList>;
+  [TabRoutes.BreathingTab]: NavigatorScreenParams<BreathingStackParamList>;
 };

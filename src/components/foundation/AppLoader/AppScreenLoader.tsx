@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react';
 
 import { AppText } from '../AppText';
 import LinearGradient from 'react-native-linear-gradient';
+import { useCalmPalette } from '@/features/CalmSpace/hooks/useCalmPalette';
 import { useTranslation } from 'react-i18next';
 
 type Props = {
@@ -12,8 +13,18 @@ type Props = {
 
 const RING = 100;
 
+const styles = StyleSheet.create({
+  spinner: {
+    width: RING,
+    height: RING,
+    borderWidth: 2,
+    borderColor: 'transparent',
+  },
+});
+
 export function AppScreenLoader({ title, subtitle }: Props) {
   const { t } = useTranslation();
+  const palette = useCalmPalette();
 
   const titleLabel = title || t('app.locale.screen.misc.settingEverythingUp');
 
@@ -76,18 +87,18 @@ export function AppScreenLoader({ title, subtitle }: Props) {
       accessibilityLabel={titleLabel}
     >
       <LinearGradient
-        colors={['#140F2B', '#1B1038', '#140F2B']}
+        colors={[palette.background, palette.surface, palette.background]}
         style={StyleSheet.absoluteFill}
       />
 
       <View
         pointerEvents="none"
-        className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-primary/20"
+        className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-primary-v2/20"
       />
 
       <View
         pointerEvents="none"
-        className="absolute -bottom-28 -right-20 h-80 w-80 rounded-full bg-primary/20"
+        className="absolute -bottom-28 -right-20 h-80 w-80 rounded-full bg-primary-v2/20"
       />
 
       {/* Animated loader */}
@@ -96,22 +107,29 @@ export function AppScreenLoader({ title, subtitle }: Props) {
         style={{ width: RING, height: RING }}
       >
         <Animated.View
-          className="absolute h-36 w-36 rounded-full bg-primary/40"
-          style={{ opacity: glowOpacity }}
+          className="absolute h-36 w-36 rounded-full"
+          style={{ opacity: glowOpacity, backgroundColor: palette.primary }}
         />
 
         <View
           className="absolute rounded-full border border-primary/30"
-          style={{ width: RING, height: RING }}
-        />
-
-        <Animated.View
-          className="absolute rounded-full border-2 border-transparent border-l-[#C084FC] border-t-[#C084FC]"
           style={{
             width: RING,
             height: RING,
-            transform: [{ rotate }],
+            borderColor: `${palette.primary}4d`,
           }}
+        />
+
+        <Animated.View
+          className="absolute rounded-full"
+          style={[
+            styles.spinner,
+            {
+              borderLeftColor: palette.primary,
+              borderTopColor: palette.primary,
+              transform: [{ rotate }],
+            },
+          ]}
         />
 
         <View className="h-[72px] w-[72px] items-center justify-center rounded-full border border-white/15 bg-white/10">
@@ -129,12 +147,17 @@ export function AppScreenLoader({ title, subtitle }: Props) {
       <View className="mt-12 items-center px-6">
         <AppText
           variant="xl"
-          className="text-center font-semibold text-text-v2"
+          className="text-center font-semibold"
+          style={{ color: palette.text }}
         >
           {titleLabel}
         </AppText>
 
-        <AppText variant="md" className="mt-2 text-center text-text-v2">
+        <AppText
+          variant="md"
+          className="mt-2 text-center"
+          style={{ color: palette.muted }}
+        >
           {subtitleLabel}
         </AppText>
       </View>

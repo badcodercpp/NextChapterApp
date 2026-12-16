@@ -55,6 +55,12 @@ jest.mock('@/features/mentors/navigation', () => ({
 jest.mock('@/features/RecoveryProgress/navigation', () => ({
   RecoveryProgressNavigator: () => null,
 }));
+jest.mock('@/features/Meditation/navigation', () => ({
+  MeditationNavigator: () => null,
+}));
+jest.mock('@/features/Breathing/navigation', () => ({
+  BreathingNavigator: () => null,
+}));
 jest.mock('../../components/CustomBottomTabBar', () => ({
   BottomTabBar: () => null,
 }));

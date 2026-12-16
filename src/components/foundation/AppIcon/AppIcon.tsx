@@ -14,6 +14,13 @@ export function AppIcon({
   count,
   maxCount = 9,
 }: AppIconProps) {
+  if (typeof Icon !== 'function' && typeof Icon !== 'object') {
+    if (__DEV__) {
+      console.warn('AppIcon received an undefined icon component');
+    }
+    return <View />;
+  }
+
   const UniwindIcon = withUniwind(Icon);
 
   // Determine what text to show inside the badge

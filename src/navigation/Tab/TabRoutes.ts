@@ -6,4 +6,6 @@ export const TabRoutes = {
   Mentor: 'MentorTab',
   DailySessionTab: 'DailySessionTab',
   DailySessionHistoryTab: 'DailySessionHistoryTab',
+  MeditationTab: 'MeditationTab',
+  BreathingTab: 'BreathingTab',
 } as const;
