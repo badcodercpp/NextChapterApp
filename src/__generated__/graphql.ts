@@ -266,7 +266,10 @@ export enum RecoveryProgram {
   Divorce = 'DIVORCE',
   Grief = 'GRIEF',
   Growth = 'GROWTH',
-  Lonely = 'LONELY'
+  Habit = 'HABIT',
+  Lonely = 'LONELY',
+  Meditation = 'MEDITATION',
+  Sleep = 'SLEEP'
 }
 
 /** Recovery Reason Current Feeling */
@@ -285,7 +288,9 @@ export enum RecoveryReasonCurrentFeeling {
 /** Recovery Reason End Goal */
 export enum RecoveryReasonEndGoal {
   Confidence = 'Confidence',
+  Habit = 'Habit',
   Heal = 'Heal',
+  Meditation = 'Meditation',
   Motivation = 'Motivation',
   MoveOn = 'MoveOn',
   Overthinking = 'Overthinking',

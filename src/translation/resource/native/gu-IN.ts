@@ -210,6 +210,15 @@ export const guLanguage = {
     'માનસિક અને ભાવનાત્મક રીતે ફરી ઊર્જાવાન બનો.',
   'app.locale.recoveryprogram.growth.title': 'વ્યક્તિગત વિકાસ',
   'app.locale.recoveryprogram.growth.desc': 'તમારી જાતનું શ્રેષ્ઠ સ્વરૂપ બનો.',
+  'app.locale.recoveryprogram.habit.title': 'ખરાબ આદતો છોડવી',
+  'app.locale.recoveryprogram.habit.desc':
+    'તમને પાછળ રાખતી આદતો છોડવાનું શીખો.',
+  'app.locale.recoveryprogram.meditation.title': 'ધ્યાન',
+  'app.locale.recoveryprogram.meditation.desc':
+    'સજાગતા અને આંતરિક શાંતિ કેળવો.',
+  'app.locale.recoveryprogram.sleep.title': 'વધુ સારી ઊંઘ',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ઊંઘની ગુણવત્તા અને આરામમાં સુધારો કરો.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'આજે',
@@ -246,6 +255,12 @@ export const guLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'દૈનિક પ્રેરણા',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'પ્રેરિત રહો અને આગળ વધતા રહો',
+  'app.locale.recoveryreasonendgoal.habit.title': 'ખરાબ આદતો છોડો',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'તમને પાછળ રાખતી આદતો છોડવાનું શીખો.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ધ્યાન કરવાનું શીખો',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'સજાગતા અને આંતરિક શાંતિ કેળવો.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'કોઈ ટીકા નહીં',

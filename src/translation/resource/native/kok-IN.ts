@@ -209,6 +209,15 @@ export const kokLanguage = {
     'मनान आनी भावनांनी परत ताजे-तवाने जावात.',
   'app.locale.recoveryprogram.growth.title': 'वैयक्तिक विकास',
   'app.locale.recoveryprogram.growth.desc': 'स्वतःचें सगळ्यांत बरें रूप घडयात.',
+  'app.locale.recoveryprogram.habit.title': 'वायट सवयो सोडप',
+  'app.locale.recoveryprogram.habit.desc':
+    'तुमकां फाटीं दवरपी सवयो सोडपाक शिकात.',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc':
+    'जागरूकताय आनी मनाची शांती वाडयात.',
+  'app.locale.recoveryprogram.sleep.title': 'बरी न्हीद',
+  'app.locale.recoveryprogram.sleep.desc':
+    'न्हिदेची गुणवत्ता आनी विसवो सुदारात.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आयज',
@@ -246,6 +255,12 @@ export const kokLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'दिसाची प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित रावात आनी फुडें वचत रावात',
+  'app.locale.recoveryreasonendgoal.habit.title': 'वायट सवयो सोडात',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'तुमकां फाटीं दवरपी सवयो सोडपाक शिकात.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करपाक शिकात',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'जागरूकताय आनी मनाची शांती वाडयात.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कसलोच न्याय निवाडो ना',

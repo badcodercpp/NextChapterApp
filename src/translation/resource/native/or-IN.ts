@@ -216,6 +216,15 @@ export const orLanguage = {
   'app.locale.recoveryprogram.growth.title': 'ବ୍ୟକ୍ତିଗତ ବିକାଶ',
   'app.locale.recoveryprogram.growth.desc':
     'ନିଜର ସର୍ବୋତ୍ତମ ରୂପରେ ପରିଣତ ହୁଅନ୍ତୁ।',
+  'app.locale.recoveryprogram.habit.title': 'ଖରାପ ଅଭ୍ୟାସ ଛାଡ଼ିବା',
+  'app.locale.recoveryprogram.habit.desc':
+    'ଆପଣଙ୍କୁ ପଛକୁ ଟାଣୁଥିବା ଅଭ୍ୟାସ ଛାଡ଼ିବାକୁ ଶିଖନ୍ତୁ।',
+  'app.locale.recoveryprogram.meditation.title': 'ଧ୍ୟାନ',
+  'app.locale.recoveryprogram.meditation.desc':
+    'ସଚେତନତା ଓ ଅନ୍ତରର ଶାନ୍ତି ବଢ଼ାନ୍ତୁ।',
+  'app.locale.recoveryprogram.sleep.title': 'ଭଲ ନିଦ',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ନିଦର ଗୁଣବତ୍ତା ଓ ବିଶ୍ରାମରେ ଉନ୍ନତି କରନ୍ତୁ।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ଆଜି',
@@ -253,6 +262,12 @@ export const orLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ଦୈନିକ ପ୍ରେରଣା',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'ପ୍ରେରିତ ରୁହନ୍ତୁ ଏବଂ ଆଗକୁ ବଢ଼ି ଚାଲନ୍ତୁ',
+  'app.locale.recoveryreasonendgoal.habit.title': 'ଖରାପ ଅଭ୍ୟାସ ଛାଡ଼ନ୍ତୁ',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'ଆପଣଙ୍କୁ ପଛକୁ ଟାଣୁଥିବା ଅଭ୍ୟାସ ଛାଡ଼ିବାକୁ ଶିଖନ୍ତୁ।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ଧ୍ୟାନ କରିବା ଶିଖନ୍ତୁ',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'ସଚେତନତା ଓ ଅନ୍ତରର ଶାନ୍ତି ବଢ଼ାନ୍ତୁ।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'କୌଣସି ବିଚାର ନାହିଁ',

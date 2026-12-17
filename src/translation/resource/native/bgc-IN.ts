@@ -209,6 +209,14 @@ export const bgcLanguage = {
   'app.locale.recoveryprogram.burnout.desc': 'मन अर भावनां नै फेर तै ताकत दे।',
   'app.locale.recoveryprogram.growth.title': 'अपणा विकास',
   'app.locale.recoveryprogram.growth.desc': 'अपणे आप का सबसे बढ़िया रूप बन।',
+  'app.locale.recoveryprogram.habit.title': 'बुरी आदतां छोड़णो',
+  'app.locale.recoveryprogram.habit.desc':
+    'थमनै पाछै रोकण वाली आदतां छोड़णो सीखो।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc': 'सजगता अर मन की शांति बढ़ाओ।',
+  'app.locale.recoveryprogram.sleep.title': 'बढ़िया नींद',
+  'app.locale.recoveryprogram.sleep.desc':
+    'नींद की गुणवत्ता अर आराम में सुधार करो।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आज',
@@ -241,6 +249,12 @@ export const bgcLanguage = {
   'app.locale.recoveryreasonendgoal.moveon.desc': 'बीती बात छोड़ अर आगै देख',
   'app.locale.recoveryreasonendgoal.motivation.title': 'रोज की हिम्मत',
   'app.locale.recoveryreasonendgoal.motivation.desc': 'हौसला राख अर चलता रह',
+  'app.locale.recoveryreasonendgoal.habit.title': 'बुरी आदतां छोड़ो',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'थमनै पाछै रोकण वाली आदतां छोड़णो सीखो।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करना सीखो',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता अर मन की शांति बढ़ाओ।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोई फैसला ना',

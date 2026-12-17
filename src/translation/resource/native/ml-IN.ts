@@ -221,6 +221,15 @@ export const mlLanguage = {
   'app.locale.recoveryprogram.growth.title': 'വ്യക്തിഗത വളർച്ച',
   'app.locale.recoveryprogram.growth.desc':
     'നിങ്ങളുടെ ഏറ്റവും മികച്ച വ്യക്തിത്വമായി വളരുക.',
+  'app.locale.recoveryprogram.habit.title': 'മോശം ശീലങ്ങൾ ഉപേക്ഷിക്കുക',
+  'app.locale.recoveryprogram.habit.desc':
+    'നിങ്ങളെ പിന്നോട്ടു വലിക്കുന്ന ശീലങ്ങൾ ഉപേക്ഷിക്കാൻ പഠിക്കുക.',
+  'app.locale.recoveryprogram.meditation.title': 'ധ്യാനം',
+  'app.locale.recoveryprogram.meditation.desc':
+    'സചേതനതയും ആന്തരിക സമാധാനവും വളർത്തുക.',
+  'app.locale.recoveryprogram.sleep.title': 'മെച്ചപ്പെട്ട ഉറക്കം',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ഉറക്കത്തിന്റെ ഗുണനിലവാരവും വിശ്രമവും മെച്ചപ്പെടുത്തുക.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ഇന്ന്',
@@ -259,6 +268,13 @@ export const mlLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ദൈനംദിന പ്രചോദനം',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'പ്രചോദിതരായി മുന്നോട്ട് തുടരുക',
+  'app.locale.recoveryreasonendgoal.habit.title': 'മോശം ശീലങ്ങൾ ഉപേക്ഷിക്കുക',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'നിങ്ങളെ പിന്നോട്ടു വലിക്കുന്ന ശീലങ്ങൾ ഉപേക്ഷിക്കാൻ പഠിക്കുക.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'ധ്യാനം ചെയ്യാൻ പഠിക്കുക',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'സചേതനതയും ആന്തരിക സമാധാനവും വളർത്തുക.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'വിധിക്കില്ല',

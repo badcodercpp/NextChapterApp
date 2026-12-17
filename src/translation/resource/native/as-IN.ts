@@ -212,6 +212,15 @@ export const asLanguage = {
     'মানসিক আৰু আৱেগিকভাৱে পুনৰ শক্তি সঞ্চয় কৰক।',
   'app.locale.recoveryprogram.growth.title': 'ব্যক্তিগত বিকাশ',
   'app.locale.recoveryprogram.growth.desc': 'নিজৰ সৰ্বোত্তম ৰূপত পৰিণত হওক।',
+  'app.locale.recoveryprogram.habit.title': 'বেয়া অভ্যাস এৰা',
+  'app.locale.recoveryprogram.habit.desc':
+    'আপোনাক পিছলৈ টানি ৰখা অভ্যাসবোৰ এৰিবলৈ শিকক।',
+  'app.locale.recoveryprogram.meditation.title': 'ধ্যান',
+  'app.locale.recoveryprogram.meditation.desc':
+    'সচেতনতা আৰু অন্তৰৰ শান্তি গঢ়ি তোলক।',
+  'app.locale.recoveryprogram.sleep.title': 'উন্নত টোপনি',
+  'app.locale.recoveryprogram.sleep.desc':
+    'টোপনিৰ মান উন্নত কৰক আৰু অধিক জিৰণি লওক।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'আজি',
@@ -247,6 +256,12 @@ export const asLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'দৈনিক অনুপ্ৰেৰণা',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'অনুপ্ৰাণিত হৈ থাকক আৰু আগবাঢ়ি যাওক',
+  'app.locale.recoveryreasonendgoal.habit.title': 'বেয়া অভ্যাস এৰক',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'আপোনাক পিছলৈ টানি ৰখা অভ্যাসবোৰ এৰিবলৈ শিকক।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ধ্যান কৰিবলৈ শিকক',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'সচেতনতা আৰু অন্তৰৰ শান্তি গঢ়ি তোলক।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'কোনো বিচাৰ-বিবেচনা নাই',

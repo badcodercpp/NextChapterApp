@@ -210,6 +210,15 @@ export const paLanguage = {
     "ਮਾਨਸਿਕ ਅਤੇ ਭਾਵਨਾਤਮਕ ਤੌਰ 'ਤੇ ਮੁੜ ਤਾਜ਼ਗੀ ਪ੍ਰਾਪਤ ਕਰੋ।",
   'app.locale.recoveryprogram.growth.title': 'ਨਿੱਜੀ ਵਿਕਾਸ',
   'app.locale.recoveryprogram.growth.desc': 'ਆਪਣੇ ਆਪ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਰੂਪ ਬਣੋ।',
+  'app.locale.recoveryprogram.habit.title': 'ਬੁਰੀਆਂ ਆਦਤਾਂ ਛੱਡਣਾ',
+  'app.locale.recoveryprogram.habit.desc':
+    'ਤੁਹਾਨੂੰ ਪਿੱਛੇ ਰੱਖਣ ਵਾਲੀਆਂ ਆਦਤਾਂ ਛੱਡਣਾ ਸਿੱਖੋ।',
+  'app.locale.recoveryprogram.meditation.title': 'ਧਿਆਨ',
+  'app.locale.recoveryprogram.meditation.desc':
+    'ਸੁਚੇਤਤਾ ਅਤੇ ਅੰਦਰੂਨੀ ਸ਼ਾਂਤੀ ਵਧਾਓ।',
+  'app.locale.recoveryprogram.sleep.title': 'ਬਿਹਤਰ ਨੀਂਦ',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ਨੀਂਦ ਦੀ ਗੁਣਵੱਤਾ ਅਤੇ ਆਰਾਮ ਵਿੱਚ ਸੁਧਾਰ ਕਰੋ।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ਅੱਜ',
@@ -247,6 +256,12 @@ export const paLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ਰੋਜ਼ਾਨਾ ਪ੍ਰੇਰਣਾ',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'ਪ੍ਰੇਰਿਤ ਰਹੋ ਅਤੇ ਅੱਗੇ ਵਧਦੇ ਰਹੋ',
+  'app.locale.recoveryreasonendgoal.habit.title': 'ਬੁਰੀਆਂ ਆਦਤਾਂ ਛੱਡੋ',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'ਤੁਹਾਨੂੰ ਪਿੱਛੇ ਰੱਖਣ ਵਾਲੀਆਂ ਆਦਤਾਂ ਛੱਡਣਾ ਸਿੱਖੋ।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ਧਿਆਨ ਕਰਨਾ ਸਿੱਖੋ',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'ਸੁਚੇਤਤਾ ਅਤੇ ਅੰਦਰੂਨੀ ਸ਼ਾਂਤੀ ਵਧਾਓ।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'ਕੋਈ ਨਿਰਣਾ ਨਹੀਂ',

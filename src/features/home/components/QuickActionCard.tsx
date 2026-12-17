@@ -1,7 +1,7 @@
 import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
+import { ArrowRight, LucideIcon } from 'lucide-react-native';
 import { View, ViewProps } from 'react-native';
 
-import { ArrowRight, LucideIcon } from 'lucide-react-native';
 import { useCardAccess } from '@/components/foundation/AppCard/CardAccess';
 
 interface QuickActionCardProps extends ViewProps {
@@ -75,7 +75,7 @@ export function QuickActionCard({
           <AppText
             variant="xs"
             className="mt-1 leading-5 text-text-muted-v2"
-            numberOfLines={4}
+            // numberOfLines={4}
           >
             {description}
           </AppText>

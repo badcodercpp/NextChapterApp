@@ -209,6 +209,15 @@ export const teLanguage = {
     'మానసికంగా, భావోద్వేగపరంగా తిరిగి శక్తిని పొందండి.',
   'app.locale.recoveryprogram.growth.title': 'వ్యక్తిగత ఎదుగుదల',
   'app.locale.recoveryprogram.growth.desc': 'మీ అత్యుత్తమ రూపంగా ఎదగండి.',
+  'app.locale.recoveryprogram.habit.title': 'చెడు అలవాట్లను మానుకోవడం',
+  'app.locale.recoveryprogram.habit.desc':
+    'మిమ్మల్ని వెనక్కి లాగే అలవాట్లను వదిలేయడం నేర్చుకోండి.',
+  'app.locale.recoveryprogram.meditation.title': 'ధ్యానం',
+  'app.locale.recoveryprogram.meditation.desc':
+    'సజాగ్రత్తను, అంతరంగ ప్రశాంతతను పెంపొందించుకోండి.',
+  'app.locale.recoveryprogram.sleep.title': 'మెరుగైన నిద్ర',
+  'app.locale.recoveryprogram.sleep.desc':
+    'నిద్ర నాణ్యతను, విశ్రాంతిని మెరుగుపరచుకోండి.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ఈరోజు',
@@ -246,6 +255,13 @@ export const teLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'రోజువారీ ప్రేరణ',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'స్ఫూర్తిగా ఉండి ముందుకు సాగాలి',
+  'app.locale.recoveryreasonendgoal.habit.title': 'చెడు అలవాట్లను మానుకోండి',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'మిమ్మల్ని వెనక్కి లాగే అలవాట్లను వదిలేయడం నేర్చుకోండి.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'ధ్యానం చేయడం నేర్చుకోండి',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'సజాగ్రత్తను, అంతరంగ ప్రశాంతతను పెంపొందించుకోండి.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'తీర్పు చెప్పము',

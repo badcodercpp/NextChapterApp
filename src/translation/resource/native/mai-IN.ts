@@ -207,6 +207,13 @@ export const maiLanguage = {
     'मानसिक आ भावनात्मक ऊर्जा फेर सँ जुटाउ।',
   'app.locale.recoveryprogram.growth.title': 'व्यक्तिगत विकास',
   'app.locale.recoveryprogram.growth.desc': 'अपन सर्वोत्तम रूप बनू।',
+  'app.locale.recoveryprogram.habit.title': 'खराब आदति छोड़ब',
+  'app.locale.recoveryprogram.habit.desc':
+    'अहाँकेँ पाछाँ रखनिहार आदतिसभ छोड़ब सीखू।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc': 'सजगता आ मनक शांति बढ़ाउ।',
+  'app.locale.recoveryprogram.sleep.title': 'बेहतर नींद',
+  'app.locale.recoveryprogram.sleep.desc': 'नींदक गुणवत्ता आ आराममे सुधार करू।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आइ',
@@ -239,6 +246,12 @@ export const maiLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'रोजक प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित रहू आ आगू बढ़ैत रहू',
+  'app.locale.recoveryreasonendgoal.habit.title': 'खराब आदति छोड़ू',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'अहाँकेँ पाछाँ रखनिहार आदतिसभ छोड़ब सीखू।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करब सीखू',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता आ मनक शांति विकसित करू।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोनो निर्णय नहि',

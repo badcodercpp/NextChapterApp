@@ -211,6 +211,14 @@ export const mrLanguage = {
     'मानसिक आणि भावनिक ऊर्जा पुन्हा मिळवा.',
   'app.locale.recoveryprogram.growth.title': 'वैयक्तिक विकास',
   'app.locale.recoveryprogram.growth.desc': 'स्वतःची सर्वोत्तम आवृत्ती बना.',
+  'app.locale.recoveryprogram.habit.title': 'वाईट सवयी सोडणे',
+  'app.locale.recoveryprogram.habit.desc':
+    'तुम्हाला मागे खेचणाऱ्या सवयी सोडायला शिका.',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc': 'सजगता आणि आंतरिक शांती वाढवा.',
+  'app.locale.recoveryprogram.sleep.title': 'चांगली झोप',
+  'app.locale.recoveryprogram.sleep.desc':
+    'झोपेची गुणवत्ता आणि विश्रांती सुधारा.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आज',
@@ -246,6 +254,12 @@ export const mrLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'दररोजची प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित राहा आणि पुढे जात राहा',
+  'app.locale.recoveryreasonendgoal.habit.title': 'वाईट सवयी सोडा',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'तुम्हाला मागे खेचणाऱ्या सवयी सोडायला शिका.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करायला शिका',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता आणि आंतरिक शांती वाढवा.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोणताही न्यायनिवाडा नाही',

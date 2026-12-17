@@ -1,4 +1,5 @@
 import {
+  Bed,
   Brain,
   CalendarClock,
   CalendarHeart,
@@ -14,6 +15,8 @@ import {
   Hourglass,
   MessageCircle,
   Moon,
+  Omega,
+  Repeat,
   Shield,
   ShieldCheck,
   Sparkles,
@@ -66,6 +69,24 @@ export const REASONS: TRecoveryReason[] = [
     title: getLocaleString('app.locale.recoveryprogram.growth.title'),
     description: getLocaleString('app.locale.recoveryprogram.growth.desc'),
     icon: Sparkles,
+  },
+  {
+    id: RecoveryProgram.Habit,
+    title: getLocaleString('app.locale.recoveryprogram.habit.title'),
+    description: getLocaleString('app.locale.recoveryprogram.habit.desc'),
+    icon: Repeat,
+  },
+  {
+    id: RecoveryProgram.Meditation,
+    title: getLocaleString('app.locale.recoveryprogram.meditation.title'),
+    description: getLocaleString('app.locale.recoveryprogram.meditation.desc'),
+    icon: Omega,
+  },
+  {
+    id: RecoveryProgram.Sleep,
+    title: getLocaleString('app.locale.recoveryprogram.sleep.title'),
+    description: getLocaleString('app.locale.recoveryprogram.sleep.desc'),
+    icon: Bed,
   },
 ];
 
@@ -214,6 +235,20 @@ export const GOALS: Goal[] = [
       'app.locale.recoveryreasonendgoal.motivation.desc',
     ),
     icon: Sunrise,
+  },
+  {
+    id: RecoveryReasonEndGoal.Habit,
+    title: getLocaleString('app.locale.recoveryreasonendgoal.habit.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonendgoal.habit.desc'),
+    icon: Repeat,
+  },
+  {
+    id: RecoveryReasonEndGoal.Meditation,
+    title: getLocaleString('app.locale.recoveryreasonendgoal.meditation.title'),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonendgoal.meditation.desc',
+    ),
+    icon: Omega,
   },
 ];
 

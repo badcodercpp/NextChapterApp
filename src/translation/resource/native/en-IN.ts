@@ -209,6 +209,15 @@ export const enLanguage = {
   'app.locale.recoveryprogram.growth.title': 'Personal Growth',
   'app.locale.recoveryprogram.growth.desc':
     'Become the best version of yourself.',
+  'app.locale.recoveryprogram.habit.title': 'Breaking Bad Habits',
+  'app.locale.recoveryprogram.habit.desc':
+    'Learn to let go of habits that hold you back.',
+  'app.locale.recoveryprogram.meditation.title': 'Meditation',
+  'app.locale.recoveryprogram.meditation.desc':
+    'Cultivate mindfulness and inner peace.',
+  'app.locale.recoveryprogram.sleep.title': 'Better Sleep',
+  'app.locale.recoveryprogram.sleep.desc':
+    'Improve sleep quality and restfulness.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'Today',
@@ -244,6 +253,12 @@ export const enLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'Daily motivation',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'Stay inspired and keep going',
+  'app.locale.recoveryreasonendgoal.habit.title': 'Break bad habits',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'Learn to let go of habits that hold you back.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'Learn to Meditate',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'Cultivate mindfulness and inner peace.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'No judgement',

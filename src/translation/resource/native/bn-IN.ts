@@ -213,6 +213,14 @@ export const bnLanguage = {
     'মানসিক ও আবেগগতভাবে নিজেকে নতুন করে সতেজ করুন।',
   'app.locale.recoveryprogram.growth.title': 'ব্যক্তিগত বিকাশ',
   'app.locale.recoveryprogram.growth.desc': 'নিজের সেরা সংস্করণ হয়ে উঠুন।',
+  'app.locale.recoveryprogram.habit.title': 'খারাপ অভ্যাস ছাড়া',
+  'app.locale.recoveryprogram.habit.desc':
+    'যেসব অভ্যাস আপনাকে পিছিয়ে রাখে, সেগুলো ছাড়তে শিখুন।',
+  'app.locale.recoveryprogram.meditation.title': 'ধ্যান',
+  'app.locale.recoveryprogram.meditation.desc':
+    'সচেতনতা ও মনের শান্তি গড়ে তুলুন।',
+  'app.locale.recoveryprogram.sleep.title': 'ভালো ঘুম',
+  'app.locale.recoveryprogram.sleep.desc': 'ঘুমের মান ও বিশ্রামের উন্নতি করুন।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'আজ',
@@ -250,6 +258,12 @@ export const bnLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'প্রতিদিনের অনুপ্রেরণা',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'অনুপ্রাণিত থাকুন এবং এগিয়ে চলুন',
+  'app.locale.recoveryreasonendgoal.habit.title': 'খারাপ অভ্যাস ছাড়ুন',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'যেসব অভ্যাস আপনাকে পিছিয়ে রাখে, সেগুলো ছাড়তে শিখুন।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ধ্যান করতে শিখুন',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'সচেতনতা ও মনের শান্তি গড়ে তুলুন।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'কোনো বিচার নয়',

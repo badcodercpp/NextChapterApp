@@ -207,6 +207,14 @@ export const bhoLanguage = {
     'मानसिक आ भावनात्मक ऊर्जा फेर सँ जुटाउ।',
   'app.locale.recoveryprogram.growth.title': 'व्यक्तिगत विकास',
   'app.locale.recoveryprogram.growth.desc': 'अपन सर्वोत्तम रूप बनू।',
+  'app.locale.recoveryprogram.habit.title': 'खराब आदत छोड़ीं',
+  'app.locale.recoveryprogram.habit.desc':
+    'रउआ के पीछे रोके वाली आदत छोड़े के सीखीं।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc': 'सजगता आ मन के शांति बढ़ाईं।',
+  'app.locale.recoveryprogram.sleep.title': 'बेहतर नींद',
+  'app.locale.recoveryprogram.sleep.desc':
+    'नींद के गुणवत्ता आ आराम में सुधार करीं।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आज',
@@ -241,6 +249,12 @@ export const bhoLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'रोजक प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित रहू आ आगे बढ़ैत रहू',
+  'app.locale.recoveryreasonendgoal.habit.title': 'खराब आदत छोड़ीं',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'रउआ के पीछे रोके वाली आदत छोड़े के सीखीं।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करे के सीखीं',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता आ मन के शांति बढ़ाईं।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कवनो निर्णय ना',

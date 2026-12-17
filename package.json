@@ -10,7 +10,8 @@
     "test": "jest",
     "graphql-codegen": "graphql-codegen",
     "generate:tags": "tsx scripts/generate-api-tags.ts",
-    "generate": "yarn graphql-codegen && yarn generate:tags"
+    "generate": "yarn graphql-codegen && yarn generate:tags",
+    "postinstall": "patch-package"
   },
   "dependencies": {
     "@hiraku-ai/react-native-emoji-picker": "^1.2.4",
@@ -111,6 +112,7 @@
     "eslint": "^8.19.0",
     "jest": "^29.6.3",
     "lightningcss": "^1.33.0",
+    "patch-package": "^8.0.1",
     "prettier": "2.8.8",
     "react-native-dotenv": "^4.1.1",
     "react-native-svg-transformer": "^1.5.3",

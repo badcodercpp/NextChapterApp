@@ -209,6 +209,15 @@ export const saLanguage = {
     'मानसिकरूपेण भावनात्मकतया च पुनः शक्तिं प्राप्नुहि।',
   'app.locale.recoveryprogram.growth.title': 'व्यक्तिगतविकासः',
   'app.locale.recoveryprogram.growth.desc': 'स्वस्य श्रेष्ठतमं रूपं भव।',
+  'app.locale.recoveryprogram.habit.title': 'दुरभ्यासानां त्यागः',
+  'app.locale.recoveryprogram.habit.desc':
+    'प्रगतिं बाधमानान् अभ्यासान् त्यक्तुं शिक्षताम्।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यानम्',
+  'app.locale.recoveryprogram.meditation.desc':
+    'सजगताम् आन्तरिकशान्तिं च वर्धयतु।',
+  'app.locale.recoveryprogram.sleep.title': 'उत्तमा निद्रा',
+  'app.locale.recoveryprogram.sleep.desc':
+    'निद्रायाः गुणवत्तां विश्रान्तिं च वर्धयतु।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'अद्य',
@@ -245,6 +254,13 @@ export const saLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'दैनिकप्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरितः तिष्ठ, अग्रे च गच्छ',
+  'app.locale.recoveryreasonendgoal.habit.title': 'दुरभ्यासान् त्यजतु',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'प्रगतिं बाधमानान् अभ्यासान् त्यक्तुं शिक्षताम्।',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'ध्यानं कर्तुं शिक्षताम्',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगताम् आन्तरिकशान्तिं च वर्धयतु।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'निर्णयः नास्ति',

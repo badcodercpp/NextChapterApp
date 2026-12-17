@@ -222,6 +222,15 @@ export const taLanguage = {
   'app.locale.recoveryprogram.growth.title': 'தனிப்பட்ட வளர்ச்சி',
   'app.locale.recoveryprogram.growth.desc':
     'உங்களின் சிறந்த வடிவமாக மாறுங்கள்.',
+  'app.locale.recoveryprogram.habit.title': 'தீய பழக்கங்களை விடுதல்',
+  'app.locale.recoveryprogram.habit.desc':
+    'உங்களைப் பின்னுக்குத் தள்ளும் பழக்கங்களை விடக் கற்றுக்கொள்ளுங்கள்.',
+  'app.locale.recoveryprogram.meditation.title': 'தியானம்',
+  'app.locale.recoveryprogram.meditation.desc':
+    'விழிப்புணர்வையும் மன அமைதியையும் வளர்த்துக்கொள்ளுங்கள்.',
+  'app.locale.recoveryprogram.sleep.title': 'சிறந்த உறக்கம்',
+  'app.locale.recoveryprogram.sleep.desc':
+    'உறக்கத்தின் தரத்தையும் ஓய்வையும் மேம்படுத்துங்கள்.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'இன்று',
@@ -261,6 +270,13 @@ export const taLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'தினசரி ஊக்கம்',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'உற்சாகத்துடன் தொடர்ந்து முன்னேறு',
+  'app.locale.recoveryreasonendgoal.habit.title': 'தீய பழக்கங்களை விடுங்கள்',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'உங்களைப் பின்னுக்குத் தள்ளும் பழக்கங்களை விடக் கற்றுக்கொள்ளுங்கள்.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'தியானம் செய்யக் கற்றுக்கொள்ளுங்கள்',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'விழிப்புணர்வையும் மன அமைதியையும் வளர்த்துக்கொள்ளுங்கள்.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'தீர்ப்பு வழங்கப்படாது',

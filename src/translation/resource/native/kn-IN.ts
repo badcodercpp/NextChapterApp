@@ -211,6 +211,15 @@ export const knLanguage = {
     'ಮಾನಸಿಕವಾಗಿ ಮತ್ತು ಭಾವನಾತ್ಮಕವಾಗಿ ಮತ್ತೆ ಚೈತನ್ಯ ಪಡೆಯಿರಿ.',
   'app.locale.recoveryprogram.growth.title': 'ವೈಯಕ್ತಿಕ ಬೆಳವಣಿಗೆ',
   'app.locale.recoveryprogram.growth.desc': 'ನಿಮ್ಮ ಅತ್ಯುತ್ತಮ ರೂಪವಾಗಿ ಬೆಳೆಯಿರಿ.',
+  'app.locale.recoveryprogram.habit.title': 'ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡುವುದು',
+  'app.locale.recoveryprogram.habit.desc':
+    'ನಿಮ್ಮನ್ನು ಹಿಂದೆಳೆಯುವ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಲು ಕಲಿಯಿರಿ.',
+  'app.locale.recoveryprogram.meditation.title': 'ಧ್ಯಾನ',
+  'app.locale.recoveryprogram.meditation.desc':
+    'ಸಜಾಗತೆ ಮತ್ತು ಆಂತರಿಕ ಶಾಂತಿಯನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ.',
+  'app.locale.recoveryprogram.sleep.title': 'ಉತ್ತಮ ನಿದ್ರೆ',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ನಿದ್ರೆಯ ಗುಣಮಟ್ಟ ಮತ್ತು ವಿಶ್ರಾಂತಿಯನ್ನು ಸುಧಾರಿಸಿ.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ಇಂದು',
@@ -248,6 +257,12 @@ export const knLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ದೈನಂದಿನ ಪ್ರೇರಣೆ',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'ಪ್ರೇರಿತರಾಗಿ ಮುಂದುವರಿಯಿರಿ',
+  'app.locale.recoveryreasonendgoal.habit.title': 'ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಿ',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'ನಿಮ್ಮನ್ನು ಹಿಂದೆಳೆಯುವ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಲು ಕಲಿಯಿರಿ.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ಧ್ಯಾನ ಮಾಡಲು ಕಲಿಯಿರಿ',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'ಸಜಾಗತೆ ಮತ್ತು ಆಂತರಿಕ ಶಾಂತಿಯನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ.',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'ಯಾವುದೇ ತೀರ್ಪು ಇಲ್ಲ',

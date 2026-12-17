@@ -209,6 +209,15 @@ export const hiLanguage = {
     'मानसिक और भावनात्मक ऊर्जा फिर से पाएँ।',
   'app.locale.recoveryprogram.growth.title': 'व्यक्तिगत विकास',
   'app.locale.recoveryprogram.growth.desc': 'खुद का सबसे बेहतर रूप बनें।',
+  'app.locale.recoveryprogram.habit.title': 'बुरी आदतें छोड़ना',
+  'app.locale.recoveryprogram.habit.desc':
+    'आपको पीछे रखने वाली आदतों को छोड़ना सीखें।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc':
+    'सजगता और आंतरिक शांति विकसित करें।',
+  'app.locale.recoveryprogram.sleep.title': 'बेहतर नींद',
+  'app.locale.recoveryprogram.sleep.desc':
+    'नींद की गुणवत्ता और आराम में सुधार करें।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आज',
@@ -246,6 +255,12 @@ export const hiLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'रोज़ाना प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित रहें और आगे बढ़ते रहें',
+  'app.locale.recoveryreasonendgoal.habit.title': 'बुरी आदतें छोड़ें',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'आपको पीछे रखने वाली आदतों को छोड़ना सीखें।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करना सीखें',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता और आंतरिक शांति विकसित करें।',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोई आलोचना नहीं',
