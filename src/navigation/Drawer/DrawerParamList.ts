@@ -20,4 +20,8 @@ export type DrawerParamList = {
   [DrawerRoutes.ReferToFriend]: undefined;
 
   [DrawerRoutes.Premium]: undefined;
+
+  [DrawerRoutes.Account]: undefined;
+
+  [DrawerRoutes.Relief]: undefined;
 };

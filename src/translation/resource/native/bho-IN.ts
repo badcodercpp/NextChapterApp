@@ -256,6 +256,61 @@ export const bhoLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'सजगता आ मन के शांति बढ़ाईं।',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'शराब',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'अपना इच्छा या इरादा से अधिक शराब पीयल',
+  'app.locale.recoveryreasonhabit.drugs.title': 'नशीला पदार्थ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'सामना करे, बच निकले, या आपन महसूस बदले खातिर नशीला पदार्थ के इस्तेमाल',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'भावना के कारण खाना',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'शारीरिक भूख के बजाय भावना के चलते खाना',
+  'app.locale.recoveryreasonhabit.gambling.title': 'जुआ',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'जुआ या सट्टा पर काबू रखल मुश्किल लागल',
+  'app.locale.recoveryreasonhabit.gaming.title': 'गेम खेलल',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'इरादा से अधिक समय गेम खेले में बितावल',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'बिना सोचले खर्च',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'बिना योजना खरीदारी कइल, जेकर बाद में पछतावा होखे',
+  'app.locale.recoveryreasonhabit.lying.title': 'झूठ बोलल',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'सच बोलल संभव होखे तबो अपने के झूठ बोलत पावल',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'नाखून चबावल',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'बार-बार नाखून चबावल, अक्सर बिना ध्यान दिहले',
+  'app.locale.recoveryreasonhabit.other.title': 'अन्य',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'कवनो अइसन आदत या व्यवहार जे इहाँ सूची में नइखे',
+  'app.locale.recoveryreasonhabit.overeating.title': 'जरूरत से अधिक खाना',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'शरीर के जरूरत या अपना इरादा से अधिक खाना',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'फोन के अधिक इस्तेमाल',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'फोन से दूर समय बितावल मुश्किल लागल',
+  'app.locale.recoveryreasonhabit.pornography.title': 'अश्लील सामग्री',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'अपना इच्छा से अधिक बार अश्लील सामग्री के इस्तेमाल',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'काम टारल',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'अपना खातिर जरूरी काम के बार-बार बाद खातिर टारल',
+  'app.locale.recoveryreasonhabit.smoking.title': 'धूम्रपान',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'अपना इच्छा या इरादा से अधिक धूम्रपान कइल',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'सोशल मीडिया',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'इरादा से अधिक समय स्क्रॉल करे में बितावल',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'रउरा आदत का-कवन बा?',
+  'app.locale.screen.habitsScreen.help': 'रउरा के कवन बात में मदद',
+  'app.locale.screen.habitsScreen.with': 'चाहीं?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'रउरा खातिर जवन जरूरी बा, ओकरा चुनीं',
+  'app.locale.route.habits': 'आदत',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कवनो निर्णय ना',
   'app.locale.appaifeature.judgement.desc':
@@ -975,6 +1030,8 @@ export const bhoLanguage = {
   'app.locale.route.referToFriend': 'दोस्त के बताईं',
   'app.locale.route.referralRewards': 'रेफरल के इनाम',
   'app.locale.route.settings': 'सेटिंग्स',
+  'app.locale.route.account': 'खाता',
+  'app.locale.route.relief': 'राहत',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

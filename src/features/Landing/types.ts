@@ -2,6 +2,7 @@ import {
   RecoveryProgram,
   RecoveryReasonCurrentFeeling,
   RecoveryReasonEndGoal,
+  RecoveryReasonHabit,
   RecoveryReasonTimeline,
 } from '@/__generated__/graphql';
 
@@ -29,6 +30,13 @@ export type Feeling = {
 
 export type Goal = {
   id: RecoveryReasonEndGoal;
+  title: string;
+  subtitle: string;
+  icon: any;
+};
+
+export type Habits = {
+  id: RecoveryReasonHabit;
   title: string;
   subtitle: string;
   icon: any;

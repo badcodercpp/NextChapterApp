@@ -263,6 +263,61 @@ export const paLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'ਸੁਚੇਤਤਾ ਅਤੇ ਅੰਦਰੂਨੀ ਸ਼ਾਂਤੀ ਵਧਾਓ।',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'ਸ਼ਰਾਬ',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'ਆਪਣੀ ਇੱਛਾ ਜਾਂ ਇਰਾਦੇ ਨਾਲੋਂ ਵੱਧ ਸ਼ਰਾਬ ਪੀਣਾ',
+  'app.locale.recoveryreasonhabit.drugs.title': 'ਨਸ਼ੀਲੇ ਪਦਾਰਥ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'ਸਾਮ੍ਹਣਾ ਕਰਨ, ਬਚਣ ਜਾਂ ਆਪਣੀ ਭਾਵਨਾ ਬਦਲਣ ਲਈ ਨਸ਼ੀਲੇ ਪਦਾਰਥ ਵਰਤਣਾ',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'ਭਾਵਨਾਤਮਕ ਖਾਣਾ',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'ਸਰੀਰਕ ਭੁੱਖ ਦੀ ਬਜਾਏ ਭਾਵਨਾਵਾਂ ਦੇ ਜਵਾਬ ਵਿੱਚ ਖਾਣਾ',
+  'app.locale.recoveryreasonhabit.gambling.title': 'ਜੂਆ',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'ਜੂਏ ਜਾਂ ਸੱਟੇਬਾਜ਼ੀ ਨੂੰ ਕਾਬੂ ਕਰਨਾ ਔਖਾ ਲੱਗਣਾ',
+  'app.locale.recoveryreasonhabit.gaming.title': 'ਗੇਮ ਖੇਡਣਾ',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'ਇਰਾਦੇ ਨਾਲੋਂ ਵੱਧ ਸਮਾਂ ਗੇਮ ਖੇਡਣ ਵਿੱਚ ਬਿਤਾਉਣਾ',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'ਬਿਨਾਂ ਸੋਚੇ ਖਰਚਣਾ',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'ਬਿਨਾਂ ਯੋਜਨਾ ਖਰੀਦਦਾਰੀ ਕਰਨੀ ਜਿਸਦਾ ਬਾਅਦ ਵਿੱਚ ਪਛਤਾਵਾ ਹੋਵੇ',
+  'app.locale.recoveryreasonhabit.lying.title': 'ਝੂਠ ਬੋਲਣਾ',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'ਜਦੋਂ ਸੱਚ ਬੋਲਣਾ ਸੰਭਵ ਹੋਵੇ, ਫਿਰ ਵੀ ਆਪਣੇ ਆਪ ਨੂੰ ਝੂਠ ਬੋਲਦੇ ਪਾਉਣਾ',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'ਨਹੁੰ ਚਬਾਉਣਾ',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'ਵਾਰ-ਵਾਰ ਨਹੁੰ ਚਬਾਉਣਾ, ਅਕਸਰ ਬਿਨਾਂ ਧਿਆਨ ਕੀਤੇ',
+  'app.locale.recoveryreasonhabit.other.title': 'ਹੋਰ',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'ਕੋਈ ਅਜਿਹੀ ਆਦਤ ਜਾਂ ਵਿਹਾਰ ਜੋ ਇੱਥੇ ਸੂਚੀਬੱਧ ਨਹੀਂ ਹੈ',
+  'app.locale.recoveryreasonhabit.overeating.title': 'ਜ਼ਿਆਦਾ ਖਾਣਾ',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'ਸਰੀਰ ਦੀ ਲੋੜ ਜਾਂ ਆਪਣੇ ਇਰਾਦੇ ਨਾਲੋਂ ਵੱਧ ਖਾਣਾ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'ਫ਼ੋਨ ਦੀ ਵੱਧ ਵਰਤੋਂ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ਫ਼ੋਨ ਤੋਂ ਦੂਰ ਸਮਾਂ ਬਿਤਾਉਣਾ ਔਖਾ ਲੱਗਣਾ',
+  'app.locale.recoveryreasonhabit.pornography.title': 'ਅਸ਼ਲੀਲ ਸਮੱਗਰੀ',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'ਆਪਣੀ ਇੱਛਾ ਨਾਲੋਂ ਵੱਧ ਵਾਰ ਅਸ਼ਲੀਲ ਸਮੱਗਰੀ ਵਰਤਣਾ',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'ਕੰਮ ਟਾਲਣਾ',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'ਆਪਣੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਕੰਮਾਂ ਨੂੰ ਵਾਰ-ਵਾਰ ਟਾਲਣਾ',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ਸਿਗਰਟਨੋਸ਼ੀ',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'ਆਪਣੀ ਇੱਛਾ ਜਾਂ ਇਰਾਦੇ ਨਾਲੋਂ ਵੱਧ ਸਿਗਰਟ ਪੀਣਾ',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'ਸੋਸ਼ਲ ਮੀਡੀਆ',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'ਇਰਾਦੇ ਨਾਲੋਂ ਵੱਧ ਸਮਾਂ ਸਕ੍ਰੋਲ ਕਰਦਿਆਂ ਬਿਤਾਉਣਾ',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'ਤੁਹਾਡੀਆਂ ਆਦਤਾਂ ਕੀ ਹਨ?',
+  'app.locale.screen.habitsScreen.help': 'ਤੁਸੀਂ ਕਿਸ ਬਾਰੇ ਮਦਦ',
+  'app.locale.screen.habitsScreen.with': 'ਚਾਹੁੰਦੇ ਹੋ?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'ਜੋ ਤੁਹਾਡੇ ਲਈ ਮਹੱਤਵਪੂਰਨ ਹੈ, ਉਹ ਚੁਣੋ',
+  'app.locale.route.habits': 'ਆਦਤਾਂ',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'ਕੋਈ ਨਿਰਣਾ ਨਹੀਂ',
   'app.locale.appaifeature.judgement.desc':
@@ -996,6 +1051,8 @@ export const paLanguage = {
   'app.locale.route.referToFriend': 'ਦੋਸਤ ਨੂੰ ਸੱਦਾ ਦਿਓ',
   'app.locale.route.referralRewards': 'ਰੈਫ਼ਰਲ ਇਨਾਮ',
   'app.locale.route.settings': 'ਸੈਟਿੰਗਾਂ',
+  'app.locale.route.account': 'ਖਾਤਾ',
+  'app.locale.route.relief': 'ਰਾਹਤ',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

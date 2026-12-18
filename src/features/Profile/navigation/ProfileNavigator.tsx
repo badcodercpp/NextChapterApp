@@ -4,11 +4,7 @@ import {
   EditProfileSuccessScreen,
   ProfileScreen,
 } from '../screens';
-import {
-  NavigatorAppDrawerScreenHeader,
-  NavigatorAppHeader,
-  appHeaderOptions,
-} from '@/components';
+import { NavigatorAppHeader, appHeaderOptions } from '@/components';
 
 import { DeleteProfileScreen } from '@/features/Profile/screens';
 import { ProfileRoutes } from './ProfileRoutes';
@@ -26,7 +22,7 @@ export function ProfileNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppDrawerScreenHeader,
+          header: NavigatorAppHeader,
           ...appHeaderOptions({
             title: t('app.locale.route.profile'),
           }),

@@ -1,14 +1,16 @@
 import { AboutScreen } from '@/features/About/screens';
+import { AccountNavigator } from '@/features/Account/navigation';
 import { CustomDrawer } from '../components/CustomDrawer';
 import { DrawerParamList } from './DrawerParamList';
 import { DrawerRoutes } from './DrawerRoutes';
 import { FeatureCardAccessProvider } from './FeatureCardAccessProvider';
 import { HelpNavigator } from '@/features/Help/navigation';
 import { NotificationScreen } from '@/features/Notification/screens';
+import { PremiumNavigator } from '@/features/Premium';
 import { ProfileNavigator } from '@/features/Profile';
 import { RateUsNavigator } from '@/features/RateUs';
-import { PremiumNavigator } from '@/features/Premium';
 import { ReferToFriendNavigator } from '@/features/ReferToFriend';
+import { ReliefNavigator } from '@/features/Relief/navigation';
 import { SettingsNavigator } from '@/features/Settings/navigation';
 import { TabNavigator } from '../Tab/TabNavigator';
 import { createDrawerNavigator } from '@react-navigation/drawer';
@@ -32,6 +34,9 @@ export function DrawerNavigator() {
           </FeatureCardAccessProvider>
         )}
       </Drawer.Screen>
+
+      <Drawer.Screen name={DrawerRoutes.Account} component={AccountNavigator} />
+      <Drawer.Screen name={DrawerRoutes.Relief} component={ReliefNavigator} />
 
       <Drawer.Screen name={DrawerRoutes.Profile} component={ProfileNavigator} />
 

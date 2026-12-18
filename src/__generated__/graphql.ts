@@ -157,6 +157,7 @@ export type GoogleRegisterInput = {
   deviceType: DeviceType;
   displayName?: string | null | undefined;
   gender?: Gender | null | undefined;
+  habits?: Array<RecoveryReasonHabit> | null | undefined;
   howAreYouFeeling?: Array<RecoveryReasonCurrentFeeling>;
   howLongHasItBeen?: RecoveryReasonTimeline;
   idToken: string;
@@ -298,6 +299,25 @@ export enum RecoveryReasonEndGoal {
   Sleep = 'Sleep'
 }
 
+/** Recovery Reason Habit */
+export enum RecoveryReasonHabit {
+  Alcohol = 'ALCOHOL',
+  Drugs = 'DRUGS',
+  EmotionalEating = 'EMOTIONAL_EATING',
+  Gambling = 'GAMBLING',
+  Gaming = 'GAMING',
+  ImpulseSpending = 'IMPULSE_SPENDING',
+  Lying = 'LYING',
+  NailBiting = 'NAIL_BITING',
+  Other = 'OTHER',
+  Overeating = 'OVEREATING',
+  PhoneAddiction = 'PHONE_ADDICTION',
+  Pornography = 'PORNOGRAPHY',
+  Procrastination = 'PROCRASTINATION',
+  Smoking = 'SMOKING',
+  SocialMedia = 'SOCIAL_MEDIA'
+}
+
 /** Recovery Reason Timeline */
 export enum RecoveryReasonTimeline {
   Month = 'Month',
@@ -327,6 +347,7 @@ export type RegisterInput = {
   displayName: string;
   email: string;
   gender?: Gender | null | undefined;
+  habits?: Array<RecoveryReasonHabit> | null | undefined;
   howAreYouFeeling?: Array<RecoveryReasonCurrentFeeling>;
   howLongHasItBeen?: RecoveryReasonTimeline;
   ipAddress?: string | null | undefined;
@@ -767,7 +788,7 @@ export type LatestAiChatMessageQuery = { latestAiChatMessage: { id: string, role
 export type MeQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type MeQuery = { me: { id: string, email: string, displayName: string, gender: Gender | null, avatarUrl: string | null, bio: string | null, phone: string | null, dob: string | null, locationName: string | null, locationLat: string | null, locationLong: string | null, timezone: string | null, locale: string | null, emailVerified: boolean, isActive: boolean, createdAt: unknown, updatedAt: unknown } };
+export type MeQuery = { me: { id: string, email: string, displayName: string, gender: Gender | null, avatarUrl: string | null, bio: string | null, phone: string | null, dob: string | null, locationName: string | null, locationLat: string | null, locationLong: string | null, timezone: string | null, locale: string | null, emailVerified: boolean, isActive: boolean, createdAt: unknown, updatedAt: unknown, whatBringsYouHere: RecoveryProgram, howLongHasItBeen: RecoveryReasonTimeline, howAreYouFeeling: Array<RecoveryReasonCurrentFeeling>, whatWouldYouLikeHelpWith: Array<RecoveryReasonEndGoal>, habits: Array<RecoveryReasonHabit> | null } };
 
 export type MissionHistoryQueryVariables = Exact<{
   journeyId: string | number;
@@ -1662,6 +1683,11 @@ export const MeDocument = new TypedDocumentString(`
     isActive
     createdAt
     updatedAt
+    whatBringsYouHere
+    howLongHasItBeen
+    howAreYouFeeling
+    whatWouldYouLikeHelpWith
+    habits
   }
 }
     `);

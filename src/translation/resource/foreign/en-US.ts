@@ -260,6 +260,67 @@ export const enLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'Cultivate mindfulness and inner peace.',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'Alcohol',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'Drinking alcohol more than you intend or would like to',
+
+  'app.locale.recoveryreasonhabit.drugs.title': 'Drugs',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'Using drugs to cope, escape, or change how you feel',
+
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'Emotional Eating',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'Eating in response to emotions rather than physical hunger',
+
+  'app.locale.recoveryreasonhabit.gambling.title': 'Gambling',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'Finding it difficult to control gambling or betting',
+
+  'app.locale.recoveryreasonhabit.gaming.title': 'Gaming',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'Spending more time gaming than you intend',
+
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'Impulse Spending',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'Making unplanned purchases that you later regret',
+
+  'app.locale.recoveryreasonhabit.lying.title': 'Lying',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'Finding yourself lying even when honesty feels possible',
+
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'Nail Biting',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'Biting your nails repeatedly, often without noticing',
+
+  'app.locale.recoveryreasonhabit.other.title': 'Other',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'A habit or behaviour not listed here',
+
+  'app.locale.recoveryreasonhabit.overeating.title': 'Overeating',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'Eating more than your body needs or you intended to',
+
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'Phone Overuse',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'Finding it difficult to spend time away from your phone',
+
+  'app.locale.recoveryreasonhabit.pornography.title': 'Pornography',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'Using pornography more often than you would like',
+
+  'app.locale.recoveryreasonhabit.procrastination.title': 'Procrastination',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'Repeatedly delaying tasks that matter to you',
+
+  'app.locale.recoveryreasonhabit.smoking.title': 'Smoking',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'Smoking more often than you intend or would like to',
+
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'Social Media',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'Spending more time scrolling than you intend',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'No judgement',
   'app.locale.appaifeature.judgement.desc': 'You can be 100% real with me.',
@@ -279,6 +340,14 @@ export const enLanguage = {
   'app.locale.screen.landing.healGrowMoveForward': 'Heal • Grow • Move Forward',
   'app.locale.screen.landing.beginYourJourney': 'Begin Your Journey',
   'app.locale.screen.landing.alreadyHaveAnAccount': 'Already have an account?',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'What are your habits?',
+  'app.locale.screen.habitsScreen.help': 'What would you like help',
+  'app.locale.screen.habitsScreen.with': 'with?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'Choose what matters to you',
+  'app.locale.route.habits': 'Habits',
 
   // Login screen
   'app.locale.screen.login.enterYourEmailAddress': 'Enter your email address',
@@ -1004,6 +1073,8 @@ export const enLanguage = {
   'app.locale.route.referToFriend': 'Refer a Friend',
   'app.locale.route.referralRewards': 'Referral Rewards',
   'app.locale.route.settings': 'Settings',
+  'app.locale.route.account': 'Account',
+  'app.locale.route.relief': 'Relief',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

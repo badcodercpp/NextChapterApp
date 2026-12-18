@@ -253,6 +253,61 @@ export const maiLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'सजगता आ मनक शांति विकसित करू।',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'मदिरा',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'अपन इच्छा वा इरादा सँ बेसी मदिरा पीब',
+  'app.locale.recoveryreasonhabit.drugs.title': 'नशीला पदार्थ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'सामना करबाक, बचबाक वा अपन भावना बदलबाक लेल नशीला पदार्थक उपयोग',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'भावनाक कारण खेनाइ',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'शारीरिक भूखक बदला भावनाक प्रतिक्रिया में खेनाइ',
+  'app.locale.recoveryreasonhabit.gambling.title': 'जुआ',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'जुआ वा बाजी पर नियंत्रण राखब कठिन लगब',
+  'app.locale.recoveryreasonhabit.gaming.title': 'गेम खेलब',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'इरादा सँ बेसी समय गेम खेलबामे बिताएब',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'बिना सोचने खर्च',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'बिना योजना खरीदारी करब, जाहि पर बादमे पछतावा हो',
+  'app.locale.recoveryreasonhabit.lying.title': 'झूठ बाजब',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'सत्य बाजब संभव रहितो अपने केँ झूठ बजैत पायब',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'नह चबेनाइ',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'बार-बार नह चबेनाइ, अक्सर ध्यानो नहि रहैत',
+  'app.locale.recoveryreasonhabit.other.title': 'दोसर',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'एहिठाम सूचीबद्ध नहि कएल गेल कोनो आदति वा व्यवहार',
+  'app.locale.recoveryreasonhabit.overeating.title': 'बेसी खेनाइ',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'शरीरक जरूरत वा अपन इरादा सँ बेसी खेनाइ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'फोनक बेसी उपयोग',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'फोन सँ दूर समय बिताएब कठिन लगब',
+  'app.locale.recoveryreasonhabit.pornography.title': 'अश्लील सामग्री',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'अपन इच्छासँ बेसी बेर अश्लील सामग्रीक उपयोग',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'काज टारब',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'अपन लेल महत्वपूर्ण काज बारंबार पाछाँ धकेलब',
+  'app.locale.recoveryreasonhabit.smoking.title': 'धूम्रपान',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'अपन इच्छा वा इरादा सँ बेसी धूम्रपान करब',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'सोशल मीडिया',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'इरादा सँ बेसी समय स्क्रॉल करैत बिताएब',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'अहाँक आदति सब की अछि?',
+  'app.locale.screen.habitsScreen.help': 'अहाँ के कोन विषय में सहायता',
+  'app.locale.screen.habitsScreen.with': 'चाही?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'अहाँक लेल जे जरूरी अछि, से चुनू',
+  'app.locale.route.habits': 'आदति',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोनो निर्णय नहि',
   'app.locale.appaifeature.judgement.desc':
@@ -970,6 +1025,8 @@ export const maiLanguage = {
   'app.locale.route.referToFriend': 'मित्रकेँ आमंत्रित करू',
   'app.locale.route.referralRewards': 'रेफरल पुरस्कार',
   'app.locale.route.settings': 'सेटिंग्स',
+  'app.locale.route.account': 'खाता',
+  'app.locale.route.relief': 'राहत',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

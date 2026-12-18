@@ -262,6 +262,61 @@ export const saLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'सजगताम् आन्तरिकशान्तिं च वर्धयतु।',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'मद्यपानम्',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'स्वेच्छया निर्धारितमात्रायाः अधिकं मद्यपानम्',
+  'app.locale.recoveryreasonhabit.drugs.title': 'मादकद्रव्याणि',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'समाधानाय, पलायनाय, अथवा भावपरिवर्तनाय मादकद्रव्याणाम् उपयोगः',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'भावनावशात् भोजनम्',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'शारीरिकक्षुधायाः स्थाने भावनानुसारं भोजनम्',
+  'app.locale.recoveryreasonhabit.gambling.title': 'द्यूतम्',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'द्यूतस्य वा पणस्य वा नियन्त्रणं कठिनं भवति',
+  'app.locale.recoveryreasonhabit.gaming.title': 'क्रीडासु समयव्ययः',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'इच्छितसमयात् अधिकः समयः क्रीडासु व्यतीतः',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'आवेगेन व्ययः',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'अनियोजितानि क्रयाणि कृत्वा पश्चात् खेदः अनुभवः',
+  'app.locale.recoveryreasonhabit.lying.title': 'अनृतवचनम्',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'सत्यवचनं शक्येऽपि स्वयम् अनृतं वदति इति ज्ञायते',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'नखदन्तनम्',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'पुनः पुनः नखदन्तनम्, प्रायः अजानता',
+  'app.locale.recoveryreasonhabit.other.title': 'अन्यत्',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'अत्र अनुल्लिखितः कश्चन अभ्यासः वा व्यवहारः',
+  'app.locale.recoveryreasonhabit.overeating.title': 'अतिभोजनम्',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'शरीरस्य आवश्यकतायाः वा स्वेच्छायाः अधिकं भोजनम्',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'दूरवाण्याः अतिवापरः',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'दूरवाण्याः विना समयं यापयितुं कठिनता',
+  'app.locale.recoveryreasonhabit.pornography.title': 'अश्लीलदृश्यानि',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'इच्छितात् अधिकवारम् अश्लीलदृश्यानाम् उपयोगः',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'कार्यविलम्बः',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'महत्त्वपूर्णानि कार्याणि पुनः पुनः विलम्बयति',
+  'app.locale.recoveryreasonhabit.smoking.title': 'धूमपानम्',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'स्वेच्छया निर्धारितमात्रायाः अधिकं धूमपानम्',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'सामाजिकमाध्यमानि',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'इच्छितसमयात् अधिकः समयः दृश्यपत्रे सञ्चरणे व्यतीतः',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'तव आदतयः काः?',
+  'app.locale.screen.habitsScreen.help': 'कस्मिन् विषये साहाय्यं',
+  'app.locale.screen.habitsScreen.with': 'इच्छसि?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'तव कृते महत्त्वपूर्णं वस्तु चिनुत',
+  'app.locale.route.habits': 'आदतयः',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'निर्णयः नास्ति',
   'app.locale.appaifeature.judgement.desc':
@@ -994,6 +1049,8 @@ export const saLanguage = {
   'app.locale.route.referToFriend': 'मित्रं आमन्त्रयतु',
   'app.locale.route.referralRewards': 'आमन्त्रणस्य पुरस्काराः',
   'app.locale.route.settings': 'व्यवस्थाः',
+  'app.locale.route.account': 'खातम्',
+  'app.locale.route.relief': 'आश्वासः',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

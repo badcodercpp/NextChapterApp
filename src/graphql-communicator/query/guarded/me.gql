@@ -17,5 +17,10 @@ query Me {
     isActive
     createdAt
     updatedAt
+    whatBringsYouHere
+    howLongHasItBeen
+    howAreYouFeeling
+    whatWouldYouLikeHelpWith
+    habits
   }
 }

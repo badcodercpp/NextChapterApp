@@ -262,6 +262,61 @@ export const guLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'સજાગતા અને આંતરિક શાંતિ કેળવો.',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'દારૂ',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'તમારી ઇચ્છા અથવા યોજના કરતાં વધુ દારૂ પીવો',
+  'app.locale.recoveryreasonhabit.drugs.title': 'નશીલા પદાર્થો',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'પરિસ્થિતિનો સામનો કરવા, તેનાથી બચવા અથવા લાગણી બદલવા નશીલા પદાર્થોનો ઉપયોગ કરવો',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'લાગણીના કારણે ખાવું',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'શારીરિક ભૂખને બદલે લાગણીઓના પ્રતિભાવમાં ખાવું',
+  'app.locale.recoveryreasonhabit.gambling.title': 'જુગાર',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'જુગાર અથવા સટ્ટાબાજી પર નિયંત્રણ રાખવામાં મુશ્કેલી પડવી',
+  'app.locale.recoveryreasonhabit.gaming.title': 'ગેમ રમવી',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'ઇરાદા કરતાં વધુ સમય ગેમ રમવામાં વિતાવવો',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'આવેશમાં ખર્ચ',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'આયોજન વિના એવી ખરીદી કરવી જેનો પછી પસ્તાવો થાય',
+  'app.locale.recoveryreasonhabit.lying.title': 'જૂઠું બોલવું',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'સાચું બોલવું શક્ય હોવા છતાં પોતાને જૂઠું બોલતા જોવું',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'નખ કરડવા',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'વારંવાર નખ કરડવા, ઘણી વખત ધ્યાન પણ ન રહે તેમ',
+  'app.locale.recoveryreasonhabit.other.title': 'અન્ય',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'અહીં સૂચિબદ્ધ ન હોય તેવી કોઈ આદત અથવા વર્તન',
+  'app.locale.recoveryreasonhabit.overeating.title': 'વધુ પડતું ખાવું',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'શરીરની જરૂરિયાત અથવા તમારા ઇરાદા કરતાં વધુ ખાવું',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'ફોનનો વધુ પડતો ઉપયોગ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ફોનથી દૂર સમય વિતાવવામાં મુશ્કેલી પડવી',
+  'app.locale.recoveryreasonhabit.pornography.title': 'પોર્નોગ્રાફી',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'તમારી ઇચ્છા કરતાં વધુ વાર પોર્નોગ્રાફીનો ઉપયોગ કરવો',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'કામ ટાળવું',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'તમારા માટે મહત્ત્વનાં કાર્યો વારંવાર મુલતવી રાખવા',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ધૂમ્રપાન',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'તમારી ઇચ્છા અથવા યોજના કરતાં વધુ ધૂમ્રપાન કરવું',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'સોશિયલ મીડિયા',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'ઇરાદા કરતાં વધુ સમય સ્ક્રોલ કરવામાં વિતાવવો',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'તમારી આદતો કઈ છે?',
+  'app.locale.screen.habitsScreen.help': 'તમને શેમાં મદદ',
+  'app.locale.screen.habitsScreen.with': 'જોઈએ છે?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'તમારા માટે જે મહત્ત્વનું છે તે પસંદ કરો',
+  'app.locale.route.habits': 'આદતો',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'કોઈ ટીકા નહીં',
   'app.locale.appaifeature.judgement.desc':
@@ -990,6 +1045,8 @@ export const guLanguage = {
   'app.locale.route.referToFriend': 'મિત્રને રેફર કરો',
   'app.locale.route.referralRewards': 'રેફરલના ઇનામો',
   'app.locale.route.settings': 'સેટિંગ્સ',
+  'app.locale.route.account': 'ખાતું',
+  'app.locale.route.relief': 'રાહત',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

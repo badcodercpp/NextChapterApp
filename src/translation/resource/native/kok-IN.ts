@@ -262,6 +262,61 @@ export const kokLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'जागरूकताय आनी मनाची शांती वाडयात.',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'मद्य',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'तुमच्या इच्छे परस वा थारायिल्ल्या प्रमाणापरस चड मद्य पिवप',
+  'app.locale.recoveryreasonhabit.drugs.title': 'अमली पदार्थ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'सामना करपाक, पळून वचपाक वा तुमची भावना बदलपाक अमली पदार्थ वापरप',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'भावनांखातीर खावप',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'शारीरिक भुकेच्या बदला भावनांच्या प्रतिसादांत खावप',
+  'app.locale.recoveryreasonhabit.gambling.title': 'जुगार',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'जुगार वा पैजेर नियंत्रण दवरप कठीण जावप',
+  'app.locale.recoveryreasonhabit.gaming.title': 'गेम खेळप',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'थारायिल्ल्या वेळेपरीस चड वेळ गेम खेळपांत घालप',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'उतावळेपणान खर्च',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'योजना न करतां खरेदी करप आनी उपरांत ताचो पश्चात्ताप जावप',
+  'app.locale.recoveryreasonhabit.lying.title': 'फट सांगप',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'खरें सांगप शक्य आसतना लेगीत स्वताक फट सांगताना पळोवप',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'नखां कुरतडप',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'परत-परत नखां कुरतडप, चड करून खबर नासतना',
+  'app.locale.recoveryreasonhabit.other.title': 'हेर',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'हांगा दिल्ल्या यादींत नाशिल्ली सवय वा वागणूक',
+  'app.locale.recoveryreasonhabit.overeating.title': 'गरजेपेक्षा चड खावप',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'शरीराक जाय ताचेपेरीस वा तुमच्या इराद्यापरस चड खावप',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'फोनाचो अतिवापर',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'फोनापासून पयस वेळ घालप कठीण जावप',
+  'app.locale.recoveryreasonhabit.pornography.title': 'अश्लील साहित्य',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'तुमकां जाय ताचेपेरीस चड वेळा अश्लील साहित्य वापरप',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'काम फुडें धकलप',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'तुमकां म्हत्वाच्या कामांक परत-परत फुडें धकलप',
+  'app.locale.recoveryreasonhabit.smoking.title': 'धूम्रपान',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'तुमच्या इच्छे परस वा थारायिल्ल्या प्रमाणापरस चड धूम्रपान करप',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'सोशल मीडिया',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'थारायिल्ल्या वेळेपरीस चड वेळ स्क्रोल करपांत घालप',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'तुमच्यो सवयी कश्यो?',
+  'app.locale.screen.habitsScreen.help': 'तुमकां कशा विशीं मदत',
+  'app.locale.screen.habitsScreen.with': 'जाय?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'तुमकां म्हत्वाचें दिसता तें निवडात',
+  'app.locale.route.habits': 'सवयी',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कसलोच न्याय निवाडो ना',
   'app.locale.appaifeature.judgement.desc':
@@ -989,6 +1044,8 @@ export const kokLanguage = {
   'app.locale.route.referToFriend': 'इश्टाक आमंत्रण दिवचें',
   'app.locale.route.referralRewards': 'रेफरल बक्षिसां',
   'app.locale.route.settings': 'सेटिंग्स',
+  'app.locale.route.account': 'खातें',
+  'app.locale.route.relief': 'दिलासो',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

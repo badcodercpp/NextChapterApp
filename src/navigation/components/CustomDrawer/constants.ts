@@ -1,15 +1,15 @@
 import {
   BookIcon,
   ChartBarIncreasing,
+  HeartHandshake,
   HelpCircleIcon,
   HomeIcon,
   LogOutIcon,
-  SettingsIcon,
   Share2,
   SparklesIcon,
   StarPlus,
-  User,
   UserIcon,
+  UserRound,
 } from 'lucide-react-native';
 
 import { DrawerMenuItem } from './types';
@@ -53,17 +53,29 @@ export const MAIN_MENU: DrawerMenuItem[] = [
 export const getSettingsMenu = () => {
   return [
     {
-      id: 'profile',
-      title: getLocaleString('app.locale.settingMenu.profile'),
-      route: DrawerRoutes.Profile,
-      icon: User,
+      id: 'account',
+      title: getLocaleString('app.locale.route.account'),
+      route: DrawerRoutes.Account,
+      icon: UserRound,
     },
     {
-      id: 'settings',
-      title: getLocaleString('app.locale.settingMenu.settings'),
-      route: DrawerRoutes.Settings,
-      icon: SettingsIcon,
+      id: 'relief',
+      title: getLocaleString('app.locale.route.relief'),
+      route: DrawerRoutes.Relief,
+      icon: HeartHandshake,
     },
+    // {
+    //   id: 'profile',
+    //   title: getLocaleString('app.locale.settingMenu.profile'),
+    //   route: DrawerRoutes.Profile,
+    //   icon: User,
+    // },
+    // {
+    //   id: 'settings',
+    //   title: getLocaleString('app.locale.settingMenu.settings'),
+    //   route: DrawerRoutes.Settings,
+    //   icon: SettingsIcon,
+    // },
     {
       id: 'rateus',
       title: getLocaleString('app.locale.settingMenu.rateUs'),

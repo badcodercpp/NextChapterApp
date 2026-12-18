@@ -263,6 +263,61 @@ export const asLanguage = {
   'app.locale.recoveryreasonendgoal.meditation.desc':
     'সচেতনতা আৰু অন্তৰৰ শান্তি গঢ়ি তোলক।',
 
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'মদ্যপান',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'আপোনাৰ ইচ্ছা বা পৰিকল্পনাতকৈ অধিক মদ্যপান কৰা',
+  'app.locale.recoveryreasonhabit.drugs.title': 'ড্ৰাগছ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'পৰিস্থিতিৰ সৈতে মোকাবিলা, পলায়ন বা অনুভৱ সলনি কৰিবলৈ ড্ৰাগছ ব্যৱহাৰ কৰা',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'আৱেগৰ বাবে খোৱা',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'শাৰীৰিক ভোকৰ সলনি আৱেগৰ প্ৰতিক্ৰিয়াত খোৱা',
+  'app.locale.recoveryreasonhabit.gambling.title': 'জুৱা',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'জুৱা বা বাজি নিয়ন্ত্ৰণ কৰাটো কঠিন অনুভৱ কৰা',
+  'app.locale.recoveryreasonhabit.gaming.title': 'গেম খেলা',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'পৰিকল্পনাতকৈ অধিক সময় গেম খেলাত কটোৱা',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'হঠাতে খৰচ কৰা',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'পৰিকল্পনা নকৰাকৈ কিনা, যাৰ বাবে পিছত অনুশোচনা হয়',
+  'app.locale.recoveryreasonhabit.lying.title': 'মিছা কোৱা',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'সঁচা কোৱাটো সম্ভৱ হ’লেও নিজকে মিছা কোৱা দেখা',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'নখ কামোৰা',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'বাৰে বাৰে নখ কামোৰা, প্ৰায়ে লক্ষ্য নকৰাকৈ',
+  'app.locale.recoveryreasonhabit.other.title': 'অন্যান্য',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'ইয়াত উল্লেখ নকৰা কোনো অভ্যাস বা আচৰণ',
+  'app.locale.recoveryreasonhabit.overeating.title': 'অতিৰিক্ত খোৱা',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'শৰীৰৰ প্ৰয়োজন বা নিজৰ পৰিকল্পনাতকৈ অধিক খোৱা',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'ফোনৰ অত্যধিক ব্যৱহাৰ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ফোনৰ পৰা আঁতৰি সময় কটোৱাটো কঠিন অনুভৱ কৰা',
+  'app.locale.recoveryreasonhabit.pornography.title': 'পৰ্ণোগ্ৰাফী',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'আপুনি বিচৰাতকৈ অধিক সঘনাই পৰ্ণোগ্ৰাফী ব্যৱহাৰ কৰা',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'কাম পিছুৱাই দিয়া',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'আপোনাৰ বাবে গুৰুত্বপূৰ্ণ কামবোৰ বাৰে বাৰে পিছুৱাই দিয়া',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ধূমপান',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'আপোনাৰ ইচ্ছা বা পৰিকল্পনাতকৈ অধিক ধূমপান কৰা',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'ছ’চিয়েল মিডিয়া',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'পৰিকল্পনাতকৈ অধিক সময় স্ক্ৰ’ল কৰি কটোৱা',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'আপোনাৰ অভ্যাসবোৰ কি কি?',
+  'app.locale.screen.habitsScreen.help': 'আপুনি কিহত সহায়',
+  'app.locale.screen.habitsScreen.with': 'বিচাৰে?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'আপোনাৰ বাবে গুৰুত্বপূৰ্ণ বিষয়বোৰ বাছনি কৰক',
+  'app.locale.route.habits': 'অভ্যাসসমূহ',
+
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'কোনো বিচাৰ-বিবেচনা নাই',
   'app.locale.appaifeature.judgement.desc':
@@ -1001,6 +1056,8 @@ export const asLanguage = {
   'app.locale.route.referToFriend': 'বন্ধুক পৰামৰ্শ দিয়ক',
   'app.locale.route.referralRewards': 'ৰেফাৰেল পুৰস্কাৰ',
   'app.locale.route.settings': 'ছেটিংছ',
+  'app.locale.route.account': 'একাউণ্ট',
+  'app.locale.route.relief': 'সকাহ',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
