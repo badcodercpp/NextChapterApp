@@ -2,6 +2,7 @@ import { Pressable, Text, View, useWindowDimensions } from 'react-native';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import type { TutorialRect, TutorialStep } from '../types/tutorial.types';
 
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 
 interface TutorialOverlayProps {
@@ -28,9 +29,11 @@ export function TutorialOverlay({
   onSkip,
 }: TutorialOverlayProps) {
   const { width, height } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
   const { t } = useTranslation();
 
   const overlayRef = useRef<View>(null);
+  const [tooltipHeight, setTooltipHeight] = useState(TOOLTIP_HEIGHT);
 
   const [overlayPosition, setOverlayPosition] = useState({
     x: 0,
@@ -64,15 +67,26 @@ export function TutorialOverlay({
   const targetWidth = rect.width;
   const targetHeight = rect.height;
 
+  const minTop = Math.max(0, insets.top - overlayPosition.y) + TOOLTIP_EDGE;
+  const maxTop = Math.max(
+    minTop,
+    height - overlayPosition.y - insets.bottom - tooltipHeight - TOOLTIP_EDGE,
+  );
+  const topPosition = y - tooltipHeight - TOOLTIP_GAP;
+  const bottomPosition = bottom + TOOLTIP_GAP;
   const placement =
-    step.placement === 'top' && y > TOOLTIP_HEIGHT + TOOLTIP_EDGE
-      ? 'top'
-      : 'bottom';
+    step.placement === 'top'
+      ? topPosition >= minTop || bottomPosition > maxTop
+        ? 'top'
+        : 'bottom'
+      : bottomPosition <= maxTop || topPosition < minTop
+      ? 'bottom'
+      : 'top';
 
-  const tooltipTop =
-    placement === 'top'
-      ? Math.max(TOOLTIP_EDGE, y - TOOLTIP_HEIGHT - TOOLTIP_GAP)
-      : Math.min(height - TOOLTIP_HEIGHT - TOOLTIP_EDGE, bottom + TOOLTIP_GAP);
+  const tooltipTop = Math.max(
+    minTop,
+    Math.min(maxTop, placement === 'top' ? topPosition : bottomPosition),
+  );
 
   return (
     <View
@@ -139,6 +153,9 @@ export function TutorialOverlay({
           {/* Tooltip */}
           <View
             className="absolute left-5 right-5 rounded-xl border border-border bg-card p-5 shadow-xl"
+            onLayout={event =>
+              setTooltipHeight(event.nativeEvent.layout.height)
+            }
             style={{
               top: tooltipTop,
             }}
