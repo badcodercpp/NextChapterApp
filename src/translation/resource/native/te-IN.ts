@@ -209,6 +209,15 @@ export const teLanguage = {
     'మానసికంగా, భావోద్వేగపరంగా తిరిగి శక్తిని పొందండి.',
   'app.locale.recoveryprogram.growth.title': 'వ్యక్తిగత ఎదుగుదల',
   'app.locale.recoveryprogram.growth.desc': 'మీ అత్యుత్తమ రూపంగా ఎదగండి.',
+  'app.locale.recoveryprogram.habit.title': 'చెడు అలవాట్లను మానుకోవడం',
+  'app.locale.recoveryprogram.habit.desc':
+    'మిమ్మల్ని వెనక్కి లాగే అలవాట్లను వదిలేయడం నేర్చుకోండి.',
+  'app.locale.recoveryprogram.meditation.title': 'ధ్యానం',
+  'app.locale.recoveryprogram.meditation.desc':
+    'సజాగ్రత్తను, అంతరంగ ప్రశాంతతను పెంపొందించుకోండి.',
+  'app.locale.recoveryprogram.sleep.title': 'మెరుగైన నిద్ర',
+  'app.locale.recoveryprogram.sleep.desc':
+    'నిద్ర నాణ్యతను, విశ్రాంతిని మెరుగుపరచుకోండి.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ఈరోజు',
@@ -246,6 +255,69 @@ export const teLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'రోజువారీ ప్రేరణ',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'స్ఫూర్తిగా ఉండి ముందుకు సాగాలి',
+  'app.locale.recoveryreasonendgoal.habit.title': 'చెడు అలవాట్లను మానుకోండి',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'మిమ్మల్ని వెనక్కి లాగే అలవాట్లను వదిలేయడం నేర్చుకోండి.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'ధ్యానం చేయడం నేర్చుకోండి',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'సజాగ్రత్తను, అంతరంగ ప్రశాంతతను పెంపొందించుకోండి.',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'మద్యం',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'మీరు అనుకున్నదానికంటే లేదా కోరుకున్నదానికంటే ఎక్కువగా మద్యం తాగడం',
+  'app.locale.recoveryreasonhabit.drugs.title': 'మాదకద్రవ్యాలు',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'ఎదుర్కోవడానికి, తప్పించుకోవడానికి లేదా మీ భావాన్ని మార్చుకోవడానికి మాదకద్రవ్యాలు వాడటం',
+  'app.locale.recoveryreasonhabit.emotionaleating.title':
+    'భావోద్వేగాల వల్ల తినడం',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'శారీరక ఆకలికి బదులుగా భావోద్వేగాల కారణంగా తినడం',
+  'app.locale.recoveryreasonhabit.gambling.title': 'జూదం',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'జూదం లేదా బెట్టింగ్‌ను నియంత్రించడం కష్టంగా అనిపించడం',
+  'app.locale.recoveryreasonhabit.gaming.title': 'గేమింగ్',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'మీరు అనుకున్నదానికంటే ఎక్కువ సమయం గేమింగ్‌లో గడపడం',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'ఆవేశపూరిత ఖర్చు',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'తర్వాత పశ్చాత్తాపపడేలా, ముందస్తు ప్రణాళిక లేకుండా కొనుగోళ్లు చేయడం',
+  'app.locale.recoveryreasonhabit.lying.title': 'అబద్ధం చెప్పడం',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'నిజాయితీగా ఉండటం సాధ్యమైనప్పటికీ అబద్ధం చెబుతున్నట్లు గుర్తించడం',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'గోళ్లు కొరకడం',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'చాలాసార్లు తెలియకుండానే పదేపదే గోళ్లు కొరకడం',
+  'app.locale.recoveryreasonhabit.other.title': 'ఇతర',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'ఇక్కడ జాబితాలో లేని అలవాటు లేదా ప్రవర్తన',
+  'app.locale.recoveryreasonhabit.overeating.title': 'అతిగా తినడం',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'మీ శరీరానికి అవసరమైనదానికంటే లేదా మీరు అనుకున్నదానికంటే ఎక్కువగా తినడం',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'ఫోన్‌ను అతిగా వాడటం',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ఫోన్‌కు దూరంగా సమయం గడపడం కష్టంగా అనిపించడం',
+  'app.locale.recoveryreasonhabit.pornography.title': 'అశ్లీల దృశ్యాలు',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'మీరు కోరుకున్నదానికంటే ఎక్కువగా అశ్లీల దృశ్యాలను చూడటం',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'పనులను వాయిదా వేయడం',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'మీకు ముఖ్యమైన పనులను పదేపదే వాయిదా వేయడం',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ధూమపానం',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'మీరు అనుకున్నదానికంటే లేదా కోరుకున్నదానికంటే ఎక్కువగా ధూమపానం చేయడం',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'సోషల్ మీడియా',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'మీరు అనుకున్నదానికంటే ఎక్కువ సమయం స్క్రోల్ చేస్తూ గడపడం',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'మీ అలవాట్లు ఏమిటి?',
+  'app.locale.screen.habitsScreen.help': 'మీకు దేని గురించి సహాయం',
+  'app.locale.screen.habitsScreen.with': 'కావాలి?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'మీకు ముఖ్యమైన వాటిని ఎంచుకోండి',
+  'app.locale.route.habits': 'అలవాట్లు',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'తీర్పు చెప్పము',
@@ -982,6 +1054,8 @@ export const teLanguage = {
   'app.locale.route.referToFriend': 'స్నేహితుడికి సిఫార్సు చేయండి',
   'app.locale.route.referralRewards': 'సిఫార్సు బహుమతులు',
   'app.locale.route.settings': 'సెట్టింగ్‌లు',
+  'app.locale.route.account': 'ఖాతా',
+  'app.locale.route.relief': 'ఉపశమనం',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

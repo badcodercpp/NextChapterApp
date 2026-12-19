@@ -5,30 +5,33 @@ import {
   useForm,
 } from 'react-hook-form';
 import React, { useCallback } from 'react';
-import {
-  RecoveryProgram,
-  RecoveryReasonCurrentFeeling,
-  RecoveryReasonEndGoal,
-  RecoveryReasonTimeline,
-} from '@/__generated__/graphql';
 
 import { MasterFormData } from '@/form/types';
 import { masterSchema } from '@/form/schema';
 import { zodResolver } from '@hookform/resolvers/zod';
+// import {
+//   RecoveryProgram,
+//   RecoveryReasonCurrentFeeling,
+//   RecoveryReasonEndGoal,
+//   RecoveryReasonTimeline,
+// } from '@/__generated__/graphql';
 
 const DEFAULT_VALUES: DefaultValues<MasterFormData> = {
-  whatBringsYouHere: RecoveryProgram.Breakup,
-  howLongHasItBeen: RecoveryReasonTimeline.Today,
-  howAreYouFeeling: [
-    RecoveryReasonCurrentFeeling.Heartbroken,
-    RecoveryReasonCurrentFeeling.Lonely,
-    RecoveryReasonCurrentFeeling.Numb,
-  ],
-  whatWouldYouLikeHelpWith: [
-    RecoveryReasonEndGoal.Overthinking,
-    RecoveryReasonEndGoal.Sleep,
-    RecoveryReasonEndGoal.Heal,
-  ],
+  // whatBringsYouHere: RecoveryProgram.Breakup,
+  // howLongHasItBeen: RecoveryReasonTimeline.Today,
+  // howAreYouFeeling: [
+  //   RecoveryReasonCurrentFeeling.Heartbroken,
+  //   RecoveryReasonCurrentFeeling.Lonely,
+  //   RecoveryReasonCurrentFeeling.Numb,
+  // ],
+  // whatWouldYouLikeHelpWith: [
+  //   RecoveryReasonEndGoal.Overthinking,
+  //   RecoveryReasonEndGoal.Sleep,
+  //   RecoveryReasonEndGoal.Heal,
+  // ],
+  howAreYouFeeling: [],
+  whatWouldYouLikeHelpWith: [],
+  habits: [],
   verifyEmail: {
     otp: ['', '', '', ''],
   },

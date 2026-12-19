@@ -1,12 +1,20 @@
 import {
+  Bed,
   Brain,
   CalendarClock,
   CalendarHeart,
   CalendarRange,
+  Cigarette,
+  Clock,
   ClockArrowDown,
   CloudRain,
+  Dices,
+  Ellipsis,
+  Eye,
   EyeOff,
   Flag,
+  Gamepad2,
+  Hand,
   Heart,
   HeartCrack,
   HeartHandshake,
@@ -14,17 +22,32 @@ import {
   Hourglass,
   MessageCircle,
   Moon,
+  Omega,
+  Pill,
+  Repeat,
   Shield,
   ShieldCheck,
+  ShoppingBag,
+  Smartphone,
   Sparkles,
   Star,
   Sunrise,
+  Utensils,
+  Wine,
 } from 'lucide-react-native';
-import { Feature, Feeling, Goal, TRecoveryReason, Timeline } from './types';
+import {
+  Feature,
+  Feeling,
+  Goal,
+  Habits,
+  TRecoveryReason,
+  Timeline,
+} from './types';
 import {
   RecoveryProgram,
   RecoveryReasonCurrentFeeling,
   RecoveryReasonEndGoal,
+  RecoveryReasonHabit,
   RecoveryReasonTimeline,
 } from '@/__generated__/graphql';
 
@@ -66,6 +89,24 @@ export const REASONS: TRecoveryReason[] = [
     title: getLocaleString('app.locale.recoveryprogram.growth.title'),
     description: getLocaleString('app.locale.recoveryprogram.growth.desc'),
     icon: Sparkles,
+  },
+  {
+    id: RecoveryProgram.Habit,
+    title: getLocaleString('app.locale.recoveryprogram.habit.title'),
+    description: getLocaleString('app.locale.recoveryprogram.habit.desc'),
+    icon: Repeat,
+  },
+  {
+    id: RecoveryProgram.Meditation,
+    title: getLocaleString('app.locale.recoveryprogram.meditation.title'),
+    description: getLocaleString('app.locale.recoveryprogram.meditation.desc'),
+    icon: Omega,
+  },
+  {
+    id: RecoveryProgram.Sleep,
+    title: getLocaleString('app.locale.recoveryprogram.sleep.title'),
+    description: getLocaleString('app.locale.recoveryprogram.sleep.desc'),
+    icon: Bed,
   },
 ];
 
@@ -215,6 +256,20 @@ export const GOALS: Goal[] = [
     ),
     icon: Sunrise,
   },
+  {
+    id: RecoveryReasonEndGoal.Habit,
+    title: getLocaleString('app.locale.recoveryreasonendgoal.habit.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonendgoal.habit.desc'),
+    icon: Repeat,
+  },
+  {
+    id: RecoveryReasonEndGoal.Meditation,
+    title: getLocaleString('app.locale.recoveryreasonendgoal.meditation.title'),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonendgoal.meditation.desc',
+    ),
+    icon: Omega,
+  },
 ];
 
 export const FEATURES: Feature[] = [
@@ -241,5 +296,118 @@ export const FEATURES: Feature[] = [
     title: getLocaleString('app.locale.appaifeature.privacy.title'),
     description: getLocaleString('app.locale.appaifeature.privacy.desc'),
     icon: ShieldCheck,
+  },
+];
+
+export const HABITS: Habits[] = [
+  {
+    id: RecoveryReasonHabit.Alcohol,
+    title: getLocaleString('app.locale.recoveryreasonhabit.alcohol.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.alcohol.desc'),
+    icon: Wine,
+  },
+  {
+    id: RecoveryReasonHabit.Drugs,
+    title: getLocaleString('app.locale.recoveryreasonhabit.drugs.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.drugs.desc'),
+    icon: Pill,
+  },
+  {
+    id: RecoveryReasonHabit.EmotionalEating,
+    title: getLocaleString(
+      'app.locale.recoveryreasonhabit.emotionaleating.title',
+    ),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.emotionaleating.desc',
+    ),
+    icon: Heart,
+  },
+  {
+    id: RecoveryReasonHabit.Gambling,
+    title: getLocaleString('app.locale.recoveryreasonhabit.gambling.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.gambling.desc'),
+    icon: Dices,
+  },
+  {
+    id: RecoveryReasonHabit.Gaming,
+    title: getLocaleString('app.locale.recoveryreasonhabit.gaming.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.gaming.desc'),
+    icon: Gamepad2,
+  },
+  {
+    id: RecoveryReasonHabit.ImpulseSpending,
+    title: getLocaleString(
+      'app.locale.recoveryreasonhabit.impulsespending.title',
+    ),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.impulsespending.desc',
+    ),
+    icon: ShoppingBag,
+  },
+  {
+    id: RecoveryReasonHabit.Lying,
+    title: getLocaleString('app.locale.recoveryreasonhabit.lying.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.lying.desc'),
+    icon: MessageCircle,
+  },
+  {
+    id: RecoveryReasonHabit.NailBiting,
+    title: getLocaleString('app.locale.recoveryreasonhabit.nailbiting.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.nailbiting.desc'),
+    icon: Hand,
+  },
+  {
+    id: RecoveryReasonHabit.Other,
+    title: getLocaleString('app.locale.recoveryreasonhabit.other.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.other.desc'),
+    icon: Ellipsis,
+  },
+  {
+    id: RecoveryReasonHabit.Overeating,
+    title: getLocaleString('app.locale.recoveryreasonhabit.overeating.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.overeating.desc'),
+    icon: Utensils,
+  },
+  {
+    id: RecoveryReasonHabit.PhoneAddiction,
+    title: getLocaleString(
+      'app.locale.recoveryreasonhabit.phoneaddiction.title',
+    ),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.phoneaddiction.desc',
+    ),
+    icon: Smartphone,
+  },
+  {
+    id: RecoveryReasonHabit.Pornography,
+    title: getLocaleString('app.locale.recoveryreasonhabit.pornography.title'),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.pornography.desc',
+    ),
+    icon: Eye,
+  },
+  {
+    id: RecoveryReasonHabit.Procrastination,
+    title: getLocaleString(
+      'app.locale.recoveryreasonhabit.procrastination.title',
+    ),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.procrastination.desc',
+    ),
+    icon: Clock,
+  },
+  {
+    id: RecoveryReasonHabit.Smoking,
+    title: getLocaleString('app.locale.recoveryreasonhabit.smoking.title'),
+    subtitle: getLocaleString('app.locale.recoveryreasonhabit.smoking.desc'),
+    icon: Cigarette,
+  },
+  {
+    id: RecoveryReasonHabit.SocialMedia,
+    title: getLocaleString('app.locale.recoveryreasonhabit.socialmedia.title'),
+    subtitle: getLocaleString(
+      'app.locale.recoveryreasonhabit.socialmedia.desc',
+    ),
+    icon: Heart,
   },
 ];

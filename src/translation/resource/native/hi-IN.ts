@@ -209,6 +209,15 @@ export const hiLanguage = {
     'मानसिक और भावनात्मक ऊर्जा फिर से पाएँ।',
   'app.locale.recoveryprogram.growth.title': 'व्यक्तिगत विकास',
   'app.locale.recoveryprogram.growth.desc': 'खुद का सबसे बेहतर रूप बनें।',
+  'app.locale.recoveryprogram.habit.title': 'बुरी आदतें छोड़ना',
+  'app.locale.recoveryprogram.habit.desc':
+    'आपको पीछे रखने वाली आदतों को छोड़ना सीखें।',
+  'app.locale.recoveryprogram.meditation.title': 'ध्यान',
+  'app.locale.recoveryprogram.meditation.desc':
+    'सजगता और आंतरिक शांति विकसित करें।',
+  'app.locale.recoveryprogram.sleep.title': 'बेहतर नींद',
+  'app.locale.recoveryprogram.sleep.desc':
+    'नींद की गुणवत्ता और आराम में सुधार करें।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'आज',
@@ -246,6 +255,68 @@ export const hiLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'रोज़ाना प्रेरणा',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'प्रेरित रहें और आगे बढ़ते रहें',
+  'app.locale.recoveryreasonendgoal.habit.title': 'बुरी आदतें छोड़ें',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'आपको पीछे रखने वाली आदतों को छोड़ना सीखें।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ध्यान करना सीखें',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'सजगता और आंतरिक शांति विकसित करें।',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'शराब',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'अपनी इच्छा या इरादे से अधिक शराब पीना',
+  'app.locale.recoveryreasonhabit.drugs.title': 'नशीले पदार्थ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'सामना करने, बचने या अपनी भावनाएँ बदलने के लिए नशीले पदार्थों का उपयोग करना',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'भावनात्मक भोजन',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'शारीरिक भूख के बजाय भावनाओं के कारण खाना',
+  'app.locale.recoveryreasonhabit.gambling.title': 'जुआ',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'जुआ या सट्टेबाज़ी को नियंत्रित करना कठिन लगना',
+  'app.locale.recoveryreasonhabit.gaming.title': 'गेम खेलना',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'इरादे से अधिक समय गेम खेलने में बिताना',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'बिना सोचे खर्च करना',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'बिना योजना के ऐसी खरीदारी करना जिसका बाद में पछतावा हो',
+  'app.locale.recoveryreasonhabit.lying.title': 'झूठ बोलना',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'ईमानदार रहना संभव होने पर भी खुद को झूठ बोलते हुए पाना',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'नाखून चबाना',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'बार-बार नाखून चबाना, अक्सर बिना ध्यान दिए',
+  'app.locale.recoveryreasonhabit.other.title': 'अन्य',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'कोई ऐसी आदत या व्यवहार जो यहाँ सूचीबद्ध नहीं है',
+  'app.locale.recoveryreasonhabit.overeating.title': 'ज़रूरत से ज़्यादा खाना',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'शरीर की ज़रूरत या अपने इरादे से अधिक खाना',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title':
+    'फ़ोन का ज़रूरत से ज़्यादा उपयोग',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'फ़ोन से दूर समय बिताना कठिन लगना',
+  'app.locale.recoveryreasonhabit.pornography.title': 'अश्लील सामग्री',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'अपनी इच्छा से अधिक बार अश्लील सामग्री का उपयोग करना',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'काम टालना',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'आपके लिए महत्वपूर्ण कामों को बार-बार टालना',
+  'app.locale.recoveryreasonhabit.smoking.title': 'धूम्रपान',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'अपने इरादे या इच्छा से अधिक धूम्रपान करना',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'सोशल मीडिया',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'इरादे से अधिक समय तक सोशल मीडिया स्क्रॉल करना',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'आपकी आदतें क्या हैं?',
+  'app.locale.screen.habitsScreen.help': 'आप किस बारे में मदद',
+  'app.locale.screen.habitsScreen.with': 'चाहेंगे?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'जो आपके लिए मायने रखता है, उसे चुनें',
+  'app.locale.route.habits': 'आदतें',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'कोई आलोचना नहीं',
@@ -978,6 +1049,8 @@ export const hiLanguage = {
   'app.locale.route.referToFriend': 'दोस्त को आमंत्रित करें',
   'app.locale.route.referralRewards': 'रेफरल पुरस्कार',
   'app.locale.route.settings': 'सेटिंग्स',
+  'app.locale.route.account': 'खाता',
+  'app.locale.route.relief': 'राहत',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

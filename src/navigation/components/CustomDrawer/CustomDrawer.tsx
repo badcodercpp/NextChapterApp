@@ -58,7 +58,7 @@ export function CustomDrawerComponent({
         style={[
           styles.container,
           {
-            paddingTop: Math.max(insets.top - 8, 0),
+            paddingTop: Math.max(insets.top + 8, 0),
             paddingBottom: Math.max(insets.bottom * 0.5, 8),
             marginBottom: Math.max(insets.bottom * 0.5, 8),
           },

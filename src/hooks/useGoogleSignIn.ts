@@ -131,6 +131,7 @@ const useGoogleSignIn = () => {
       const howLongHasItBeen = getValues('howLongHasItBeen');
       const howAreYouFeeling = getValues('howAreYouFeeling');
       const whatWouldYouLikeHelpWith = getValues('whatWouldYouLikeHelpWith');
+      const habits = getValues('habits');
 
       const googleUserDetails = await googleRegister({
         input: {
@@ -139,6 +140,7 @@ const useGoogleSignIn = () => {
           howLongHasItBeen,
           howAreYouFeeling,
           whatWouldYouLikeHelpWith,
+          habits,
           ...deviceInfoSessionPayload,
         },
       }).unwrap();

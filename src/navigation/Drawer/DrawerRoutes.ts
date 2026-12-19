@@ -8,4 +8,6 @@ export const DrawerRoutes = {
   RateUs: 'RateUs',
   ReferToFriend: 'ReferToFriend',
   Premium: 'Premium',
+  Account: 'Account',
+  Relief: 'Relief',
 } as const;

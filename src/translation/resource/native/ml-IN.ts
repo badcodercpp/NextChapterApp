@@ -221,6 +221,15 @@ export const mlLanguage = {
   'app.locale.recoveryprogram.growth.title': 'വ്യക്തിഗത വളർച്ച',
   'app.locale.recoveryprogram.growth.desc':
     'നിങ്ങളുടെ ഏറ്റവും മികച്ച വ്യക്തിത്വമായി വളരുക.',
+  'app.locale.recoveryprogram.habit.title': 'മോശം ശീലങ്ങൾ ഉപേക്ഷിക്കുക',
+  'app.locale.recoveryprogram.habit.desc':
+    'നിങ്ങളെ പിന്നോട്ടു വലിക്കുന്ന ശീലങ്ങൾ ഉപേക്ഷിക്കാൻ പഠിക്കുക.',
+  'app.locale.recoveryprogram.meditation.title': 'ധ്യാനം',
+  'app.locale.recoveryprogram.meditation.desc':
+    'സചേതനതയും ആന്തരിക സമാധാനവും വളർത്തുക.',
+  'app.locale.recoveryprogram.sleep.title': 'മെച്ചപ്പെട്ട ഉറക്കം',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ഉറക്കത്തിന്റെ ഗുണനിലവാരവും വിശ്രമവും മെച്ചപ്പെടുത്തുക.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ഇന്ന്',
@@ -259,6 +268,71 @@ export const mlLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ദൈനംദിന പ്രചോദനം',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'പ്രചോദിതരായി മുന്നോട്ട് തുടരുക',
+  'app.locale.recoveryreasonendgoal.habit.title': 'മോശം ശീലങ്ങൾ ഉപേക്ഷിക്കുക',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'നിങ്ങളെ പിന്നോട്ടു വലിക്കുന്ന ശീലങ്ങൾ ഉപേക്ഷിക്കാൻ പഠിക്കുക.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'ധ്യാനം ചെയ്യാൻ പഠിക്കുക',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'സചേതനതയും ആന്തരിക സമാധാനവും വളർത്തുക.',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'മദ്യം',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'നിങ്ങൾ ഉദ്ദേശിച്ചതിലും ആഗ്രഹിച്ചതിലും കൂടുതൽ മദ്യം കഴിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.drugs.title': 'മയക്കുമരുന്നുകൾ',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'നേരിടാനോ ഒഴിഞ്ഞുമാറാനോ നിങ്ങളുടെ വികാരം മാറ്റാനോ മയക്കുമരുന്നുകൾ ഉപയോഗിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.emotionaleating.title':
+    'വികാരാധിഷ്ഠിത ഭക്ഷണം',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'ശാരീരിക വിശപ്പിനേക്കാൾ വികാരങ്ങളുടെ പ്രതികരണമായി ഭക്ഷണം കഴിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.gambling.title': 'ചൂതാട്ടം',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'ചൂതാട്ടമോ വാതുവെപ്പോ നിയന്ത്രിക്കാൻ ബുദ്ധിമുട്ട് അനുഭവപ്പെടുന്നത്',
+  'app.locale.recoveryreasonhabit.gaming.title': 'ഗെയിമിംഗ്',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'ഉദ്ദേശിച്ചതിലും കൂടുതൽ സമയം ഗെയിമിംഗിൽ ചെലവഴിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'ആവേശത്തിലുള്ള ചെലവ്',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'പിന്നീട് ഖേദിക്കുന്ന, ആസൂത്രണം ചെയ്യാത്ത വാങ്ങലുകൾ നടത്തുന്നത്',
+  'app.locale.recoveryreasonhabit.lying.title': 'നുണ പറയൽ',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'സത്യസന്ധത സാധ്യമാണെങ്കിലും നുണ പറയുന്നതായി സ്വയം കണ്ടെത്തുന്നത്',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'നഖം കടിക്കൽ',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'പലപ്പോഴും ശ്രദ്ധിക്കാതെ ആവർത്തിച്ച് നഖം കടിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.other.title': 'മറ്റുള്ളവ',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'ഇവിടെ പട്ടികപ്പെടുത്തിയിട്ടില്ലാത്ത ഒരു ശീലമോ പെരുമാറ്റമോ',
+  'app.locale.recoveryreasonhabit.overeating.title': 'അമിതമായി ഭക്ഷണം കഴിക്കൽ',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'ശരീരത്തിന് ആവശ്യമായതിലോ ഉദ്ദേശിച്ചതിലോ കൂടുതൽ കഴിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title':
+    'ഫോൺ അമിതമായി ഉപയോഗിക്കൽ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ഫോണിൽ നിന്ന് അകന്ന് സമയം ചെലവഴിക്കാൻ ബുദ്ധിമുട്ട് അനുഭവപ്പെടുന്നത്',
+  'app.locale.recoveryreasonhabit.pornography.title': 'അശ്ലീല ഉള്ളടക്കം',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'നിങ്ങൾ ആഗ്രഹിക്കുന്നതിലും കൂടുതൽ അശ്ലീല ഉള്ളടക്കം ഉപയോഗിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'നീട്ടിവെക്കൽ',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'നിങ്ങൾക്ക് പ്രധാനപ്പെട്ട കാര്യങ്ങൾ ആവർത്തിച്ച് നീട്ടിവെക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.smoking.title': 'പുകവലി',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'നിങ്ങൾ ഉദ്ദേശിച്ചതിലും ആഗ്രഹിച്ചതിലും കൂടുതൽ പുകവലിക്കുന്നത്',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'സോഷ്യൽ മീഡിയ',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'ഉദ്ദേശിച്ചതിലും കൂടുതൽ സമയം സ്ക്രോൾ ചെയ്ത് ചെലവഴിക്കുന്നത്',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits':
+    'നിങ്ങളുടെ ശീലങ്ങൾ എന്തൊക്കെയാണ്?',
+  'app.locale.screen.habitsScreen.help': 'നിങ്ങൾക്ക് എന്തിലാണ് സഹായം',
+  'app.locale.screen.habitsScreen.with': 'വേണ്ടത്?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'നിങ്ങൾക്ക് പ്രധാനപ്പെട്ടത് തിരഞ്ഞെടുക്കുക',
+  'app.locale.route.habits': 'ശീലങ്ങൾ',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'വിധിക്കില്ല',
@@ -1019,6 +1093,8 @@ export const mlLanguage = {
   'app.locale.route.referToFriend': 'സുഹൃത്തിനെ ക്ഷണിക്കുക',
   'app.locale.route.referralRewards': 'ക്ഷണത്തിനുള്ള പ്രതിഫലങ്ങൾ',
   'app.locale.route.settings': 'ക്രമീകരണങ്ങൾ',
+  'app.locale.route.account': 'അക്കൗണ്ട്',
+  'app.locale.route.relief': 'ആശ്വാസം',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

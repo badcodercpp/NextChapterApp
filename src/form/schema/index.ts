@@ -16,3 +16,4 @@ export * from './todaysQuestionAnswer';
 export * from './todaysQuestionFollowup';
 export * from './sessionReflection';
 export * from './createForgotPassword';
+export * from './habits';

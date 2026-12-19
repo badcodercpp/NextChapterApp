@@ -7,6 +7,8 @@ import {
 import { useCallback, useTransition } from 'react';
 
 import { MasterFormData } from '@/form/types';
+import { getApiErrorMessage } from '@/utils';
+import { showToast } from '@/components';
 import { useFormContext } from 'react-hook-form';
 
 export const useAIChatSendMessageBootstrap = () => {
@@ -20,10 +22,15 @@ export const useAIChatSendMessageBootstrap = () => {
   const sendAiChatMessage = useCallback(
     (input: SendAiChatMessageInput) => {
       startTransition(async () => {
-        await triggerSendAiChatMessageMutation({ input }).unwrap();
-        await triggerLatestAiChatMessageQuery().unwrap();
-        await triggerMyAiChatConversationsQuery().unwrap();
-        setValue('aiChat.message', '');
+        try {
+          await triggerSendAiChatMessageMutation({ input }).unwrap();
+          await triggerLatestAiChatMessageQuery().unwrap();
+          await triggerMyAiChatConversationsQuery().unwrap();
+          setValue('aiChat.message', '');
+        } catch (error) {
+          console.log(error);
+          showToast(getApiErrorMessage(error), 'error');
+        }
       });
     },
     [

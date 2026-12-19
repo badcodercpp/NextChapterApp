@@ -211,6 +211,15 @@ export const knLanguage = {
     'ಮಾನಸಿಕವಾಗಿ ಮತ್ತು ಭಾವನಾತ್ಮಕವಾಗಿ ಮತ್ತೆ ಚೈತನ್ಯ ಪಡೆಯಿರಿ.',
   'app.locale.recoveryprogram.growth.title': 'ವೈಯಕ್ತಿಕ ಬೆಳವಣಿಗೆ',
   'app.locale.recoveryprogram.growth.desc': 'ನಿಮ್ಮ ಅತ್ಯುತ್ತಮ ರೂಪವಾಗಿ ಬೆಳೆಯಿರಿ.',
+  'app.locale.recoveryprogram.habit.title': 'ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡುವುದು',
+  'app.locale.recoveryprogram.habit.desc':
+    'ನಿಮ್ಮನ್ನು ಹಿಂದೆಳೆಯುವ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಲು ಕಲಿಯಿರಿ.',
+  'app.locale.recoveryprogram.meditation.title': 'ಧ್ಯಾನ',
+  'app.locale.recoveryprogram.meditation.desc':
+    'ಸಜಾಗತೆ ಮತ್ತು ಆಂತರಿಕ ಶಾಂತಿಯನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ.',
+  'app.locale.recoveryprogram.sleep.title': 'ಉತ್ತಮ ನಿದ್ರೆ',
+  'app.locale.recoveryprogram.sleep.desc':
+    'ನಿದ್ರೆಯ ಗುಣಮಟ್ಟ ಮತ್ತು ವಿಶ್ರಾಂತಿಯನ್ನು ಸುಧಾರಿಸಿ.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'ಇಂದು',
@@ -248,6 +257,68 @@ export const knLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'ದೈನಂದಿನ ಪ್ರೇರಣೆ',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'ಪ್ರೇರಿತರಾಗಿ ಮುಂದುವರಿಯಿರಿ',
+  'app.locale.recoveryreasonendgoal.habit.title': 'ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಿ',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'ನಿಮ್ಮನ್ನು ಹಿಂದೆಳೆಯುವ ಅಭ್ಯಾಸಗಳನ್ನು ಬಿಡಲು ಕಲಿಯಿರಿ.',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ಧ್ಯಾನ ಮಾಡಲು ಕಲಿಯಿರಿ',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'ಸಜಾಗತೆ ಮತ್ತು ಆಂತರಿಕ ಶಾಂತಿಯನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಿ.',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'ಮದ್ಯಪಾನ',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'ನಿಮ್ಮ ಇಚ್ಛೆ ಅಥವಾ ಉದ್ದೇಶಕ್ಕಿಂತ ಹೆಚ್ಚು ಮದ್ಯಪಾನ ಮಾಡುವುದು',
+  'app.locale.recoveryreasonhabit.drugs.title': 'ಮಾದಕ ವಸ್ತುಗಳು',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'ನಿಭಾಯಿಸಲು, ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಅಥವಾ ನಿಮ್ಮ ಭಾವನೆ ಬದಲಿಸಲು ಮಾದಕ ವಸ್ತುಗಳನ್ನು ಬಳಸುವುದು',
+  'app.locale.recoveryreasonhabit.emotionaleating.title':
+    'ಭಾವನಾತ್ಮಕ ಆಹಾರ ಸೇವನೆ',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'ದೈಹಿಕ ಹಸಿವಿಗಿಂತ ಭಾವನೆಗಳಿಗೆ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿ ತಿನ್ನುವುದು',
+  'app.locale.recoveryreasonhabit.gambling.title': 'ಜೂಜಾಟ',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'ಜೂಜಾಟ ಅಥವಾ ಬೆಟ್ಟಿಂಗ್ ನಿಯಂತ್ರಿಸಲು ಕಷ್ಟವಾಗುವುದು',
+  'app.locale.recoveryreasonhabit.gaming.title': 'ಗೇಮಿಂಗ್',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'ನೀವು ಉದ್ದೇಶಿಸಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ಗೇಮಿಂಗ್‌ನಲ್ಲಿ ಕಳೆಯುವುದು',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'ಹಠಾತ್ ಖರ್ಚು',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'ಯೋಜನೆಯಿಲ್ಲದೆ ಖರೀದಿ ಮಾಡಿ ನಂತರ ಪಶ್ಚಾತ್ತಾಪಪಡುವುದು',
+  'app.locale.recoveryreasonhabit.lying.title': 'ಸುಳ್ಳು ಹೇಳುವುದು',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'ಸತ್ಯ ಹೇಳಲು ಸಾಧ್ಯವಿದ್ದರೂ ಸುಳ್ಳು ಹೇಳುತ್ತಿರುವುದನ್ನು ಗಮನಿಸುವುದು',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'ಉಗುರು ಕಚ್ಚುವುದು',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'ಅನೇಕ ಬಾರಿ ಗಮನಿಸದೆಯೇ ಪದೇಪದೇ ಉಗುರು ಕಚ್ಚುವುದು',
+  'app.locale.recoveryreasonhabit.other.title': 'ಇತರೆ',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'ಇಲ್ಲಿ ಪಟ್ಟಿಮಾಡದ ಅಭ್ಯಾಸ ಅಥವಾ ನಡವಳಿಕೆ',
+  'app.locale.recoveryreasonhabit.overeating.title': 'ಅತಿಯಾಗಿ ತಿನ್ನುವುದು',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'ದೇಹಕ್ಕೆ ಬೇಕಾದುದಕ್ಕಿಂತ ಅಥವಾ ಉದ್ದೇಶಿಸಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ತಿನ್ನುವುದು',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title': 'ಫೋನ್‌ನ ಅತಿಯಾದ ಬಳಕೆ',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ಫೋನ್‌ನಿಂದ ದೂರ ಸಮಯ ಕಳೆಯಲು ಕಷ್ಟವಾಗುವುದು',
+  'app.locale.recoveryreasonhabit.pornography.title': 'ಅಶ್ಲೀಲ ವಿಷಯ',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'ನಿಮ್ಮ ಇಚ್ಛೆಗಿಂತ ಹೆಚ್ಚಾಗಿ ಅಶ್ಲೀಲ ವಿಷಯ ಬಳಸುವುದು',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'ಕೆಲಸ ಮುಂದೂಡುವುದು',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'ನಿಮಗೆ ಮುಖ್ಯವಾದ ಕೆಲಸಗಳನ್ನು ಪದೇಪದೇ ಮುಂದೂಡುವುದು',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ಧೂಮಪಾನ',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'ನಿಮ್ಮ ಇಚ್ಛೆ ಅಥವಾ ಉದ್ದೇಶಕ್ಕಿಂತ ಹೆಚ್ಚು ಧೂಮಪಾನ ಮಾಡುವುದು',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'ಉದ್ದೇಶಿಸಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ಸ್ಕ್ರೋಲ್ ಮಾಡುತ್ತ ಕಳೆಯುವುದು',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'ನಿಮ್ಮ ಅಭ್ಯಾಸಗಳು ಯಾವುವು?',
+  'app.locale.screen.habitsScreen.help': 'ನಿಮಗೆ ಯಾವುದರಲ್ಲಿ ಸಹಾಯ',
+  'app.locale.screen.habitsScreen.with': 'ಬೇಕಿದೆ?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'ನಿಮಗೆ ಮುಖ್ಯವಾದುದನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+  'app.locale.route.habits': 'ಅಭ್ಯಾಸಗಳು',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'ಯಾವುದೇ ತೀರ್ಪು ಇಲ್ಲ',
@@ -997,6 +1068,8 @@ export const knLanguage = {
   'app.locale.route.referToFriend': 'ಸ್ನೇಹಿತರಿಗೆ ಶಿಫಾರಸು ಮಾಡಿ',
   'app.locale.route.referralRewards': 'ರೆಫರಲ್ ಬಹುಮಾನಗಳು',
   'app.locale.route.settings': 'ಸೆಟ್ಟಿಂಗ್‌ಗಳು',
+  'app.locale.route.account': 'ಖಾತೆ',
+  'app.locale.route.relief': 'ನೆಮ್ಮದಿ',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

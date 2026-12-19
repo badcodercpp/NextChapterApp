@@ -35,4 +35,6 @@ export type LandingStackParamList = {
   [LandingRoutes.CreateForgotPassword]?: {
     resetToken?: string;
   };
+
+  [LandingRoutes.Habits]: undefined;
 };

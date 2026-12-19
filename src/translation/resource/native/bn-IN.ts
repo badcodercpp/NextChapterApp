@@ -213,6 +213,14 @@ export const bnLanguage = {
     'মানসিক ও আবেগগতভাবে নিজেকে নতুন করে সতেজ করুন।',
   'app.locale.recoveryprogram.growth.title': 'ব্যক্তিগত বিকাশ',
   'app.locale.recoveryprogram.growth.desc': 'নিজের সেরা সংস্করণ হয়ে উঠুন।',
+  'app.locale.recoveryprogram.habit.title': 'খারাপ অভ্যাস ছাড়া',
+  'app.locale.recoveryprogram.habit.desc':
+    'যেসব অভ্যাস আপনাকে পিছিয়ে রাখে, সেগুলো ছাড়তে শিখুন।',
+  'app.locale.recoveryprogram.meditation.title': 'ধ্যান',
+  'app.locale.recoveryprogram.meditation.desc':
+    'সচেতনতা ও মনের শান্তি গড়ে তুলুন।',
+  'app.locale.recoveryprogram.sleep.title': 'ভালো ঘুম',
+  'app.locale.recoveryprogram.sleep.desc': 'ঘুমের মান ও বিশ্রামের উন্নতি করুন।',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'আজ',
@@ -250,6 +258,68 @@ export const bnLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'প্রতিদিনের অনুপ্রেরণা',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'অনুপ্রাণিত থাকুন এবং এগিয়ে চলুন',
+  'app.locale.recoveryreasonendgoal.habit.title': 'খারাপ অভ্যাস ছাড়ুন',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'যেসব অভ্যাস আপনাকে পিছিয়ে রাখে, সেগুলো ছাড়তে শিখুন।',
+  'app.locale.recoveryreasonendgoal.meditation.title': 'ধ্যান করতে শিখুন',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'সচেতনতা ও মনের শান্তি গড়ে তুলুন।',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'অ্যালকোহল',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'আপনার ইচ্ছা বা পরিকল্পনার চেয়ে বেশি অ্যালকোহল পান করা',
+  'app.locale.recoveryreasonhabit.drugs.title': 'মাদক',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'মানিয়ে নিতে, পালাতে বা নিজের অনুভূতি বদলাতে মাদক ব্যবহার করা',
+  'app.locale.recoveryreasonhabit.emotionaleating.title': 'আবেগের কারণে খাওয়া',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'শারীরিক ক্ষুধার বদলে আবেগের প্রতিক্রিয়ায় খাওয়া',
+  'app.locale.recoveryreasonhabit.gambling.title': 'জুয়া',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'জুয়া বা বাজি নিয়ন্ত্রণ করা কঠিন মনে হওয়া',
+  'app.locale.recoveryreasonhabit.gaming.title': 'গেম খেলা',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'পরিকল্পনার চেয়ে বেশি সময় গেম খেলায় কাটানো',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'হঠাৎ করে খরচ করা',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'পরিকল্পনা ছাড়া এমন কেনাকাটা করা, যা পরে অনুশোচনার কারণ হয়',
+  'app.locale.recoveryreasonhabit.lying.title': 'মিথ্যা বলা',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'সত্য বলা সম্ভব মনে হলেও নিজেকে মিথ্যা বলতে দেখা',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'নখ কামড়ানো',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'বারবার নখ কামড়ানো, প্রায়ই খেয়াল না করেই',
+  'app.locale.recoveryreasonhabit.other.title': 'অন্যান্য',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'এখানে তালিকাভুক্ত নয় এমন কোনো অভ্যাস বা আচরণ',
+  'app.locale.recoveryreasonhabit.overeating.title': 'অতিরিক্ত খাওয়া',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'শরীরের প্রয়োজন বা নিজের ইচ্ছার চেয়ে বেশি খাওয়া',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title':
+    'ফোনের অতিরিক্ত ব্যবহার',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'ফোন থেকে দূরে সময় কাটানো কঠিন মনে হওয়া',
+  'app.locale.recoveryreasonhabit.pornography.title': 'পর্নোগ্রাফি',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'আপনার ইচ্ছার চেয়ে বেশি পর্নোগ্রাফি ব্যবহার করা',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'কাজ ফেলে রাখা',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'আপনার কাছে গুরুত্বপূর্ণ কাজ বারবার পিছিয়ে দেওয়া',
+  'app.locale.recoveryreasonhabit.smoking.title': 'ধূমপান',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'আপনার ইচ্ছা বা পরিকল্পনার চেয়ে বেশি ধূমপান করা',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'সোশ্যাল মিডিয়া',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'পরিকল্পনার চেয়ে বেশি সময় স্ক্রল করে কাটানো',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'আপনার অভ্যাসগুলো কী কী?',
+  'app.locale.screen.habitsScreen.help': 'আপনি কোন বিষয়ে সাহায্য',
+  'app.locale.screen.habitsScreen.with': 'চান?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'আপনার কাছে যা গুরুত্বপূর্ণ, তা বেছে নিন',
+  'app.locale.route.habits': 'অভ্যাস',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'কোনো বিচার নয়',
@@ -989,6 +1059,8 @@ export const bnLanguage = {
   'app.locale.route.referToFriend': 'বন্ধুকে আমন্ত্রণ জানান',
   'app.locale.route.referralRewards': 'রেফারেল পুরস্কার',
   'app.locale.route.settings': 'সেটিংস',
+  'app.locale.route.account': 'অ্যাকাউন্ট',
+  'app.locale.route.relief': 'স্বস্তি',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

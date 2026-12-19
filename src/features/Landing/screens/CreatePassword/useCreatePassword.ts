@@ -94,6 +94,7 @@ export const useCreatePassword = () => {
     const howLongHasItBeen = getValues('howLongHasItBeen');
     const howAreYouFeeling = getValues('howAreYouFeeling');
     const whatWouldYouLikeHelpWith = getValues('whatWouldYouLikeHelpWith');
+    const habits = getValues('habits');
 
     try {
       await triggerRegisterMutation({
@@ -105,6 +106,7 @@ export const useCreatePassword = () => {
           howLongHasItBeen,
           howAreYouFeeling,
           whatWouldYouLikeHelpWith,
+          habits,
           ...deviceInfoSessionPayload,
         },
       }).unwrap();

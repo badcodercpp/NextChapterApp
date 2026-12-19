@@ -16,6 +16,7 @@ import {
 } from '../screens';
 
 import { CreateForgotPasswordScreen } from '@/features/Landing/screens/CreateForgotPassword';
+import { HabitsScreen } from '@/features/Landing/screens/Habits';
 import { LandingRoutes } from './LandingRoutes';
 import { LandingStackParamList } from './LandingStackParamList';
 import { NavigatorAppHeader } from '@/components/foundation/AppHeader';
@@ -46,6 +47,14 @@ export function LandingNavigator() {
         component={WhatBringsYouHereScreen}
         options={{
           title: t('app.locale.route.whatBringsYouHere'),
+        }}
+      />
+
+      <Stack.Screen
+        name={LandingRoutes.Habits}
+        component={HabitsScreen}
+        options={{
+          title: t('app.locale.route.habits'),
         }}
       />
 

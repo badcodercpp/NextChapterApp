@@ -222,6 +222,15 @@ export const taLanguage = {
   'app.locale.recoveryprogram.growth.title': 'தனிப்பட்ட வளர்ச்சி',
   'app.locale.recoveryprogram.growth.desc':
     'உங்களின் சிறந்த வடிவமாக மாறுங்கள்.',
+  'app.locale.recoveryprogram.habit.title': 'தீய பழக்கங்களை விடுதல்',
+  'app.locale.recoveryprogram.habit.desc':
+    'உங்களைப் பின்னுக்குத் தள்ளும் பழக்கங்களை விடக் கற்றுக்கொள்ளுங்கள்.',
+  'app.locale.recoveryprogram.meditation.title': 'தியானம்',
+  'app.locale.recoveryprogram.meditation.desc':
+    'விழிப்புணர்வையும் மன அமைதியையும் வளர்த்துக்கொள்ளுங்கள்.',
+  'app.locale.recoveryprogram.sleep.title': 'சிறந்த உறக்கம்',
+  'app.locale.recoveryprogram.sleep.desc':
+    'உறக்கத்தின் தரத்தையும் ஓய்வையும் மேம்படுத்துங்கள்.',
 
   // recovery reason timeline
   'app.locale.recoveryreasontimeline.today.title': 'இன்று',
@@ -261,6 +270,71 @@ export const taLanguage = {
   'app.locale.recoveryreasonendgoal.motivation.title': 'தினசரி ஊக்கம்',
   'app.locale.recoveryreasonendgoal.motivation.desc':
     'உற்சாகத்துடன் தொடர்ந்து முன்னேறு',
+  'app.locale.recoveryreasonendgoal.habit.title': 'தீய பழக்கங்களை விடுங்கள்',
+  'app.locale.recoveryreasonendgoal.habit.desc':
+    'உங்களைப் பின்னுக்குத் தள்ளும் பழக்கங்களை விடக் கற்றுக்கொள்ளுங்கள்.',
+  'app.locale.recoveryreasonendgoal.meditation.title':
+    'தியானம் செய்யக் கற்றுக்கொள்ளுங்கள்',
+  'app.locale.recoveryreasonendgoal.meditation.desc':
+    'விழிப்புணர்வையும் மன அமைதியையும் வளர்த்துக்கொள்ளுங்கள்.',
+
+  // recovery reason habit
+  'app.locale.recoveryreasonhabit.alcohol.title': 'மது அருந்துதல்',
+  'app.locale.recoveryreasonhabit.alcohol.desc':
+    'நீங்கள் நினைத்ததைவிட அல்லது விரும்பியதைவிட அதிகமாக மது அருந்துதல்',
+  'app.locale.recoveryreasonhabit.drugs.title': 'போதைப்பொருட்கள்',
+  'app.locale.recoveryreasonhabit.drugs.desc':
+    'சமாளிக்க, தப்பிக்க அல்லது உங்கள் உணர்வை மாற்ற போதைப்பொருட்களைப் பயன்படுத்துதல்',
+  'app.locale.recoveryreasonhabit.emotionaleating.title':
+    'உணர்ச்சிவசப்பட்டு உண்ணுதல்',
+  'app.locale.recoveryreasonhabit.emotionaleating.desc':
+    'உடல் பசிக்குப் பதிலாக உணர்ச்சிகளின் காரணமாக உண்ணுதல்',
+  'app.locale.recoveryreasonhabit.gambling.title': 'சூதாட்டம்',
+  'app.locale.recoveryreasonhabit.gambling.desc':
+    'சூதாட்டம் அல்லது பந்தயத்தைக் கட்டுப்படுத்துவது கடினமாக இருப்பது',
+  'app.locale.recoveryreasonhabit.gaming.title': 'கேமிங்',
+  'app.locale.recoveryreasonhabit.gaming.desc':
+    'நீங்கள் நினைத்ததைவிட அதிக நேரம் கேமிங் செய்வதில் செலவிடுதல்',
+  'app.locale.recoveryreasonhabit.impulsespending.title': 'திடீர் செலவு',
+  'app.locale.recoveryreasonhabit.impulsespending.desc':
+    'திட்டமிடாமல் வாங்கி, பின்னர் வருந்துதல்',
+  'app.locale.recoveryreasonhabit.lying.title': 'பொய் பேசுதல்',
+  'app.locale.recoveryreasonhabit.lying.desc':
+    'உண்மையாக இருக்க முடிந்தாலும் பொய் பேசுவதை உணர்தல்',
+  'app.locale.recoveryreasonhabit.nailbiting.title': 'நகம் கடித்தல்',
+  'app.locale.recoveryreasonhabit.nailbiting.desc':
+    'பல நேரங்களில் கவனிக்காமலேயே மீண்டும் மீண்டும் நகம் கடித்தல்',
+  'app.locale.recoveryreasonhabit.other.title': 'மற்றவை',
+  'app.locale.recoveryreasonhabit.other.desc':
+    'இங்கே பட்டியலிடப்படாத பழக்கம் அல்லது நடத்தை',
+  'app.locale.recoveryreasonhabit.overeating.title':
+    'அளவுக்கு அதிகமாக உண்ணுதல்',
+  'app.locale.recoveryreasonhabit.overeating.desc':
+    'உடலுக்குத் தேவையானதைவிட அல்லது நீங்கள் நினைத்ததைவிட அதிகமாக உண்ணுதல்',
+  'app.locale.recoveryreasonhabit.phoneaddiction.title':
+    'தொலைபேசியை அளவுக்கு மீறிப் பயன்படுத்துதல்',
+  'app.locale.recoveryreasonhabit.phoneaddiction.desc':
+    'தொலைபேசியிலிருந்து விலகி நேரம் செலவிடுவது கடினமாக இருப்பது',
+  'app.locale.recoveryreasonhabit.pornography.title': 'ஆபாசப் படங்கள்',
+  'app.locale.recoveryreasonhabit.pornography.desc':
+    'நீங்கள் விரும்புவதைவிட அதிகமாக ஆபாசப் படங்களைப் பயன்படுத்துதல்',
+  'app.locale.recoveryreasonhabit.procrastination.title': 'தள்ளிப்போடுதல்',
+  'app.locale.recoveryreasonhabit.procrastination.desc':
+    'உங்களுக்கு முக்கியமான பணிகளை மீண்டும் மீண்டும் தள்ளிப்போடுதல்',
+  'app.locale.recoveryreasonhabit.smoking.title': 'புகைபிடித்தல்',
+  'app.locale.recoveryreasonhabit.smoking.desc':
+    'நீங்கள் நினைத்ததைவிட அல்லது விரும்பியதைவிட அதிகமாக புகைபிடித்தல்',
+  'app.locale.recoveryreasonhabit.socialmedia.title': 'சமூக ஊடகம்',
+  'app.locale.recoveryreasonhabit.socialmedia.desc':
+    'நீங்கள் நினைத்ததைவிட அதிக நேரம் திரையை உருட்டிச் செலவிடுதல்',
+
+  // Habits screen
+  'app.locale.screen.habitsScreen.whatAreYourHabits': 'உங்கள் பழக்கங்கள் என்ன?',
+  'app.locale.screen.habitsScreen.help': 'எதைப் பற்றி உதவி',
+  'app.locale.screen.habitsScreen.with': 'வேண்டும்?',
+  'app.locale.screen.habitsScreen.chooseWhatMatters':
+    'உங்களுக்கு முக்கியமானதைத் தேர்ந்தெடுக்கவும்',
+  'app.locale.route.habits': 'பழக்கங்கள்',
 
   // app ai feature
   'app.locale.appaifeature.judgement.title': 'தீர்ப்பு வழங்கப்படாது',
@@ -1033,6 +1107,8 @@ export const taLanguage = {
   'app.locale.route.referToFriend': 'நண்பரைப் பரிந்துரைக்கவும்',
   'app.locale.route.referralRewards': 'பரிந்துரை வெகுமதிகள்',
   'app.locale.route.settings': 'அமைப்புகள்',
+  'app.locale.route.account': 'கணக்கு',
+  'app.locale.route.relief': 'நிவாரணம்',
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':

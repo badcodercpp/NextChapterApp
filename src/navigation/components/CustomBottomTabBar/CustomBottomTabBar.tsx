@@ -17,6 +17,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 const NO_TAB_ICON_ROUTES: Array<string> = [
   TabRoutes.DailySessionTab,
   TabRoutes.Mentor,
+  TabRoutes.BreathingTab,
+  TabRoutes.MeditationTab,
 ];
 
 const ICONS: Record<string, LucideIcon> = {

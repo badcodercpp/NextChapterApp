@@ -6,6 +6,7 @@ import { createForgotPasswordSchema } from '@/form/schema/createForgotPassword';
 import { createOrUpdateJournalSchema } from '@/form/schema/createOrUpdateJournal';
 import { createPasswordSchema } from '@/form/schema/createPassword';
 import { forgotPasswordSchema } from '@/form/schema/forgotPassword';
+import { habitsSchema } from '@/form/schema/habits';
 import { howAreYouFeelingSchema } from '@/form/schema/howAreYouFeeling';
 import { howLongHasItBeenSchema } from '@/form/schema/howLongHasItBeen';
 import { loginSchema } from '@/form/schema/login';
@@ -36,4 +37,5 @@ export const masterSchema = z.object({
   todaysQuestionAnswer: todaysQuestionAnswerSchema,
   todaysQuestionFollowup: todaysQuestionFollowupSchema,
   sessionReflection: sessionReflectionSchema,
+  habits: habitsSchema,
 });
