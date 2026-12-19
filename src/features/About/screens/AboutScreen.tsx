@@ -70,6 +70,7 @@ export function AboutScreen() {
   return (
     <ScrollView
       className="flex-1 bg-background"
+      // eslint-disable-next-line react-native/no-inline-styles
       contentContainerStyle={{ padding: 20, paddingBottom: 40 }}
       showsVerticalScrollIndicator={false}
     >
