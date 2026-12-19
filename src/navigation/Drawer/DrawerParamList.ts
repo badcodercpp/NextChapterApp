@@ -24,4 +24,8 @@ export type DrawerParamList = {
   [DrawerRoutes.Account]: undefined;
 
   [DrawerRoutes.Relief]: undefined;
+
+  [DrawerRoutes.AppWebView]: {
+    type: 'privacy' | 'terms';
+  };
 };

@@ -991,6 +991,10 @@ export const kokLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफायल',
   'app.locale.settingMenu.settings': 'सेटिंग्स',
+  'app.locale.settingMenu.about': 'आमच्या विशीं',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयताय धोरण',
+  'app.locale.settingMenu.termsOfService': 'सेवेच्यो अटी',
+  'app.locale.settingMenu.contactUs': 'आमचेशीं संपर्क करात',
   'app.locale.settingMenu.rateUs': 'आमकां रेटिंग दिवची',
   'app.locale.settingMenu.referToFriend': 'आपल्या इश्टाक सांगात',
   'app.locale.settingMenu.help': 'मदत',
@@ -1485,6 +1489,31 @@ export const kokLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड जाता...',
+  'app.locale.appWebView.comingSoon': 'बेगीन येतलें',
+  'app.locale.appWebView.comingSoonMessage':
+    'आमी ह्या पानाचेर काम करता. मात्श्या वेळान परत पळयात.',
+  'app.locale.route.about': 'विशीं',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe ची सुरवात म्हज्या स्वतःच्या बरे जावपाच्या आनी परत स्वतःक मेळोवपाच्या प्रवासांतल्यान जाली. लोकांक आपल्या प्रवासांत केन्नाच एकटें ना हाची याद दिवपी कांयतरी तयार करपाची म्हजी इत्सा आशिल्ली.',
+  'app.locale.about.coFounderDesignExperience': 'सह-संस्थापक · डिझाइन आनी अणभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe चें रूप आनी अणभव घडोवपांत Nasbeer ची म्हत्त्वाची भुमिका आशिल्ली. UI त सुधारणा सुचोवपापासून शैली निट करप आनी डिझाइनांतले बारिक तपशील सुदारपामेरेन, ताणें कल्पनांक चड विचारपूर्वक आनी आपुलकीच्या अणभवाचें रूप दिवपाक मदत केली.',
+  'app.locale.about.coFounderMotivationSupport':
+    'सह-संस्थापक · प्रेरणा आनी आदार',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ह्या सगळ्या प्रवासांत म्हाका प्रेरणा दिवपी लोकांमदीं Alex एक आशिल्लो. जेन्ना जेन्ना सगळें कठीण दिसतालें, तेन्ना ताच्या प्रोत्साहनान म्हाका फुडें वचपाक आनी KhudSe साकार करपाची ताकद मेळोवपाक मदत जाली.',
+  'app.locale.about.thePeopleBehind': 'हाचे फाटल्यान आशिल्लीं मनीस',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूतीन तयार केल्लें, अणभवान घडयल्लें आनी ह्या विश्वासान प्रेरित की बरे जावपाची वाट कोणाकूच एकट्यान सोदची पडची ना.',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'दर दिसा, स्वतःच्या मात्शें चड लागीं.',
+  'app.locale.about.weAreNotHereBecause':
+    'आमकां सगळ्याचीं जापां मेळ्ळ्यांत देखून आमी हांगा नात. आमी हांगा आसात \nकारण दरेकाक नव्यान सुरवात करपाची संद मेळपाक जाय अशें आमी मानतात.',
+  'app.locale.about.withLove': 'मोगान, टीम ',
 };
 
 export default kokLanguage;

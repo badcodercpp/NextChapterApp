@@ -84,7 +84,7 @@ export const useDailySessionMissionStep = () => {
   const goToNextStep = useCallback(async () => {
     try {
       updateDailySessionStep(DailySessionStep.Reflection);
-      navigation.navigate('DailySessionFollowUpStep');
+      navigation.navigate('DailySessionReflectStep');
     } catch (error) {
       console.log('error', error);
       showToast(

@@ -1015,6 +1015,10 @@ export const knLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'ಪ್ರೊಫೈಲ್',
   'app.locale.settingMenu.settings': 'ಸೆಟ್ಟಿಂಗ್‌ಗಳು',
+  'app.locale.settingMenu.about': 'ನಮ್ಮ ಬಗ್ಗೆ',
+  'app.locale.settingMenu.privacyPolicy': 'ಗೌಪ್ಯತಾ ನೀತಿ',
+  'app.locale.settingMenu.termsOfService': 'ಸೇವಾ ನಿಯಮಗಳು',
+  'app.locale.settingMenu.contactUs': 'ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ',
   'app.locale.settingMenu.rateUs': 'ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಿ',
   'app.locale.settingMenu.referToFriend': 'ನಿಮ್ಮ ಸ್ನೇಹಿತರಿಗೆ ತಿಳಿಸಿ',
   'app.locale.settingMenu.help': 'ಸಹಾಯ',
@@ -1518,6 +1522,32 @@ export const knLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'ವೆಬ್',
+  'app.locale.appWebView.loading': 'ಲೋಡ್ ಆಗುತ್ತಿದೆ...',
+  'app.locale.appWebView.comingSoon': 'ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ',
+  'app.locale.appWebView.comingSoonMessage':
+    'ನಾವು ಈ ಪುಟವನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತಿದ್ದೇವೆ. ದಯವಿಟ್ಟು ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಭೇಟಿ ನೀಡಿ.',
+  'app.locale.route.about': 'ನಮ್ಮ ಬಗ್ಗೆ',
+  'app.locale.about.founder': 'ಸಂಸ್ಥಾಪಕ',
+  'app.locale.about.founderDescription':
+    'KhudSe ನನ್ನನ್ನು ನಾನು ಗುಣಪಡಿಸಿಕೊಳ್ಳುವ ಮತ್ತು ಮತ್ತೆ ನನ್ನ ಬಳಿಗೆ ಮರಳುವ ವೈಯಕ್ತಿಕ ಪಯಣದಿಂದ ಹುಟ್ಟಿಕೊಂಡಿತು. ತಮ್ಮ ಪಯಣದಲ್ಲಿ ತಾವು ಎಂದಿಗೂ ಒಂಟಿಯಲ್ಲ ಎಂದು ಜನರಿಗೆ ನೆನಪಿಸುವಂಥದ್ದನ್ನು ಸೃಷ್ಟಿಸಲು ನಾನು ಬಯಸಿದೆ.',
+  'app.locale.about.coFounderDesignExperience':
+    'ಸಹ-ಸಂಸ್ಥಾಪಕ · ವಿನ್ಯಾಸ ಮತ್ತು ಅನುಭವ',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe ಹೇಗೆ ಕಾಣುತ್ತದೆ ಮತ್ತು ಬಳಕೆಗೆ ಹೇಗೆ ಅನಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ರೂಪಿಸುವಲ್ಲಿ Nasbeer ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸಿದರು. UI ಸುಧಾರಣೆಗಳನ್ನು ಸೂಚಿಸುವುದರಿಂದ ಹಿಡಿದು ಶೈಲಿಗಳನ್ನು ಪರಿಷ್ಕರಿಸುವವರೆಗೆ ಮತ್ತು ವಿನ್ಯಾಸದ ಸೂಕ್ಷ್ಮ ವಿವರಗಳನ್ನು ಸರಿಪಡಿಸುವವರೆಗೆ, ಅವರು ಆಲೋಚನೆಗಳನ್ನು ಹೆಚ್ಚು ಚಿಂತನಶೀಲ ಮತ್ತು ಆಪ್ತ ಅನುಭವವಾಗಿ ರೂಪಿಸಲು ಸಹಾಯ ಮಾಡಿದರು.',
+  'app.locale.about.coFounderMotivationSupport':
+    'ಸಹ-ಸಂಸ್ಥಾಪಕ · ಪ್ರೇರಣೆ ಮತ್ತು ಬೆಂಬಲ',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ಈ ಪಯಣದುದ್ದಕ್ಕೂ ನನ್ನನ್ನು ಪ್ರೇರೇಪಿಸಿದವರಲ್ಲಿ Alex ಒಬ್ಬರು. ಕಷ್ಟವೆನಿಸಿದಾಗಲೆಲ್ಲ ಅವರ ಪ್ರೋತ್ಸಾಹವು ಮುಂದೆ ಸಾಗಲು ಮತ್ತು KhudSe ಅನ್ನು ಸಾಕಾರಗೊಳಿಸುವ ಶಕ್ತಿಯನ್ನು ಕಂಡುಕೊಳ್ಳಲು ನನಗೆ ನೆರವಾಯಿತು.',
+  'app.locale.about.thePeopleBehind': 'ಇದರ ಹಿಂದಿರುವ ಜನರು',
+  'app.locale.about.builtWithEmpathy':
+    'ಸಹಾನುಭೂತಿಯಿಂದ ನಿರ್ಮಿತವಾಗಿ, ಅನುಭವದಿಂದ ರೂಪುಗೊಂಡು, ಯಾರೂ ಗುಣಮುಖರಾಗುವ ಹಾದಿಯನ್ನು ಒಬ್ಬರೇ ಕಂಡುಕೊಳ್ಳಬೇಕಾಗಬಾರದು ಎಂಬ ನಂಬಿಕೆಯಿಂದ ಮುನ್ನಡೆಯುತ್ತಿದೆ.',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ಪ್ರತಿದಿನ ನಿಮ್ಮ ನಿಜವಾದ ಸ್ವರೂಪಕ್ಕೆ ಸ್ವಲ್ಪ ಹತ್ತಿರ.',
+  'app.locale.about.weAreNotHereBecause':
+    'ನಾವು ಎಲ್ಲವನ್ನೂ ತಿಳಿದುಕೊಂಡಿದ್ದೇವೆ ಎಂಬ ಕಾರಣಕ್ಕೆ ಇಲ್ಲಿಲ್ಲ. ಪ್ರತಿಯೊಬ್ಬರೂ \nಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು ಒಂದು ಅವಕಾಶಕ್ಕೆ ಅರ್ಹರು ಎಂಬ ನಂಬಿಕೆಯಿಂದ ಇಲ್ಲಿದ್ದೇವೆ.',
+  'app.locale.about.withLove': 'ಪ್ರೀತಿಯಿಂದ, ತಂಡ ',
 };
 
 export default knLanguage;

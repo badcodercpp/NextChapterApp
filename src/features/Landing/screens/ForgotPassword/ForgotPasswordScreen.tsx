@@ -25,6 +25,7 @@ export function ForgotPasswordScreen() {
 
   return (
     <AppScreen
+      keyboard
       safeBottom={true}
       safeTop={false}
       className="flex-1 bg-background"

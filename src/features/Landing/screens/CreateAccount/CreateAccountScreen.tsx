@@ -33,7 +33,6 @@ export function CreateAccountScreen() {
   return (
     <AppScreen
       scroll
-      keyboard
       safeArea={false}
       safeTop={false}
       className="bg-background-v2"

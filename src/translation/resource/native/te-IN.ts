@@ -1002,6 +1002,10 @@ export const teLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'ప్రొఫైల్',
   'app.locale.settingMenu.settings': 'సెట్టింగ్‌లు',
+  'app.locale.settingMenu.about': 'మా గురించి',
+  'app.locale.settingMenu.privacyPolicy': 'గోప్యతా విధానం',
+  'app.locale.settingMenu.termsOfService': 'సేవా నిబంధనలు',
+  'app.locale.settingMenu.contactUs': 'మమ్మల్ని సంప్రదించండి',
   'app.locale.settingMenu.rateUs': 'మాకు రేటింగ్ ఇవ్వండి',
   'app.locale.settingMenu.referToFriend': 'మీ స్నేహితుడికి చెప్పండి',
   'app.locale.settingMenu.help': 'సహాయం',
@@ -1500,6 +1504,32 @@ export const teLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'వెబ్',
+  'app.locale.appWebView.loading': 'లోడ్ అవుతోంది...',
+  'app.locale.appWebView.comingSoon': 'త్వరలో వస్తోంది',
+  'app.locale.appWebView.comingSoonMessage':
+    'మేము ఈ పేజీని సిద్ధం చేస్తున్నాం. దయచేసి త్వరలో మళ్లీ చూడండి.',
+  'app.locale.route.about': 'మా గురించి',
+  'app.locale.about.founder': 'వ్యవస్థాపకుడు',
+  'app.locale.about.founderDescription':
+    'గాయాల నుంచి కోలుకుంటూ, నన్ను నేను తిరిగి చేరుకునే నా వ్యక్తిగత ప్రయాణం నుంచే KhudSe పుట్టింది. తమ ప్రయాణంలో తాము ఎప్పుడూ ఒంటరి కాదని ప్రజలకు గుర్తుచేసే దాన్ని సృష్టించాలని నేను కోరుకున్నాను.',
+  'app.locale.about.coFounderDesignExperience':
+    'సహ వ్యవస్థాపకుడు · డిజైన్ మరియు అనుభవం',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe రూపాన్ని, అది కలిగించే అనుభూతిని తీర్చిదిద్దడంలో Nasbeer ముఖ్యమైన పాత్ర పోషించారు. UI మెరుగుదలలను సూచించడం నుంచి శైలులను మెరుగుపరచడం, డిజైన్‌లోని చిన్న వివరాలను సరిచేయడం వరకు, ఆలోచనలను మరింత శ్రద్ధతో కూడిన, ఆహ్వానించే అనుభవంగా మార్చేందుకు ఆయన సహాయపడ్డారు.',
+  'app.locale.about.coFounderMotivationSupport':
+    'సహ వ్యవస్థాపకుడు · ప్రేరణ మరియు మద్దతు',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ఈ ప్రయాణం అంతటా నన్ను ప్రేరేపించిన వారిలో Alex ఒకరు. పరిస్థితులు కష్టంగా అనిపించిన ప్రతిసారీ, ఆయన ప్రోత్సాహం ముందుకు సాగడానికి, KhudSeను వాస్తవం చేసే శక్తిని కనుగొనడానికి నాకు తోడ్పడింది.',
+  'app.locale.about.thePeopleBehind': 'దీని వెనుక ఉన్న వ్యక్తులు',
+  'app.locale.about.builtWithEmpathy':
+    'సహానుభూతితో నిర్మించి, అనుభవంతో తీర్చిదిద్ది, కోలుకునే మార్గాన్ని ఎవరూ ఒంటరిగా కనుగొనాల్సిన అవసరం ఉండకూడదనే నమ్మకంతో ముందుకు సాగుతోంది.',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ప్రతిరోజూ మీ నిజమైన స్వరూపానికి మరికాస్త దగ్గరగా.',
+  'app.locale.about.weAreNotHereBecause':
+    'మాకు అన్నీ తెలిసిపోయాయని మేము ఇక్కడ లేము. ప్రతి ఒక్కరికీ \nమళ్లీ మొదలుపెట్టే అవకాశం ఉండాలని నమ్ముతున్నాం కాబట్టే ఇక్కడ ఉన్నాం.',
+  'app.locale.about.withLove': 'ప్రేమతో, టీమ్ ',
 };
 
 export default teLanguage;

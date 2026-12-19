@@ -1007,6 +1007,10 @@ export const bnLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'প্রোফাইল',
   'app.locale.settingMenu.settings': 'সেটিংস',
+  'app.locale.settingMenu.about': 'আমাদের সম্পর্কে',
+  'app.locale.settingMenu.privacyPolicy': 'গোপনীয়তা নীতি',
+  'app.locale.settingMenu.termsOfService': 'পরিষেবার শর্তাবলি',
+  'app.locale.settingMenu.contactUs': 'আমাদের সাথে যোগাযোগ করুন',
   'app.locale.settingMenu.rateUs': 'আমাদের রেটিং দিন',
   'app.locale.settingMenu.referToFriend': 'বন্ধুকে জানান',
   'app.locale.settingMenu.help': 'সাহায্য',
@@ -1502,6 +1506,32 @@ export const bnLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'ওয়েব',
+  'app.locale.appWebView.loading': 'লোড হচ্ছে...',
+  'app.locale.appWebView.comingSoon': 'শীঘ্রই আসছে',
+  'app.locale.appWebView.comingSoonMessage':
+    'আমরা এই পৃষ্ঠাটি নিয়ে কাজ করছি। অনুগ্রহ করে কিছুদিন পর আবার দেখুন।',
+  'app.locale.route.about': 'পরিচিতি',
+  'app.locale.about.founder': 'প্রতিষ্ঠাতা',
+  'app.locale.about.founderDescription':
+    'সুস্থ হয়ে ওঠা এবং নিজের কাছে ফিরে আসার এক ব্যক্তিগত যাত্রা থেকে KhudSe-এর শুরু। আমি এমন কিছু তৈরি করতে চেয়েছিলাম, যা মানুষকে মনে করিয়ে দেবে যে তাদের যাত্রায় তারা কখনো একা নয়।',
+  'app.locale.about.coFounderDesignExperience':
+    'সহ-প্রতিষ্ঠাতা · ডিজাইন ও অভিজ্ঞতা',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe-এর রূপ ও অনুভূতি গড়ে তুলতে Nasbeer গুরুত্বপূর্ণ ভূমিকা পালন করেছেন। ইউজার ইন্টারফেসের উন্নতির পরামর্শ দেওয়া থেকে শুরু করে শৈলী পরিমার্জন ও ডিজাইনের খুঁটিনাটি ঠিক করা পর্যন্ত, তিনি ভাবনাগুলোকে আরও যত্নশীল ও আন্তরিক অভিজ্ঞতায় রূপ দিতে সাহায্য করেছেন।',
+  'app.locale.about.coFounderMotivationSupport':
+    'সহ-প্রতিষ্ঠাতা · অনুপ্রেরণা ও সহায়তা',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'এই পুরো যাত্রায় যাঁরা আমাকে অনুপ্রাণিত রেখেছেন, Alex তাঁদের একজন। যখনই সবকিছু কঠিন মনে হয়েছে, তাঁর উৎসাহ আমাকে এগিয়ে যেতে এবং KhudSe-কে বাস্তবে রূপ দেওয়ার শক্তি খুঁজে পেতে সাহায্য করেছে।',
+  'app.locale.about.thePeopleBehind': 'নেপথ্যের মানুষজন',
+  'app.locale.about.builtWithEmpathy':
+    'সহমর্মিতায় তৈরি, অভিজ্ঞতায় গড়া এবং এই বিশ্বাসে অনুপ্রাণিত যে সুস্থ হয়ে ওঠার পথ কাউকে একা খুঁজে নিতে হবে না।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'প্রতিদিন নিজেকে আরেকটু বেশি করে খুঁজে পাওয়া।',
+  'app.locale.about.weAreNotHereBecause':
+    'আমরা এখানে নেই এই কারণে যে আমরা সবকিছুর উত্তর জানি। আমরা এখানে আছি \nকারণ আমরা বিশ্বাস করি, নতুন করে শুরু করার সুযোগ সবার প্রাপ্য।',
+  'app.locale.about.withLove': 'ভালোবাসায়, টিম ',
 };
 
 export default bnLanguage;

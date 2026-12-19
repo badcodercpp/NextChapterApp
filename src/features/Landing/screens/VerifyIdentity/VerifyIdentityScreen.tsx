@@ -31,6 +31,7 @@ export function VerifyIdentityScreen() {
     <AppScreen
       safeBottom={true}
       safeTop={false}
+      keyboard
       className="flex-1 bg-background"
       contentClassName="flex-1 bg-background"
       safeArea={false}

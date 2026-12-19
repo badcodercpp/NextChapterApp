@@ -998,6 +998,10 @@ export const hiLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफ़ाइल',
   'app.locale.settingMenu.settings': 'सेटिंग्स',
+  'app.locale.settingMenu.about': 'हमारे बारे में',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयता नीति',
+  'app.locale.settingMenu.termsOfService': 'सेवा की शर्तें',
+  'app.locale.settingMenu.contactUs': 'हमसे संपर्क करें',
   'app.locale.settingMenu.rateUs': 'हमें रेटिंग दें',
   'app.locale.settingMenu.referToFriend': 'अपने दोस्त को बताएं',
   'app.locale.settingMenu.help': 'मदद',
@@ -1486,6 +1490,32 @@ export const hiLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड हो रहा है...',
+  'app.locale.appWebView.comingSoon': 'जल्द आ रहा है',
+  'app.locale.appWebView.comingSoonMessage':
+    'हम इस पेज पर काम कर रहे हैं। कृपया जल्द ही फिर देखें।',
+  'app.locale.route.about': 'हमारे बारे में',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe की शुरुआत मेरे स्वस्थ होने और खुद तक वापस लौटने की व्यक्तिगत यात्रा से हुई। मैं कुछ ऐसा बनाना चाहता था जो लोगों को याद दिलाए कि वे अपनी यात्रा में कभी अकेले नहीं हैं।',
+  'app.locale.about.coFounderDesignExperience':
+    'सह-संस्थापक · डिज़ाइन और अनुभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe के रूप और अनुभव को आकार देने में Nasbeer की महत्वपूर्ण भूमिका रही। यूआई में सुधार सुझाने से लेकर शैलियों को निखारने और डिज़ाइन की बारीकियाँ ठीक करने तक, उन्होंने विचारों को एक अधिक सोच-समझकर बनाए गए और अपनापन भरे अनुभव में बदलने में मदद की।',
+  'app.locale.about.coFounderMotivationSupport':
+    'सह-संस्थापक · प्रेरणा और सहयोग',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'Alex उन लोगों में से एक थे जिन्होंने इस पूरी यात्रा में मुझे प्रेरित रखा। जब भी चीज़ें मुश्किल लगीं, उनके प्रोत्साहन ने मुझे आगे बढ़ते रहने और KhudSe को साकार करने की ताकत पाने में मदद की।',
+  'app.locale.about.thePeopleBehind': 'इसके पीछे के लोग',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूति से बना, अनुभव से निखरा और इस विश्वास से प्रेरित कि किसी को भी ठीक होने का रास्ता अकेले नहीं खोजना चाहिए।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'हर दिन, थोड़ा और अपने आप के करीब।',
+  'app.locale.about.weAreNotHereBecause':
+    'हम यहाँ इसलिए नहीं हैं कि हमने सब कुछ समझ लिया है। हम यहाँ हैं \nक्योंकि हमारा मानना है कि हर किसी को फिर से शुरुआत करने का मौका मिलना चाहिए।',
+  'app.locale.about.withLove': 'प्यार के साथ, टीम ',
 };
 
 export default hiLanguage;

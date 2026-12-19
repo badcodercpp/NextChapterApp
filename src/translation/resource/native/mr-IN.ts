@@ -992,6 +992,10 @@ export const mrLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफाइल',
   'app.locale.settingMenu.settings': 'सेटिंग्ज',
+  'app.locale.settingMenu.about': 'आमच्याबद्दल',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयता धोरण',
+  'app.locale.settingMenu.termsOfService': 'सेवेच्या अटी',
+  'app.locale.settingMenu.contactUs': 'आमच्याशी संपर्क साधा',
   'app.locale.settingMenu.rateUs': 'आम्हाला रेटिंग द्या',
   'app.locale.settingMenu.referToFriend': 'तुमच्या मित्राला सांगा',
   'app.locale.settingMenu.help': 'मदत',
@@ -1480,6 +1484,31 @@ export const mrLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड होत आहे...',
+  'app.locale.appWebView.comingSoon': 'लवकरच येत आहे',
+  'app.locale.appWebView.comingSoonMessage':
+    'आम्ही या पानावर काम करत आहोत. कृपया थोड्या वेळाने पुन्हा पाहा.',
+  'app.locale.route.about': 'आमच्याविषयी',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe ची सुरुवात माझ्या स्वतःला सावरण्याच्या आणि पुन्हा स्वतःकडे परतण्याच्या वैयक्तिक प्रवासातून झाली. लोकांना त्यांच्या प्रवासात ते कधीच एकटे नाहीत याची आठवण करून देणारे काहीतरी तयार करायचे होते.',
+  'app.locale.about.coFounderDesignExperience':
+    'सह-संस्थापक · डिझाइन आणि अनुभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe चे रूप आणि अनुभव घडवण्यात Nasbeer ची महत्त्वाची भूमिका होती. UI मधील सुधारणा सुचवण्यापासून शैली अधिक सुबक करणे आणि डिझाइनमधील बारकावे दुरुस्त करण्यापर्यंत, त्याने कल्पनांना अधिक विचारपूर्वक आणि आपुलकीच्या अनुभवात रूपांतरित करण्यास मदत केली.',
+  'app.locale.about.coFounderMotivationSupport':
+    'सह-संस्थापक · प्रेरणा आणि पाठिंबा',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'या संपूर्ण प्रवासात मला प्रेरणा देणाऱ्या लोकांपैकी Alex एक होता. जेव्हाही परिस्थिती कठीण वाटली, तेव्हा त्याच्या प्रोत्साहनामुळे मला पुढे जात राहण्यास आणि KhudSe साकार करण्याचे बळ मिळवण्यास मदत झाली.',
+  'app.locale.about.thePeopleBehind': 'यामागची माणसे',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूतीने बनवलेले, अनुभवातून घडलेले आणि या विश्वासाने प्रेरित की सावरण्याची वाट कोणालाही एकट्याने शोधावी लागू नये.',
+  'app.locale.about.aLittleMoreYouEveryDay': 'दररोज स्वतःच्या थोडे अधिक जवळ.',
+  'app.locale.about.weAreNotHereBecause':
+    'आम्हाला सगळ्या प्रश्नांची उत्तरे सापडली आहेत म्हणून आम्ही इथे नाही. आम्ही इथे आहोत \nकारण प्रत्येकाला नव्याने सुरुवात करण्याची संधी मिळायला हवी, असा आमचा विश्वास आहे.',
+  'app.locale.about.withLove': 'प्रेमाने, टीम ',
 };
 
 export default mrLanguage;

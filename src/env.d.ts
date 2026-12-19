@@ -9,6 +9,7 @@ declare module '@env' {
   export const SUPPORT_EMAIL: string;
   export const APP_DISPLAY_NAME: string;
   export const FORCE_TUTORIAL: string;
+  export const APP_HOSTED_URL: string;
   // Add any other environment variables you use here, for example:
   // export const API_URL: string;
 }

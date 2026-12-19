@@ -1038,6 +1038,10 @@ export const mlLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'പ്രൊഫൈൽ',
   'app.locale.settingMenu.settings': 'ക്രമീകരണങ്ങൾ',
+  'app.locale.settingMenu.about': 'ഞങ്ങളെക്കുറിച്ച്',
+  'app.locale.settingMenu.privacyPolicy': 'സ്വകാര്യതാ നയം',
+  'app.locale.settingMenu.termsOfService': 'സേവന നിബന്ധനകൾ',
+  'app.locale.settingMenu.contactUs': 'ഞങ്ങളെ ബന്ധപ്പെടുക',
   'app.locale.settingMenu.rateUs': 'ഞങ്ങൾക്ക് റേറ്റിംഗ് നൽകുക',
   'app.locale.settingMenu.referToFriend': 'നിങ്ങളുടെ സുഹൃത്തിനോട് പറയുക',
   'app.locale.settingMenu.help': 'സഹായം',
@@ -1545,6 +1549,32 @@ export const mlLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'വെബ്',
+  'app.locale.appWebView.loading': 'ലോഡ് ചെയ്യുന്നു...',
+  'app.locale.appWebView.comingSoon': 'ഉടൻ വരുന്നു',
+  'app.locale.appWebView.comingSoonMessage':
+    'ഞങ്ങൾ ഈ പേജ് തയ്യാറാക്കുകയാണ്. ദയവായി ഉടൻ വീണ്ടും സന്ദർശിക്കുക.',
+  'app.locale.route.about': 'ഞങ്ങളെക്കുറിച്ച്',
+  'app.locale.about.founder': 'സ്ഥാപകൻ',
+  'app.locale.about.founderDescription':
+    'മുറിവുകളിൽ നിന്ന് സുഖം പ്രാപിക്കാനും എന്നിലേക്ക് തന്നെ തിരിച്ചെത്താനുമുള്ള എന്റെ വ്യക്തിപരമായ യാത്രയിൽ നിന്നാണ് KhudSe പിറന്നത്. സ്വന്തം യാത്രയിൽ ഒരിക്കലും തനിച്ചല്ലെന്ന് ആളുകളെ ഓർമിപ്പിക്കുന്ന ഒന്ന് സൃഷ്ടിക്കാൻ ഞാൻ ആഗ്രഹിച്ചു.',
+  'app.locale.about.coFounderDesignExperience':
+    'സഹസ്ഥാപകൻ · രൂപകൽപ്പനയും അനുഭവവും',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe എങ്ങനെ കാണപ്പെടുന്നു, അത് ഉപയോഗിക്കുമ്പോൾ എങ്ങനെ അനുഭവപ്പെടുന്നു എന്നിവ രൂപപ്പെടുത്തുന്നതിൽ Nasbeer പ്രധാന പങ്കുവഹിച്ചു. UI മെച്ചപ്പെടുത്തലുകൾ നിർദേശിക്കുന്നത് മുതൽ ശൈലികൾ മിനുക്കുകയും രൂപകൽപ്പനയിലെ സൂക്ഷ്മാംശങ്ങൾ ശരിയാക്കുകയും ചെയ്യുന്നതുവരെ, ആശയങ്ങളെ കൂടുതൽ കരുതലോടെയുള്ളതും സ്വാഗതാർഹവുമായ അനുഭവമാക്കി മാറ്റാൻ അദ്ദേഹം സഹായിച്ചു.',
+  'app.locale.about.coFounderMotivationSupport':
+    'സഹസ്ഥാപകൻ · പ്രചോദനവും പിന്തുണയും',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ഈ യാത്രയിലുടനീളം എന്നെ പ്രചോദിപ്പിച്ചവരിൽ ഒരാളാണ് Alex. കാര്യങ്ങൾ ബുദ്ധിമുട്ടായി തോന്നിയപ്പോഴെല്ലാം, മുന്നോട്ടു പോകാനും KhudSe യാഥാർഥ്യമാക്കാനുള്ള കരുത്ത് കണ്ടെത്താനും അദ്ദേഹത്തിന്റെ പ്രോത്സാഹനം എന്നെ സഹായിച്ചു.',
+  'app.locale.about.thePeopleBehind': 'ഇതിനു പിന്നിലുള്ളവർ',
+  'app.locale.about.builtWithEmpathy':
+    'സഹാനുഭൂതിയോടെ പടുത്തുയർത്തി, അനുഭവങ്ങളാൽ രൂപപ്പെടുത്തി, സുഖം പ്രാപിക്കാനുള്ള വഴി ആരും തനിച്ച് കണ്ടെത്തേണ്ടിവരരുതെന്ന വിശ്വാസത്താൽ മുന്നോട്ടു നയിക്കപ്പെടുന്നു.',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ഓരോ ദിവസവും നിങ്ങളിലേക്ക് കുറച്ചുകൂടി അടുക്കാം.',
+  'app.locale.about.weAreNotHereBecause':
+    'എല്ലാം മനസ്സിലാക്കിക്കഴിഞ്ഞതുകൊണ്ടല്ല ഞങ്ങൾ ഇവിടെയുള്ളത്. എല്ലാവർക്കും \nവീണ്ടും തുടങ്ങാൻ ഒരവസരം അർഹമാണെന്ന് വിശ്വസിക്കുന്നതുകൊണ്ടാണ്.',
+  'app.locale.about.withLove': 'സ്നേഹത്തോടെ, ടീം ',
 };
 
 export default mlLanguage;

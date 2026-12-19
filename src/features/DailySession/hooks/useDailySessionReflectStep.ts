@@ -1,6 +1,7 @@
 import {
   DailySessionStep,
   useCompleteDailySessionMutation,
+  useGenerateReflectionMutation,
   useLazyActiveDailySessionQuery,
   useLazyCurrentSessionReflectionQuery,
   useLazyMyAccessQuery,
@@ -37,6 +38,8 @@ export const useDailySessionReflectStep = () => {
   const [triggerLazyCurrentSessionReflectionQuery] =
     useLazyCurrentSessionReflectionQuery();
 
+  const [triggerGenerateReflectionMutation] = useGenerateReflectionMutation();
+
   const [triggerUpdateReflectionMutation] = useUpdateReflectionMutation();
   const [triggerCompleteDailySessionMutation] =
     useCompleteDailySessionMutation();
@@ -47,13 +50,17 @@ export const useDailySessionReflectStep = () => {
   const getCurrntSessionReflection = useCallback(async () => {
     try {
       setIsPendingCurrentSessionReflectionQuery(true);
+      await triggerGenerateReflectionMutation().unwrap();
       await triggerLazyCurrentSessionReflectionQuery().unwrap();
     } catch (error) {
       console.log('error', error);
     } finally {
       setIsPendingCurrentSessionReflectionQuery(false);
     }
-  }, [triggerLazyCurrentSessionReflectionQuery]);
+  }, [
+    triggerGenerateReflectionMutation,
+    triggerLazyCurrentSessionReflectionQuery,
+  ]);
 
   const goToNextStep = useCallback(async () => {
     try {

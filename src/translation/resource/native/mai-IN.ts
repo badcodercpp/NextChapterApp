@@ -974,6 +974,10 @@ export const maiLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफाइल',
   'app.locale.settingMenu.settings': 'सेटिंग्स',
+  'app.locale.settingMenu.about': 'हमरा सभक विषय में',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयता नीति',
+  'app.locale.settingMenu.termsOfService': 'सेवाक शर्तसभ',
+  'app.locale.settingMenu.contactUs': 'हमरा सभ सँ संपर्क करू',
   'app.locale.settingMenu.rateUs': 'हमरा रेटिंग दिअ',
   'app.locale.settingMenu.referToFriend': 'अपन मित्र के बताउ',
   'app.locale.settingMenu.help': 'सहायता',
@@ -1459,6 +1463,30 @@ export const maiLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड भऽ रहल अछि...',
+  'app.locale.appWebView.comingSoon': 'जल्दिए आबि रहल अछि',
+  'app.locale.appWebView.comingSoonMessage':
+    'हमसभ एहि पन्ना पर काज कऽ रहल छी। कृपया जल्दिए फेर देखू।',
+  'app.locale.route.about': 'हमरासभक बारे में',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe केर शुरुआत हमर स्वस्थ होएब आ अपना धरि फेर घुरि अयबाक निजी यात्रा सँ भेल। हम किछु एहन बनाबऽ चाहैत छलहुँ जे लोकसभ केँ ई मोन पाड़बय जे ओ अपन यात्रा में कहियो अकेल नहि छथि।',
+  'app.locale.about.coFounderDesignExperience': 'सह-संस्थापक · डिज़ाइन आ अनुभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe केर रूप आ अनुभव केँ आकार देबामे Nasbeer केर महत्वपूर्ण भूमिका रहल। यूआई में सुधार सुझएब सँ लऽ कऽ शैली केँ निखारब आ डिज़ाइनक बारीकी ठीक करब धरि, हुनका सहयोग सँ विचारसभ एकटा बेसी सोच-समझ सँ बनल आ अपनापन भरल अनुभव में बदलि सकल।',
+  'app.locale.about.coFounderMotivationSupport':
+    'सह-संस्थापक · प्रेरणा आ सहयोग',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'Alex ओहि लोकसभ में सँ एक छलाह जे एहि पूरा यात्रा में हमरा प्रेरित रखने छलाह। जखनहु बात कठिन लागल, हुनकर प्रोत्साहन सँ हमरा आगाँ बढ़ैत रहबाक आ KhudSe केँ साकार करबाक ताकत भेटल।',
+  'app.locale.about.thePeopleBehind': 'एकरा पाछाँक लोकसभ',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूति सँ बनल, अनुभव सँ सँवरल आ एहि विश्वास सँ प्रेरित जे ककरो स्वस्थ होएबाक बाट अकेले नहि खोजय पड़य।',
+  'app.locale.about.aLittleMoreYouEveryDay': 'हर दिन, अपना सँ कनेक आओर करीब।',
+  'app.locale.about.weAreNotHereBecause':
+    'हमसभ एतय एहि कारणे नहि छी जे हमसभ सब किछु बुझि लेने छी। हमसभ एतय छी \nकिएक तँ हमरासभक विश्वास अछि जे हर व्यक्तिकेँ फेर सँ शुरुआत करबाक अवसर भेटबाक चाही।',
+  'app.locale.about.withLove': 'प्रेम सहित, टीम ',
 };
 
 export default maiLanguage;

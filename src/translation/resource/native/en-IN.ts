@@ -1008,6 +1008,10 @@ export const enLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'Profile',
   'app.locale.settingMenu.settings': 'Settings',
+  'app.locale.settingMenu.about': 'About Us',
+  'app.locale.settingMenu.privacyPolicy': 'Privacy Policy',
+  'app.locale.settingMenu.termsOfService': 'Terms of Service',
+  'app.locale.settingMenu.contactUs': 'Contact Us',
   'app.locale.settingMenu.rateUs': 'Rate Us',
   'app.locale.settingMenu.referToFriend': 'Refer to Friend',
   'app.locale.settingMenu.help': 'Help',
@@ -1461,6 +1465,31 @@ export const enLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'Web',
+  'app.locale.appWebView.loading': 'Loading...',
+  'app.locale.appWebView.comingSoon': 'Coming Soon',
+  'app.locale.appWebView.comingSoonMessage':
+    "We're working on this page. Please check back soon.",
+  'app.locale.route.about': 'About',
+  'app.locale.about.founder': 'Founder',
+  'app.locale.about.founderDescription':
+    'KhudSe began from a personal journey of healing and finding my way back to myself. I wanted to create something that reminds people they are never alone in their journey.',
+  'app.locale.about.coFounderDesignExperience':
+    'Co-founder · Design & Experience',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'Nasbeer played an important role in shaping the look and feel of KhudSe. From suggesting UI improvements to refining styles and fixing design details, he helped turn ideas into a more thoughtful and welcoming experience.',
+  'app.locale.about.coFounderMotivationSupport':
+    'Co-founder · Motivation & Support',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'Alex was one of the people who kept me motivated throughout this journey. Whenever things felt difficult, his encouragement helped me keep going and find the strength to bring KhudSe to life.',
+  'app.locale.about.thePeopleBehind': 'The people behind',
+  'app.locale.about.builtWithEmpathy':
+    'Built with empathy, shaped by experience, and driven by the belief that nobody should have to figure out healing alone.',
+  'app.locale.about.aLittleMoreYouEveryDay': 'A little more you, every day.',
+  'app.locale.about.weAreNotHereBecause':
+    'We are not here because we have figured everything out. We are here \nbecause we believe everyone deserves a chance to begin again.',
+  'app.locale.about.withLove': 'With love, Team ',
 };
 
 export default enLanguage;

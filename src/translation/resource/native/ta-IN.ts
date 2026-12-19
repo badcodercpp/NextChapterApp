@@ -1052,6 +1052,10 @@ export const taLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'சுயவிவரம்',
   'app.locale.settingMenu.settings': 'அமைப்புகள்',
+  'app.locale.settingMenu.about': 'எங்களைப் பற்றி',
+  'app.locale.settingMenu.privacyPolicy': 'தனியுரிமைக் கொள்கை',
+  'app.locale.settingMenu.termsOfService': 'சேவை விதிமுறைகள்',
+  'app.locale.settingMenu.contactUs': 'எங்களைத் தொடர்புகொள்ளுங்கள்',
   'app.locale.settingMenu.rateUs': 'எங்களுக்கு மதிப்பீடு வழங்குங்கள்',
   'app.locale.settingMenu.referToFriend': 'உங்கள் நண்பரிடம் பரிந்துரைக்கவும்',
   'app.locale.settingMenu.help': 'உதவி',
@@ -1563,6 +1567,32 @@ export const taLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'இணையம்',
+  'app.locale.appWebView.loading': 'ஏற்றப்படுகிறது...',
+  'app.locale.appWebView.comingSoon': 'விரைவில் வருகிறது',
+  'app.locale.appWebView.comingSoonMessage':
+    'இந்தப் பக்கத்தைத் தயாரித்து வருகிறோம். விரைவில் மீண்டும் பாருங்கள்.',
+  'app.locale.route.about': 'எங்களைப் பற்றி',
+  'app.locale.about.founder': 'நிறுவனர்',
+  'app.locale.about.founderDescription':
+    'காயங்களிலிருந்து மீண்டு, என்னை நானே மீண்டும் கண்டடையும் எனது தனிப்பட்ட பயணத்திலிருந்து KhudSe உருவானது. தங்கள் பயணத்தில் தாங்கள் ஒருபோதும் தனியாக இல்லை என்பதை மக்களுக்கு நினைவூட்டும் ஒன்றை உருவாக்க விரும்பினேன்.',
+  'app.locale.about.coFounderDesignExperience':
+    'இணை நிறுவனர் · வடிவமைப்பும் அனுபவமும்',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe-ன் தோற்றத்தையும் அது தரும் உணர்வையும் வடிவமைப்பதில் Nasbeer முக்கியப் பங்காற்றினார். பயனர் இடைமுக மேம்பாடுகளைப் பரிந்துரைப்பது முதல் பாணிகளை மெருகேற்றி, வடிவமைப்பின் நுணுக்கங்களைச் சரிசெய்வது வரை, சிந்தனைகளை மேலும் அக்கறைமிக்க, வரவேற்கும் அனுபவமாக மாற்ற அவர் உதவினார்.',
+  'app.locale.about.coFounderMotivationSupport':
+    'இணை நிறுவனர் · ஊக்கமும் ஆதரவும்',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'இந்தப் பயணம் முழுவதும் எனக்கு ஊக்கமளித்தவர்களில் Alex ஒருவர். கடினமாகத் தோன்றிய தருணங்களிலெல்லாம், தொடர்ந்து முன்னேறவும் KhudSe-ஐ நனவாக்கும் வலிமையைக் கண்டறியவும் அவரது ஊக்கம் எனக்கு உதவியது.',
+  'app.locale.about.thePeopleBehind': 'இதன் பின்னால் இருப்பவர்கள்',
+  'app.locale.about.builtWithEmpathy':
+    'பரிவுடன் உருவாக்கப்பட்டு, அனுபவத்தால் வடிவமைக்கப்பட்டு, குணமடைவதற்கான வழியை யாரும் தனியாகக் கண்டறிய வேண்டியதில்லை என்ற நம்பிக்கையால் இயக்கப்படுகிறது.',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ஒவ்வொரு நாளும் உங்களை இன்னும் கொஞ்சம் கண்டறியுங்கள்.',
+  'app.locale.about.weAreNotHereBecause':
+    'எல்லாவற்றையும் புரிந்துகொண்டுவிட்டதால் நாங்கள் இங்கே இல்லை. அனைவருக்கும் \nமீண்டும் தொடங்க ஒரு வாய்ப்பு கிடைக்க வேண்டும் என்று நம்புவதால் இங்கே இருக்கிறோம்.',
+  'app.locale.about.withLove': 'அன்புடன், குழு ',
 };
 
 export default taLanguage;

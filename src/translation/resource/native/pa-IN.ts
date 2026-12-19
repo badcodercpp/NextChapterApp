@@ -997,6 +997,10 @@ export const paLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'ਪ੍ਰੋਫਾਈਲ',
   'app.locale.settingMenu.settings': 'ਸੈਟਿੰਗਾਂ',
+  'app.locale.settingMenu.about': 'ਸਾਡੇ ਬਾਰੇ',
+  'app.locale.settingMenu.privacyPolicy': 'ਪਰਦੇਦਾਰੀ ਨੀਤੀ',
+  'app.locale.settingMenu.termsOfService': 'ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ',
+  'app.locale.settingMenu.contactUs': 'ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ',
   'app.locale.settingMenu.rateUs': 'ਸਾਨੂੰ ਰੇਟਿੰਗ ਦਿਓ',
   'app.locale.settingMenu.referToFriend': 'ਆਪਣੇ ਦੋਸਤ ਨੂੰ ਦੱਸੋ',
   'app.locale.settingMenu.help': 'ਮਦਦ',
@@ -1490,6 +1494,32 @@ export const paLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'ਵੈੱਬ',
+  'app.locale.appWebView.loading': 'ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...',
+  'app.locale.appWebView.comingSoon': 'ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ',
+  'app.locale.appWebView.comingSoonMessage':
+    'ਅਸੀਂ ਇਸ ਪੰਨੇ ਉੱਤੇ ਕੰਮ ਕਰ ਰਹੇ ਹਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਮੁੜ ਦੇਖੋ।',
+  'app.locale.route.about': 'ਸਾਡੇ ਬਾਰੇ',
+  'app.locale.about.founder': 'ਸੰਸਥਾਪਕ',
+  'app.locale.about.founderDescription':
+    'KhudSe ਦੀ ਸ਼ੁਰੂਆਤ ਮੇਰੇ ਆਪਣੇ ਸੰਭਲਣ ਅਤੇ ਮੁੜ ਆਪਣੇ ਆਪ ਤੱਕ ਪਹੁੰਚਣ ਦੇ ਨਿੱਜੀ ਸਫ਼ਰ ਤੋਂ ਹੋਈ। ਮੈਂ ਕੁਝ ਅਜਿਹਾ ਬਣਾਉਣਾ ਚਾਹੁੰਦਾ ਸੀ ਜੋ ਲੋਕਾਂ ਨੂੰ ਯਾਦ ਦਿਵਾਏ ਕਿ ਉਹ ਆਪਣੇ ਸਫ਼ਰ ਵਿੱਚ ਕਦੇ ਇਕੱਲੇ ਨਹੀਂ ਹਨ।',
+  'app.locale.about.coFounderDesignExperience':
+    'ਸਹਿ-ਸੰਸਥਾਪਕ · ਡਿਜ਼ਾਈਨ ਅਤੇ ਅਨੁਭਵ',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe ਦੀ ਦਿੱਖ ਅਤੇ ਅਨੁਭਵ ਨੂੰ ਰੂਪ ਦੇਣ ਵਿੱਚ Nasbeer ਦੀ ਅਹਿਮ ਭੂਮਿਕਾ ਰਹੀ। UI ਵਿੱਚ ਸੁਧਾਰ ਸੁਝਾਉਣ ਤੋਂ ਲੈ ਕੇ ਸ਼ੈਲੀਆਂ ਨੂੰ ਨਿਖਾਰਨ ਅਤੇ ਡਿਜ਼ਾਈਨ ਦੀਆਂ ਬਾਰੀਕੀਆਂ ਠੀਕ ਕਰਨ ਤੱਕ, ਉਸ ਨੇ ਵਿਚਾਰਾਂ ਨੂੰ ਇੱਕ ਹੋਰ ਸੋਚ-ਸਮਝ ਕੇ ਬਣੇ ਅਤੇ ਅਪਣੱਤ ਭਰੇ ਅਨੁਭਵ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।',
+  'app.locale.about.coFounderMotivationSupport':
+    'ਸਹਿ-ਸੰਸਥਾਪਕ · ਪ੍ਰੇਰਣਾ ਅਤੇ ਸਹਾਰਾ',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ਇਸ ਪੂਰੇ ਸਫ਼ਰ ਦੌਰਾਨ ਮੈਨੂੰ ਪ੍ਰੇਰਿਤ ਰੱਖਣ ਵਾਲੇ ਲੋਕਾਂ ਵਿੱਚੋਂ Alex ਇੱਕ ਸੀ। ਜਦੋਂ ਵੀ ਹਾਲਾਤ ਔਖੇ ਲੱਗੇ, ਉਸ ਦੇ ਹੌਸਲੇ ਨੇ ਮੈਨੂੰ ਅੱਗੇ ਵਧਦੇ ਰਹਿਣ ਅਤੇ KhudSe ਨੂੰ ਸਾਕਾਰ ਕਰਨ ਦੀ ਤਾਕਤ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।',
+  'app.locale.about.thePeopleBehind': 'ਇਸ ਪਿੱਛੇ ਖੜ੍ਹੇ ਲੋਕ',
+  'app.locale.about.builtWithEmpathy':
+    'ਹਮਦਰਦੀ ਨਾਲ ਬਣਾਇਆ, ਤਜਰਬੇ ਨਾਲ ਘੜਿਆ ਅਤੇ ਇਸ ਵਿਸ਼ਵਾਸ ਤੋਂ ਪ੍ਰੇਰਿਤ ਕਿ ਕਿਸੇ ਨੂੰ ਵੀ ਸੰਭਲਣ ਦਾ ਰਾਹ ਇਕੱਲਿਆਂ ਨਾ ਲੱਭਣਾ ਪਵੇ।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ਹਰ ਰੋਜ਼ ਆਪਣੇ ਆਪ ਦੇ ਥੋੜ੍ਹਾ ਹੋਰ ਨੇੜੇ।',
+  'app.locale.about.weAreNotHereBecause':
+    'ਅਸੀਂ ਇੱਥੇ ਇਸ ਲਈ ਨਹੀਂ ਹਾਂ ਕਿ ਸਾਨੂੰ ਹਰ ਗੱਲ ਦਾ ਜਵਾਬ ਮਿਲ ਗਿਆ ਹੈ। ਅਸੀਂ ਇੱਥੇ ਹਾਂ \nਕਿਉਂਕਿ ਸਾਨੂੰ ਵਿਸ਼ਵਾਸ ਹੈ ਕਿ ਹਰ ਕਿਸੇ ਨੂੰ ਨਵੀਂ ਸ਼ੁਰੂਆਤ ਦਾ ਮੌਕਾ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ।',
+  'app.locale.about.withLove': 'ਪਿਆਰ ਨਾਲ, ਟੀਮ ',
 };
 
 export default paLanguage;

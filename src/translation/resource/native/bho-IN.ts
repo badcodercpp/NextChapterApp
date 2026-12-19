@@ -978,6 +978,10 @@ export const bhoLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफाइल',
   'app.locale.settingMenu.settings': 'सेटिंग',
+  'app.locale.settingMenu.about': 'हमनी के बारे में',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयता नीति',
+  'app.locale.settingMenu.termsOfService': 'सेवा के शर्त',
+  'app.locale.settingMenu.contactUs': 'हमनी से संपर्क करीं',
   'app.locale.settingMenu.rateUs': 'हमनी के रेटिंग दीं',
   'app.locale.settingMenu.referToFriend': 'आपन दोस्त के बताईं',
   'app.locale.settingMenu.help': 'मदद',
@@ -1465,6 +1469,29 @@ export const bhoLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड होत बा...',
+  'app.locale.appWebView.comingSoon': 'जल्दिए आई',
+  'app.locale.appWebView.comingSoonMessage':
+    'हमनी एह पन्ना पर काम करत बानी जा। किरपा करके जल्दिए फेर देखीं।',
+  'app.locale.route.about': 'हमनी के बारे में',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe के शुरुआत हमरा ठीक होखे आ अपना लगे वापस लौटे के निजी यात्रा से भइल। हम कुछ अइसन बनावल चाहत रहीं जे लोगन के याद दिलावो कि ऊ लोग अपना यात्रा में कबो अकेला नइखे।',
+  'app.locale.about.coFounderDesignExperience': 'सह-संस्थापक · डिज़ाइन आ अनुभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe के रूप आ अनुभव के आकार देवे में Nasbeer के अहम भूमिका रहल। यूआई में सुधार सुझावे से लेके स्टाइल निखारे आ डिज़ाइन के बारीकियन के ठीक करे तक, ऊ विचारन के अउरी सोच-समझ के बनावल आ अपनापन भरल अनुभव में बदले में मदद कइलन।',
+  'app.locale.about.coFounderMotivationSupport': 'सह-संस्थापक · प्रेरणा आ साथ',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'Alex ओह लोगन में से एक रहलन जे एह पूरा यात्रा में हमरा के प्रेरित रखलन। जबो चीज कठिन लागल, उनकर हौसला हमरा के आगे बढ़त रहे आ KhudSe के साकार करे के ताकत जुटावे में मदद कइलस।',
+  'app.locale.about.thePeopleBehind': 'एह काम के पीछे के लोग',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूति से बनल, अनुभव से सँवरल आ एह भरोसा से प्रेरित कि केहू के ठीक होखे के राह अकेले ना खोजे के पड़े।',
+  'app.locale.about.aLittleMoreYouEveryDay': 'हर रोज, अपना से थोड़ा अउरी करीब।',
+  'app.locale.about.weAreNotHereBecause':
+    'हमनी इहाँ एह से नइखी जा कि हमनी सब कुछ समझ लिहले बानी जा। हमनी इहाँ बानी जा \nकाहे कि हमनी के भरोसा बा कि हर केहू के फेर से शुरुआत करे के मौका मिले के चाहीं।',
+  'app.locale.about.withLove': 'प्यार के साथ, टीम ',
 };
 
 export default bhoLanguage;

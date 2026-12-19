@@ -1017,6 +1017,10 @@ export const orLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'ପ୍ରୋଫାଇଲ୍',
   'app.locale.settingMenu.settings': 'ସେଟିଂସ୍',
+  'app.locale.settingMenu.about': 'ଆମ ବିଷୟରେ',
+  'app.locale.settingMenu.privacyPolicy': 'ଗୋପନୀୟତା ନୀତି',
+  'app.locale.settingMenu.termsOfService': 'ସେବା ସର୍ତ୍ତାବଳୀ',
+  'app.locale.settingMenu.contactUs': 'ଆମ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ',
   'app.locale.settingMenu.rateUs': 'ଆମକୁ ରେଟିଂ ଦିଅନ୍ତୁ',
   'app.locale.settingMenu.referToFriend': 'ଆପଣଙ୍କ ବନ୍ଧୁଙ୍କୁ କୁହନ୍ତୁ',
   'app.locale.settingMenu.help': 'ସହାୟତା',
@@ -1513,6 +1517,32 @@ export const orLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'ୱେବ୍',
+  'app.locale.appWebView.loading': 'ଲୋଡ୍ ହେଉଛି...',
+  'app.locale.appWebView.comingSoon': 'ଖୁବ୍ ଶୀଘ୍ର ଆସୁଛି',
+  'app.locale.appWebView.comingSoonMessage':
+    'ଆମେ ଏହି ପୃଷ୍ଠା ଉପରେ କାମ କରୁଛୁ। ଦୟାକରି କିଛି ସମୟ ପରେ ପୁଣି ଦେଖନ୍ତୁ।',
+  'app.locale.route.about': 'ବିଷୟରେ',
+  'app.locale.about.founder': 'ପ୍ରତିଷ୍ଠାତା',
+  'app.locale.about.founderDescription':
+    'ସୁସ୍ଥ ହେବା ଏବଂ ନିଜ ପାଖକୁ ଫେରିବାର ମୋର ଏକ ବ୍ୟକ୍ତିଗତ ଯାତ୍ରାରୁ KhudSeର ଆରମ୍ଭ ହୋଇଥିଲା। ମୁଁ ଏପରି କିଛି ତିଆରି କରିବାକୁ ଚାହୁଁଥିଲି ଯାହା ଲୋକଙ୍କୁ ମନେ ପକାଇ ଦେବ ଯେ ସେମାନେ ନିଜ ଯାତ୍ରାରେ କେବେ ବି ଏକା ନୁହନ୍ତି।',
+  'app.locale.about.coFounderDesignExperience':
+    'ସହ-ପ୍ରତିଷ୍ଠାତା · ଡିଜାଇନ୍ ଓ ଅନୁଭୂତି',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSeର ରୂପ ଓ ଅନୁଭୂତିକୁ ଗଢ଼ିବାରେ Nasbeer ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଭୂମିକା ନେଇଥିଲେ। ୟୁଜର ଇଣ୍ଟରଫେସର ଉନ୍ନତି ପାଇଁ ପରାମର୍ଶ ଦେବାଠାରୁ ଆରମ୍ଭ କରି ଶୈଳୀକୁ ପରିମାର୍ଜନ ଓ ଡିଜାଇନର ଛୋଟ ଛୋଟ ଦିଗ ସୁଧାରିବା ପର୍ଯ୍ୟନ୍ତ, ସେ ଚିନ୍ତାଧାରାଗୁଡ଼ିକୁ ଅଧିକ ଯତ୍ନଶୀଳ ଓ ଆପଣାର ଅନୁଭୂତିରେ ରୂପ ଦେବାରେ ସାହାଯ୍ୟ କରିଥିଲେ।',
+  'app.locale.about.coFounderMotivationSupport':
+    'ସହ-ପ୍ରତିଷ୍ଠାତା · ପ୍ରେରଣା ଓ ସହଯୋଗ',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'ଏହି ସମଗ୍ର ଯାତ୍ରାରେ ମୋତେ ପ୍ରେରିତ କରି ରଖିଥିବା ଲୋକମାନଙ୍କ ମଧ୍ୟରୁ Alex ଜଣେ ଥିଲେ। ଯେତେବେଳେ ବି ସବୁକିଛି କଠିନ ଲାଗୁଥିଲା, ତାଙ୍କ ଉତ୍ସାହ ମୋତେ ଆଗକୁ ବଢ଼ିବାକୁ ଏବଂ KhudSeକୁ ବାସ୍ତବ ରୂପ ଦେବାର ଶକ୍ତି ଖୋଜିବାକୁ ସାହାଯ୍ୟ କରିଥିଲା।',
+  'app.locale.about.thePeopleBehind': 'ଏହା ପଛର ଲୋକମାନେ',
+  'app.locale.about.builtWithEmpathy':
+    'ସହାନୁଭୂତିରେ ନିର୍ମିତ, ଅନୁଭବରେ ଗଢ଼ା ଏବଂ ଏହି ବିଶ୍ୱାସରେ ପ୍ରେରିତ ଯେ ସୁସ୍ଥ ହେବାର ପଥ କାହାକୁ ଏକା ଖୋଜିବାକୁ ପଡ଼ିବା ଉଚିତ ନୁହେଁ।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'ପ୍ରତିଦିନ ନିଜକୁ ଆଉ ଟିକେ ଅଧିକ ଖୋଜି ପାଆନ୍ତୁ।',
+  'app.locale.about.weAreNotHereBecause':
+    'ଆମେ ଏଠାରେ ଏଥିପାଇଁ ନାହୁଁ ଯେ ଆମେ ସବୁକିଛି ବୁଝି ସାରିଛୁ। ଆମେ ଏଠାରେ ଅଛୁ \nକାରଣ ଆମର ବିଶ୍ୱାସ ଯେ ସମସ୍ତେ ପୁଣିଥରେ ଆରମ୍ଭ କରିବାର ସୁଯୋଗ ପାଇବାକୁ ଯୋଗ୍ୟ।',
+  'app.locale.about.withLove': 'ଭଲପାଇବା ସହ, ଟିମ୍ ',
 };
 
 export default orLanguage;

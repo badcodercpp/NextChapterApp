@@ -1,5 +1,6 @@
-import { AboutScreen } from '@/features/About/screens';
+import { AboutNavigator } from '@/features/About/navigation';
 import { AccountNavigator } from '@/features/Account/navigation';
+import { AppWebViewNavigator } from '@/features/AppWebView/navigation';
 import { CustomDrawer } from '../components/CustomDrawer';
 import { DrawerParamList } from './DrawerParamList';
 import { DrawerRoutes } from './DrawerRoutes';
@@ -38,6 +39,13 @@ export function DrawerNavigator() {
       <Drawer.Screen name={DrawerRoutes.Account} component={AccountNavigator} />
       <Drawer.Screen name={DrawerRoutes.Relief} component={ReliefNavigator} />
 
+      <Drawer.Screen name={DrawerRoutes.About} component={AboutNavigator} />
+
+      <Drawer.Screen
+        name={DrawerRoutes.AppWebView}
+        component={AppWebViewNavigator}
+      />
+
       <Drawer.Screen name={DrawerRoutes.Profile} component={ProfileNavigator} />
 
       <Drawer.Screen
@@ -54,14 +62,6 @@ export function DrawerNavigator() {
       </Drawer.Screen>
 
       <Drawer.Screen name={DrawerRoutes.Help} component={HelpNavigator} />
-
-      <Drawer.Screen name={DrawerRoutes.About}>
-        {({ navigation }) => (
-          <FeatureCardAccessProvider navigation={navigation}>
-            <AboutScreen />
-          </FeatureCardAccessProvider>
-        )}
-      </Drawer.Screen>
 
       <Drawer.Screen name={DrawerRoutes.RateUs}>
         {({ navigation }) => (

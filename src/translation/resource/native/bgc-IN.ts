@@ -970,6 +970,10 @@ export const bgcLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'प्रोफाइल',
   'app.locale.settingMenu.settings': 'सेटिंग्स',
+  'app.locale.settingMenu.about': 'म्हारे बारे में',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयता नीति',
+  'app.locale.settingMenu.termsOfService': 'सेवा की शर्तां',
+  'app.locale.settingMenu.contactUs': 'म्हारे तै संपर्क करो',
   'app.locale.settingMenu.rateUs': 'म्हारे नै रेटिंग द्यो',
   'app.locale.settingMenu.referToFriend': 'आपणे दोस्त नै बताओ',
   'app.locale.settingMenu.help': 'मदद',
@@ -1454,6 +1458,30 @@ export const bgcLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'वेब',
+  'app.locale.appWebView.loading': 'लोड हो रयो है...',
+  'app.locale.appWebView.comingSoon': 'जल्दी आवेगो',
+  'app.locale.appWebView.comingSoonMessage':
+    'हम इस पेज पर काम कर रया हां। मेहरबानी करके जल्दी फेर देखजो।',
+  'app.locale.route.about': 'हमारे बारे में',
+  'app.locale.about.founder': 'संस्थापक',
+  'app.locale.about.founderDescription':
+    'KhudSe की शुरुआत मेरे ठीक होण अर खुद तक फेर पहुंचण की निजी यात्रा सूं हुई। मैं कुछ ऐसो बणाणो चाहतो थो जो लोगां नै याद दिलावै कि वे अपणी यात्रा में कद भी अकेला कोनी।',
+  'app.locale.about.coFounderDesignExperience':
+    'सह-संस्थापक · डिज़ाइन अर अनुभव',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe कै रूप अर अनुभव नै आकार देण में Nasbeer की अहम भूमिका रही। यूआई में सुधार सुझाण सूं लेकै स्टाइल निखारण अर डिज़ाइन की बारीकियां ठीक करण तक, उनकै सहयोग सूं विचार एक ज्यादा सोच-समझ कर बण्या अर अपनापन भर्या अनुभव में बदल सक्या।',
+  'app.locale.about.coFounderMotivationSupport': 'सह-संस्थापक · प्रेरणा अर साथ',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'Alex उन लोगां में सूं एक था जिणां नै इस पूरी यात्रा में मन्नै प्रेरित राख्यो। जद भी चीजां मुश्किल लागीं, उणकै हौसला देण सूं मन्नै आगै बढ़ता रहण अर KhudSe नै साकार करण की ताकत मिली।',
+  'app.locale.about.thePeopleBehind': 'इसकै पाछै कै लोग',
+  'app.locale.about.builtWithEmpathy':
+    'हमदर्दी सूं बण्या, अनुभव सूं निखर्या अर इस भरोसे सूं प्रेरित कि किणै भी ठीक होण की राह अकेलै कोनी ढूंढणी पड़णी चाही।',
+  'app.locale.about.aLittleMoreYouEveryDay': 'हर रोज, खुद कै थोड़ा अर नजदीक।',
+  'app.locale.about.weAreNotHereBecause':
+    'हम यां इस वजह सूं कोनी कि हम सब कुछ समझ लियो है। हम यां हां \nक्यूंकि हमारो भरोसो है कि हर एक नै फेर सूं शुरुआत करण को मौको मिलणो चाही।',
+  'app.locale.about.withLove': 'प्यार कै साथ, टीम ',
 };
 
 export default bgcLanguage;

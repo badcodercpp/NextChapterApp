@@ -42,10 +42,11 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
     selectedAssessments[selectedAssessments.length - 1];
   const selectedScore = latestSelectedAssessment?.score ?? 0;
   const firstSelectedScore = selectedAssessments[0]?.score;
+  console.log('selectedAssessments:', selectedAssessments);
   const selectedPeriodChange =
     selectedAssessments.length > 1 && firstSelectedScore != null
       ? selectedScore - firstSelectedScore
-      : latestSelectedAssessment?.scoreChange ?? 0;
+      : latestSelectedAssessment?.scoreChange ?? firstSelectedScore ?? 0;
   const isScoreUp = selectedPeriodChange >= 0;
 
   const isEmptyChart =

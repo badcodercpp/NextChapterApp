@@ -995,6 +995,10 @@ export const saLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'परिचयः',
   'app.locale.settingMenu.settings': 'समायोजनानि',
+  'app.locale.settingMenu.about': 'अस्माकं विषये',
+  'app.locale.settingMenu.privacyPolicy': 'गोपनीयतानीतिः',
+  'app.locale.settingMenu.termsOfService': 'सेवायाः नियमाः',
+  'app.locale.settingMenu.contactUs': 'अस्माभिः सह सम्पर्कं कुरुत',
   'app.locale.settingMenu.rateUs': 'अस्मभ्यं मूल्याङ्कनं ददातु',
   'app.locale.settingMenu.referToFriend': 'मित्राय सूचयतु',
   'app.locale.settingMenu.help': 'साहाय्यम्',
@@ -1489,6 +1493,32 @@ export const saLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'जालम्',
+  'app.locale.appWebView.loading': 'आनयनं प्रचलति...',
+  'app.locale.appWebView.comingSoon': 'शीघ्रम् आगमिष्यति',
+  'app.locale.appWebView.comingSoonMessage':
+    'अस्मिन् पृष्ठे वयं कार्यं कुर्मः। कृपया किञ्चित्कालानन्तरं पुनः पश्यन्तु।',
+  'app.locale.route.about': 'अस्माकं विषये',
+  'app.locale.about.founder': 'संस्थापकः',
+  'app.locale.about.founderDescription':
+    'KhudSe इत्यस्य आरम्भः मम स्वस्य स्वस्थताप्राप्तेः पुनः स्वात्मानं प्राप्तुं च व्यक्तिगतयात्रायाः अभवत्। जनाः स्वयात्रायां कदापि एकाकिनः न सन्ति इति स्मारयति यत् किञ्चित् निर्मातुम् अहम् इच्छामि स्म।',
+  'app.locale.about.coFounderDesignExperience':
+    'सहसंस्थापकः · अभिकल्पना अनुभवश्च',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe इत्यस्य रूपम् अनुभवञ्च निर्मातुं Nasbeer महत्त्वपूर्णां भूमिकाम् अवहत्। UI इत्यत्र सुधारान् सूचयितुं आरभ्य शैलीनां परिष्कारं अभिकल्पनायाः सूक्ष्मविवरणानां संशोधनं च यावत्, सः विचारान् अधिकविचारपूर्वके आत्मीयतापूर्णे च अनुभवे परिणमयितुं साहाय्यम् अकरोत्।',
+  'app.locale.about.coFounderMotivationSupport':
+    'सहसंस्थापकः · प्रेरणा समर्थनं च',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'अस्यां सम्पूर्णयात्रायां ये मां प्रेरितवन्तः तेषु Alex अन्यतमः आसीत्। यदा यदा परिस्थितयः कठिनाः प्रतीताः, तदा तस्य प्रोत्साहनेन अग्रे गन्तुं KhudSe साकारं कर्तुं शक्तिं प्राप्तुं च मम साहाय्यम् अभवत्।',
+  'app.locale.about.thePeopleBehind': 'अस्य पृष्ठे स्थिताः जनाः',
+  'app.locale.about.builtWithEmpathy':
+    'सहानुभूत्या निर्मितम्, अनुभवेण परिष्कृतम्, अनेन विश्वासेन प्रेरितं च यत् स्वस्थताप्राप्तेः मार्गः केनापि एकाकिना अन्वेष्टुं न अपेक्षितः।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'प्रतिदिनं स्वस्य समीपं किञ्चिदधिकम्।',
+  'app.locale.about.weAreNotHereBecause':
+    'सर्वेषां प्रश्नानाम् उत्तराणि प्राप्तानि इति कारणेन वयम् अत्र न स्मः। वयम् अत्र स्मः \nयतः प्रत्येकं जनः पुनः आरम्भस्य अवसरम् अर्हति इति वयं विश्वसिमः।',
+  'app.locale.about.withLove': 'सप्रेम, दलम् ',
 };
 
 export default saLanguage;

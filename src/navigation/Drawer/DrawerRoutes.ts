@@ -10,4 +10,5 @@ export const DrawerRoutes = {
   Premium: 'Premium',
   Account: 'Account',
   Relief: 'Relief',
+  AppWebView: 'AppWebView',
 } as const;

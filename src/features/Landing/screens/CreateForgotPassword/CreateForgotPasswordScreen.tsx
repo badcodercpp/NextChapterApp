@@ -15,13 +15,13 @@ import {
   Lock,
   X,
 } from 'lucide-react-native';
+import { Image, View } from 'react-native';
 import {
   PASSWORD_RULES,
   PASSWORD_TIPS,
 } from '@/features/Landing/screens/CreatePassword/rules';
 
 import { Controller } from 'react-hook-form';
-import { Image, View } from 'react-native';
 import { cn } from '@/utils';
 import { useCreateForgotPassword } from './useCreateForgotPassword';
 import { useTranslation } from 'react-i18next';
@@ -47,7 +47,6 @@ export function CreateForgotPasswordScreen() {
   return (
     <AppScreen
       scroll
-      keyboard
       safeArea={false}
       safeTop={false}
       className="bg-background"

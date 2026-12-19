@@ -20,7 +20,8 @@ export function TodaysMissionCard({
   onPress,
   showProgress = true,
 }: TodaysMissionCardProps) {
-  const { getMissionProgress, isMissionCompleted } = useMissionMetadata();
+  const { getMissionProgress, isMissionCompleted, isMissionStarted } =
+    useMissionMetadata();
 
   const { progress, completed, total } = getMissionProgress();
 
@@ -133,7 +134,7 @@ export function TodaysMissionCard({
           </View>
 
           <AppText variant="sm" className="text-text-muted-v2">
-            {completed}/{total}{' '}
+            {isMissionStarted ? 1 : completed}/{total}{' '}
             {isMissionCompleted
               ? t('app.locale.common.completed')
               : t('app.locale.common.started')}

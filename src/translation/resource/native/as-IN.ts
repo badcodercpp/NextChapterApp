@@ -1004,6 +1004,10 @@ export const asLanguage = {
   // setting menu
   'app.locale.settingMenu.profile': 'প্ৰফাইল',
   'app.locale.settingMenu.settings': 'ছেটিংছ',
+  'app.locale.settingMenu.about': 'আমাৰ বিষয়ে',
+  'app.locale.settingMenu.privacyPolicy': 'গোপনীয়তা নীতি',
+  'app.locale.settingMenu.termsOfService': 'সেৱাৰ চৰ্তাৱলী',
+  'app.locale.settingMenu.contactUs': 'আমাৰ সৈতে যোগাযোগ কৰক',
   'app.locale.settingMenu.rateUs': 'আমাক ৰেটিং দিয়ক',
   'app.locale.settingMenu.referToFriend': 'বন্ধুক পৰামৰ্শ দিয়ক',
   'app.locale.settingMenu.help': 'সহায়',
@@ -1501,6 +1505,32 @@ export const asLanguage = {
   'app.locale.breathing.player.endSessionMessage':
     'That is completely okay. Every breath you took still counts.',
   'app.locale.breathing.player.keepGoing': 'Keep going',
+
+  'app.locale.route.appWebView': 'ৱেব',
+  'app.locale.appWebView.loading': 'লোড হৈ আছে...',
+  'app.locale.appWebView.comingSoon': 'শীঘ্ৰেই আহি আছে',
+  'app.locale.appWebView.comingSoonMessage':
+    'আমি এই পৃষ্ঠাটোৰ কাম কৰি আছোঁ। অনুগ্ৰহ কৰি অলপ পিছত আকৌ চাব।',
+  'app.locale.route.about': 'বিষয়ে',
+  'app.locale.about.founder': 'প্ৰতিষ্ঠাপক',
+  'app.locale.about.founderDescription':
+    'KhudSe-ৰ আৰম্ভণি হৈছিল আৰোগ্য লাভ কৰা আৰু নিজকে পুনৰ বিচাৰি পোৱাৰ মোৰ ব্যক্তিগত যাত্ৰাৰ পৰা। মই এনে কিবা এটা সৃষ্টি কৰিব বিচাৰিছিলোঁ, যিয়ে মানুহক সোঁৱৰাই দিয়ে যে তেওঁলোকৰ যাত্ৰাত তেওঁলোক কেতিয়াও অকলশৰীয়া নহয়।',
+  'app.locale.about.coFounderDesignExperience':
+    'সহ-প্ৰতিষ্ঠাপক · ডিজাইন আৰু অভিজ্ঞতা',
+  'app.locale.about.coFounderDesignExperienceDescription':
+    'KhudSe-ৰ ৰূপ আৰু অনুভৱ গঢ় দিয়াত Nasbeer-এ গুৰুত্বপূৰ্ণ ভূমিকা লৈছিল। ইউজাৰ ইণ্টাৰফেচৰ উন্নতিৰ পৰামৰ্শ দিয়াৰ পৰা আৰম্ভ কৰি শৈলী পৰিমাৰ্জন আৰু ডিজাইনৰ খুঁটিনাটি শুধৰণিলৈকে, তেওঁ ধাৰণাবোৰক অধিক চিন্তাশীল আৰু আন্তৰিক অভিজ্ঞতালৈ ৰূপ দিয়াত সহায় কৰিছিল।',
+  'app.locale.about.coFounderMotivationSupport':
+    'সহ-প্ৰতিষ্ঠাপক · প্ৰেৰণা আৰু সমৰ্থন',
+  'app.locale.about.coFounderMotivationSupportDescription':
+    'এই সমগ্ৰ যাত্ৰাত মোক প্ৰেৰিত কৰি ৰখা ব্যক্তিসকলৰ মাজত Alex এজন আছিল। যেতিয়াই পৰিস্থিতি কঠিন যেন লাগিছিল, তেওঁৰ উৎসাহে মোক আগবাঢ়ি যাবলৈ আৰু KhudSe-ক বাস্তৱ ৰূপ দিবলৈ শক্তি বিচাৰি পোৱাত সহায় কৰিছিল।',
+  'app.locale.about.thePeopleBehind': 'আঁৰৰ মানুহখিনি',
+  'app.locale.about.builtWithEmpathy':
+    'সহানুভূতিৰে নিৰ্মিত, অভিজ্ঞতাৰে গঢ়া আৰু এই বিশ্বাসেৰে চালিত যে আৰোগ্যৰ পথ কোনেও অকলে বিচাৰি উলিয়াবলগীয়া হোৱা উচিত নহয়।',
+  'app.locale.about.aLittleMoreYouEveryDay':
+    'প্ৰতিদিনে নিজকে অলপ বেছিকৈ বিচাৰি পাওক।',
+  'app.locale.about.weAreNotHereBecause':
+    'আমি ইয়াত এইবাবে নাই যে আমি সকলো কথা বুজি পাইছোঁ। আমি ইয়াত আছোঁ \nকাৰণ আমি বিশ্বাস কৰোঁ যে সকলোৱে নতুনকৈ আৰম্ভ কৰাৰ সুযোগ পোৱাৰ যোগ্য।',
+  'app.locale.about.withLove': 'মৰমেৰে, দল ',
 };
 
 export default asLanguage;

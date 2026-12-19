@@ -4,7 +4,14 @@ import {
   AppPatternArtwork,
   AppPressable,
 } from '@/components';
-import { ChevronRight, SettingsIcon, User } from 'lucide-react-native';
+import {
+  ChevronRight,
+  FileText,
+  HeartHandshake,
+  SettingsIcon,
+  ShieldCheck,
+  User,
+} from 'lucide-react-native';
 import { NavigationProp, useNavigation } from '@react-navigation/native';
 
 import { AppText } from '@/components/foundation/AppText';
@@ -33,6 +40,36 @@ export const AccountScreen = () => {
       artwork: 'bubbles' as const,
       accessibilityLabel: 'settings',
       onPress: () => navigation.navigate('Settings'),
+    },
+    {
+      key: 'about',
+      title: t('app.locale.settingMenu.about'),
+      icon: HeartHandshake,
+      artwork: 'bubbles' as const,
+      accessibilityLabel: 'about',
+      onPress: () => navigation.navigate('About'),
+    },
+    {
+      key: 'PrivacyPolicy',
+      title: t('app.locale.settingMenu.privacyPolicy'),
+      icon: ShieldCheck,
+      artwork: 'bubbles' as const,
+      accessibilityLabel: 'privacyPolicy',
+      onPress: () =>
+        navigation.navigate('AppWebView', {
+          type: 'privacy',
+        }),
+    },
+    {
+      key: 'TermsOfService',
+      title: t('app.locale.settingMenu.termsOfService'),
+      icon: FileText,
+      artwork: 'bubbles' as const,
+      accessibilityLabel: 'termsOfService',
+      onPress: () =>
+        navigation.navigate('AppWebView', {
+          type: 'terms',
+        }),
     },
   ];
 
