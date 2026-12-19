@@ -2,6 +2,12 @@ apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
 apply plugin: "com.facebook.react"
 
+import groovy.json.JsonSlurper
+
+def appVersionConfig = new JsonSlurper().parse(
+    rootProject.file("../app.version.json")
+)
+
 /**
  * This is the configuration block to customize your React Native Android app.
  * By default you don't need to apply any configuration, just uncomment the lines you need.
@@ -82,8 +88,9 @@ android {
         applicationId "me.khudse.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0.0"
+
+        versionCode appVersionConfig.androidBuild as Integer
+        versionName appVersionConfig.version
     }
     splits {
         abi {

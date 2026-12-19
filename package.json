@@ -11,7 +11,10 @@
     "graphql-codegen": "graphql-codegen",
     "generate:tags": "tsx scripts/generate-api-tags.ts",
     "generate": "yarn graphql-codegen && yarn generate:tags",
-    "postinstall": "patch-package"
+    "postinstall": "patch-package",
+    "version:sync": "node scripts/sync-app-version.js",
+    "android:release": "yarn version:sync && cd android && ./gradlew bundleRelease",
+    "ios:release": "yarn version:sync"
   },
   "dependencies": {
     "@hiraku-ai/react-native-emoji-picker": "^1.2.4",

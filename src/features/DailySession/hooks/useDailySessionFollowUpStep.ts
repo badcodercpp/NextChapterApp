@@ -2,6 +2,7 @@ import {
   ConversationRole,
   DailySessionStep,
   useFollowUpMutation,
+  useLazyTodayMissionQuery,
   useLazyTodayQuestionQuery,
 } from '@/__generated__/graphql';
 import { NavigationProp, useNavigation } from '@react-navigation/native';
@@ -34,6 +35,7 @@ export const useDailySessionFollowUpStep = () => {
 
   const [triggerFollowUpMutation] = useFollowUpMutation();
   const [triggerLazyTodayQuestionQuery] = useLazyTodayQuestionQuery();
+  const [triggerLazyTodayMissionQuery] = useLazyTodayMissionQuery();
 
   const lastAssistantConversation = useMemo(() => {
     return getLastConversationByRole(todayQuestion, ConversationRole.Assistant);
@@ -85,6 +87,7 @@ export const useDailySessionFollowUpStep = () => {
           },
         }).unwrap();
         triggerLazyTodayQuestionQuery().unwrap();
+        triggerLazyTodayMissionQuery().unwrap();
         reset({
           todaysQuestionFollowup: {
             answer: '',
@@ -106,6 +109,7 @@ export const useDailySessionFollowUpStep = () => {
     t,
     todayQuestion?.id,
     triggerFollowUpMutation,
+    triggerLazyTodayMissionQuery,
     triggerLazyTodayQuestionQuery,
   ]);
 
@@ -121,6 +125,7 @@ export const useDailySessionFollowUpStep = () => {
             },
           }).unwrap();
           triggerLazyTodayQuestionQuery().unwrap();
+          triggerLazyTodayMissionQuery().unwrap();
         }
       } catch (error) {
         console.log('error', error);
@@ -133,6 +138,7 @@ export const useDailySessionFollowUpStep = () => {
       t,
       todayQuestion?.id,
       triggerFollowUpMutation,
+      triggerLazyTodayMissionQuery,
       triggerLazyTodayQuestionQuery,
     ],
   );
