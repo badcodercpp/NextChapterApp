@@ -36,17 +36,17 @@ export function RecoveryScoreCard({}: RecoveryScoreCardProps) {
     e => e.score ?? 0,
   );
   const selectedAssessments = recoveryScoreTrendForLastNDayData.filter(
-    item => item.assessmentId !== null && item.score !== null,
+    item => item.score !== null,
   );
   const latestSelectedAssessment =
     selectedAssessments[selectedAssessments.length - 1];
   const selectedScore = latestSelectedAssessment?.score ?? 0;
   const firstSelectedScore = selectedAssessments[0]?.score;
-  console.log('selectedAssessments:', selectedAssessments);
+
   const selectedPeriodChange =
     selectedAssessments.length > 1 && firstSelectedScore != null
       ? selectedScore - firstSelectedScore
-      : latestSelectedAssessment?.scoreChange ?? firstSelectedScore ?? 0;
+      : latestSelectedAssessment?.scoreChange ?? 0;
   const isScoreUp = selectedPeriodChange >= 0;
 
   const isEmptyChart =
