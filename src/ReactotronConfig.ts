@@ -10,6 +10,7 @@ const reactotron = Reactotron.configure({
   }) // add all built-in react native plugins
   .connect(); // let's connect!
 
+// @ts-ignore
 console.tron = Reactotron;
 
 export default reactotron;

@@ -3,7 +3,7 @@ import {
   AppPhotoModalShell,
 } from '../AppImagePreviewModal/AppImagePreviewModal';
 import { Image, View } from 'react-native';
-import { PickedAvatar, cn, pickAvatar } from '@/utils';
+import { PickedAvatar, pickAvatar } from '@/services/avatarPicker';
 import React, { useImperativeHandle, useState } from 'react';
 import {
   useLazyMeQuery,
@@ -17,6 +17,7 @@ import { AppPressable } from '../AppPressable';
 import { AppText } from '../AppText';
 import { AvatarSizes } from './variants';
 import { RTKQueryFixedCacheKey } from '@/api/fixedCacheKey';
+import { cn } from '@/utils';
 
 type PhotoStep = 'actions' | 'view' | 'confirm';
 

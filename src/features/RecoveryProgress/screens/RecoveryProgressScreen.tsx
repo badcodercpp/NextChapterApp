@@ -31,7 +31,10 @@ export function RecoveryProgressScreen() {
 
   return (
     <AppAuthenticatedLayout noBottomPadding>
-      <ViewShot ref={viewShotRef} options={{ format: 'png', quality: 1.0 }}>
+      <ViewShot
+        ref={viewShotRef as any}
+        options={{ format: 'png', quality: 1.0 }}
+      >
         <View collapsable={false}>
           <View className="mt-4">
             <RecoveryProgressCard />

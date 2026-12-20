@@ -12,7 +12,7 @@ import {
 
 import { api } from '@/api/baseApi';
 import { getCombinedSlices } from './slices';
-import reactotron from '../../ReactotronConfig';
+import reactotron from '@/ReactotronConfig';
 import { reduxStorage } from '../storage/appPersist';
 
 const combinedSlices = getCombinedSlices();

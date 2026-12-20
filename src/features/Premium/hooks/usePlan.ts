@@ -7,7 +7,7 @@ import {
   useVerifyPurchasePaymentMutation,
 } from '@/__generated__/graphql';
 
-import { openRazorpayCheckout } from '@/services/payment/paymentService';
+import { openRazorpayCheckout } from '@/services/payment';
 import { useSelector } from 'react-redux';
 
 export const usePlan = () => {
