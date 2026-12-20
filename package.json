@@ -14,7 +14,10 @@
     "postinstall": "patch-package",
     "version:sync": "node scripts/sync-app-version.js",
     "android:release": "yarn version:sync && cd android && ./gradlew bundleRelease",
-    "ios:release": "yarn version:sync"
+    "ios:release": "yarn version:sync",
+    "web": "vite",
+    "web:build": "vite build",
+    "web:preview": "vite preview"
   },
   "dependencies": {
     "@hiraku-ai/react-native-emoji-picker": "^1.2.4",
@@ -40,6 +43,7 @@
     "jwt-decode": "^4.0.0",
     "lucide-react-native": "^1.24.0",
     "react": "19.2.3",
+    "react-dom": "19.2.3",
     "react-hook-form": "^7.85.0",
     "react-i18next": "^17.0.10",
     "react-native": "0.86.0",
@@ -48,7 +52,6 @@
     "react-native-calendars": "^1.1314.0",
     "react-native-circular-progress-indicator": "^4.4.2",
     "react-native-device-info": "^15.0.2",
-    "react-native-fast-image": "^8.6.3",
     "react-native-fs": "^2.20.0",
     "react-native-gesture-handler": "^3.0.2",
     "react-native-gifted-charts": "^1.4.78",
@@ -74,6 +77,7 @@
     "react-native-uuid": "^3.0.0",
     "react-native-vector-icons": "^10.3.0",
     "react-native-view-shot": "^6.2.1",
+    "react-native-web": "0.21.2",
     "react-native-webview": "^14.0.1",
     "react-native-worklets": "0.10.0",
     "react-query": "^3.39.3",
@@ -108,6 +112,7 @@
     "@react-native/jest-preset": "0.86.0",
     "@react-native/metro-config": "0.86.0",
     "@react-native/typescript-config": "0.86.0",
+    "@tailwindcss/vite": "4.3.3",
     "@types/jest": "^29.5.13",
     "@types/react": "^19.2.0",
     "@types/react-native-razorpay": "^2.2.6",
@@ -122,7 +127,10 @@
     "react-native-svg-transformer": "^1.5.3",
     "react-test-renderer": "19.2.3",
     "tsx": "^4.23.15",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "vite": "^7",
+    "vite-plugin-rnw": "0.0.13",
+    "vite-plugin-svgr": "^5.2.0"
   },
   "engines": {
     "node": ">= 22.11.0"

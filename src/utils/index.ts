@@ -4,7 +4,7 @@ export * from './ipAddress';
 export * from './jwt';
 export * from './maskEmail';
 export * from './userAgent';
-export * from './file';
+// export * from './file';
 export * from './url';
 export * from './date';
 export * from './mood';

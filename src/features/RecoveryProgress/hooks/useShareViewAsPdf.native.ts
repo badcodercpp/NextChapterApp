@@ -1,10 +1,10 @@
 import { useCallback, useRef, useState } from 'react';
 
 import RNFS from 'react-native-fs';
-import Share from 'react-native-share';
 import { ViewShotRef } from 'react-native-view-shot';
 import { createPdf } from 'react-native-pdf-from-image';
 import { selectMe } from '@/state/selectors';
+import { share } from '@/services/share';
 import { showToast } from '@/components';
 import { useSelector } from 'react-redux';
 import { useTranslation } from 'react-i18next';
@@ -93,7 +93,7 @@ export const useShareViewAsPdf = ({
       });
 
       // 5. Open native share sheet
-      await Share.open({
+      await share({
         title: shareTitleLabel,
         url: `file://${internalPdfPath}`,
         type: 'application/pdf',
