@@ -1,45 +1,85 @@
-import { AIChatMessage, CoachAvatar } from './AIChatMessage';
-import { AppContentLoader, AppText } from '@/components';
+import { AITypingIndicator, AppContentLoader } from '@/components';
 import { FlatList, View } from 'react-native';
 import { useCallback, useEffect, useMemo, useRef } from 'react';
 
+import { AIChatMessage } from './AIChatMessage';
 import { AICoachCard } from './AICoachCard';
+import { AiChatRole } from '@/__generated__/graphql';
 import { ChatDateDivider } from './ChatDateDivider';
-import { SendAiChatMessageInput } from '@/__generated__/graphql';
 import { formatDistanceToNowStrict } from 'date-fns';
 import { selectMyAiChatConversations } from '@/state/selectors';
 import { useSelector } from 'react-redux';
-import { useTranslation } from 'react-i18next';
+
+interface ChatMessage {
+  id: string;
+  role: string;
+  content: string;
+  createdAt: string;
+  status?: string;
+  quickReplies?: string[];
+}
 
 interface AIChatComponentProps {
   isBootstrapPending?: boolean;
-  onSend?: (input: SendAiChatMessageInput) => void;
+  preparedMessages?: ChatMessage[];
+  streamedMessage?: {
+    id: string;
+    content: string;
+    status: string;
+    quickReplies: string[];
+    error?: string;
+  } | null;
 }
 
-export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
+export function AIChatComponent({
+  isBootstrapPending,
+  preparedMessages = [],
+  streamedMessage,
+}: AIChatComponentProps) {
   const flatListRef = useRef<FlatList>(null);
 
   const { data: myAiChatConversations, loading } = useSelector(
     selectMyAiChatConversations,
   );
 
-  const { t } = useTranslation();
-
   const messageHistory = useMemo(() => {
-    const allMessage = myAiChatConversations?.[0]?.messages ?? [];
+    const persistedMessages = myAiChatConversations?.[0]?.messages ?? [];
 
-    return allMessage.map(message => ({
-      id: message.id,
-      role: message.role,
-      content: message.content,
-      createdAt: formatDistanceToNowStrict(
-        message.createdAt?.toString() ?? new Date().toString(),
-        {
-          addSuffix: true,
-        },
-      ),
+    const messages = new Map<string, ChatMessage>();
+
+    persistedMessages.forEach(message => {
+      messages.set(message.id, {
+        id: message.id,
+        role: message.role,
+        content: message.content,
+        createdAt: message.createdAt?.toString() ?? new Date().toISOString(),
+      });
+    });
+
+    preparedMessages.forEach(message => {
+      messages.set(message.id, message);
+    });
+
+    if (streamedMessage) {
+      const existing = messages.get(streamedMessage.id);
+
+      if (existing) {
+        messages.set(streamedMessage.id, {
+          ...existing,
+          content: streamedMessage.content,
+          status: streamedMessage.status,
+          quickReplies: streamedMessage.quickReplies,
+        });
+      }
+    }
+
+    return Array.from(messages.values()).map(message => ({
+      ...message,
+      createdAt: formatDistanceToNowStrict(message.createdAt, {
+        addSuffix: true,
+      }),
     }));
-  }, [myAiChatConversations]);
+  }, [myAiChatConversations, preparedMessages, streamedMessage]);
 
   const scrollToBottom = useCallback(() => {
     requestAnimationFrame(() => {
@@ -52,16 +92,14 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
   }, []);
 
   useEffect(() => {
-    if (!messageHistory.length) {
-      return;
+    if (messageHistory.length) {
+      scrollToBottom();
     }
-
-    scrollToBottom();
-  }, [messageHistory.length, scrollToBottom]);
+  }, [messageHistory.length, streamedMessage?.content, scrollToBottom]);
 
   return (
     <View className="flex-1">
-      {loading ? (
+      {loading && !messageHistory.length ? (
         <AppContentLoader />
       ) : (
         <FlatList
@@ -76,34 +114,16 @@ export function AIChatComponent({ isBootstrapPending }: AIChatComponentProps) {
               <ChatDateDivider />
             </View>
           }
-          renderItem={({ item }) => <AIChatMessage message={item} />}
-          ListFooterComponent={
-            <View>
-              {isBootstrapPending && (
-                <View
-                  accessibilityRole="progressbar"
-                  accessibilityLabel="Coach is replying"
-                  accessibilityLiveRegion="polite"
-                  className="mb-4 flex-row items-center"
-                >
-                  <CoachAvatar />
-                  <View className="flex-row items-center gap-2 rounded-3xl border border-border bg-surface px-4 py-3">
-                    <View className="h-2 w-2 rounded-full bg-primary" />
-                    <View className="h-2 w-2 rounded-full bg-primary/60" />
-                    <View className="h-2 w-2 rounded-full bg-primary/30" />
-                    <AppText
-                      variant="xs"
-                      className="ml-1 shrink text-text-secondary"
-                    >
-                      {t('app.locale.screen.misc.coachIsTyping')}
-                    </AppText>
-                  </View>
-                </View>
-              )}
-            </View>
-          }
-          // onContentSizeChange={scrollToBottom}
-          //   onLayout={scrollToBottom}
+          renderItem={({ item }) => {
+            const isEmptyAssistant =
+              item.role !== AiChatRole.User && !item.content.trim();
+
+            if (isEmptyAssistant && isBootstrapPending) {
+              return <AITypingIndicator />;
+            }
+
+            return <AIChatMessage message={item} />;
+          }}
         />
       )}
     </View>

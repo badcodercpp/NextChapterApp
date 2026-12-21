@@ -1053,7 +1053,7 @@ export const kokLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI तुमच्या संदेशाक जाप दिवंक मेरेन वाट पळयात ...',
+    'उगडाशिल्यान वाट पळयात, आमी AI कोचा वांगडा तुमची चॅट लोड करतां ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'तुमचें मिशन सुरू जाता, उपकार करून वाट पळयात ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

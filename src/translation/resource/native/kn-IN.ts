@@ -1077,7 +1077,7 @@ export const knLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಉತ್ತರಿಸುವವರೆಗೆ ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
+    'ದಯವಿಟ್ಟು ಕಾಯಿರಿ, ನಾವು AI ಕೋಚ್ ಜೊತೆಗಿನ ನಿಮ್ಮ ಚಾಟ್ ಅನ್ನು ಲೋಡ್ ಮಾಡುತ್ತಿದ್ದೇವೆ ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'ನಿಮ್ಮ ಮಿಷನ್ ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

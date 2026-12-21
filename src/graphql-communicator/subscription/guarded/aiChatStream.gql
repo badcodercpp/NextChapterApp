@@ -1,0 +1,11 @@
+subscription AiChatStream($streamId: String!) {
+  aiChatStream(streamId: $streamId) {
+    streamId
+    messageId
+    chunk
+    fullContent
+    quickReplies
+    status
+    error
+  }
+}

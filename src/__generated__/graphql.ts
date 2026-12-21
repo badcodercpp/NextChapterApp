@@ -19,6 +19,13 @@ export enum AchievementType {
   SessionCompletion = 'SESSION_COMPLETION'
 }
 
+export enum AiChatMessageStatus {
+  Completed = 'COMPLETED',
+  Failed = 'FAILED',
+  Pending = 'PENDING',
+  Streaming = 'STREAMING'
+}
+
 export enum AiChatRole {
   Assistant = 'ASSISTANT',
   User = 'USER'
@@ -544,6 +551,13 @@ export type PauseJourneyMutationVariables = Exact<{ [key: string]: never; }>;
 
 export type PauseJourneyMutation = { pauseJourney: { id: string, status: JourneyStatus, currentDay: number, currentRecoveryScore: number, pausedAt: unknown, updatedAt: unknown } };
 
+export type PrepareAiChatMessageMutationVariables = Exact<{
+  input: SendAiChatMessageInput;
+}>;
+
+
+export type PrepareAiChatMessageMutation = { prepareAiChatMessage: { streamId: string, userMessage: { id: string, role: AiChatRole, content: string, quickReplies: Array<string>, status: AiChatMessageStatus, createdAt: unknown }, aiMessage: { id: string, role: AiChatRole, content: string, quickReplies: Array<string>, status: AiChatMessageStatus, createdAt: unknown } } };
+
 export type RefreshTokenMutationVariables = Exact<{
   input: RefreshTokenInput;
 }>;
@@ -581,6 +595,14 @@ export type SetDailySessionStartMoodsMutationVariables = Exact<{
 
 
 export type SetDailySessionStartMoodsMutation = { setDailySessionStartMoods: { id: string, userId: string, journeyId: string, missionId: string, questionHistoryId: string | null, reflectionId: string | null, day: number, status: DailySessionStatus, currentStep: DailySessionStep, startMoods: Array<RecoveryReasonCurrentFeeling>, endMoods: Array<RecoveryReasonCurrentFeeling>, startedAt: unknown, missionCompletedAt: unknown, completedAt: unknown, createdAt: unknown, updatedAt: unknown } };
+
+export type StartAiChatMessageMutationVariables = Exact<{
+  messageId: string | number;
+  streamId: string;
+}>;
+
+
+export type StartAiChatMessageMutation = { startAiChatMessage: boolean };
 
 export type StartDailySessionMutationVariables = Exact<{ [key: string]: never; }>;
 
@@ -1074,6 +1096,29 @@ export const PauseJourneyDocument = new TypedDocumentString(`
   }
 }
     `);
+export const PrepareAiChatMessageDocument = new TypedDocumentString(`
+    mutation PrepareAiChatMessage($input: SendAiChatMessageInput!) {
+  prepareAiChatMessage(input: $input) {
+    streamId
+    userMessage {
+      id
+      role
+      content
+      quickReplies
+      status
+      createdAt
+    }
+    aiMessage {
+      id
+      role
+      content
+      quickReplies
+      status
+      createdAt
+    }
+  }
+}
+    `);
 export const RefreshTokenDocument = new TypedDocumentString(`
     mutation RefreshToken($input: RefreshTokenInput!) {
   refreshToken(input: $input) {
@@ -1161,6 +1206,11 @@ export const SetDailySessionStartMoodsDocument = new TypedDocumentString(`
     createdAt
     updatedAt
   }
+}
+    `);
+export const StartAiChatMessageDocument = new TypedDocumentString(`
+    mutation StartAiChatMessage($messageId: ID!, $streamId: String!) {
+  startAiChatMessage(messageId: $messageId, streamId: $streamId)
 }
     `);
 export const StartDailySessionDocument = new TypedDocumentString(`
@@ -2037,6 +2087,9 @@ const injectedRtkApi = api.injectEndpoints({
     PauseJourney: build.mutation<PauseJourneyMutation, PauseJourneyMutationVariables | void>({
       query: (variables) => ({ document: PauseJourneyDocument as unknown as string, variables })
     }),
+    PrepareAiChatMessage: build.mutation<PrepareAiChatMessageMutation, PrepareAiChatMessageMutationVariables>({
+      query: (variables) => ({ document: PrepareAiChatMessageDocument as unknown as string, variables })
+    }),
     RefreshToken: build.mutation<RefreshTokenMutation, RefreshTokenMutationVariables>({
       query: (variables) => ({ document: RefreshTokenDocument as unknown as string, variables })
     }),
@@ -2054,6 +2107,9 @@ const injectedRtkApi = api.injectEndpoints({
     }),
     setDailySessionStartMoods: build.mutation<SetDailySessionStartMoodsMutation, SetDailySessionStartMoodsMutationVariables>({
       query: (variables) => ({ document: SetDailySessionStartMoodsDocument as unknown as string, variables })
+    }),
+    StartAiChatMessage: build.mutation<StartAiChatMessageMutation, StartAiChatMessageMutationVariables>({
+      query: (variables) => ({ document: StartAiChatMessageDocument as unknown as string, variables })
     }),
     startDailySession: build.mutation<StartDailySessionMutation, StartDailySessionMutationVariables | void>({
       query: (variables) => ({ document: StartDailySessionDocument as unknown as string, variables })
@@ -2221,5 +2277,5 @@ const injectedRtkApi = api.injectEndpoints({
 });
 
 export { injectedRtkApi as api };
-export const { useActivateUserMutation, useAdvanceJourneyDayMutation, useCompleteDailySessionMutation, useCompleteJourneyMutation, useCompleteMissionMutation, useCreateJournalEntryMutation, useCreatePurchaseMutation, useDeactivateUserMutation, useDeleteJournalEntryMutation, useFollowUpMutation, useGenerateReflectionMutation, useLogoutMutation, useLogoutAllMutation, usePauseJourneyMutation, useRefreshTokenMutation, useRequestChangePasswordOtpMutation, useResumeJourneyMutation, useSendAiChatMessageMutation, useSetDailySessionEndMoodsMutation, useSetDailySessionStartMoodsMutation, useStartDailySessionMutation, useStartJourneyMutation, useStartMissionMutation, useUpdateApplicationMetadataMutation, useUpdateDailySessionStepMutation, useUpdateJournalEntryMutation, useUpdateProfileMutation, useUpdateReflectionMutation, useUploadSingleFilesMutation, useVerifyChangePasswordOtpMutation, useVerifyPurchasePaymentMutation, useGoogleLoginMutation, useGoogleRegisterMutation, useLoginMutation, useRegisterMutation, useRequestForgotPasswordOtpMutation, useResendEmailVerificationOtpMutation, useResetForgottenPasswordMutation, useVerifyEmailOtpMutation, useVerifyForgotPasswordOtpMutation, useActiveDailySessionQuery, useLazyActiveDailySessionQuery, useActiveJourneyQuery, useLazyActiveJourneyQuery, useApplicationConfigQuery, useLazyApplicationConfigQuery, useApplicationMetadataQuery, useLazyApplicationMetadataQuery, useAvailablePlansQuery, useLazyAvailablePlansQuery, useCompletedMissionHistoryQuery, useLazyCompletedMissionHistoryQuery, useCurrentSessionReflectionQuery, useLazyCurrentSessionReflectionQuery, useDailySessionHistoryQuery, useLazyDailySessionHistoryQuery, useDailySessionHistoryByDayQuery, useLazyDailySessionHistoryByDayQuery, useGetRecoveryScoreTrendForLastNDayQuery, useLazyGetRecoveryScoreTrendForLastNDayQuery, useJournalEntryQuery, useLazyJournalEntryQuery, useLatestAiChatMessageQuery, useLazyLatestAiChatMessageQuery, useMeQuery, useLazyMeQuery, useMissionHistoryQuery, useLazyMissionHistoryQuery, useMoodThisWeekQuery, useLazyMoodThisWeekQuery, useMotivationalMessageQuery, useLazyMotivationalMessageQuery, useMyAccessQuery, useLazyMyAccessQuery, useMyAchievementsQuery, useLazyMyAchievementsQuery, useMyAiChatConversationsQuery, useLazyMyAiChatConversationsQuery, useMyJournalEntriesQuery, useLazyMyJournalEntriesQuery, useMyPurchasesQuery, useLazyMyPurchasesQuery, useMyRecoveryQuery, useLazyMyRecoveryQuery, useMyReferralQuery, useLazyMyReferralQuery, useMyReferralsQuery, useLazyMyReferralsQuery, useNextAchievementQuery, useLazyNextAchievementQuery, useRecentJournalEntriesQuery, useLazyRecentJournalEntriesQuery, useRecoveryAssessmentHistoryQuery, useLazyRecoveryAssessmentHistoryQuery, useTodayMissionQuery, useLazyTodayMissionQuery, useTodayQuestionQuery, useLazyTodayQuestionQuery, useRegisterDeviceMutation, useGetRecoveryFeelingQuery, useLazyGetRecoveryFeelingQuery, useGetRecoveryGoalQuery, useLazyGetRecoveryGoalQuery, useGetRecoveryProgramQuery, useLazyGetRecoveryProgramQuery, useGetRecoveryTimelineQuery, useLazyGetRecoveryTimelineQuery } = injectedRtkApi;
+export const { useActivateUserMutation, useAdvanceJourneyDayMutation, useCompleteDailySessionMutation, useCompleteJourneyMutation, useCompleteMissionMutation, useCreateJournalEntryMutation, useCreatePurchaseMutation, useDeactivateUserMutation, useDeleteJournalEntryMutation, useFollowUpMutation, useGenerateReflectionMutation, useLogoutMutation, useLogoutAllMutation, usePauseJourneyMutation, usePrepareAiChatMessageMutation, useRefreshTokenMutation, useRequestChangePasswordOtpMutation, useResumeJourneyMutation, useSendAiChatMessageMutation, useSetDailySessionEndMoodsMutation, useSetDailySessionStartMoodsMutation, useStartAiChatMessageMutation, useStartDailySessionMutation, useStartJourneyMutation, useStartMissionMutation, useUpdateApplicationMetadataMutation, useUpdateDailySessionStepMutation, useUpdateJournalEntryMutation, useUpdateProfileMutation, useUpdateReflectionMutation, useUploadSingleFilesMutation, useVerifyChangePasswordOtpMutation, useVerifyPurchasePaymentMutation, useGoogleLoginMutation, useGoogleRegisterMutation, useLoginMutation, useRegisterMutation, useRequestForgotPasswordOtpMutation, useResendEmailVerificationOtpMutation, useResetForgottenPasswordMutation, useVerifyEmailOtpMutation, useVerifyForgotPasswordOtpMutation, useActiveDailySessionQuery, useLazyActiveDailySessionQuery, useActiveJourneyQuery, useLazyActiveJourneyQuery, useApplicationConfigQuery, useLazyApplicationConfigQuery, useApplicationMetadataQuery, useLazyApplicationMetadataQuery, useAvailablePlansQuery, useLazyAvailablePlansQuery, useCompletedMissionHistoryQuery, useLazyCompletedMissionHistoryQuery, useCurrentSessionReflectionQuery, useLazyCurrentSessionReflectionQuery, useDailySessionHistoryQuery, useLazyDailySessionHistoryQuery, useDailySessionHistoryByDayQuery, useLazyDailySessionHistoryByDayQuery, useGetRecoveryScoreTrendForLastNDayQuery, useLazyGetRecoveryScoreTrendForLastNDayQuery, useJournalEntryQuery, useLazyJournalEntryQuery, useLatestAiChatMessageQuery, useLazyLatestAiChatMessageQuery, useMeQuery, useLazyMeQuery, useMissionHistoryQuery, useLazyMissionHistoryQuery, useMoodThisWeekQuery, useLazyMoodThisWeekQuery, useMotivationalMessageQuery, useLazyMotivationalMessageQuery, useMyAccessQuery, useLazyMyAccessQuery, useMyAchievementsQuery, useLazyMyAchievementsQuery, useMyAiChatConversationsQuery, useLazyMyAiChatConversationsQuery, useMyJournalEntriesQuery, useLazyMyJournalEntriesQuery, useMyPurchasesQuery, useLazyMyPurchasesQuery, useMyRecoveryQuery, useLazyMyRecoveryQuery, useMyReferralQuery, useLazyMyReferralQuery, useMyReferralsQuery, useLazyMyReferralsQuery, useNextAchievementQuery, useLazyNextAchievementQuery, useRecentJournalEntriesQuery, useLazyRecentJournalEntriesQuery, useRecoveryAssessmentHistoryQuery, useLazyRecoveryAssessmentHistoryQuery, useTodayMissionQuery, useLazyTodayMissionQuery, useTodayQuestionQuery, useLazyTodayQuestionQuery, useRegisterDeviceMutation, useGetRecoveryFeelingQuery, useLazyGetRecoveryFeelingQuery, useGetRecoveryGoalQuery, useLazyGetRecoveryGoalQuery, useGetRecoveryProgramQuery, useLazyGetRecoveryProgramQuery, useGetRecoveryTimelineQuery, useLazyGetRecoveryTimelineQuery } = injectedRtkApi;
 

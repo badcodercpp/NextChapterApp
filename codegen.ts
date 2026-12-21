@@ -15,7 +15,11 @@ if (!BE_API_URL) {
 const config: CodegenConfig = {
   schema: process.env.BE_API_URL,
 
-  documents: ['!src/__generated__/**', 'src/**/*.gql'],
+  documents: [
+    '!src/__generated__/**',
+    'src/**/*.gql',
+    '!src/graphql-communicator/subscription/**/*.gql',
+  ],
 
   generates: {
     './src/__generated__/graphql.ts': {

@@ -1,4 +1,4 @@
-import { NavigatorAppDrawerScreenHeader, appHeaderOptions } from '@/components';
+import { AppReliefHeader, appHeaderOptions } from '@/components';
 
 import { ReliefRoutes } from './ReliefRoutes';
 import { ReliefScreen } from '../screens';
@@ -16,7 +16,7 @@ export function ReliefNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppDrawerScreenHeader,
+          header: AppReliefHeader,
           ...appHeaderOptions({
             title: t('app.locale.route.relief'),
           }),

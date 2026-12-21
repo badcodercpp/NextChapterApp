@@ -1,10 +1,10 @@
+import { AppReliefHeader, appHeaderOptions } from '@/components';
 import {
   MeditationCompleteScreen,
   MeditationDetailsScreen,
   MeditationLibraryScreen,
   MeditationPlayerScreen,
 } from '../screens';
-import { NavigatorAppHeader, appHeaderOptions } from '@/components';
 
 import { MeditationRoutes } from './MeditationRoutes';
 import { MeditationStackParamList } from './MeditationStackParamList';
@@ -22,7 +22,7 @@ export function MeditationNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: AppReliefHeader,
           ...appHeaderOptions({
             title: t('app.locale.meditation.library.title'),
             subtitle: t('app.locale.meditation.library.subtitle'),
@@ -34,7 +34,7 @@ export function MeditationNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: AppReliefHeader,
           ...appHeaderOptions({
             title: t('app.locale.meditation.details.title'),
           }),
@@ -54,7 +54,7 @@ export function MeditationNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: AppReliefHeader,
           animation: 'fade',
           ...appHeaderOptions({
             title: t('app.locale.meditation.complete.title'),

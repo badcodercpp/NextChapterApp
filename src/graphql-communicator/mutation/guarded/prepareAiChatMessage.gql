@@ -1,0 +1,23 @@
+mutation PrepareAiChatMessage($input: SendAiChatMessageInput!) {
+  prepareAiChatMessage(input: $input) {
+    streamId
+
+    userMessage {
+      id
+      role
+      content
+      quickReplies
+      status
+      createdAt
+    }
+
+    aiMessage {
+      id
+      role
+      content
+      quickReplies
+      status
+      createdAt
+    }
+  }
+}

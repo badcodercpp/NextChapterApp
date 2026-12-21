@@ -8,6 +8,8 @@ export interface AppHeaderProps extends NativeStackHeaderProps {
   subtitleAccessory?: ReactNode;
   right?: ReactNode;
   backDisabled?: boolean;
+
+  onBack?: () => void;
 }
 
 export type AppHeaderOptions = NativeStackHeaderProps['options'] & {

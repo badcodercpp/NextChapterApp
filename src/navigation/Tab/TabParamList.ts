@@ -28,6 +28,15 @@ export type TabParamList = {
 
   [TabRoutes.DailySessionTab]: NavigatorScreenParams<DailySessionStackParamList>;
   [TabRoutes.DailySessionHistoryTab]: NavigatorScreenParams<DailySessionHistoryStackParamList>;
-  [TabRoutes.MeditationTab]: NavigatorScreenParams<MeditationStackParamList>;
-  [TabRoutes.BreathingTab]: NavigatorScreenParams<BreathingStackParamList>;
+  [TabRoutes.MeditationTab]:
+    | (NavigatorScreenParams<MeditationStackParamList> & {
+        returnTo?: keyof TabParamList;
+      })
+    | undefined;
+
+  [TabRoutes.BreathingTab]:
+    | (NavigatorScreenParams<BreathingStackParamList> & {
+        returnTo?: keyof TabParamList;
+      })
+    | undefined;
 };

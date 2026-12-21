@@ -1,0 +1,3 @@
+mutation StartAiChatMessage($messageId: ID!, $streamId: String!) {
+  startAiChatMessage(messageId: $messageId, streamId: $streamId)
+}
