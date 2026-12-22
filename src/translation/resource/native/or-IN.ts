@@ -1079,7 +1079,7 @@ export const orLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI ଆପଣଙ୍କ ବାର୍ତ୍ତାର ଉତ୍ତର ଦେବା ପର୍ଯ୍ୟନ୍ତ ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ ...',
+    'ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ, ଆମେ AI କୋଚ୍ ସହିତ ଆପଣଙ୍କ ଚାଟ୍ ଲୋଡ୍ କରୁଛୁ ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'ଆପଣଙ୍କ ମିଶନ୍ ଆରମ୍ଭ ହେଉଛି, ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

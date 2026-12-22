@@ -1068,7 +1068,7 @@ export const bnLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'এআই আপনার বার্তার উত্তর দেওয়া পর্যন্ত অপেক্ষা করুন ...',
+    'অনুগ্রহ করে অপেক্ষা করুন, আমরা AI কোচের সাথে আপনার চ্যাট লোড করছি ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'আপনার মিশন শুরু করা হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

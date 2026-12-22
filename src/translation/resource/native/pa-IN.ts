@@ -1060,7 +1060,7 @@ export const paLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI ਤੁਹਾਡੇ ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਦੇ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
+    'ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ, ਅਸੀਂ AI ਕੋਚ ਨਾਲ ਤੁਹਾਡੀ ਚੈਟ ਲੋਡ ਕਰ ਰਹੇ ਹਾਂ ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'ਤੁਹਾਡਾ ਮਿਸ਼ਨ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

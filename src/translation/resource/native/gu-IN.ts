@@ -1054,7 +1054,7 @@ export const guLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI તમારા સંદેશનો જવાબ આપે ત્યાં સુધી રાહ જુઓ ...',
+    'કૃપા કરીને રાહ જુઓ, અમે AI કોચ સાથે તમારી ચેટ લોડ કરી રહ્યા છીએ ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'તમારું મિશન શરૂ થઈ રહ્યું છે, કૃપા કરીને રાહ જુઓ ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

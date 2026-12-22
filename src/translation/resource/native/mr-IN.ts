@@ -1052,7 +1052,7 @@ export const mrLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI तुमच्या संदेशाला उत्तर देत आहे, कृपया प्रतीक्षा करा ...',
+    'कृपया प्रतीक्षा करा, आम्ही AI कोचसोबतची तुमची चॅट लोड करत आहोत ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'तुमचे मिशन सुरू होत आहे, कृपया प्रतीक्षा करा ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

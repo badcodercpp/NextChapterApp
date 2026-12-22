@@ -1063,7 +1063,7 @@ export const teLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI మీ సందేశానికి సమాధానం ఇచ్చే వరకు వేచి ఉండండి ...',
+    'దయచేసి వేచి ఉండండి, మేము AI కోచ్‌తో మీ చాట్‌ను లోడ్ చేస్తున్నాము ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'మీ మిషన్ ప్రారంభమవుతోంది. దయచేసి వేచి ఉండండి ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

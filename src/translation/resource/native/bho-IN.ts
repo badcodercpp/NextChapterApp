@@ -1039,7 +1039,7 @@ export const bhoLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI रउरा संदेश के जवाब दे रहल बा, कृपया इंतजार करीं ...',
+    'कृपया इंतजार करीं, हम AI कोच के साथे रउरा चैट लोड करत बानी ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'रउरा मिशन शुरू हो रहल बा, कृपया इंतजार करीं ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

@@ -1102,7 +1102,7 @@ export const mlLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI നിങ്ങളുടെ സന്ദേശത്തിന് മറുപടി നൽകുന്നതുവരെ കാത്തിരിക്കുക ...',
+    'ദയവായി കാത്തിരിക്കുക, ഞങ്ങൾ AI കോച്ചുമായുള്ള നിങ്ങളുടെ ചാറ്റ് ലോഡ് ചെയ്യുകയാണ് ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'നിങ്ങളുടെ മിഷൻ ആരംഭിക്കുന്നു, ദയവായി കാത്തിരിക്കുക ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

@@ -16,12 +16,16 @@ export function AppHeader({
   subtitleAccessory,
   right,
   backDisabled,
+  onBack,
 }: AppHeaderProps) {
   const navigation = useNavigation();
   const { top } = useSafeAreaInsets();
 
   const handleBack = () => {
-    if (backDisabled) {
+    if (backDisabled) return;
+
+    if (onBack) {
+      onBack();
       return;
     }
 

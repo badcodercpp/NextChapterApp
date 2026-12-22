@@ -1058,7 +1058,7 @@ export const saLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI भवतः सन्देशस्य उत्तरं यावत् ददाति तावत् कृपया प्रतीक्षताम् ...',
+    'कृपया प्रतीक्षताम्, वयं AI प्रशिक्षकेण सह भवतः संवादं योजयामः ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'भवतः कार्यम् आरभ्यते, कृपया प्रतीक्षताम् ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

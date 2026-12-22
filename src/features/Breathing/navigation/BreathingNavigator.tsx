@@ -1,10 +1,10 @@
+import { AppReliefHeader, appHeaderOptions } from '@/components';
 import {
   BreathingCompleteScreen,
   BreathingConfigScreen,
   BreathingLibraryScreen,
   BreathingPlayerScreen,
 } from '../screens';
-import { NavigatorAppHeader, appHeaderOptions } from '@/components';
 
 import { BreathingRoutes } from './BreathingRoutes';
 import { BreathingStackParamList } from './BreathingStackParamList';
@@ -22,7 +22,7 @@ export function BreathingNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: AppReliefHeader,
           ...appHeaderOptions({
             title: t('app.locale.breathing.library.title'),
             subtitle: t('app.locale.breathing.library.subtitle'),
@@ -48,7 +48,7 @@ export function BreathingNavigator() {
       <Stack.Screen
         options={{
           headerShown: true,
-          header: NavigatorAppHeader,
+          header: AppReliefHeader,
           animation: 'fade',
           ...appHeaderOptions({
             title: t('app.locale.breathing.complete.title'),

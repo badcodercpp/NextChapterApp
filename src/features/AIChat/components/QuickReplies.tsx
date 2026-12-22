@@ -10,6 +10,7 @@ import { useTranslation } from 'react-i18next';
 interface QuickRepliesProps {
   onSend?: (input: SendAiChatMessageInput) => void;
   isBootstrapPending?: boolean;
+  streamedQuickReplies?: string[];
 }
 
 const DEFAULT_REPLIES = [
@@ -38,6 +39,7 @@ const REPLY_STYLES = [
 export function QuickReplies({
   onSend,
   isBootstrapPending,
+  streamedQuickReplies,
 }: QuickRepliesProps) {
   const { data: latestAiChatMessage, loading } = useSelector(
     selectLatestAiChatMessage,
@@ -45,7 +47,9 @@ export function QuickReplies({
 
   const { t } = useTranslation();
 
-  const replies = latestAiChatMessage?.quickReplies?.length
+  const replies = streamedQuickReplies?.length
+    ? streamedQuickReplies
+    : latestAiChatMessage?.quickReplies?.length
     ? latestAiChatMessage.quickReplies
     : DEFAULT_REPLIES;
 

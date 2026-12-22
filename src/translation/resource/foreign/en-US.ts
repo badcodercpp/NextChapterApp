@@ -1082,7 +1082,7 @@ export const enLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'Please wait while AI replies to your message ...',
+    'Please wait while we load your chat with AI coach ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'Please wait starting your mission ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

@@ -1116,7 +1116,7 @@ export const taLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI உங்கள் செய்திக்குப் பதிலளிக்கும் வரை காத்திருக்கவும் ...',
+    'தயவுசெய்து காத்திருக்கவும், AI பயிற்சியாளருடனான உங்கள் அரட்டையை ஏற்றுகிறோம் ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'உங்கள் பணி தொடங்கும் வரை காத்திருக்கவும் ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

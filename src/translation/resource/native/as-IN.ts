@@ -1065,7 +1065,7 @@ export const asLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI-য়ে আপোনাৰ বাৰ্তাৰ উত্তৰ দিয়ালৈকে অপেক্ষা কৰক ...',
+    'অনুগ্ৰহ কৰি অপেক্ষা কৰক, আমি AI কোচৰ সৈতে আপোনাৰ চেট লোড কৰি আছো ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'আপোনাৰ মিছন আৰম্ভ কৰা হৈছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

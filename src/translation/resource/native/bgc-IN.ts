@@ -1030,7 +1030,7 @@ export const bgcLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI थारे मैसेज का जवाब दे रह्या सै, जरा इंतजार करो ...',
+    'जरा इंतजार करो, हम AI कोच के साथ थारी चैट लोड कर रे सां ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'थारा मिशन शुरू हो रह्या सै, जरा इंतजार करो ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

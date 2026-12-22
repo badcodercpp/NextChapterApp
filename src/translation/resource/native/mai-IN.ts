@@ -1034,7 +1034,7 @@ export const maiLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI अहाँक संदेशक जवाब दैत अछि, कृपया प्रतीक्षा करू ...',
+    'कृपया प्रतीक्षा करू, हम AI कोचक संग अहाँक चैट लोड कऽ रहल छी ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'अहाँक मिशन शुरू भ रहल अछि, कृपया प्रतीक्षा करू ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

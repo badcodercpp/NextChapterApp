@@ -1058,7 +1058,7 @@ export const hiLanguage = {
 
   // App Modal strings
   'app.locale.modal.pleaseWaitWhileAIReplies':
-    'AI के आपके संदेश का जवाब देने तक प्रतीक्षा करें ...',
+    'कृपया प्रतीक्षा करें, हम AI कोच के साथ आपकी चैट लोड कर रहे हैं ...',
   'app.locale.modal.pleaseWaitStartingYourMission':
     'आपका मिशन शुरू हो रहा है, कृपया प्रतीक्षा करें ...',
   'app.locale.modal.pleaseWaitCompletingYourMission':

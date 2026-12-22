@@ -30,3 +30,4 @@ export * from './AppKeyboardAwareView';
 export * from './AppSlider';
 export * from './AppBottomSheet';
 export * from './AppToggleRow';
+export * from './AITypingIndicator';
