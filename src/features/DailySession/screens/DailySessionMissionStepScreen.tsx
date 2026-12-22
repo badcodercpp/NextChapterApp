@@ -52,7 +52,7 @@ export function DailySessionMissionStepScreen() {
   );
 
   return (
-    <AppAuthenticatedLayout noBottomPadding>
+    <AppAuthenticatedLayout noBottomPadding keyboard={false}>
       <View className="mt-5">
         <SessionProgress currentStep={'MISSION'} />
       </View>

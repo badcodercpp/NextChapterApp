@@ -557,7 +557,7 @@ export const taLanguage = {
   'app.locale.screen.misc.typeYourMessage':
     'உங்கள் செய்தியைத் தட்டச்சு செய்யுங்கள்...',
   'app.locale.screen.misc.quickReplies': 'விரைவான பதில்கள்',
-  'app.locale.screen.misc.insight': 'புரிதல்',
+  'app.locale.screen.misc.insight': 'AI புரிதல்',
   'app.locale.screen.misc.reflection': 'சுயசிந்தனை',
   'app.locale.screen.misc.canYouTellMeMore':
     'இதைப் பற்றி இன்னும் கொஞ்சம் சொல்ல முடியுமா...',

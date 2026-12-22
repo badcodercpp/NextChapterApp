@@ -533,7 +533,7 @@ export const knLanguage = {
     'ನಿಮ್ಮ ಸಂಭಾಷಣೆಗಳು ಖಾಸಗಿ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿವೆ',
   'app.locale.screen.misc.typeYourMessage': 'ನಿಮ್ಮ ಸಂದೇಶವನ್ನು ಟೈಪ್ ಮಾಡಿ...',
   'app.locale.screen.misc.quickReplies': 'ತ್ವರಿತ ಉತ್ತರಗಳು',
-  'app.locale.screen.misc.insight': 'ಒಳನೋಟ',
+  'app.locale.screen.misc.insight': 'AI ಒಳನೋಟ',
   'app.locale.screen.misc.reflection': 'ಆತ್ಮಾವಲೋಕನ',
   'app.locale.screen.misc.canYouTellMeMore': 'ಇನ್ನಷ್ಟು ವಿವರಿಸಬಹುದೇ ...',
   'app.locale.screen.misc.yourOverallMood': 'ನಿಮ್ಮ ಒಟ್ಟಾರೆ ಮನಸ್ಥಿತಿ',

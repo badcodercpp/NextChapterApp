@@ -17,6 +17,7 @@ export function AppHeader({
   right,
   backDisabled,
   onBack,
+  options,
 }: AppHeaderProps) {
   const navigation = useNavigation();
   const { top } = useSafeAreaInsets();
@@ -50,7 +51,7 @@ export function AppHeader({
       </AppPressable>
 
       <View className="flex-1">
-        {!!title && (
+        {!!(title || options.title) && (
           <View className="flex-row items-center gap-2">
             <AppText
               variant="lg"
@@ -58,7 +59,7 @@ export function AppHeader({
               numberOfLines={1}
               accessibilityRole="header"
             >
-              {title}
+              {title ?? options.title}
             </AppText>
             {titleAccessory}
           </View>

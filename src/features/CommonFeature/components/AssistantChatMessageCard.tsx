@@ -1,5 +1,6 @@
-import { AppIcon, AppText } from '@/components';
+import { AppExpandableText, AppIcon, AppText } from '@/components';
 import { Bot, CalendarDays } from 'lucide-react-native';
+
 import { AssistantAvatar } from '@/features/CommonFeature/components/AssistantAvatar';
 import { View } from 'react-native';
 import { format } from 'date-fns';
@@ -33,12 +34,18 @@ export function AssistantChatMessageCard({
           <View className="h-11 w-11 items-center justify-center rounded-[14px] bg-primary-v2/20">
             <AppIcon icon={Bot} size={27} className="text-link-v2" />
           </View>
-          <AppText
-            variant="lg"
-            className="ml-3 flex-1 border-l border-primary-v2/40 pl-3 leading-7 text-text-v2"
-          >
-            {content}
-          </AppText>
+          <View className="flex-1 px-3">
+            <AppExpandableText
+              text={content}
+              variant="lg"
+              textClassName={`${
+                themed
+                  ? 'mt-1 leading-6 text-text-v2'
+                  : 'mt-1 text-text-secondary'
+              } border-l border-primary-v2/40 pl-3 leading-7 text-text-v2`}
+              buttonTextClassName={themed ? 'text-link-v2' : 'text-primary'}
+            />
+          </View>
         </View>
         {!!createdAt && (
           <View className="mt-4 flex-row items-center">

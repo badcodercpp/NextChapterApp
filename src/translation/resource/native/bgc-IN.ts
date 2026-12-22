@@ -515,7 +515,7 @@ export const bgcLanguage = {
     'तेरी बातचीत निजी अर सुरक्षित सै',
   'app.locale.screen.misc.typeYourMessage': 'अपणा मैसेज लिख...',
   'app.locale.screen.misc.quickReplies': 'झटपट जवाब',
-  'app.locale.screen.misc.insight': 'समझ',
+  'app.locale.screen.misc.insight': 'AI समझ',
   'app.locale.screen.misc.reflection': 'आत्मचिंतन',
   'app.locale.screen.misc.canYouTellMeMore': 'थोड़ा और बता सकै सै?',
   'app.locale.screen.misc.yourOverallMood': 'तेरा कुल मूड',

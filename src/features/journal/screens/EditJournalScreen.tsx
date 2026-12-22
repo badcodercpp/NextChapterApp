@@ -20,8 +20,9 @@ export function EditJournalScreen() {
 
   return (
     <AppAuthenticatedLayout
-    // uncomment this if bottom bar is hidden
-    // noBottomPadding
+      keyboard={false}
+      // uncomment this if bottom bar is hidden
+      // noBottomPadding
     >
       <View className="mt-2">
         <MoodSelector

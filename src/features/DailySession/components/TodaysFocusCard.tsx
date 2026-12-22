@@ -1,4 +1,10 @@
-import { AppCard, AppIcon, AppPressable, AppText } from '@/components';
+import {
+  AppCard,
+  AppExpandableText,
+  AppIcon,
+  AppPressable,
+  AppText,
+} from '@/components';
 import { CircleHelp, Clock3, Sprout, Star } from 'lucide-react-native';
 import { useCallback, useMemo } from 'react';
 
@@ -67,9 +73,17 @@ export function TodaysFocusCard({
             {t('app.locale.screen.misc.todaysFocus')}
           </AppText>
 
-          <AppText variant="md" className="mt-1 text-text">
+          {/* <AppText variant="md" className="mt-1 text-text">
             {todayFocusContent}
-          </AppText>
+          </AppText> */}
+          <AppExpandableText
+            text={
+              todayFocusContent || t('app.locale.locked.todaysQuestion.desc')
+            }
+            variant="md"
+            textClassName="font-semibold leading-6 text-text-v2"
+            collapsedLines={3}
+          />
         </View>
 
         {/* Why Focus */}

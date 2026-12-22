@@ -534,7 +534,7 @@ export const asLanguage = {
     'আপোনাৰ কথোপকথনসমূহ ব্যক্তিগত আৰু সুৰক্ষিত',
   'app.locale.screen.misc.typeYourMessage': 'আপোনাৰ বাৰ্তা লিখক...',
   'app.locale.screen.misc.quickReplies': 'দ্ৰুত উত্তৰ',
-  'app.locale.screen.misc.insight': 'অন্তৰ্দৃষ্টি',
+  'app.locale.screen.misc.insight': 'AI অন্তৰ্দৃষ্টি',
   'app.locale.screen.misc.reflection': 'আত্মচিন্তা',
   'app.locale.screen.misc.canYouTellMeMore':
     "আপুনি মোক আৰু অলপ ক'ব পাৰিবনে ...",

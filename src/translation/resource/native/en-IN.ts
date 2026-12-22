@@ -522,7 +522,7 @@ export const enLanguage = {
     'Your conversations are private & secure',
   'app.locale.screen.misc.typeYourMessage': 'Type your message...',
   'app.locale.screen.misc.quickReplies': 'QUICK REPLIES',
-  'app.locale.screen.misc.insight': 'Insight',
+  'app.locale.screen.misc.insight': 'AI Insight',
   'app.locale.screen.misc.reflection': 'Reflection',
   'app.locale.screen.misc.canYouTellMeMore': 'Can you tell me more ...',
   'app.locale.screen.misc.yourOverallMood': 'Your overall Mood',

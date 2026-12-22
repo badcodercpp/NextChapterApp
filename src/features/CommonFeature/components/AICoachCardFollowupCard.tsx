@@ -27,7 +27,7 @@ interface AICoachCardFollowupCardProps {
 
 export function AICoachCardFollowupCard({
   messageInsight,
-  messageReflection,
+  // messageReflection,
   questions,
   coachName,
   createdAt,
@@ -71,7 +71,7 @@ export function AICoachCardFollowupCard({
           </View>
 
           <AppText
-            variant="xl"
+            variant="lg"
             className={
               themed
                 ? 'ml-3 flex-1 font-semibold text-link-v2'
@@ -93,36 +93,33 @@ export function AICoachCardFollowupCard({
             </AppText>
             <AppExpandableText
               text={messageInsight}
-              variant="lg"
+              variant="md"
               textClassName={
                 themed
                   ? 'mt-1 leading-6 text-text-v2'
                   : 'mt-1 text-text-secondary'
               }
+              collapsedLines={2}
               buttonTextClassName={themed ? 'text-link-v2' : 'text-primary'}
             />
           </View>
         )}
 
-        <View
+        {/* <View
           className={
             themed
               ? 'mt-4 h-px bg-primary-v2/20'
               : 'mt-4 h-px flex-1 bg-divider'
           }
-        />
+        /> */}
 
-        {messageReflection && (
+        {/* {messageReflection && (
           <View className="mt-4">
-            <AppText
-              variant="xl"
-              className={themed ? 'text-link-v2' : 'text-primary'}
-            >
-              {t('app.locale.screen.misc.reflection')} -{' '}
-            </AppText>
             <AppExpandableText
-              text={messageReflection}
-              variant="lg"
+              text={`${t(
+                'app.locale.screen.misc.reflection',
+              )} - ${messageReflection}`}
+              variant="md"
               textClassName={
                 themed
                   ? 'mt-1 leading-6 text-text-v2'
@@ -131,23 +128,23 @@ export function AICoachCardFollowupCard({
               buttonTextClassName={themed ? 'text-link-v2' : 'text-primary'}
             />
           </View>
-        )}
+        )} */}
 
-        <View
+        {/* <View
           className={
             themed
               ? 'mt-4 h-px bg-primary-v2/20'
               : 'mt-4 h-px flex-1 bg-divider'
           }
-        />
+        /> */}
 
         {/* Follow-up Heading */}
-        <AppText
-          variant="xl"
+        {/* <AppText
+          variant="lg"
           className={themed ? 'mt-4 text-link-v2' : 'mt-4 text-primary'}
         >
           {t('app.locale.screen.misc.canYouTellMeMore')}
-        </AppText>
+        </AppText> */}
 
         {/* Questions */}
         <View className="mt-3 gap-3">
@@ -163,7 +160,7 @@ export function AICoachCardFollowupCard({
             >
               {/* Question */}
               <AppText
-                variant="lg"
+                variant="md"
                 className={
                   themed
                     ? 'flex-1 leading-7 text-text-v2'

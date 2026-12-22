@@ -38,7 +38,7 @@ export function DailySessionFollowUpStepScreen() {
   const { t } = useTranslation();
 
   return (
-    <AppAuthenticatedLayout noBottomPadding>
+    <AppAuthenticatedLayout noBottomPadding keyboard={false}>
       <View className="mt-5">
         <SessionProgress currentStep={'FOLLOW_UPS'} />
       </View>

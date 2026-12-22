@@ -81,6 +81,8 @@ export function ForgotPasswordScreen() {
                   onChangeText={onChange}
                   value={value}
                   error={errors?.forgotPassword?.email?.message}
+                  containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                  inputClassName="text-text-v2 leading-5"
                 />
               </View>
             )}

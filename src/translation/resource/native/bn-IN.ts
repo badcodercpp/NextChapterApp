@@ -535,7 +535,7 @@ export const bnLanguage = {
     'আপনার কথোপকথন ব্যক্তিগত ও সুরক্ষিত',
   'app.locale.screen.misc.typeYourMessage': 'আপনার বার্তা লিখুন...',
   'app.locale.screen.misc.quickReplies': 'দ্রুত উত্তর',
-  'app.locale.screen.misc.insight': 'উপলব্ধি',
+  'app.locale.screen.misc.insight': 'AI উপলব্ধি',
   'app.locale.screen.misc.reflection': 'আত্ম-অনুধ্যান',
   'app.locale.screen.misc.canYouTellMeMore':
     'আপনি কি আমাকে আরও কিছু বলতে পারেন ...',

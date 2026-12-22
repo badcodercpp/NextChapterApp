@@ -533,7 +533,7 @@ export const teLanguage = {
     'మీ సంభాషణలు గోప్యంగా, సురక్షితంగా ఉంటాయి',
   'app.locale.screen.misc.typeYourMessage': 'మీ సందేశాన్ని టైప్ చేయండి...',
   'app.locale.screen.misc.quickReplies': 'త్వరిత సమాధానాలు',
-  'app.locale.screen.misc.insight': 'అవగాహన',
+  'app.locale.screen.misc.insight': 'AI అవగాహన',
   'app.locale.screen.misc.reflection': 'ఆత్మపరిశీలన',
   'app.locale.screen.misc.canYouTellMeMore': 'ఇంకాస్త వివరంగా చెప్పగలరా...',
   'app.locale.screen.misc.yourOverallMood': 'మీ మొత్తం మానసిక స్థితి',

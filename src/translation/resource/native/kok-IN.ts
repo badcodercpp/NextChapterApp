@@ -527,7 +527,7 @@ export const kokLanguage = {
     'तुमच्यो गप्पा खाजगी आनी सुरक्षित आसात',
   'app.locale.screen.misc.typeYourMessage': 'तुमचो संदेश बरयात...',
   'app.locale.screen.misc.quickReplies': 'जलद प्रतिसाद',
-  'app.locale.screen.misc.insight': 'अंतर्दृष्टी',
+  'app.locale.screen.misc.insight': 'AI अंतर्दृष्टी',
   'app.locale.screen.misc.reflection': 'चिंतन',
   'app.locale.screen.misc.canYouTellMeMore': 'आनीक सांगूंक शकतात काय ...',
   'app.locale.screen.misc.yourOverallMood': 'तुमची एकंदर मनःस्थिती',

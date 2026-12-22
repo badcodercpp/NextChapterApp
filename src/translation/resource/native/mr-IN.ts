@@ -527,7 +527,7 @@ export const mrLanguage = {
     'तुमचे संभाषण खाजगी आणि सुरक्षित आहे',
   'app.locale.screen.misc.typeYourMessage': 'तुमचा संदेश लिहा...',
   'app.locale.screen.misc.quickReplies': 'जलद उत्तरे',
-  'app.locale.screen.misc.insight': 'अंतर्दृष्टी',
+  'app.locale.screen.misc.insight': 'AI अंतर्दृष्टी',
   'app.locale.screen.misc.reflection': 'चिंतन',
   'app.locale.screen.misc.canYouTellMeMore': 'तुम्ही मला आणखी सांगू शकता का...',
   'app.locale.screen.misc.yourOverallMood': 'तुमचा एकूण मूड',

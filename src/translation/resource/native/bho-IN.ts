@@ -516,7 +516,7 @@ export const bhoLanguage = {
     'रउआ के बातचीत निजी आ सुरक्षित बा',
   'app.locale.screen.misc.typeYourMessage': 'अपन संदेश लिखू...',
   'app.locale.screen.misc.quickReplies': 'झटपट जवाब',
-  'app.locale.screen.misc.insight': 'समझ',
+  'app.locale.screen.misc.insight': 'AI समझ',
   'app.locale.screen.misc.reflection': 'मन के बात सोचल',
   'app.locale.screen.misc.canYouTellMeMore':
     'की रउआ हमारा आओर बता सकेला बानी...',

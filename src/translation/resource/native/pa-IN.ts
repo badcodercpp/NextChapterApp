@@ -528,7 +528,7 @@ export const paLanguage = {
     'ਤੁਹਾਡੀਆਂ ਗੱਲਬਾਤਾਂ ਨਿੱਜੀ ਅਤੇ ਸੁਰੱਖਿਅਤ ਹਨ',
   'app.locale.screen.misc.typeYourMessage': 'ਆਪਣਾ ਸੁਨੇਹਾ ਲਿਖੋ...',
   'app.locale.screen.misc.quickReplies': 'ਤੁਰੰਤ ਜਵਾਬ',
-  'app.locale.screen.misc.insight': 'ਸੂਝ',
+  'app.locale.screen.misc.insight': 'AI ਸੂਝ',
   'app.locale.screen.misc.reflection': 'ਆਤਮ-ਚਿੰਤਨ',
   'app.locale.screen.misc.canYouTellMeMore':
     'ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਹੋਰ ਦੱਸ ਸਕਦੇ ਹੋ...',

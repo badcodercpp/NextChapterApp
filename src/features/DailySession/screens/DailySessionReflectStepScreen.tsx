@@ -54,7 +54,7 @@ export function DailySessionReflectStepScreen() {
   );
 
   return (
-    <AppAuthenticatedLayout noBottomPadding>
+    <AppAuthenticatedLayout noBottomPadding keyboard={false}>
       <View className="mt-5">
         <SessionProgress currentStep={'REFLECTION'} />
       </View>

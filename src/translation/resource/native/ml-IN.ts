@@ -554,7 +554,7 @@ export const mlLanguage = {
   'app.locale.screen.misc.typeYourMessage':
     'നിങ്ങളുടെ സന്ദേശം ടൈപ്പ് ചെയ്യുക...',
   'app.locale.screen.misc.quickReplies': 'പെട്ടെന്നുള്ള മറുപടികൾ',
-  'app.locale.screen.misc.insight': 'ഉൾക്കാഴ്ച',
+  'app.locale.screen.misc.insight': 'AI ഉൾക്കാഴ്ച',
   'app.locale.screen.misc.reflection': 'ആത്മപരിശോധന',
   'app.locale.screen.misc.canYouTellMeMore': 'കുറച്ചുകൂടി വിശദീകരിക്കാമോ ...',
   'app.locale.screen.misc.yourOverallMood':

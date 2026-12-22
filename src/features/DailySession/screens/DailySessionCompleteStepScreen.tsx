@@ -21,7 +21,7 @@ export function DailySessionCompleteStepScreen() {
   const { t } = useTranslation();
 
   return (
-    <AppAuthenticatedLayout noBottomPadding>
+    <AppAuthenticatedLayout noBottomPadding keyboard={false}>
       <View className="mt-5">
         <SessionProgress currentStep={'COMPLETED'} />
       </View>

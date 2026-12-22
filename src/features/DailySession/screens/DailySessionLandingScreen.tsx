@@ -17,7 +17,7 @@ export function DailySessionLandingScreen() {
     useOptimisticSessionStartMoodUpdate();
 
   return (
-    <AppAuthenticatedLayout noBottomPadding>
+    <AppAuthenticatedLayout noBottomPadding keyboard={false}>
       <View className="mt-2">
         <TodaySessionOverviewCard />
       </View>

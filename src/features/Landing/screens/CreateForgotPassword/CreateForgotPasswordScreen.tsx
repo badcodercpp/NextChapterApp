@@ -101,17 +101,19 @@ export function CreateForgotPasswordScreen() {
                 autoCapitalize="none"
                 autoCorrect={false}
                 autoComplete="new-password"
-                containerClassName={cn(
-                  'min-h-14 rounded-2xl bg-background',
-                  !errors?.createForgotPassword?.password?.message &&
-                    'border-primary/50',
-                )}
-                inputClassName="text-text"
+                // containerClassName={cn(
+                //   'min-h-14 rounded-2xl bg-background',
+                //   !errors?.createForgotPassword?.password?.message &&
+                //     'border-primary/50',
+                // )}
+                // inputClassName="text-text"
                 onFocus={() => clearErrors('createForgotPassword.password')}
                 onBlur={onBlur}
                 onChangeText={onChange}
                 value={value}
                 error={errors?.createForgotPassword?.password?.message}
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
               />
             )}
           />
@@ -206,12 +208,12 @@ export function CreateForgotPasswordScreen() {
                 autoCapitalize="none"
                 autoCorrect={false}
                 autoComplete="new-password"
-                containerClassName={cn(
-                  'min-h-14 rounded-2xl bg-background',
-                  !errors?.createForgotPassword?.confirmPassword?.message &&
-                    'border-primary/50',
-                )}
-                inputClassName="text-text"
+                // containerClassName={cn(
+                //   'min-h-14 rounded-2xl bg-background',
+                //   !errors?.createForgotPassword?.confirmPassword?.message &&
+                //     'border-primary/50',
+                // )}
+                // inputClassName="text-text"
                 onFocus={() =>
                   clearErrors('createForgotPassword.confirmPassword')
                 }
@@ -219,6 +221,8 @@ export function CreateForgotPasswordScreen() {
                 onChangeText={onChange}
                 value={value}
                 error={errors?.createForgotPassword?.confirmPassword?.message}
+                containerClassName="rounded-[18px] border-primary-v2/30 bg-background-v2/60"
+                inputClassName="text-text-v2 leading-5"
               />
             )}
           />

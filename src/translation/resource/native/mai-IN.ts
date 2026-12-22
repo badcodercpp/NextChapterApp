@@ -512,7 +512,7 @@ export const maiLanguage = {
     'अहाँक बातचीत निजी आ सुरक्षित अछि',
   'app.locale.screen.misc.typeYourMessage': 'अपन संदेश लिखू...',
   'app.locale.screen.misc.quickReplies': 'झटपट जवाब',
-  'app.locale.screen.misc.insight': 'समझ',
+  'app.locale.screen.misc.insight': 'AI समझ',
   'app.locale.screen.misc.reflection': 'आत्मचिन्तन',
   'app.locale.screen.misc.canYouTellMeMore': 'की अहाँ हमरा आओर बता सकैत छी...',
   'app.locale.screen.misc.yourOverallMood': 'अहाँक समग्र मनोदशा',

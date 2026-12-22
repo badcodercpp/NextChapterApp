@@ -1,4 +1,10 @@
-import { AppButton, AppCard, AppIcon, AppText } from '@/components';
+import {
+  AppButton,
+  AppCard,
+  AppExpandableText,
+  AppIcon,
+  AppText,
+} from '@/components';
 import {
   ArrowRight,
   CalendarDays,
@@ -87,12 +93,20 @@ export function TodaysQuestionCard({
 
       <View className="mt-4">
         <View className="border-l-2 border-primary-v2/30 pl-3">
-          <AppText
+          {/* <AppText
             variant="md"
             className="font-semibold leading-6 text-text-v2"
           >
             {todayFocusContent || t('app.locale.locked.todaysQuestion.desc')}
-          </AppText>
+          </AppText> */}
+          <AppExpandableText
+            text={
+              todayFocusContent || t('app.locale.locked.todaysQuestion.desc')
+            }
+            variant="md"
+            textClassName="font-semibold leading-6 text-text-v2"
+            collapsedLines={3}
+          />
         </View>
       </View>
 

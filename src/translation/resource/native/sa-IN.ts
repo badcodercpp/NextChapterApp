@@ -529,7 +529,7 @@ export const saLanguage = {
     'तव सम्भाषणानि गोपनीयानि सुरक्षितानि च सन्ति',
   'app.locale.screen.misc.typeYourMessage': 'तव सन्देशं लिख...',
   'app.locale.screen.misc.quickReplies': 'शीघ्रप्रत्युत्तराणि',
-  'app.locale.screen.misc.insight': 'अन्तर्दृष्टिः',
+  'app.locale.screen.misc.insight': 'AI अन्तर्दृष्टिः',
   'app.locale.screen.misc.reflection': 'आत्मचिन्तनम्',
   'app.locale.screen.misc.canYouTellMeMore':
     'किं त्वं अधिकं वक्तुं शक्नोषि ...',

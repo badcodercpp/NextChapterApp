@@ -541,7 +541,7 @@ export const orLanguage = {
     'ଆପଣଙ୍କ କଥାବାର୍ତ୍ତା ଗୋପନୀୟ ଏବଂ ସୁରକ୍ଷିତ',
   'app.locale.screen.misc.typeYourMessage': 'ଆପଣଙ୍କ ବାର୍ତ୍ତା ଲେଖନ୍ତୁ...',
   'app.locale.screen.misc.quickReplies': 'ତୁରନ୍ତ ଉତ୍ତର',
-  'app.locale.screen.misc.insight': 'ଅନ୍ତର୍ଦୃଷ୍ଟି',
+  'app.locale.screen.misc.insight': 'AI ଅନ୍ତର୍ଦୃଷ୍ଟି',
   'app.locale.screen.misc.reflection': 'ଚିନ୍ତନ',
   'app.locale.screen.misc.canYouTellMeMore': 'ଆପଣ ମୋତେ ଆଉ କିଛି କହିପାରିବେ କି...',
   'app.locale.screen.misc.yourOverallMood': 'ଆପଣଙ୍କ ମୋଟାମୋଟି ମନୋଭାବ',

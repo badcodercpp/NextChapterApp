@@ -26,8 +26,9 @@ export function JournalScreen() {
 
   return (
     <AppAuthenticatedLayout
-    // uncomment this if bottom bar is hidden
-    // noBottomPadding
+      // uncomment this if bottom bar is hidden
+      // noBottomPadding
+      keyboard={false}
     >
       <View className="mt-2">
         <JournalEmptyCard />

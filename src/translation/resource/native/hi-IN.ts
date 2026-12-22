@@ -529,7 +529,7 @@ export const hiLanguage = {
     'आपकी बातचीत निजी और सुरक्षित है',
   'app.locale.screen.misc.typeYourMessage': 'अपना संदेश लिखें...',
   'app.locale.screen.misc.quickReplies': 'त्वरित जवाब',
-  'app.locale.screen.misc.insight': 'अंतर्दृष्टि',
+  'app.locale.screen.misc.insight': 'AI अंतर्दृष्टि',
   'app.locale.screen.misc.reflection': 'आत्मचिंतन',
   'app.locale.screen.misc.canYouTellMeMore':
     'क्या आप मुझे थोड़ा और बता सकते हैं...',

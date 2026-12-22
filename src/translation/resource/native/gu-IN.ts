@@ -528,7 +528,7 @@ export const guLanguage = {
     'તમારી વાતચીત ખાનગી અને સુરક્ષિત છે',
   'app.locale.screen.misc.typeYourMessage': 'તમારો સંદેશ લખો...',
   'app.locale.screen.misc.quickReplies': 'ઝડપી જવાબો',
-  'app.locale.screen.misc.insight': 'સમજ',
+  'app.locale.screen.misc.insight': 'AI સમજ',
   'app.locale.screen.misc.reflection': 'આત્મચિંતન',
   'app.locale.screen.misc.canYouTellMeMore':
     'શું તમે મને થોડું વધુ કહી શકો છો...?',
