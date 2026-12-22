@@ -75,11 +75,13 @@ export function HomeScreen() {
               onOpenMeditation={() =>
                 navigation.navigate(TabRoutes.MeditationTab, {
                   screen: MeditationRoutes.MeditationLibrary,
+                  returnTo: 'home',
                 })
               }
               onOpenBreathing={() =>
                 navigation.navigate(TabRoutes.BreathingTab, {
                   screen: BreathingRoutes.BreathingLibrary,
+                  returnTo: 'home',
                 })
               }
             />

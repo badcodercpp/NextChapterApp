@@ -8,6 +8,7 @@ import { ChevronRight, Flower2 } from 'lucide-react-native';
 
 import { AppText } from '@/components/foundation/AppText';
 import { BreathingOrbIcon } from '@/features/CalmSpace';
+import { BreathingRoutes } from '@/features/Breathing';
 import { DrawerNavigationProp } from '@react-navigation/drawer';
 import { DrawerParamList } from '@/navigation/Drawer/DrawerParamList';
 import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
@@ -34,6 +35,7 @@ export const ReliefScreen = () => {
           screen: TabRoutes.MeditationTab,
           params: {
             screen: MeditationRoutes.MeditationLibrary,
+            returnTo: 'relief',
           },
         }),
     },
@@ -48,7 +50,8 @@ export const ReliefScreen = () => {
         navigation.navigate(DrawerRoutes.Tabs, {
           screen: TabRoutes.BreathingTab,
           params: {
-            screen: 'BreathingLibrary',
+            screen: BreathingRoutes.BreathingLibrary,
+            returnTo: 'relief',
           },
         }),
     },

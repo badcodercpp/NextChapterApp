@@ -1,63 +1,70 @@
-import {
-  NavigationProp,
-  TabActions,
-  useNavigation,
-} from '@react-navigation/native';
-
-import { BottomTabNavigationProp } from '@react-navigation/bottom-tabs';
-import { TabParamList } from '@/navigation/Tab/TabParamList';
+import type { DrawerNavigationProp } from '@react-navigation/drawer';
+import { DrawerParamList } from '@/navigation/Drawer/DrawerParamList';
+import { DrawerRoutes } from '@/navigation/Drawer/DrawerRoutes';
+import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import { ParamListBase } from '@react-navigation/native';
 import { TabRoutes } from '@/navigation/Tab/TabRoutes';
 import { useCallback } from 'react';
 
-type ReliefTabRoute =
-  | typeof TabRoutes.BreathingTab
-  | typeof TabRoutes.MeditationTab;
+type ReliefReturnTo = 'home' | 'relief';
 
-export const useReliefBack = () => {
-  const navigation = useNavigation<NavigationProp<any>>();
+type ReliefStackNavigation = NativeStackNavigationProp<ParamListBase>;
 
-  const tabNavigation =
-    navigation.getParent<BottomTabNavigationProp<TabParamList>>();
-
+export const useReliefBack = (navigation: ReliefStackNavigation) => {
   const goBack = useCallback(() => {
-    if (!tabNavigation) {
-      if (navigation.canGoBack()) {
-        navigation.goBack();
-      }
-      return;
-    }
+    const stackState = navigation.getState();
 
-    const state = tabNavigation.getState();
-    const activeRoute = state.routes[state.index];
-
-    if (!activeRoute) {
+    // 1. Details -> Library, Player -> previous screen, etc.
+    if (stackState.index > 0) {
       navigation.goBack();
       return;
     }
 
-    const reliefRoute = activeRoute.name as ReliefTabRoute;
+    // 2. We are at the root screen of Meditation/Breathing.
+    const tabNavigation = navigation.getParent();
+    const tabState = tabNavigation?.getState();
 
-    if (
-      reliefRoute !== TabRoutes.BreathingTab &&
-      reliefRoute !== TabRoutes.MeditationTab
-    ) {
-      navigation.goBack();
-      return;
-    }
+    const activeRoute = tabState?.routes[tabState.index];
 
-    const params = activeRoute.params as
-      | { returnTo?: keyof TabParamList }
+    const params = activeRoute?.params as
+      | { returnTo?: ReliefReturnTo }
       | undefined;
 
-    if (params?.returnTo) {
-      tabNavigation.dispatch(TabActions.jumpTo(params.returnTo));
+    const returnTo = params?.returnTo;
+
+    console.log('Returning to:', returnTo);
+
+    const drawerNavigation =
+      tabNavigation?.getParent<DrawerNavigationProp<DrawerParamList>>();
+
+    // 3. Return to Home.
+    if (returnTo === 'home') {
+      drawerNavigation?.reset({
+        index: 0,
+        routes: [
+          {
+            name: DrawerRoutes.Tabs,
+            params: {
+              screen: TabRoutes.Home,
+            },
+          },
+        ],
+      });
       return;
     }
 
-    if (navigation.canGoBack()) {
-      navigation.goBack();
+    // 4. Return to Relief.
+    if (returnTo === 'relief') {
+      drawerNavigation?.reset({
+        index: 0,
+        routes: [{ name: DrawerRoutes.Relief }],
+      });
+      return;
     }
-  }, [navigation, tabNavigation]);
+
+    // 5. Fallback.
+    navigation.goBack();
+  }, [navigation]);
 
   return { goBack };
 };

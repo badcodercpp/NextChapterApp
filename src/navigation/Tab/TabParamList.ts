@@ -11,6 +11,7 @@ import { MentorChatStackParamList } from '@/features/mentors/navigation';
 // import { JournalStackParamList } from '@/features/journal/navigation';
 import { NavigatorScreenParams } from '@react-navigation/native';
 import { RecoveryProgressStackParamList } from '@/features/RecoveryProgress/navigation';
+import { ReliefReturnTo } from '@/navigation/Tab/ReliefReturnTarget';
 // import { ProfileStackParamList } from '@/features/profile/navigation';
 // import { ProgressStackParamList } from '@/features/progress/navigation';
 import { TabRoutes } from './TabRoutes';
@@ -30,13 +31,13 @@ export type TabParamList = {
   [TabRoutes.DailySessionHistoryTab]: NavigatorScreenParams<DailySessionHistoryStackParamList>;
   [TabRoutes.MeditationTab]:
     | (NavigatorScreenParams<MeditationStackParamList> & {
-        returnTo?: keyof TabParamList;
+        returnTo?: ReliefReturnTo;
       })
     | undefined;
 
   [TabRoutes.BreathingTab]:
     | (NavigatorScreenParams<BreathingStackParamList> & {
-        returnTo?: keyof TabParamList;
+        returnTo?: ReliefReturnTo;
       })
     | undefined;
 };
